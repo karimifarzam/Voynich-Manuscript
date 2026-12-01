@@ -1,6 +1,6 @@
 # Historical images in the visual field guide
 
-[![Preview of the new ink-measurement plate](guide-preview.jpg)](../../visual-guide.pdf)
+[![The visual guide’s map of the book, colouring all 209 facsimile images by section](guide-preview.jpg)](../../visual-guide.pdf)
 
 Each folder identifies the manuscript, its repository, date and attributed place, the exact illustration and image source, and the observation that can survive comparison. The subjects and source locations were selected for resemblance. They are a way to generate and constrain hypotheses; they cannot establish a regional distribution or prove transmission.
 
