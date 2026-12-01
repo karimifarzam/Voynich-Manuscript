@@ -156,7 +156,7 @@ And it reaches down to real plants. “Every kind of herb has its counterpart ab
 
 > “If men but knew the wisdom of all that the Holy One, blessed be He, has planted in the earth … But the Holy One has purposely hidden this wisdom from men.”<sup>[35](#n35)</sup>
 
-One Kabbalist turned the whole system into a plant. Joseph Gikatilla, writing in Castile around 1290, set out the names of God this way. The four-letter name is the trunk. The highest name is the root. “All the other holy names are like branches and leaves that are drawn from the trunk of the tree. Moreover, each branch produces fruit after its kind.”<sup>[36](#n36)</sup> A historian of Kabbalistic diagrams calls the passage a drawing to be made in the mind’s eye.
+One Kabbalist turned the whole system into a plant. Joseph Gikatilla, writing in Castile in the late thirteenth century, set out the names of God this way. The four-letter name is the trunk. The highest name is the root. “All the other holy names are like branches and leaves that are drawn from the trunk of the tree. Moreover, each branch produces fruit after its kind.”<sup>[36](#n36)</sup> A historian of Kabbalistic diagrams calls the passage a drawing to be made in the mind’s eye.
 
 ![Folio 2r, labelled with Gikatilla’s tree of divine names: root, trunk, branches and fruit](../visual-sources/hypothesis/garden-plate.jpg)
 
