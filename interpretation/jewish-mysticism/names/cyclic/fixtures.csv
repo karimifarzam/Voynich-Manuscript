@@ -1,0 +1,4 @@
+fixture,no_seams,figure_seam,both_seams
+seven names split at arbitrary figure seam,4,7,7
+names 70 through 4 across historical seam,4,4,7
+three sites cannot be reused,3,3,3

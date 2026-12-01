@@ -1,0 +1,65 @@
+edition,parsing,direction,signs,sites,partial_key
+ZL,grouped,forward,1,Leo f72v3.2,א=o | ה=m | י=a | ר=ch
+ZL,grouped,forward,1,Leo f72v3.4,א=o | ה=m | י=a | ר=k
+ZL,grouped,forward,1,Leo f72v3.5,א=o | ה=y | י=e | ר=k
+ZL,grouped,forward,1,Leo f72v3.30,א=o | ה=l | י=a | ר=p
+ZL,grouped,forward,1,Virgo f72v2.6,ב=o | ה=y | ו=e | ל=s | ת=sh
+ZL,grouped,forward,1,Virgo f72v2.24,ב=o | ה=g | ו=a | ל=l | ת=p
+ZL,grouped,forward,1,Virgo f72v2.26,ב=o | ה=r | ו=k | ל=a | ת=l
+ZL,grouped,forward,1,Virgo f72v2.28,ב=ch | ה=y | ו=o | ל=s | ת=e
+ZL,grouped,forward,1,Scorpio f73r.2,ב=y | ע=ch | ק=o | ר=ckh
+ZL,grouped,forward,1,Scorpio f73r.21,ב=y | ע=o | ק=t | ר=e
+ZL,grouped,forward,1,Scorpio f73r.27,ב=y | ע=ch | ק=e | ר=f
+ZL,grouped,forward,1,Scorpio f73r.28,ב=l | ע=o | ק=t | ר=a
+ZL,grouped,forward,1,Sagittarius f73v.25,ק=o | ש=k | ת=y
+ZL,grouped,reverse,2,Leo f72v3.2 | Virgo f72v2.6,א=m | ב=y | ה=o | ו=e | י=ch | ל=sh | ר=a | ת=s
+ZL,grouped,reverse,2,Leo f72v3.4 | Virgo f72v2.6,א=m | ב=y | ה=o | ו=e | י=k | ל=sh | ר=a | ת=s
+ZL,grouped,reverse,2,Leo f72v3.5 | Virgo f72v2.24,א=y | ב=g | ה=o | ו=a | י=k | ל=p | ר=e | ת=l
+ZL,grouped,reverse,2,Leo f72v3.30 | Virgo f72v2.6,א=l | ב=y | ה=o | ו=e | י=p | ל=sh | ר=a | ת=s
+ZL,grouped,reverse,2,Gemini f72r2.21 | Scorpio f73r.27,א=a | ב=ch | ו=l | י=t | מ=o | ע=y | ק=f | ר=e | ת=m
+ZL,constituent,forward,1,Leo f72v3.4,א=o | ה=m | י=a | ר=k
+ZL,constituent,forward,1,Leo f72v3.5,א=o | ה=y | י=e | ר=k
+ZL,constituent,forward,1,Leo f72v3.30,א=o | ה=l | י=a | ר=p
+ZL,constituent,forward,1,Virgo f72v2.24,ב=o | ה=g | ו=a | ל=l | ת=p
+ZL,constituent,forward,1,Virgo f72v2.26,ב=o | ה=r | ו=k | ל=a | ת=l
+ZL,constituent,forward,1,Scorpio f73r.17,ב=y | ע=c | ק=h | ר=d
+ZL,constituent,forward,1,Scorpio f73r.21,ב=y | ע=o | ק=t | ר=e
+ZL,constituent,forward,1,Scorpio f73r.28,ב=l | ע=o | ק=t | ר=a
+ZL,constituent,forward,1,Scorpio f73r.29,ב=k | ע=c | ק=h | ר=e
+ZL,constituent,forward,1,Sagittarius f73v.25,ק=o | ש=k | ת=y
+ZL,constituent,reverse,2,Leo f72v3.5 | Virgo f72v2.24,א=y | ב=g | ה=o | ו=a | י=k | ל=p | ר=e | ת=l
+ZL,constituent,reverse,2,Gemini f72r2.21 | Scorpio f73r.17,א=a | ב=c | ו=l | י=t | מ=o | ע=y | ק=d | ר=h | ת=m
+ZL,constituent,reverse,2,Gemini f72r2.21 | Scorpio f73r.29,א=a | ב=c | ו=l | י=t | מ=o | ע=k | ק=e | ר=h | ת=m
+IT,grouped,forward,2,Pisces f70v2.14 | Cancer f72r3.32,ג=ckh | ד=ch | ט=a | י=h | מ=y | נ=l | ס=o | ר=r
+IT,grouped,forward,2,Pisces f70v2.4 | Leo f72v3.30,א=e | ג=t | ד=o | ה=l | י=a | מ=r | ר=p
+IT,grouped,forward,2,Pisces f70v2.14 | Virgo f72v2.24,ב=o | ג=ckh | ד=ch | ה=g | ו=a | י=h | ל=l | מ=y | ת=p
+IT,grouped,forward,2,Pisces f70v2.14 | Virgo f72v2.26,ב=o | ג=ckh | ד=ch | ה=r | ו=k | י=h | ל=a | מ=y | ת=l
+IT,grouped,forward,2,Leo f72v3.23 | Virgo f72v2.6,א=ch | ב=o | ה=y | ו=e | י=h | ל=s | ר=cth | ת=sh
+IT,grouped,forward,2,Pisces f70v2.4 | Scorpio f73r.27,ב=y | ג=t | ד=o | י=a | מ=r | ע=ch | ק=e | ר=f
+IT,grouped,forward,2,Pisces f70v2.14 | Scorpio f73r.28,ב=l | ג=ckh | ד=ch | י=h | מ=y | ע=o | ק=t | ר=a
+IT,grouped,forward,2,Pisces f70v2.4 | Sagittarius f73v.24,ג=t | ד=o | י=a | מ=r | ק=ch | ש=e | ת=d
+IT,grouped,forward,2,Cancer f72r3.32 | Sagittarius f73v.24,ט=a | נ=l | ס=o | ק=ch | ר=r | ש=e | ת=d
+IT,grouped,forward,2,Leo f72v3.4 | Sagittarius f73v.24,א=o | ה=m | י=a | ק=ch | ר=k | ש=e | ת=d
+IT,grouped,forward,2,Leo f72v3.30 | Sagittarius f73v.25,א=e | ה=l | י=a | ק=o | ר=p | ש=k | ת=y
+IT,grouped,reverse,2,Pisces f70v2.14 | Cancer f72r3.32,ג=h | ד=y | ט=r | י=ckh | מ=ch | נ=o | ס=l | ר=a
+IT,grouped,reverse,2,Pisces f70v2.14 | Virgo f72v2.24,ב=g | ג=h | ד=y | ה=o | ו=a | י=ckh | ל=p | מ=ch | ת=l
+IT,grouped,reverse,2,Pisces f70v2.14 | Virgo f72v2.26,ב=r | ג=h | ד=y | ה=o | ו=k | י=ckh | ל=l | מ=ch | ת=a
+IT,grouped,reverse,2,Leo f72v3.4 | Virgo f72v2.6,א=m | ב=y | ה=o | ו=e | י=k | ל=sh | ר=a | ת=s
+IT,grouped,reverse,2,Leo f72v3.5 | Virgo f72v2.24,א=y | ב=g | ה=o | ו=a | י=k | ל=p | ר=e | ת=l
+IT,grouped,reverse,2,Pisces f70v2.4 | Scorpio f73r.27,ב=ch | ג=a | ד=r | י=t | מ=o | ע=y | ק=f | ר=e
+IT,grouped,reverse,2,Pisces f70v2.14 | Scorpio f73r.28,ב=o | ג=h | ד=y | י=ckh | מ=ch | ע=l | ק=a | ר=t
+IT,grouped,reverse,2,Gemini f72r2.21 | Scorpio f73r.27,א=a | ב=ch | ו=l | י=t | מ=o | ע=y | ק=f | ר=e | ת=m
+IT,grouped,reverse,2,Pisces f70v2.4 | Sagittarius f73v.24,ג=a | ד=r | י=t | מ=o | ק=d | ש=e | ת=ch
+IT,grouped,reverse,2,Cancer f72r3.32 | Sagittarius f73v.24,ט=r | נ=o | ס=l | ק=d | ר=a | ש=e | ת=ch
+IT,grouped,reverse,2,Leo f72v3.4 | Sagittarius f73v.24,א=m | ה=o | י=k | ק=d | ר=a | ש=e | ת=ch
+IT,grouped,reverse,2,Leo f72v3.30 | Sagittarius f73v.25,א=l | ה=e | י=p | ק=y | ר=a | ש=k | ת=o
+IT,constituent,forward,2,Pisces f70v2.4 | Leo f72v3.30,א=e | ג=t | ד=o | ה=l | י=a | מ=r | ר=p
+IT,constituent,forward,2,Pisces f70v2.4 | Scorpio f73r.17,ב=y | ג=t | ד=o | י=a | מ=r | ע=c | ק=h | ר=d
+IT,constituent,forward,2,Pisces f70v2.4 | Scorpio f73r.29,ב=k | ג=t | ד=o | י=a | מ=r | ע=s | ק=h | ר=e
+IT,constituent,forward,2,Leo f72v3.30 | Sagittarius f73v.25,א=e | ה=l | י=a | ק=o | ר=p | ש=k | ת=y
+IT,constituent,reverse,2,Leo f72v3.5 | Virgo f72v2.24,א=y | ב=g | ה=o | ו=a | י=k | ל=p | ר=e | ת=l
+IT,constituent,reverse,2,Pisces f70v2.4 | Scorpio f73r.17,ב=c | ג=a | ד=r | י=t | מ=o | ע=y | ק=d | ר=h
+IT,constituent,reverse,2,Pisces f70v2.4 | Scorpio f73r.29,ב=s | ג=a | ד=r | י=t | מ=o | ע=k | ק=e | ר=h
+IT,constituent,reverse,2,Gemini f72r2.21 | Scorpio f73r.17,א=a | ב=c | ו=l | י=t | מ=o | ע=y | ק=d | ר=h | ת=m
+IT,constituent,reverse,2,Gemini f72r2.21 | Scorpio f73r.29,א=a | ב=s | ו=l | י=t | מ=o | ע=k | ק=e | ר=h | ת=m
+IT,constituent,reverse,2,Leo f72v3.30 | Sagittarius f73v.25,א=l | ה=e | י=p | ק=y | ר=a | ש=k | ת=o

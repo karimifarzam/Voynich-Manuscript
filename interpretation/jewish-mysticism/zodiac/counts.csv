@@ -1,0 +1,81 @@
+edition,parsing,direction,sign,hebrew,eligible_loci,matching_loci,addresses
+ZL,grouped,forward,Pisces,דגים,26,0,
+ZL,grouped,forward,Aries,טלה,30,0,
+ZL,grouped,forward,Taurus,שור,27,0,
+ZL,grouped,forward,Gemini,תאומים,28,0,
+ZL,grouped,forward,Cancer,סרטן,25,0,
+ZL,grouped,forward,Leo,אריה,26,4,f72v3.2 | f72v3.4 | f72v3.5 | f72v3.30
+ZL,grouped,forward,Virgo,בתולה,25,4,f72v2.6 | f72v2.24 | f72v2.26 | f72v2.28
+ZL,grouped,forward,Libra,מאזנים,27,0,
+ZL,grouped,forward,Scorpio,עקרב,28,4,f73r.2 | f73r.21 | f73r.27 | f73r.28
+ZL,grouped,forward,Sagittarius,קשת,28,1,f73v.25
+ZL,grouped,reverse,Pisces,דגים,26,0,
+ZL,grouped,reverse,Aries,טלה,30,0,
+ZL,grouped,reverse,Taurus,שור,27,0,
+ZL,grouped,reverse,Gemini,תאומים,28,1,f72r2.21
+ZL,grouped,reverse,Cancer,סרטן,25,0,
+ZL,grouped,reverse,Leo,אריה,26,4,f72v3.2 | f72v3.4 | f72v3.5 | f72v3.30
+ZL,grouped,reverse,Virgo,בתולה,25,4,f72v2.6 | f72v2.24 | f72v2.26 | f72v2.28
+ZL,grouped,reverse,Libra,מאזנים,27,0,
+ZL,grouped,reverse,Scorpio,עקרב,28,4,f73r.2 | f73r.21 | f73r.27 | f73r.28
+ZL,grouped,reverse,Sagittarius,קשת,28,1,f73v.25
+ZL,constituent,forward,Pisces,דגים,26,0,
+ZL,constituent,forward,Aries,טלה,30,0,
+ZL,constituent,forward,Taurus,שור,27,0,
+ZL,constituent,forward,Gemini,תאומים,28,0,
+ZL,constituent,forward,Cancer,סרטן,25,0,
+ZL,constituent,forward,Leo,אריה,26,3,f72v3.4 | f72v3.5 | f72v3.30
+ZL,constituent,forward,Virgo,בתולה,25,2,f72v2.24 | f72v2.26
+ZL,constituent,forward,Libra,מאזנים,27,0,
+ZL,constituent,forward,Scorpio,עקרב,28,4,f73r.17 | f73r.21 | f73r.28 | f73r.29
+ZL,constituent,forward,Sagittarius,קשת,28,1,f73v.25
+ZL,constituent,reverse,Pisces,דגים,26,0,
+ZL,constituent,reverse,Aries,טלה,30,0,
+ZL,constituent,reverse,Taurus,שור,27,0,
+ZL,constituent,reverse,Gemini,תאומים,28,1,f72r2.21
+ZL,constituent,reverse,Cancer,סרטן,25,0,
+ZL,constituent,reverse,Leo,אריה,26,3,f72v3.4 | f72v3.5 | f72v3.30
+ZL,constituent,reverse,Virgo,בתולה,25,2,f72v2.24 | f72v2.26
+ZL,constituent,reverse,Libra,מאזנים,27,0,
+ZL,constituent,reverse,Scorpio,עקרב,28,4,f73r.17 | f73r.21 | f73r.28 | f73r.29
+ZL,constituent,reverse,Sagittarius,קשת,28,1,f73v.25
+IT,grouped,forward,Pisces,דגים,29,2,f70v2.4 | f70v2.14
+IT,grouped,forward,Aries,טלה,30,0,
+IT,grouped,forward,Taurus,שור,30,0,
+IT,grouped,forward,Gemini,תאומים,29,0,
+IT,grouped,forward,Cancer,סרטן,30,1,f72r3.32
+IT,grouped,forward,Leo,אריה,28,4,f72v3.4 | f72v3.5 | f72v3.23 | f72v3.30
+IT,grouped,forward,Virgo,בתולה,29,3,f72v2.6 | f72v2.24 | f72v2.26
+IT,grouped,forward,Libra,מאזנים,30,0,
+IT,grouped,forward,Scorpio,עקרב,29,4,f73r.2 | f73r.21 | f73r.27 | f73r.28
+IT,grouped,forward,Sagittarius,קשת,30,2,f73v.24 | f73v.25
+IT,grouped,reverse,Pisces,דגים,29,2,f70v2.4 | f70v2.14
+IT,grouped,reverse,Aries,טלה,30,0,
+IT,grouped,reverse,Taurus,שור,30,0,
+IT,grouped,reverse,Gemini,תאומים,29,1,f72r2.21
+IT,grouped,reverse,Cancer,סרטן,30,1,f72r3.32
+IT,grouped,reverse,Leo,אריה,28,4,f72v3.4 | f72v3.5 | f72v3.23 | f72v3.30
+IT,grouped,reverse,Virgo,בתולה,29,3,f72v2.6 | f72v2.24 | f72v2.26
+IT,grouped,reverse,Libra,מאזנים,30,0,
+IT,grouped,reverse,Scorpio,עקרב,29,4,f73r.2 | f73r.21 | f73r.27 | f73r.28
+IT,grouped,reverse,Sagittarius,קשת,30,2,f73v.24 | f73v.25
+IT,constituent,forward,Pisces,דגים,29,1,f70v2.4
+IT,constituent,forward,Aries,טלה,30,0,
+IT,constituent,forward,Taurus,שור,30,0,
+IT,constituent,forward,Gemini,תאומים,29,0,
+IT,constituent,forward,Cancer,סרטן,30,1,f72r3.32
+IT,constituent,forward,Leo,אריה,28,3,f72v3.4 | f72v3.5 | f72v3.30
+IT,constituent,forward,Virgo,בתולה,29,2,f72v2.24 | f72v2.26
+IT,constituent,forward,Libra,מאזנים,30,0,
+IT,constituent,forward,Scorpio,עקרב,29,4,f73r.17 | f73r.21 | f73r.28 | f73r.29
+IT,constituent,forward,Sagittarius,קשת,30,1,f73v.25
+IT,constituent,reverse,Pisces,דגים,29,1,f70v2.4
+IT,constituent,reverse,Aries,טלה,30,0,
+IT,constituent,reverse,Taurus,שור,30,0,
+IT,constituent,reverse,Gemini,תאומים,29,1,f72r2.21
+IT,constituent,reverse,Cancer,סרטן,30,1,f72r3.32
+IT,constituent,reverse,Leo,אריה,28,3,f72v3.4 | f72v3.5 | f72v3.30
+IT,constituent,reverse,Virgo,בתולה,29,2,f72v2.24 | f72v2.26
+IT,constituent,reverse,Libra,מאזנים,30,0,
+IT,constituent,reverse,Scorpio,עקרב,29,4,f73r.17 | f73r.21 | f73r.28 | f73r.29
+IT,constituent,reverse,Sagittarius,קשת,30,1,f73v.25

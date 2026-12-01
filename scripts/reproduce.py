@@ -13,6 +13,12 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'kabbalah-acrostic': ('interpretation/jewish-mysticism/acrostic/check.py', 'output-only'),
+    'kabbalah-zodiac': ('interpretation/jewish-mysticism/zodiac/check.py', 'output-only'),
+    'kabbalah-rose': ('interpretation/jewish-mysticism/rose/check.py', 'output-only'),
+    'kabbalah-circles': ('interpretation/jewish-mysticism/names/cyclic/scan_circles.py', 'output-only'),
+    'kabbalah-gates': ('interpretation/jewish-mysticism/gates/check.py', 'output-only'),
+    'kabbalah-names': ('interpretation/jewish-mysticism/names/scan.py', 'output-only'),
     'cipher-degree-prefix': ('interpretation/astromagia-ciphers/prefix/check.py', 'output-only'),
     'cipher-degrees': ('interpretation/astromagia-ciphers/degrees/check.py', 'output-only'),
     'cipher-formula': ('interpretation/astromagia-ciphers/formula/search.py', 'output-only'),

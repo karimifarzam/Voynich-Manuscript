@@ -1,0 +1,22 @@
+# Can Voynich word initials preserve a Jewish prayer?
+
+A photograph identified as British Library Or. 11594, f13v shows seven handwritten lines with seven shorter groups in the left margin. Read the first consonant of each word of *Ana be-Khoaḥ* (“Please, by the power…”). Six words give six initials, and seven such lines give the forty-two-letter divine name in this tradition. One especially memorable group, קרע שטן, can itself be read as “rend Satan.” The second Hebrew line is a plea for acceptance and purification. The letters give it a second reading. [Photograph of the page detail](https://w2.chabad.org/media/images/1371/SnuN13716319.png) · [Text, identification of folio and source note 11](https://www.chabad.org/library/article_cdo/aid/7348971/jewish/The-Origin-and-Meaning-Behind-the-Ana-Bekoach-Prayer.htm) · [Encyclopaedia Judaica entry](https://jewishvirtuallibrary.org/anna-be-kho-ah)
+
+Motteleh Schusterman’s illustrated May 2026 article reports that the Sephardic manuscript dates to 1474–1492 and observes first-person singular phrasing where the familiar version uses the plural. That dating comes through the article’s catalogue citation. The manuscript detail and the modern text can be compared directly. The encyclopaedia suggests that the hymn was composed in a thirteenth-century Spanish kabbalistic circle. Its traditional attribution to Neḥunya ben ha-Kanah and much older references to a name of forty-two letters do not date this particular poem. For computational purposes we take the published seven lines of the common prayer and the initials printed alongside them. The input contains the unpointed words, normalizes word-final letter shapes in the initials, and omits the separate closing blessing. [Source words and seven groups](prayer.csv)
+
+## What a written acrostic would preserve
+
+The first six initials are all distinct. So are the next six, and in fact all twelve are distinct from one another. The 13th initial repeats the 12th (nun). A cipher assigning a different sign to each different consonant preserves these properties even if we have no idea what the signs sound like. We require the relation to hold for all 42 initials. Other letters in each word and the lengths of the words may differ freely. A transcriber’s uncertain word can take any initial helpful to the proposed match. [Test design recorded before counting](protocol.md)
+
+Each window stays within an explicitly bounded prose paragraph. The test retains both top-to-bottom and bottom-to-top line order, both directions of reading each line, two ways of counting compound signs and both readings of doubtful word breaks in Zandbergen–Landini. We omit lines interrupted by drawings. Different choices describe overlapping evidence. They should not be added into a single sample size. [Code](check.py) · [Counts by convention](counts.csv)
+
+| Forward reading with compound signs grouped and doubtful spaces split | Eligible spans of 42 words | First 6 fit | First 12 fit | All 42 fit |
+|---|---:|---:|---:|---:|
+| Takahashi, final star-paragraph quire | 1,807 | 147 | 0 | 0 |
+| Takahashi, other quires | 5,193 | 406 | 0 | 0 |
+| Zandbergen–Landini, final star-paragraph quire | 1,683 | 195 | 0 | 0 |
+| Zandbergen–Landini, other quires | 5,066 | 501 | 3 | 0 |
+
+**The full acrostic fits nowhere in the eligible paragraphs.** Across the different readings the longest compatible beginning has 13 positions. The best example in the ordinary Zandbergen–Landini reading starts on f15v.5. Three of its first thirteen word initials were allowed to take any value because of a transcription flag. Its fourteenth position fails. The partial matches show how easily an apparently encouraging fragment can arise when we can assign an unknown alphabet freely. This finding concerns the specified spelling, preserved word divisions, and a single one-to-one correspondence across the prayer. Alternative prayers, extra words, damaged or omitted passages, and codes that use different spellings for the same letter require different tests. No test of the language of the whole manuscript follows from this result. [Best examples and their word slots](examples.csv)
+
+Run `python scripts/reproduce.py kabbalah-acrostic` from the repository root. It checks both result tables. The program first extracts the initials from the source words and verifies that the matching procedure accepts a renamed alphabet, catches a changed initial, and handles an unknown sign as specified.

@@ -1,0 +1,13 @@
+view,missing_mode,observed_max,null_low,null_median,null_high,shuffles_at_least_observed,upper_p,shuffles,null_histogram
+ZL split grouped,strict,3,3,3,4,999,1.0,999,3:819 4:180
+ZL split grouped,up to one gap,3,3,3,4,999,1.0,999,3:788 4:211
+IT split grouped,strict,4,3,3,4,297,0.298,999,3:702 4:297
+IT split grouped,up to one gap,4,3,3,4,301,0.302,999,3:698 4:301
+ZL joined grouped,strict,3,3,3,4,999,1.0,999,3:818 4:181
+ZL joined grouped,up to one gap,3,3,3,4,999,1.0,999,3:787 4:212
+ZL split constituent,strict,3,3,3,4,999,1.0,999,3:799 4:200
+ZL split constituent,up to one gap,3,3,3,4,999,1.0,999,3:767 4:232
+IT split constituent,strict,4,3,3,4,267,0.268,999,3:732 4:266 5:1
+IT split constituent,up to one gap,4,3,3,4,271,0.272,999,3:728 4:270 5:1
+ZL joined constituent,strict,3,3,3,4,999,1.0,999,3:798 4:201
+ZL joined constituent,up to one gap,3,3,3,4,999,1.0,999,3:766 4:233

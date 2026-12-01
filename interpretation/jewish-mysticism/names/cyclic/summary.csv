@@ -1,0 +1,13 @@
+view,model,missing_mode,maximum,alignments_at_max,at_max_cross_figure_seam,at_max_cross_hebrew_seam,shuffles,shuffles_at_least_observed,p_upper,null_median,null_95_low,null_95_high,histogram
+ZL split grouped,no seams,strict,3,52,0,0,999,999,1.0,3,3,4,3:903 4:96
+ZL split grouped,no seams,up to one gap,3,54,0,0,999,999,1.0,3,3,4,3:872 4:127
+ZL split grouped,figure seam allowed,strict,3,61,9,0,999,999,1.0,3,3,4,3:890 4:108 5:1
+ZL split grouped,figure seam allowed,up to one gap,3,65,11,0,999,999,1.0,3,3,4,3:860 4:138 5:1
+ZL split grouped,both seams allowed,strict,3,61,9,0,999,999,1.0,3,3,4,3:885 4:113 5:1
+ZL split grouped,both seams allowed,up to one gap,3,65,11,0,999,999,1.0,3,3,4,3:851 4:147 5:1
+IT split grouped,no seams,strict,4,1,0,0,999,233,0.234,3,3,4,3:766 4:233
+IT split grouped,no seams,up to one gap,4,1,0,0,999,237,0.238,3,3,4,3:762 4:237
+IT split grouped,figure seam allowed,strict,4,1,0,0,999,260,0.261,3,3,4,3:739 4:259 5:1
+IT split grouped,figure seam allowed,up to one gap,4,1,0,0,999,267,0.268,3,3,4,3:732 4:266 5:1
+IT split grouped,both seams allowed,strict,4,1,0,0,999,269,0.27,3,3,4,3:730 4:268 5:1
+IT split grouped,both seams allowed,up to one gap,4,1,0,0,999,276,0.277,3,3,4,3:723 4:275 5:1

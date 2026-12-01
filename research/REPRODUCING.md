@@ -1,6 +1,6 @@
 # Reproducing the analyses
 
-The pinned environment is Python 3.12 with NumPy and lxml at the versions in [requirements.txt](../requirements.txt). The earlier boundary release was also verified on Python 3.13 with NumPy 2.5. The quick check uses only the standard library. The primary scan, both IVTFF editions, normalized Latin controls, word rectangles, the human reader survey’s aggregate item file and the published Voynichizer fixture are included. The replay reads local files. The new fixed-seed simulation runs can take several minutes.
+The pinned environment is Python 3.12 with NumPy, lxml and Pillow at the versions in [requirements.txt](../requirements.txt). The earlier boundary release was also verified on Python 3.13 with NumPy 2.5. The quick check uses only the standard library. The primary scan, both IVTFF editions, normalized Latin controls, word rectangles, the human reader survey’s aggregate item file and the published Voynichizer fixture are included. The replay reads local files. The new fixed-seed simulation runs can take several minutes.
 
 ```sh
 python3 scripts/reproduce.py quick
@@ -14,6 +14,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `kabbalah-names`, `kabbalah-gates`, `kabbalah-acrostic`, `kabbalah-zodiac`, `kabbalah-circles`, `kabbalah-rose` | Search the diagrams for consecutive names derived from Exodus, check letter inventory on f57v, test a Hebrew prayer’s word initials in the prose, and attempt the attested Hebrew zodiac names under one shared substitution, allow circular figure sequences, and compare the upper Rosettes roundel with the Zohar rose. |
 | `cipher-degrees`, `cipher-degree-prefix`, `cipher-formula`, `cipher-spacing`, `cipher-fontana` | Check the Barberini Aries and Taurus degree codes as whole labels and as sign markers, search for a specific medieval Hebrew formula, compare alternating-word extraction across word divisions, and match word edges with three deciphered passages from Fontana. |
 | `razim-names`, `razim-variants`, `razim-bands` | Test twelve named rulers against f67r2, compare variant spellings and all equal-size sets of suffix positions, and shuffle the zodiac labels within each drawn band. |
 | `cluster-text`, `cluster-shape` | Search for the star-group and connector labels in both editions, and compare the original ink with two fixed astronomical templates. |
