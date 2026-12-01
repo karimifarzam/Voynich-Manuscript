@@ -8,6 +8,8 @@ This project tests what can be learned from the layout, pictures and writing of 
 
 **[Was it a Flood book, a purification manual, or a concealed book of magic?](interpretation/purpose/README.md)** Compare all three with a 1443 handbook that explicitly connects the Moon and bathing, two illustrated Hebrew manuscripts, a fourteenth-century ark plan, and an actual hidden seal. A [two-transcription test](interpretation/purpose/test/README.md) checks where picture labels recur in their page’s prose.
 
+**[Bridal henna, myrtle, hyssop, rue and the Zohar’s rose](interpretation/bridal-plants/README.md).** Compare a 1243 henna agreement, a painted Jewish wedding and a medieval picture of hyssop in use with all 19 illustrated Voynich bathing faces. [Source pictures](interpretation/bridal-plants/images.md) · [Six enlarged Voynich details](interpretation/bridal-plants/figures/figures.jpg)
+
 **[Could the plants, women and stars encode Kabbalistic correspondences?](interpretation/sukkot/README.md)** Compare the six jets on f83r with a specific passage in the *Bahir*, inspect the Four Species against all 129 herbal panels, and follow the same spelling from a zodiac figure to a bathing figure and two plant fragments. [Water diagrams](interpretation/sukkot/water/README.md) · [Hebrew plant-name test](interpretation/sukkot/names/README.md)
 
 **[Do the twenty-four bridal ornaments appear in the Voynich?](interpretation/bridal-ornaments/README.md)** Compare the spring bath and the sacred pitcher with a genuine set of [24 star inscriptions](interpretation/bridal-ornaments/counts/README.md), the suggested Hebrew names and a 24-letter prayer.
