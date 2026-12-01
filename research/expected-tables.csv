@@ -191,3 +191,16 @@ razim-bands,groups.csv
 razim-bands,neighbors.csv
 razim-bands,shared.csv
 razim-bands,summary.csv
+cipher-spacing,summary.csv
+cipher-spacing,changed-boundaries.csv
+cipher-fontana,fontana-results.csv
+cipher-fontana,fontana-words.csv
+cipher-fontana,matched-results.csv
+cipher-formula,summary.csv
+cipher-formula,fixtures.csv
+cipher-formula,candidates.csv
+cipher-degrees,counts.csv
+cipher-degrees,loci.csv
+cipher-degrees,shared-key.csv
+cipher-degree-prefix,counts.csv
+cipher-degree-prefix,wildcards.csv

@@ -13,6 +13,11 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'cipher-degree-prefix': ('interpretation/astromagia-ciphers/prefix/check.py', 'output-only'),
+    'cipher-degrees': ('interpretation/astromagia-ciphers/degrees/check.py', 'output-only'),
+    'cipher-formula': ('interpretation/astromagia-ciphers/formula/search.py', 'output-only'),
+    'cipher-spacing': ('interpretation/astromagia-ciphers/spacing/check.py', 'output-only'),
+    'cipher-fontana': ('interpretation/astromagia-ciphers/test/compare.py', 'output-only'),
     'razim-names': ('interpretation/sefer-ha-razim/month-names/check.py', 'csv:results.csv'),
     'razim-variants': ('interpretation/sefer-ha-razim/month-names/variants.py', 'csv:variants.csv'),
     'razim-bands': ('interpretation/sefer-ha-razim/text/bands.py', 'output-only'),

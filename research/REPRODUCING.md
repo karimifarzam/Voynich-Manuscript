@@ -14,6 +14,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `cipher-degrees`, `cipher-degree-prefix`, `cipher-formula`, `cipher-spacing`, `cipher-fontana` | Check the Barberini Aries and Taurus degree codes as whole labels and as sign markers, search for a specific medieval Hebrew formula, compare alternating-word extraction across word divisions, and match word edges with three deciphered passages from Fontana. |
 | `razim-names`, `razim-variants`, `razim-bands` | Test twelve named rulers against f67r2, compare variant spellings and all equal-size sets of suffix positions, and shuffle the zodiac labels within each drawn band. |
 | `cluster-text`, `cluster-shape` | Search for the star-group and connector labels in both editions, and compare the original ink with two fixed astronomical templates. |
 | `lost-sections`, `page-register`, `passage-register` | Hide surviving leaves to test section predictions and reconstruct the folio, scan, region and line indexes in the reading atlas. |

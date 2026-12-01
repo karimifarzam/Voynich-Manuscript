@@ -1,0 +1,13 @@
+edition,policy,parsing,matching_six_cell_keys,source_control_keys
+ZL,single-split-commas,grouped,0,2
+ZL,single-split-commas,constituent,0,2
+ZL,single-join-commas,grouped,0,2
+ZL,single-join-commas,constituent,0,2
+ZL,whole-join-all,grouped,0,2
+ZL,whole-join-all,constituent,0,2
+IT,single-split-commas,grouped,0,2
+IT,single-split-commas,constituent,0,2
+IT,single-join-commas,grouped,0,2
+IT,single-join-commas,constituent,0,2
+IT,whole-join-all,grouped,0,2
+IT,whole-join-all,constituent,0,2
