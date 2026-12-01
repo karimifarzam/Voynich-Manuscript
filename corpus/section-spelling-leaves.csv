@@ -1,0 +1,955 @@
+edition,spacing,holdout,method,quire,leaf,true_class,tokens,eo_tokens,pharma_margin,predicted
+ZL3b-n.txt,split,quire,all,A,1,herbal,91,2,-0.0440261,herbal
+ZL3b-n.txt,split,quire,all,A,2,herbal,157,6,-0.2082109,herbal
+ZL3b-n.txt,split,quire,all,A,3,herbal,198,26,-0.0351771,herbal
+ZL3b-n.txt,split,quire,all,A,4,herbal,143,13,-0.1978293,herbal
+ZL3b-n.txt,split,quire,all,A,5,herbal,99,9,-0.1959717,herbal
+ZL3b-n.txt,split,quire,all,A,6,herbal,191,8,-0.1520887,herbal
+ZL3b-n.txt,split,quire,all,A,7,herbal,142,11,-0.1513392,herbal
+ZL3b-n.txt,split,quire,all,A,8,herbal,252,7,-0.195591,herbal
+ZL3b-n.txt,split,quire,all,B,9,herbal,163,2,-0.2372639,herbal
+ZL3b-n.txt,split,quire,all,B,10,herbal,144,2,-0.2279469,herbal
+ZL3b-n.txt,split,quire,all,B,11,herbal,103,1,-0.2449678,herbal
+ZL3b-n.txt,split,quire,all,B,13,herbal,139,0,-0.2089628,herbal
+ZL3b-n.txt,split,quire,all,B,14,herbal,147,3,-0.1928795,herbal
+ZL3b-n.txt,split,quire,all,B,15,herbal,159,4,-0.2252053,herbal
+ZL3b-n.txt,split,quire,all,B,16,herbal,153,2,-0.1945753,herbal
+ZL3b-n.txt,split,quire,all,C,17,herbal,204,27,-0.0021859,herbal
+ZL3b-n.txt,split,quire,all,C,18,herbal,147,1,-0.117063,herbal
+ZL3b-n.txt,split,quire,all,C,19,herbal,147,2,-0.2206778,herbal
+ZL3b-n.txt,split,quire,all,C,20,herbal,167,10,-0.2078981,herbal
+ZL3b-n.txt,split,quire,all,C,21,herbal,161,14,-0.2061549,herbal
+ZL3b-n.txt,split,quire,all,C,22,herbal,179,3,-0.2186555,herbal
+ZL3b-n.txt,split,quire,all,C,23,herbal,196,3,-0.0797764,herbal
+ZL3b-n.txt,split,quire,all,C,24,herbal,183,16,-0.0288394,herbal
+ZL3b-n.txt,split,quire,all,D,25,herbal,102,0,-0.1536229,herbal
+ZL3b-n.txt,split,quire,all,D,27,herbal,145,8,-0.2069042,herbal
+ZL3b-n.txt,split,quire,all,D,28,herbal,133,5,-0.2161262,herbal
+ZL3b-n.txt,split,quire,all,D,29,herbal,153,5,-0.2238777,herbal
+ZL3b-n.txt,split,quire,all,D,30,herbal,157,20,-0.1124019,herbal
+ZL3b-n.txt,split,quire,all,D,32,herbal,160,7,-0.1964782,herbal
+ZL3b-n.txt,split,quire,all,E,35,herbal,180,2,-0.1515695,herbal
+ZL3b-n.txt,split,quire,all,E,36,herbal,133,1,-0.2063673,herbal
+ZL3b-n.txt,split,quire,all,E,37,herbal,160,3,-0.2029933,herbal
+ZL3b-n.txt,split,quire,all,E,38,herbal,109,4,-0.095367,herbal
+ZL3b-n.txt,split,quire,all,F,42,herbal,239,10,-0.2010043,herbal
+ZL3b-n.txt,split,quire,all,F,44,herbal,169,4,-0.1893052,herbal
+ZL3b-n.txt,split,quire,all,F,45,herbal,164,5,-0.1696774,herbal
+ZL3b-n.txt,split,quire,all,F,47,herbal,152,6,-0.1895657,herbal
+ZL3b-n.txt,split,quire,all,G,49,herbal,241,31,-0.1734192,herbal
+ZL3b-n.txt,split,quire,all,G,51,herbal,154,20,-0.0438663,herbal
+ZL3b-n.txt,split,quire,all,G,52,herbal,135,11,-0.0869303,herbal
+ZL3b-n.txt,split,quire,all,G,53,herbal,125,9,-0.1120543,herbal
+ZL3b-n.txt,split,quire,all,G,54,herbal,191,10,0.0425648,pharmaceutical
+ZL3b-n.txt,split,quire,all,G,56,herbal,186,5,-0.1934488,herbal
+ZL3b-n.txt,split,quire,all,O,87,herbal,185,54,-0.0120398,herbal
+ZL3b-n.txt,split,quire,all,O,88,pharmaceutical,255,84,0.1114182,pharmaceutical
+ZL3b-n.txt,split,quire,all,O,89,pharmaceutical,631,119,-0.0190353,herbal
+ZL3b-n.txt,split,quire,all,O,90,herbal,262,69,0.1095245,pharmaceutical
+ZL3b-n.txt,split,quire,all,Q,93,herbal,233,35,0.009463,pharmaceutical
+ZL3b-n.txt,split,quire,all,Q,96,herbal,134,46,0.0987677,pharmaceutical
+ZL3b-n.txt,split,quire,all,S,99,pharmaceutical,298,71,0.0807493,pharmaceutical
+ZL3b-n.txt,split,quire,all,S,100,pharmaceutical,161,49,-0.023588,herbal
+ZL3b-n.txt,split,quire,all,S,101,pharmaceutical,393,98,0.0478393,pharmaceutical
+ZL3b-n.txt,split,quire,all,S,102,pharmaceutical,502,143,0.0949034,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,A,1,herbal,91,2,-0.0149457,herbal
+ZL3b-n.txt,split,quire,omit_eo,A,2,herbal,157,6,-0.1670818,herbal
+ZL3b-n.txt,split,quire,omit_eo,A,3,herbal,198,26,-0.0168777,herbal
+ZL3b-n.txt,split,quire,omit_eo,A,4,herbal,143,13,-0.1740523,herbal
+ZL3b-n.txt,split,quire,omit_eo,A,5,herbal,99,9,-0.1732991,herbal
+ZL3b-n.txt,split,quire,omit_eo,A,6,herbal,191,8,-0.1082517,herbal
+ZL3b-n.txt,split,quire,omit_eo,A,7,herbal,142,11,-0.1178442,herbal
+ZL3b-n.txt,split,quire,omit_eo,A,8,herbal,252,7,-0.1446884,herbal
+ZL3b-n.txt,split,quire,omit_eo,B,9,herbal,163,2,-0.1831978,herbal
+ZL3b-n.txt,split,quire,omit_eo,B,10,herbal,144,2,-0.1696559,herbal
+ZL3b-n.txt,split,quire,omit_eo,B,11,herbal,103,1,-0.2004747,herbal
+ZL3b-n.txt,split,quire,omit_eo,B,13,herbal,139,0,-0.1621759,herbal
+ZL3b-n.txt,split,quire,omit_eo,B,14,herbal,147,3,-0.1501495,herbal
+ZL3b-n.txt,split,quire,omit_eo,B,15,herbal,159,4,-0.1731996,herbal
+ZL3b-n.txt,split,quire,omit_eo,B,16,herbal,153,2,-0.1469849,herbal
+ZL3b-n.txt,split,quire,omit_eo,C,17,herbal,204,27,0.0059818,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,C,18,herbal,147,1,-0.0757751,herbal
+ZL3b-n.txt,split,quire,omit_eo,C,19,herbal,147,2,-0.1656788,herbal
+ZL3b-n.txt,split,quire,omit_eo,C,20,herbal,167,10,-0.178252,herbal
+ZL3b-n.txt,split,quire,omit_eo,C,21,herbal,161,14,-0.1715668,herbal
+ZL3b-n.txt,split,quire,omit_eo,C,22,herbal,179,3,-0.1624136,herbal
+ZL3b-n.txt,split,quire,omit_eo,C,23,herbal,196,3,-0.0259808,herbal
+ZL3b-n.txt,split,quire,omit_eo,C,24,herbal,183,16,-0.009094,herbal
+ZL3b-n.txt,split,quire,omit_eo,D,25,herbal,102,0,-0.1006506,herbal
+ZL3b-n.txt,split,quire,omit_eo,D,27,herbal,145,8,-0.170846,herbal
+ZL3b-n.txt,split,quire,omit_eo,D,28,herbal,133,5,-0.1866541,herbal
+ZL3b-n.txt,split,quire,omit_eo,D,29,herbal,153,5,-0.1793025,herbal
+ZL3b-n.txt,split,quire,omit_eo,D,30,herbal,157,20,-0.077991,herbal
+ZL3b-n.txt,split,quire,omit_eo,D,32,herbal,160,7,-0.1382591,herbal
+ZL3b-n.txt,split,quire,omit_eo,E,35,herbal,180,2,-0.1009344,herbal
+ZL3b-n.txt,split,quire,omit_eo,E,36,herbal,133,1,-0.1544163,herbal
+ZL3b-n.txt,split,quire,omit_eo,E,37,herbal,160,3,-0.1511217,herbal
+ZL3b-n.txt,split,quire,omit_eo,E,38,herbal,109,4,-0.0364438,herbal
+ZL3b-n.txt,split,quire,omit_eo,F,42,herbal,239,10,-0.1512835,herbal
+ZL3b-n.txt,split,quire,omit_eo,F,44,herbal,169,4,-0.1745792,herbal
+ZL3b-n.txt,split,quire,omit_eo,F,45,herbal,164,5,-0.1478019,herbal
+ZL3b-n.txt,split,quire,omit_eo,F,47,herbal,152,6,-0.1403783,herbal
+ZL3b-n.txt,split,quire,omit_eo,G,49,herbal,241,31,-0.1505055,herbal
+ZL3b-n.txt,split,quire,omit_eo,G,51,herbal,154,20,-0.0219348,herbal
+ZL3b-n.txt,split,quire,omit_eo,G,52,herbal,135,11,-0.0557832,herbal
+ZL3b-n.txt,split,quire,omit_eo,G,53,herbal,125,9,-0.0806446,herbal
+ZL3b-n.txt,split,quire,omit_eo,G,54,herbal,191,10,0.0921113,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,G,56,herbal,186,5,-0.1339231,herbal
+ZL3b-n.txt,split,quire,omit_eo,O,87,herbal,185,54,-0.0321533,herbal
+ZL3b-n.txt,split,quire,omit_eo,O,88,pharmaceutical,255,84,0.0832297,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,O,89,pharmaceutical,631,119,-0.0127871,herbal
+ZL3b-n.txt,split,quire,omit_eo,O,90,herbal,262,69,0.1061537,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,Q,93,herbal,233,35,0.0417058,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,Q,96,herbal,134,46,0.0632195,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,S,99,pharmaceutical,298,71,0.1021858,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,S,100,pharmaceutical,161,49,-0.0822501,herbal
+ZL3b-n.txt,split,quire,omit_eo,S,101,pharmaceutical,393,98,0.0356371,pharmaceutical
+ZL3b-n.txt,split,quire,omit_eo,S,102,pharmaceutical,502,143,0.0328957,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,A,1,herbal,91,2,-0.2001714,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,A,2,herbal,157,6,-0.2001714,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,A,3,herbal,198,26,-0.0688119,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,A,4,herbal,143,13,-0.14962,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,A,5,herbal,99,9,-0.14962,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,A,6,herbal,191,8,-0.2001714,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,A,7,herbal,142,11,-0.1765086,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,A,8,herbal,252,7,-0.2001714,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,B,9,herbal,163,2,-0.1911635,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,B,10,herbal,144,2,-0.1911635,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,B,11,herbal,103,1,-0.1911635,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,B,13,herbal,139,0,-0.1911635,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,B,14,herbal,147,3,-0.1911635,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,B,15,herbal,159,4,-0.1911635,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,B,16,herbal,153,2,-0.1911635,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,C,17,herbal,204,27,-0.0693312,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,C,18,herbal,147,1,-0.1975725,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,C,19,herbal,147,2,-0.1975725,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,C,20,herbal,167,10,-0.1975725,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,C,21,herbal,161,14,-0.160124,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,C,22,herbal,179,3,-0.1975725,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,C,23,herbal,196,3,-0.1975725,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,C,24,herbal,183,16,-0.1591737,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,D,25,herbal,102,0,-0.1979128,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,D,27,herbal,145,8,-0.1979128,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,D,28,herbal,133,5,-0.1979128,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,D,29,herbal,153,5,-0.1979128,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,D,30,herbal,157,20,-0.0789197,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,D,32,herbal,160,7,-0.1979128,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,E,35,herbal,180,2,-0.195896,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,E,36,herbal,133,1,-0.195896,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,E,37,herbal,160,3,-0.195896,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,E,38,herbal,109,4,-0.195896,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,F,42,herbal,239,10,-0.1973237,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,F,44,herbal,169,4,-0.1973237,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,F,45,herbal,164,5,-0.1973237,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,F,47,herbal,152,6,-0.1973237,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,G,49,herbal,241,31,-0.0716881,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,G,51,herbal,154,20,-0.0692093,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,G,52,herbal,135,11,-0.1659866,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,G,53,herbal,125,9,-0.1849495,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,G,54,herbal,191,10,-0.20266,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,G,56,herbal,186,5,-0.20266,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,O,87,herbal,185,54,0.2130978,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,O,88,pharmaceutical,255,84,0.2130978,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,O,89,pharmaceutical,631,119,0.0518633,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,O,90,herbal,262,69,0.2014017,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,Q,93,herbal,233,35,-0.0228569,herbal
+ZL3b-n.txt,split,quire,eo_rate_only,Q,96,herbal,134,46,0.2083235,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,S,99,pharmaceutical,298,71,0.1519742,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,S,100,pharmaceutical,161,49,0.1934654,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,S,101,pharmaceutical,393,98,0.1741919,pharmaceutical
+ZL3b-n.txt,split,quire,eo_rate_only,S,102,pharmaceutical,502,143,0.1934654,pharmaceutical
+ZL3b-n.txt,split,leaf,all,A,1,herbal,91,2,-0.0480155,herbal
+ZL3b-n.txt,split,leaf,all,A,2,herbal,157,6,-0.2175926,herbal
+ZL3b-n.txt,split,leaf,all,A,3,herbal,198,26,-0.048152,herbal
+ZL3b-n.txt,split,leaf,all,A,4,herbal,143,13,-0.2033293,herbal
+ZL3b-n.txt,split,leaf,all,A,5,herbal,99,9,-0.1892965,herbal
+ZL3b-n.txt,split,leaf,all,A,6,herbal,191,8,-0.1552946,herbal
+ZL3b-n.txt,split,leaf,all,A,7,herbal,142,11,-0.1457339,herbal
+ZL3b-n.txt,split,leaf,all,A,8,herbal,252,7,-0.2103312,herbal
+ZL3b-n.txt,split,leaf,all,B,9,herbal,163,2,-0.2493488,herbal
+ZL3b-n.txt,split,leaf,all,B,10,herbal,144,2,-0.2382472,herbal
+ZL3b-n.txt,split,leaf,all,B,11,herbal,103,1,-0.2676933,herbal
+ZL3b-n.txt,split,leaf,all,B,13,herbal,139,0,-0.2145894,herbal
+ZL3b-n.txt,split,leaf,all,B,14,herbal,147,3,-0.2100205,herbal
+ZL3b-n.txt,split,leaf,all,B,15,herbal,159,4,-0.2298252,herbal
+ZL3b-n.txt,split,leaf,all,B,16,herbal,153,2,-0.2115625,herbal
+ZL3b-n.txt,split,leaf,all,C,17,herbal,204,27,-0.0067335,herbal
+ZL3b-n.txt,split,leaf,all,C,18,herbal,147,1,-0.1237189,herbal
+ZL3b-n.txt,split,leaf,all,C,19,herbal,147,2,-0.2214971,herbal
+ZL3b-n.txt,split,leaf,all,C,20,herbal,167,10,-0.2022535,herbal
+ZL3b-n.txt,split,leaf,all,C,21,herbal,161,14,-0.2028482,herbal
+ZL3b-n.txt,split,leaf,all,C,22,herbal,179,3,-0.2189366,herbal
+ZL3b-n.txt,split,leaf,all,C,23,herbal,196,3,-0.083005,herbal
+ZL3b-n.txt,split,leaf,all,C,24,herbal,183,16,-0.0323645,herbal
+ZL3b-n.txt,split,leaf,all,D,25,herbal,102,0,-0.1563305,herbal
+ZL3b-n.txt,split,leaf,all,D,27,herbal,145,8,-0.2029681,herbal
+ZL3b-n.txt,split,leaf,all,D,28,herbal,133,5,-0.2245984,herbal
+ZL3b-n.txt,split,leaf,all,D,29,herbal,153,5,-0.2254298,herbal
+ZL3b-n.txt,split,leaf,all,D,30,herbal,157,20,-0.1233728,herbal
+ZL3b-n.txt,split,leaf,all,D,32,herbal,160,7,-0.2052388,herbal
+ZL3b-n.txt,split,leaf,all,E,35,herbal,180,2,-0.1603124,herbal
+ZL3b-n.txt,split,leaf,all,E,36,herbal,133,1,-0.2137658,herbal
+ZL3b-n.txt,split,leaf,all,E,37,herbal,160,3,-0.2145395,herbal
+ZL3b-n.txt,split,leaf,all,E,38,herbal,109,4,-0.1053044,herbal
+ZL3b-n.txt,split,leaf,all,F,42,herbal,239,10,-0.2089623,herbal
+ZL3b-n.txt,split,leaf,all,F,44,herbal,169,4,-0.1954506,herbal
+ZL3b-n.txt,split,leaf,all,F,45,herbal,164,5,-0.1688586,herbal
+ZL3b-n.txt,split,leaf,all,F,47,herbal,152,6,-0.1933579,herbal
+ZL3b-n.txt,split,leaf,all,G,49,herbal,241,31,-0.1720588,herbal
+ZL3b-n.txt,split,leaf,all,G,51,herbal,154,20,-0.0452215,herbal
+ZL3b-n.txt,split,leaf,all,G,52,herbal,135,11,-0.0900282,herbal
+ZL3b-n.txt,split,leaf,all,G,53,herbal,125,9,-0.1142097,herbal
+ZL3b-n.txt,split,leaf,all,G,54,herbal,191,10,0.0391973,pharmaceutical
+ZL3b-n.txt,split,leaf,all,G,56,herbal,186,5,-0.1917612,herbal
+ZL3b-n.txt,split,leaf,all,O,87,herbal,185,54,0.0131522,pharmaceutical
+ZL3b-n.txt,split,leaf,all,O,88,pharmaceutical,255,84,0.1268389,pharmaceutical
+ZL3b-n.txt,split,leaf,all,O,89,pharmaceutical,631,119,-0.0054523,herbal
+ZL3b-n.txt,split,leaf,all,O,90,herbal,262,69,0.1246857,pharmaceutical
+ZL3b-n.txt,split,leaf,all,Q,93,herbal,233,35,0.0071489,pharmaceutical
+ZL3b-n.txt,split,leaf,all,Q,96,herbal,134,46,0.0963952,pharmaceutical
+ZL3b-n.txt,split,leaf,all,S,99,pharmaceutical,298,71,0.1459056,pharmaceutical
+ZL3b-n.txt,split,leaf,all,S,100,pharmaceutical,161,49,0.0376184,pharmaceutical
+ZL3b-n.txt,split,leaf,all,S,101,pharmaceutical,393,98,0.1310693,pharmaceutical
+ZL3b-n.txt,split,leaf,all,S,102,pharmaceutical,502,143,0.158158,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,A,1,herbal,91,2,-0.0191102,herbal
+ZL3b-n.txt,split,leaf,omit_eo,A,2,herbal,157,6,-0.1766482,herbal
+ZL3b-n.txt,split,leaf,omit_eo,A,3,herbal,198,26,-0.0293895,herbal
+ZL3b-n.txt,split,leaf,omit_eo,A,4,herbal,143,13,-0.1797904,herbal
+ZL3b-n.txt,split,leaf,omit_eo,A,5,herbal,99,9,-0.1661469,herbal
+ZL3b-n.txt,split,leaf,omit_eo,A,6,herbal,191,8,-0.1115168,herbal
+ZL3b-n.txt,split,leaf,omit_eo,A,7,herbal,142,11,-0.1124559,herbal
+ZL3b-n.txt,split,leaf,omit_eo,A,8,herbal,252,7,-0.1593744,herbal
+ZL3b-n.txt,split,leaf,omit_eo,B,9,herbal,163,2,-0.194324,herbal
+ZL3b-n.txt,split,leaf,omit_eo,B,10,herbal,144,2,-0.1790922,herbal
+ZL3b-n.txt,split,leaf,omit_eo,B,11,herbal,103,1,-0.2221469,herbal
+ZL3b-n.txt,split,leaf,omit_eo,B,13,herbal,139,0,-0.1669777,herbal
+ZL3b-n.txt,split,leaf,omit_eo,B,14,herbal,147,3,-0.1666532,herbal
+ZL3b-n.txt,split,leaf,omit_eo,B,15,herbal,159,4,-0.1772398,herbal
+ZL3b-n.txt,split,leaf,omit_eo,B,16,herbal,153,2,-0.1630578,herbal
+ZL3b-n.txt,split,leaf,omit_eo,C,17,herbal,204,27,0.0009511,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,C,18,herbal,147,1,-0.082316,herbal
+ZL3b-n.txt,split,leaf,omit_eo,C,19,herbal,147,2,-0.166363,herbal
+ZL3b-n.txt,split,leaf,omit_eo,C,20,herbal,167,10,-0.1730617,herbal
+ZL3b-n.txt,split,leaf,omit_eo,C,21,herbal,161,14,-0.1683051,herbal
+ZL3b-n.txt,split,leaf,omit_eo,C,22,herbal,179,3,-0.1624494,herbal
+ZL3b-n.txt,split,leaf,omit_eo,C,23,herbal,196,3,-0.0290013,herbal
+ZL3b-n.txt,split,leaf,omit_eo,C,24,herbal,183,16,-0.0130885,herbal
+ZL3b-n.txt,split,leaf,omit_eo,D,25,herbal,102,0,-0.103334,herbal
+ZL3b-n.txt,split,leaf,omit_eo,D,27,herbal,145,8,-0.1670089,herbal
+ZL3b-n.txt,split,leaf,omit_eo,D,28,herbal,133,5,-0.1950264,herbal
+ZL3b-n.txt,split,leaf,omit_eo,D,29,herbal,153,5,-0.1804684,herbal
+ZL3b-n.txt,split,leaf,omit_eo,D,30,herbal,157,20,-0.0890868,herbal
+ZL3b-n.txt,split,leaf,omit_eo,D,32,herbal,160,7,-0.147129,herbal
+ZL3b-n.txt,split,leaf,omit_eo,E,35,herbal,180,2,-0.1093277,herbal
+ZL3b-n.txt,split,leaf,omit_eo,E,36,herbal,133,1,-0.1613694,herbal
+ZL3b-n.txt,split,leaf,omit_eo,E,37,herbal,160,3,-0.1622982,herbal
+ZL3b-n.txt,split,leaf,omit_eo,E,38,herbal,109,4,-0.0460458,herbal
+ZL3b-n.txt,split,leaf,omit_eo,F,42,herbal,239,10,-0.1593702,herbal
+ZL3b-n.txt,split,leaf,omit_eo,F,44,herbal,169,4,-0.1806395,herbal
+ZL3b-n.txt,split,leaf,omit_eo,F,45,herbal,164,5,-0.1468398,herbal
+ZL3b-n.txt,split,leaf,omit_eo,F,47,herbal,152,6,-0.1444447,herbal
+ZL3b-n.txt,split,leaf,omit_eo,G,49,herbal,241,31,-0.1490949,herbal
+ZL3b-n.txt,split,leaf,omit_eo,G,51,herbal,154,20,-0.0234652,herbal
+ZL3b-n.txt,split,leaf,omit_eo,G,52,herbal,135,11,-0.0591761,herbal
+ZL3b-n.txt,split,leaf,omit_eo,G,53,herbal,125,9,-0.0828026,herbal
+ZL3b-n.txt,split,leaf,omit_eo,G,54,herbal,191,10,0.0890769,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,G,56,herbal,186,5,-0.1323454,herbal
+ZL3b-n.txt,split,leaf,omit_eo,O,87,herbal,185,54,-0.0141559,herbal
+ZL3b-n.txt,split,leaf,omit_eo,O,88,pharmaceutical,255,84,0.0974285,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,O,89,pharmaceutical,631,119,0.0002878,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,O,90,herbal,262,69,0.1100894,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,Q,93,herbal,233,35,0.0399181,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,Q,96,herbal,134,46,0.0613966,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,S,99,pharmaceutical,298,71,0.1224567,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,S,100,pharmaceutical,161,49,-0.0450376,herbal
+ZL3b-n.txt,split,leaf,omit_eo,S,101,pharmaceutical,393,98,0.1065893,pharmaceutical
+ZL3b-n.txt,split,leaf,omit_eo,S,102,pharmaceutical,502,143,0.1008489,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,A,1,herbal,91,2,-0.1993226,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,A,2,herbal,157,6,-0.1996757,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,A,3,herbal,198,26,-0.0672838,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,A,4,herbal,143,13,-0.1489702,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,A,5,herbal,99,9,-0.1489702,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,A,6,herbal,191,8,-0.1997554,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,A,7,herbal,142,11,-0.1761511,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,A,8,herbal,252,7,-0.1994487,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,B,9,herbal,163,2,-0.1991116,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,B,10,herbal,144,2,-0.1991468,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,B,11,herbal,103,1,-0.1990559,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,B,13,herbal,139,0,-0.1988449,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,B,14,herbal,147,3,-0.1992885,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,B,15,herbal,159,4,-0.1993918,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,B,16,herbal,153,2,-0.199129,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,C,17,herbal,204,27,-0.0651815,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,C,18,herbal,147,1,-0.1989927,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,C,19,herbal,147,2,-0.1991406,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,C,20,herbal,167,10,-0.2001466,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,C,21,herbal,161,14,-0.1569613,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,C,22,herbal,179,3,-0.1992092,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,C,23,herbal,196,3,-0.1991776,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,C,24,herbal,183,16,-0.1560006,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,D,25,herbal,102,0,-0.1988449,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,D,27,herbal,145,8,-0.2000443,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,D,28,herbal,133,5,-0.1996621,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,D,29,herbal,153,5,-0.1995553,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,D,30,herbal,157,20,-0.0752183,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,D,32,herbal,160,7,-0.199796,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,E,35,herbal,180,2,-0.1990864,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,E,36,herbal,133,1,-0.1990083,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,E,37,herbal,160,3,-0.1992525,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,E,38,herbal,109,4,-0.1996426,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,F,42,herbal,239,10,-0.1997545,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,F,44,herbal,169,4,-0.1993594,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,F,45,herbal,164,5,-0.1995076,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,F,47,herbal,152,6,-0.199703,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,G,49,herbal,241,31,-0.0727069,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,G,51,herbal,154,20,-0.0702011,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,G,52,herbal,135,11,-0.1680304,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,G,53,herbal,125,9,-0.1871994,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,G,54,herbal,191,10,-0.199983,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,G,56,herbal,186,5,-0.1994292,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,O,87,herbal,185,54,0.2051903,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,O,88,pharmaceutical,255,84,0.1875481,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,O,89,pharmaceutical,631,119,0.030396,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,O,90,herbal,262,69,0.1996781,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,Q,93,herbal,233,35,-0.0290699,herbal
+ZL3b-n.txt,split,leaf,eo_rate_only,Q,96,herbal,134,46,0.2063076,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,S,99,pharmaceutical,298,71,0.1396601,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,S,100,pharmaceutical,161,49,0.1925609,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,S,101,pharmaceutical,393,98,0.1640996,pharmaceutical
+ZL3b-n.txt,split,leaf,eo_rate_only,S,102,pharmaceutical,502,143,0.1964584,pharmaceutical
+ZL3b-n.txt,join,quire,all,A,1,herbal,80,2,-0.0392912,herbal
+ZL3b-n.txt,join,quire,all,A,2,herbal,144,6,-0.2005252,herbal
+ZL3b-n.txt,join,quire,all,A,3,herbal,189,26,-0.0669367,herbal
+ZL3b-n.txt,join,quire,all,A,4,herbal,130,13,-0.211002,herbal
+ZL3b-n.txt,join,quire,all,A,5,herbal,88,9,-0.1906927,herbal
+ZL3b-n.txt,join,quire,all,A,6,herbal,179,8,-0.1706971,herbal
+ZL3b-n.txt,join,quire,all,A,7,herbal,129,11,-0.1656609,herbal
+ZL3b-n.txt,join,quire,all,A,8,herbal,244,7,-0.1831512,herbal
+ZL3b-n.txt,join,quire,all,B,9,herbal,153,2,-0.2290056,herbal
+ZL3b-n.txt,join,quire,all,B,10,herbal,131,2,-0.2284332,herbal
+ZL3b-n.txt,join,quire,all,B,11,herbal,93,1,-0.2403809,herbal
+ZL3b-n.txt,join,quire,all,B,13,herbal,127,0,-0.2198138,herbal
+ZL3b-n.txt,join,quire,all,B,14,herbal,128,3,-0.1905988,herbal
+ZL3b-n.txt,join,quire,all,B,15,herbal,147,4,-0.2469687,herbal
+ZL3b-n.txt,join,quire,all,B,16,herbal,136,2,-0.1639958,herbal
+ZL3b-n.txt,join,quire,all,C,17,herbal,197,27,0.0117138,pharmaceutical
+ZL3b-n.txt,join,quire,all,C,18,herbal,142,1,-0.1281121,herbal
+ZL3b-n.txt,join,quire,all,C,19,herbal,139,2,-0.2196156,herbal
+ZL3b-n.txt,join,quire,all,C,20,herbal,158,10,-0.2183845,herbal
+ZL3b-n.txt,join,quire,all,C,21,herbal,147,14,-0.1937085,herbal
+ZL3b-n.txt,join,quire,all,C,22,herbal,168,3,-0.2207555,herbal
+ZL3b-n.txt,join,quire,all,C,23,herbal,174,3,-0.077973,herbal
+ZL3b-n.txt,join,quire,all,C,24,herbal,177,16,-0.0478279,herbal
+ZL3b-n.txt,join,quire,all,D,25,herbal,95,0,-0.1846704,herbal
+ZL3b-n.txt,join,quire,all,D,27,herbal,132,8,-0.1912284,herbal
+ZL3b-n.txt,join,quire,all,D,28,herbal,128,5,-0.212534,herbal
+ZL3b-n.txt,join,quire,all,D,29,herbal,145,5,-0.2238545,herbal
+ZL3b-n.txt,join,quire,all,D,30,herbal,144,20,-0.1230791,herbal
+ZL3b-n.txt,join,quire,all,D,32,herbal,143,7,-0.2113428,herbal
+ZL3b-n.txt,join,quire,all,E,35,herbal,161,2,-0.1884282,herbal
+ZL3b-n.txt,join,quire,all,E,36,herbal,118,1,-0.2036264,herbal
+ZL3b-n.txt,join,quire,all,E,37,herbal,148,3,-0.1940102,herbal
+ZL3b-n.txt,join,quire,all,E,38,herbal,101,4,-0.1385344,herbal
+ZL3b-n.txt,join,quire,all,F,42,herbal,219,10,-0.1856009,herbal
+ZL3b-n.txt,join,quire,all,F,44,herbal,157,4,-0.182058,herbal
+ZL3b-n.txt,join,quire,all,F,45,herbal,152,5,-0.1593752,herbal
+ZL3b-n.txt,join,quire,all,F,47,herbal,143,6,-0.1983292,herbal
+ZL3b-n.txt,join,quire,all,G,49,herbal,222,30,-0.1779137,herbal
+ZL3b-n.txt,join,quire,all,G,51,herbal,144,20,-0.0123942,herbal
+ZL3b-n.txt,join,quire,all,G,52,herbal,125,11,-0.0960165,herbal
+ZL3b-n.txt,join,quire,all,G,53,herbal,117,9,-0.104412,herbal
+ZL3b-n.txt,join,quire,all,G,54,herbal,177,10,0.0289635,pharmaceutical
+ZL3b-n.txt,join,quire,all,G,56,herbal,163,5,-0.1970963,herbal
+ZL3b-n.txt,join,quire,all,O,87,herbal,172,53,-0.0347049,herbal
+ZL3b-n.txt,join,quire,all,O,88,pharmaceutical,236,82,0.1002904,pharmaceutical
+ZL3b-n.txt,join,quire,all,O,89,pharmaceutical,578,117,-0.0609915,herbal
+ZL3b-n.txt,join,quire,all,O,90,herbal,248,68,0.0460904,pharmaceutical
+ZL3b-n.txt,join,quire,all,Q,93,herbal,224,35,-0.0411468,herbal
+ZL3b-n.txt,join,quire,all,Q,96,herbal,132,46,0.0943338,pharmaceutical
+ZL3b-n.txt,join,quire,all,S,99,pharmaceutical,279,71,0.0580808,pharmaceutical
+ZL3b-n.txt,join,quire,all,S,100,pharmaceutical,156,49,-0.0401543,herbal
+ZL3b-n.txt,join,quire,all,S,101,pharmaceutical,356,97,0.0187976,pharmaceutical
+ZL3b-n.txt,join,quire,all,S,102,pharmaceutical,461,142,0.115212,pharmaceutical
+ZL3b-n.txt,join,quire,omit_eo,A,1,herbal,80,2,-0.0043838,herbal
+ZL3b-n.txt,join,quire,omit_eo,A,2,herbal,144,6,-0.1559278,herbal
+ZL3b-n.txt,join,quire,omit_eo,A,3,herbal,189,26,-0.0483607,herbal
+ZL3b-n.txt,join,quire,omit_eo,A,4,herbal,130,13,-0.1906617,herbal
+ZL3b-n.txt,join,quire,omit_eo,A,5,herbal,88,9,-0.1469468,herbal
+ZL3b-n.txt,join,quire,omit_eo,A,6,herbal,179,8,-0.124769,herbal
+ZL3b-n.txt,join,quire,omit_eo,A,7,herbal,129,11,-0.1197784,herbal
+ZL3b-n.txt,join,quire,omit_eo,A,8,herbal,244,7,-0.120888,herbal
+ZL3b-n.txt,join,quire,omit_eo,B,9,herbal,153,2,-0.1644485,herbal
+ZL3b-n.txt,join,quire,omit_eo,B,10,herbal,131,2,-0.1607045,herbal
+ZL3b-n.txt,join,quire,omit_eo,B,11,herbal,93,1,-0.1909536,herbal
+ZL3b-n.txt,join,quire,omit_eo,B,13,herbal,127,0,-0.1678468,herbal
+ZL3b-n.txt,join,quire,omit_eo,B,14,herbal,128,3,-0.1410945,herbal
+ZL3b-n.txt,join,quire,omit_eo,B,15,herbal,147,4,-0.1880085,herbal
+ZL3b-n.txt,join,quire,omit_eo,B,16,herbal,136,2,-0.1076246,herbal
+ZL3b-n.txt,join,quire,omit_eo,C,17,herbal,197,27,0.0233969,pharmaceutical
+ZL3b-n.txt,join,quire,omit_eo,C,18,herbal,142,1,-0.0833154,herbal
+ZL3b-n.txt,join,quire,omit_eo,C,19,herbal,139,2,-0.1525662,herbal
+ZL3b-n.txt,join,quire,omit_eo,C,20,herbal,158,10,-0.1815911,herbal
+ZL3b-n.txt,join,quire,omit_eo,C,21,herbal,147,14,-0.1531584,herbal
+ZL3b-n.txt,join,quire,omit_eo,C,22,herbal,168,3,-0.1532378,herbal
+ZL3b-n.txt,join,quire,omit_eo,C,23,herbal,174,3,-0.0171132,herbal
+ZL3b-n.txt,join,quire,omit_eo,C,24,herbal,177,16,-0.0291195,herbal
+ZL3b-n.txt,join,quire,omit_eo,D,25,herbal,95,0,-0.1213486,herbal
+ZL3b-n.txt,join,quire,omit_eo,D,27,herbal,132,8,-0.148998,herbal
+ZL3b-n.txt,join,quire,omit_eo,D,28,herbal,128,5,-0.173697,herbal
+ZL3b-n.txt,join,quire,omit_eo,D,29,herbal,145,5,-0.1718713,herbal
+ZL3b-n.txt,join,quire,omit_eo,D,30,herbal,144,20,-0.0847137,herbal
+ZL3b-n.txt,join,quire,omit_eo,D,32,herbal,143,7,-0.1465129,herbal
+ZL3b-n.txt,join,quire,omit_eo,E,35,herbal,161,2,-0.1337753,herbal
+ZL3b-n.txt,join,quire,omit_eo,E,36,herbal,118,1,-0.1471115,herbal
+ZL3b-n.txt,join,quire,omit_eo,E,37,herbal,148,3,-0.1301452,herbal
+ZL3b-n.txt,join,quire,omit_eo,E,38,herbal,101,4,-0.070737,herbal
+ZL3b-n.txt,join,quire,omit_eo,F,42,herbal,219,10,-0.1221528,herbal
+ZL3b-n.txt,join,quire,omit_eo,F,44,herbal,157,4,-0.1694774,herbal
+ZL3b-n.txt,join,quire,omit_eo,F,45,herbal,152,5,-0.1425391,herbal
+ZL3b-n.txt,join,quire,omit_eo,F,47,herbal,143,6,-0.1387508,herbal
+ZL3b-n.txt,join,quire,omit_eo,G,49,herbal,222,30,-0.1535027,herbal
+ZL3b-n.txt,join,quire,omit_eo,G,51,herbal,144,20,0.0038266,pharmaceutical
+ZL3b-n.txt,join,quire,omit_eo,G,52,herbal,125,11,-0.0680479,herbal
+ZL3b-n.txt,join,quire,omit_eo,G,53,herbal,117,9,-0.0700819,herbal
+ZL3b-n.txt,join,quire,omit_eo,G,54,herbal,177,10,0.0870686,pharmaceutical
+ZL3b-n.txt,join,quire,omit_eo,G,56,herbal,163,5,-0.1276013,herbal
+ZL3b-n.txt,join,quire,omit_eo,O,87,herbal,172,53,-0.0519,herbal
+ZL3b-n.txt,join,quire,omit_eo,O,88,pharmaceutical,236,82,0.0579459,pharmaceutical
+ZL3b-n.txt,join,quire,omit_eo,O,89,pharmaceutical,578,117,-0.0477016,herbal
+ZL3b-n.txt,join,quire,omit_eo,O,90,herbal,248,68,0.0280119,pharmaceutical
+ZL3b-n.txt,join,quire,omit_eo,Q,93,herbal,224,35,-0.0108822,herbal
+ZL3b-n.txt,join,quire,omit_eo,Q,96,herbal,132,46,0.0607536,pharmaceutical
+ZL3b-n.txt,join,quire,omit_eo,S,99,pharmaceutical,279,71,0.0794856,pharmaceutical
+ZL3b-n.txt,join,quire,omit_eo,S,100,pharmaceutical,156,49,-0.1091404,herbal
+ZL3b-n.txt,join,quire,omit_eo,S,101,pharmaceutical,356,97,-0.0070459,herbal
+ZL3b-n.txt,join,quire,omit_eo,S,102,pharmaceutical,461,142,0.0489935,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,A,1,herbal,80,2,-0.2137012,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,A,2,herbal,144,6,-0.2137012,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,A,3,herbal,189,26,-0.0774867,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,A,4,herbal,130,13,-0.152619,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,A,5,herbal,88,9,-0.1480736,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,A,6,herbal,179,8,-0.2137012,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,A,7,herbal,129,11,-0.1820764,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,A,8,herbal,244,7,-0.2137012,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,B,9,herbal,153,2,-0.2039198,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,B,10,herbal,131,2,-0.2039198,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,B,11,herbal,93,1,-0.2039198,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,B,13,herbal,127,0,-0.2039198,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,B,14,herbal,128,3,-0.2039198,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,B,15,herbal,147,4,-0.2039198,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,B,16,herbal,136,2,-0.2039198,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,C,17,herbal,197,27,-0.0816522,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,C,18,herbal,142,1,-0.2105563,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,C,19,herbal,139,2,-0.2105563,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,C,20,herbal,158,10,-0.2105563,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,C,21,herbal,147,14,-0.1652877,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,C,22,herbal,168,3,-0.2105563,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,C,23,herbal,174,3,-0.2105563,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,C,24,herbal,177,16,-0.1749729,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,D,25,herbal,95,0,-0.2111585,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,D,27,herbal,132,8,-0.2111585,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,D,28,herbal,128,5,-0.2111585,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,D,29,herbal,145,5,-0.2111585,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,D,30,herbal,144,20,-0.0773839,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,D,32,herbal,143,7,-0.2111585,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,E,35,herbal,161,2,-0.2088977,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,E,36,herbal,118,1,-0.2088977,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,E,37,herbal,148,3,-0.2088977,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,E,38,herbal,101,4,-0.2088977,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,F,42,herbal,219,10,-0.2104144,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,F,44,herbal,157,4,-0.2104144,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,F,45,herbal,152,5,-0.2104144,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,F,47,herbal,143,6,-0.2104144,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,G,49,herbal,222,30,-0.0799127,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,G,51,herbal,144,20,-0.0724052,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,G,52,herbal,125,11,-0.1741829,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,G,53,herbal,117,9,-0.1963368,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,G,54,herbal,177,10,-0.2161372,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,G,56,herbal,163,5,-0.2161372,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,O,87,herbal,172,53,0.2274541,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,O,88,pharmaceutical,236,82,0.2274541,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,O,89,pharmaceutical,578,117,0.057758,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,O,90,herbal,248,68,0.2013008,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,Q,93,herbal,224,35,-0.0322006,herbal
+ZL3b-n.txt,join,quire,eo_rate_only,Q,96,herbal,132,46,0.2216196,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,S,99,pharmaceutical,279,71,0.1643599,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,S,100,pharmaceutical,156,49,0.2052791,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,S,101,pharmaceutical,356,97,0.2003432,pharmaceutical
+ZL3b-n.txt,join,quire,eo_rate_only,S,102,pharmaceutical,461,142,0.2052791,pharmaceutical
+ZL3b-n.txt,join,leaf,all,A,1,herbal,80,2,-0.0419036,herbal
+ZL3b-n.txt,join,leaf,all,A,2,herbal,144,6,-0.2136273,herbal
+ZL3b-n.txt,join,leaf,all,A,3,herbal,189,26,-0.083758,herbal
+ZL3b-n.txt,join,leaf,all,A,4,herbal,130,13,-0.2195604,herbal
+ZL3b-n.txt,join,leaf,all,A,5,herbal,88,9,-0.1835505,herbal
+ZL3b-n.txt,join,leaf,all,A,6,herbal,179,8,-0.1813954,herbal
+ZL3b-n.txt,join,leaf,all,A,7,herbal,129,11,-0.1621417,herbal
+ZL3b-n.txt,join,leaf,all,A,8,herbal,244,7,-0.199818,herbal
+ZL3b-n.txt,join,leaf,all,B,9,herbal,153,2,-0.2406397,herbal
+ZL3b-n.txt,join,leaf,all,B,10,herbal,131,2,-0.2423323,herbal
+ZL3b-n.txt,join,leaf,all,B,11,herbal,93,1,-0.2608099,herbal
+ZL3b-n.txt,join,leaf,all,B,13,herbal,127,0,-0.2259267,herbal
+ZL3b-n.txt,join,leaf,all,B,14,herbal,128,3,-0.2001447,herbal
+ZL3b-n.txt,join,leaf,all,B,15,herbal,147,4,-0.2551934,herbal
+ZL3b-n.txt,join,leaf,all,B,16,herbal,136,2,-0.1748449,herbal
+ZL3b-n.txt,join,leaf,all,C,17,herbal,197,27,0.007764,pharmaceutical
+ZL3b-n.txt,join,leaf,all,C,18,herbal,142,1,-0.1341301,herbal
+ZL3b-n.txt,join,leaf,all,C,19,herbal,139,2,-0.2200037,herbal
+ZL3b-n.txt,join,leaf,all,C,20,herbal,158,10,-0.2140937,herbal
+ZL3b-n.txt,join,leaf,all,C,21,herbal,147,14,-0.19155,herbal
+ZL3b-n.txt,join,leaf,all,C,22,herbal,168,3,-0.2216913,herbal
+ZL3b-n.txt,join,leaf,all,C,23,herbal,174,3,-0.0827846,herbal
+ZL3b-n.txt,join,leaf,all,C,24,herbal,177,16,-0.0523597,herbal
+ZL3b-n.txt,join,leaf,all,D,25,herbal,95,0,-0.1870467,herbal
+ZL3b-n.txt,join,leaf,all,D,27,herbal,132,8,-0.1857755,herbal
+ZL3b-n.txt,join,leaf,all,D,28,herbal,128,5,-0.2197062,herbal
+ZL3b-n.txt,join,leaf,all,D,29,herbal,145,5,-0.2243697,herbal
+ZL3b-n.txt,join,leaf,all,D,30,herbal,144,20,-0.1323482,herbal
+ZL3b-n.txt,join,leaf,all,D,32,herbal,143,7,-0.2177145,herbal
+ZL3b-n.txt,join,leaf,all,E,35,herbal,161,2,-0.199058,herbal
+ZL3b-n.txt,join,leaf,all,E,36,herbal,118,1,-0.217521,herbal
+ZL3b-n.txt,join,leaf,all,E,37,herbal,148,3,-0.2110786,herbal
+ZL3b-n.txt,join,leaf,all,E,38,herbal,101,4,-0.1519658,herbal
+ZL3b-n.txt,join,leaf,all,F,42,herbal,219,10,-0.1945927,herbal
+ZL3b-n.txt,join,leaf,all,F,44,herbal,157,4,-0.1877685,herbal
+ZL3b-n.txt,join,leaf,all,F,45,herbal,152,5,-0.1599125,herbal
+ZL3b-n.txt,join,leaf,all,F,47,herbal,143,6,-0.2032153,herbal
+ZL3b-n.txt,join,leaf,all,G,49,herbal,222,30,-0.1736403,herbal
+ZL3b-n.txt,join,leaf,all,G,51,herbal,144,20,-0.0145714,herbal
+ZL3b-n.txt,join,leaf,all,G,52,herbal,125,11,-0.1002255,herbal
+ZL3b-n.txt,join,leaf,all,G,53,herbal,117,9,-0.1086869,herbal
+ZL3b-n.txt,join,leaf,all,G,54,herbal,177,10,0.0255861,pharmaceutical
+ZL3b-n.txt,join,leaf,all,G,56,herbal,163,5,-0.1950048,herbal
+ZL3b-n.txt,join,leaf,all,O,87,herbal,172,53,-0.0004944,herbal
+ZL3b-n.txt,join,leaf,all,O,88,pharmaceutical,236,82,0.1235632,pharmaceutical
+ZL3b-n.txt,join,leaf,all,O,89,pharmaceutical,578,117,-0.0399348,herbal
+ZL3b-n.txt,join,leaf,all,O,90,herbal,248,68,0.0832792,pharmaceutical
+ZL3b-n.txt,join,leaf,all,Q,93,herbal,224,35,-0.0437439,herbal
+ZL3b-n.txt,join,leaf,all,Q,96,herbal,132,46,0.0916751,pharmaceutical
+ZL3b-n.txt,join,leaf,all,S,99,pharmaceutical,279,71,0.1496864,pharmaceutical
+ZL3b-n.txt,join,leaf,all,S,100,pharmaceutical,156,49,0.0322084,pharmaceutical
+ZL3b-n.txt,join,leaf,all,S,101,pharmaceutical,356,97,0.1193759,pharmaceutical
+ZL3b-n.txt,join,leaf,all,S,102,pharmaceutical,461,142,0.1951457,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,A,1,herbal,80,2,-0.0071105,herbal
+ZL3b-n.txt,join,leaf,omit_eo,A,2,herbal,144,6,-0.169324,herbal
+ZL3b-n.txt,join,leaf,omit_eo,A,3,herbal,189,26,-0.0652219,herbal
+ZL3b-n.txt,join,leaf,omit_eo,A,4,herbal,130,13,-0.199549,herbal
+ZL3b-n.txt,join,leaf,omit_eo,A,5,herbal,88,9,-0.1395548,herbal
+ZL3b-n.txt,join,leaf,omit_eo,A,6,herbal,179,8,-0.1353554,herbal
+ZL3b-n.txt,join,leaf,omit_eo,A,7,herbal,129,11,-0.1162965,herbal
+ZL3b-n.txt,join,leaf,omit_eo,A,8,herbal,244,7,-0.1375083,herbal
+ZL3b-n.txt,join,leaf,omit_eo,B,9,herbal,153,2,-0.1750635,herbal
+ZL3b-n.txt,join,leaf,omit_eo,B,10,herbal,131,2,-0.173666,herbal
+ZL3b-n.txt,join,leaf,omit_eo,B,11,herbal,93,1,-0.2103872,herbal
+ZL3b-n.txt,join,leaf,omit_eo,B,13,herbal,127,0,-0.1731728,herbal
+ZL3b-n.txt,join,leaf,omit_eo,B,14,herbal,128,3,-0.150069,herbal
+ZL3b-n.txt,join,leaf,omit_eo,B,15,herbal,147,4,-0.1956417,herbal
+ZL3b-n.txt,join,leaf,omit_eo,B,16,herbal,136,2,-0.1176053,herbal
+ZL3b-n.txt,join,leaf,omit_eo,C,17,herbal,197,27,0.0190688,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,C,18,herbal,142,1,-0.0892041,herbal
+ZL3b-n.txt,join,leaf,omit_eo,C,19,herbal,139,2,-0.1528491,herbal
+ZL3b-n.txt,join,leaf,omit_eo,C,20,herbal,158,10,-0.1777807,herbal
+ZL3b-n.txt,join,leaf,omit_eo,C,21,herbal,147,14,-0.1509605,herbal
+ZL3b-n.txt,join,leaf,omit_eo,C,22,herbal,168,3,-0.153981,herbal
+ZL3b-n.txt,join,leaf,omit_eo,C,23,herbal,174,3,-0.0217207,herbal
+ZL3b-n.txt,join,leaf,omit_eo,C,24,herbal,177,16,-0.0341439,herbal
+ZL3b-n.txt,join,leaf,omit_eo,D,25,herbal,95,0,-0.1236637,herbal
+ZL3b-n.txt,join,leaf,omit_eo,D,27,herbal,132,8,-0.1434476,herbal
+ZL3b-n.txt,join,leaf,omit_eo,D,28,herbal,128,5,-0.1806489,herbal
+ZL3b-n.txt,join,leaf,omit_eo,D,29,herbal,145,5,-0.1718781,herbal
+ZL3b-n.txt,join,leaf,omit_eo,D,30,herbal,144,20,-0.0938869,herbal
+ZL3b-n.txt,join,leaf,omit_eo,D,32,herbal,143,7,-0.1529515,herbal
+ZL3b-n.txt,join,leaf,omit_eo,E,35,herbal,161,2,-0.1440719,herbal
+ZL3b-n.txt,join,leaf,omit_eo,E,36,herbal,118,1,-0.1605861,herbal
+ZL3b-n.txt,join,leaf,omit_eo,E,37,herbal,148,3,-0.146752,herbal
+ZL3b-n.txt,join,leaf,omit_eo,E,38,herbal,101,4,-0.0837595,herbal
+ZL3b-n.txt,join,leaf,omit_eo,F,42,herbal,219,10,-0.1312817,herbal
+ZL3b-n.txt,join,leaf,omit_eo,F,44,herbal,157,4,-0.1750311,herbal
+ZL3b-n.txt,join,leaf,omit_eo,F,45,herbal,152,5,-0.1428865,herbal
+ZL3b-n.txt,join,leaf,omit_eo,F,47,herbal,143,6,-0.1439377,herbal
+ZL3b-n.txt,join,leaf,omit_eo,G,49,herbal,222,30,-0.1492023,herbal
+ZL3b-n.txt,join,leaf,omit_eo,G,51,herbal,144,20,0.0013801,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,G,52,herbal,125,11,-0.0727117,herbal
+ZL3b-n.txt,join,leaf,omit_eo,G,53,herbal,117,9,-0.0744842,herbal
+ZL3b-n.txt,join,leaf,omit_eo,G,54,herbal,177,10,0.083874,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,G,56,herbal,163,5,-0.1259337,herbal
+ZL3b-n.txt,join,leaf,omit_eo,O,87,herbal,172,53,-0.0207279,herbal
+ZL3b-n.txt,join,leaf,omit_eo,O,88,pharmaceutical,236,82,0.080912,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,O,89,pharmaceutical,578,117,-0.0277033,herbal
+ZL3b-n.txt,join,leaf,omit_eo,O,90,herbal,248,68,0.0532308,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,Q,93,herbal,224,35,-0.0129661,herbal
+ZL3b-n.txt,join,leaf,omit_eo,Q,96,herbal,132,46,0.0586299,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,S,99,pharmaceutical,279,71,0.1161457,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,S,100,pharmaceutical,156,49,-0.0664468,herbal
+ZL3b-n.txt,join,leaf,omit_eo,S,101,pharmaceutical,356,97,0.0770892,pharmaceutical
+ZL3b-n.txt,join,leaf,omit_eo,S,102,pharmaceutical,461,142,0.1359386,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,A,1,herbal,80,2,-0.2125284,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,A,2,herbal,144,6,-0.2128908,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,A,3,herbal,189,26,-0.0762124,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,A,4,herbal,130,13,-0.1521613,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,A,5,herbal,88,9,-0.1475665,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,A,6,herbal,179,8,-0.2129565,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,A,7,herbal,129,11,-0.1819389,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,A,8,herbal,244,7,-0.2126086,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,B,9,herbal,153,2,-0.2122691,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,B,10,herbal,131,2,-0.2123169,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,B,11,herbal,93,1,-0.2122187,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,B,13,herbal,127,0,-0.211985,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,B,14,herbal,128,3,-0.2124945,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,B,15,herbal,147,4,-0.2125765,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,B,16,herbal,136,2,-0.2123047,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,C,17,herbal,197,27,-0.0772441,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,C,18,herbal,142,1,-0.2121381,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,C,19,herbal,139,2,-0.2122978,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,C,20,herbal,158,10,-0.2133609,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,C,21,herbal,147,14,-0.1617886,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,C,22,herbal,168,3,-0.2123732,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,C,23,herbal,174,3,-0.2123598,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,C,24,herbal,177,16,-0.1715791,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,D,25,herbal,95,0,-0.211985,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,D,27,herbal,132,8,-0.2133025,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,D,28,herbal,128,5,-0.2128341,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,D,29,herbal,145,5,-0.2127346,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,D,30,herbal,144,20,-0.0735381,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,D,32,herbal,143,7,-0.2130491,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,E,35,herbal,161,2,-0.212255,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,E,36,herbal,118,1,-0.2121692,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,E,37,herbal,148,3,-0.2124256,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,E,38,herbal,101,4,-0.2128459,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,F,42,herbal,219,10,-0.2129776,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,F,44,herbal,157,4,-0.2125388,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,F,45,herbal,152,5,-0.2127001,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,F,47,herbal,143,6,-0.2128971,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,G,49,herbal,222,30,-0.0811272,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,G,51,herbal,144,20,-0.0735381,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,G,52,herbal,125,11,-0.1764222,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,G,53,herbal,117,9,-0.1988168,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,G,54,herbal,177,10,-0.2132132,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,G,56,herbal,163,5,-0.2126518,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,O,87,herbal,172,53,0.2186836,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,O,88,pharmaceutical,236,82,0.2006398,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,O,89,pharmaceutical,578,117,0.0358758,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,O,90,herbal,248,68,0.2000126,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,Q,93,herbal,224,35,-0.0384385,herbal
+ZL3b-n.txt,join,leaf,eo_rate_only,Q,96,herbal,132,46,0.2195607,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,S,99,pharmaceutical,279,71,0.1504038,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,S,100,pharmaceutical,156,49,0.2073108,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,S,101,pharmaceutical,356,97,0.1899853,pharmaceutical
+ZL3b-n.txt,join,leaf,eo_rate_only,S,102,pharmaceutical,461,142,0.2085261,pharmaceutical
+IT2a-n.txt,as transcribed,quire,all,A,1,herbal,90,2,-0.030576,herbal
+IT2a-n.txt,as transcribed,quire,all,A,2,herbal,160,6,-0.1902169,herbal
+IT2a-n.txt,as transcribed,quire,all,A,3,herbal,197,27,-0.0587317,herbal
+IT2a-n.txt,as transcribed,quire,all,A,4,herbal,147,13,-0.2056761,herbal
+IT2a-n.txt,as transcribed,quire,all,A,5,herbal,100,9,-0.19628,herbal
+IT2a-n.txt,as transcribed,quire,all,A,6,herbal,199,8,-0.1927029,herbal
+IT2a-n.txt,as transcribed,quire,all,A,7,herbal,135,11,-0.1289843,herbal
+IT2a-n.txt,as transcribed,quire,all,A,8,herbal,265,7,-0.1735424,herbal
+IT2a-n.txt,as transcribed,quire,all,B,9,herbal,168,2,-0.2210777,herbal
+IT2a-n.txt,as transcribed,quire,all,B,10,herbal,145,2,-0.2093316,herbal
+IT2a-n.txt,as transcribed,quire,all,B,11,herbal,104,1,-0.2118356,herbal
+IT2a-n.txt,as transcribed,quire,all,B,13,herbal,145,0,-0.2095191,herbal
+IT2a-n.txt,as transcribed,quire,all,B,14,herbal,145,3,-0.1641509,herbal
+IT2a-n.txt,as transcribed,quire,all,B,15,herbal,162,4,-0.2397601,herbal
+IT2a-n.txt,as transcribed,quire,all,B,16,herbal,150,2,-0.1832798,herbal
+IT2a-n.txt,as transcribed,quire,all,C,17,herbal,207,27,0.0055447,pharmaceutical
+IT2a-n.txt,as transcribed,quire,all,C,18,herbal,154,1,-0.1317535,herbal
+IT2a-n.txt,as transcribed,quire,all,C,19,herbal,153,2,-0.2043758,herbal
+IT2a-n.txt,as transcribed,quire,all,C,20,herbal,174,11,-0.2046491,herbal
+IT2a-n.txt,as transcribed,quire,all,C,21,herbal,151,15,-0.1925028,herbal
+IT2a-n.txt,as transcribed,quire,all,C,22,herbal,181,4,-0.1992143,herbal
+IT2a-n.txt,as transcribed,quire,all,C,23,herbal,195,4,-0.0829706,herbal
+IT2a-n.txt,as transcribed,quire,all,C,24,herbal,186,17,-0.0426594,herbal
+IT2a-n.txt,as transcribed,quire,all,D,25,herbal,105,0,-0.1668181,herbal
+IT2a-n.txt,as transcribed,quire,all,D,27,herbal,149,8,-0.1902072,herbal
+IT2a-n.txt,as transcribed,quire,all,D,28,herbal,135,5,-0.202896,herbal
+IT2a-n.txt,as transcribed,quire,all,D,29,herbal,160,6,-0.2418476,herbal
+IT2a-n.txt,as transcribed,quire,all,D,30,herbal,158,20,-0.0746425,herbal
+IT2a-n.txt,as transcribed,quire,all,D,32,herbal,162,7,-0.170807,herbal
+IT2a-n.txt,as transcribed,quire,all,E,35,herbal,179,3,-0.1792693,herbal
+IT2a-n.txt,as transcribed,quire,all,E,36,herbal,133,1,-0.1981126,herbal
+IT2a-n.txt,as transcribed,quire,all,E,37,herbal,165,3,-0.1684902,herbal
+IT2a-n.txt,as transcribed,quire,all,E,38,herbal,106,5,-0.1045747,herbal
+IT2a-n.txt,as transcribed,quire,all,F,42,herbal,253,10,-0.1755278,herbal
+IT2a-n.txt,as transcribed,quire,all,F,44,herbal,171,5,-0.1637216,herbal
+IT2a-n.txt,as transcribed,quire,all,F,45,herbal,173,5,-0.1415292,herbal
+IT2a-n.txt,as transcribed,quire,all,F,47,herbal,164,6,-0.1566075,herbal
+IT2a-n.txt,as transcribed,quire,all,G,49,herbal,256,31,-0.1784673,herbal
+IT2a-n.txt,as transcribed,quire,all,G,51,herbal,165,24,-0.0244844,herbal
+IT2a-n.txt,as transcribed,quire,all,G,52,herbal,143,12,-0.0914866,herbal
+IT2a-n.txt,as transcribed,quire,all,G,53,herbal,131,9,-0.0971878,herbal
+IT2a-n.txt,as transcribed,quire,all,G,54,herbal,201,14,0.0215041,pharmaceutical
+IT2a-n.txt,as transcribed,quire,all,G,56,herbal,186,5,-0.1971281,herbal
+IT2a-n.txt,as transcribed,quire,all,O,87,herbal,187,56,-0.0289055,herbal
+IT2a-n.txt,as transcribed,quire,all,O,88,pharmaceutical,266,85,0.0785465,pharmaceutical
+IT2a-n.txt,as transcribed,quire,all,O,89,pharmaceutical,647,129,-0.0462378,herbal
+IT2a-n.txt,as transcribed,quire,all,O,90,herbal,284,80,0.0372213,pharmaceutical
+IT2a-n.txt,as transcribed,quire,all,Q,93,herbal,239,35,-0.0482271,herbal
+IT2a-n.txt,as transcribed,quire,all,Q,96,herbal,147,51,0.0733256,pharmaceutical
+IT2a-n.txt,as transcribed,quire,all,S,99,pharmaceutical,309,74,0.0567309,pharmaceutical
+IT2a-n.txt,as transcribed,quire,all,S,100,pharmaceutical,168,49,-0.054577,herbal
+IT2a-n.txt,as transcribed,quire,all,S,101,pharmaceutical,382,100,0.0302128,pharmaceutical
+IT2a-n.txt,as transcribed,quire,all,S,102,pharmaceutical,510,156,0.0915632,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,A,1,herbal,90,2,0.0020215,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,A,2,herbal,160,6,-0.1423583,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,A,3,herbal,197,27,-0.0443604,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,A,4,herbal,147,13,-0.1787151,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,A,5,herbal,100,9,-0.1628158,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,A,6,herbal,199,8,-0.1531868,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,A,7,herbal,135,11,-0.0987081,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,A,8,herbal,265,7,-0.1119848,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,B,9,herbal,168,2,-0.1629646,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,B,10,herbal,145,2,-0.1458343,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,B,11,herbal,104,1,-0.1632128,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,B,13,herbal,145,0,-0.1603119,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,B,14,herbal,145,3,-0.1160149,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,B,15,herbal,162,4,-0.1848414,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,B,16,herbal,150,2,-0.1339366,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,C,17,herbal,207,27,0.0162212,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,C,18,herbal,154,1,-0.0913881,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,C,19,herbal,153,2,-0.1397978,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,C,20,herbal,174,11,-0.1727138,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,C,21,herbal,151,15,-0.1615656,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,C,22,herbal,181,4,-0.1365299,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,C,23,herbal,195,4,-0.0269445,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,C,24,herbal,186,17,-0.0454972,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,D,25,herbal,105,0,-0.1079465,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,D,27,herbal,149,8,-0.1511953,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,D,28,herbal,135,5,-0.1675541,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,D,29,herbal,160,6,-0.1991117,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,D,30,herbal,158,20,-0.0436857,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,D,32,herbal,162,7,-0.1028222,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,E,35,herbal,179,3,-0.1267749,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,E,36,herbal,133,1,-0.1417834,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,E,37,herbal,165,3,-0.1048147,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,E,38,herbal,106,5,-0.0387923,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,F,42,herbal,253,10,-0.1187595,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,F,44,herbal,171,5,-0.1458591,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,F,45,herbal,173,5,-0.1173034,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,F,47,herbal,164,6,-0.0966913,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,G,49,herbal,256,31,-0.1551353,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,G,51,herbal,165,24,-0.0016311,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,G,52,herbal,143,12,-0.0704103,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,G,53,herbal,131,9,-0.0567744,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,G,54,herbal,201,14,0.0668465,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,G,56,herbal,186,5,-0.1336513,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,O,87,herbal,187,56,-0.0508918,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,O,88,pharmaceutical,266,85,0.038713,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,O,89,pharmaceutical,647,129,-0.0521972,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,O,90,herbal,284,80,0.0193699,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,Q,93,herbal,239,35,-0.0229889,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,Q,96,herbal,147,51,0.0428029,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,S,99,pharmaceutical,309,74,0.0604782,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,S,100,pharmaceutical,168,49,-0.1121564,herbal
+IT2a-n.txt,as transcribed,quire,omit_eo,S,101,pharmaceutical,382,100,0.0038528,pharmaceutical
+IT2a-n.txt,as transcribed,quire,omit_eo,S,102,pharmaceutical,510,156,0.0262324,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,A,1,herbal,90,2,-0.2016048,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,A,2,herbal,160,6,-0.2016048,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,A,3,herbal,197,27,-0.0635308,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,A,4,herbal,147,13,-0.1607718,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,A,5,herbal,100,9,-0.1576425,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,A,6,herbal,199,8,-0.2016048,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,A,7,herbal,135,11,-0.1746795,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,A,8,herbal,265,7,-0.2016048,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,B,9,herbal,168,2,-0.1925732,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,B,10,herbal,145,2,-0.1925732,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,B,11,herbal,104,1,-0.1925732,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,B,13,herbal,145,0,-0.1925732,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,B,14,herbal,145,3,-0.1925732,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,B,15,herbal,162,4,-0.1925732,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,B,16,herbal,150,2,-0.1925732,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,C,17,herbal,207,27,-0.0787408,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,C,18,herbal,154,1,-0.199637,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,C,19,herbal,153,2,-0.199637,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,C,20,herbal,174,11,-0.199637,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,C,21,herbal,151,15,-0.1409348,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,C,22,herbal,181,4,-0.199637,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,C,23,herbal,195,4,-0.199637,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,C,24,herbal,186,17,-0.1568146,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,D,25,herbal,105,0,-0.1994279,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,D,27,herbal,149,8,-0.1994279,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,D,28,herbal,135,5,-0.1994279,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,D,29,herbal,160,6,-0.1994279,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,D,30,herbal,158,20,-0.0866548,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,D,32,herbal,162,7,-0.1994279,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,E,35,herbal,179,3,-0.1978465,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,E,36,herbal,133,1,-0.1978465,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,E,37,herbal,165,3,-0.1978465,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,E,38,herbal,106,5,-0.1978465,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,F,42,herbal,253,10,-0.1988843,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,F,44,herbal,171,5,-0.1988843,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,F,45,herbal,173,5,-0.1988843,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,F,47,herbal,164,6,-0.1988843,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,G,49,herbal,256,31,-0.0923226,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,G,51,herbal,165,24,-0.0436011,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,G,52,herbal,143,12,-0.166678,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,G,53,herbal,131,9,-0.1971056,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,G,54,herbal,201,14,-0.1952067,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,G,56,herbal,186,5,-0.2047372,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,O,87,herbal,187,56,0.2170386,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,O,88,pharmaceutical,266,85,0.2170386,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,O,89,pharmaceutical,647,129,0.0663965,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,O,90,herbal,284,80,0.2170386,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,Q,93,herbal,239,35,-0.0363514,herbal
+IT2a-n.txt,as transcribed,quire,eo_rate_only,Q,96,herbal,147,51,0.2100089,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,S,99,pharmaceutical,309,74,0.1519236,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,S,100,pharmaceutical,168,49,0.1918899,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,S,101,pharmaceutical,382,100,0.1918899,pharmaceutical
+IT2a-n.txt,as transcribed,quire,eo_rate_only,S,102,pharmaceutical,510,156,0.1918899,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,A,1,herbal,90,2,-0.0401431,herbal
+IT2a-n.txt,as transcribed,leaf,all,A,2,herbal,160,6,-0.1990313,herbal
+IT2a-n.txt,as transcribed,leaf,all,A,3,herbal,197,27,-0.0729227,herbal
+IT2a-n.txt,as transcribed,leaf,all,A,4,herbal,147,13,-0.2110312,herbal
+IT2a-n.txt,as transcribed,leaf,all,A,5,herbal,100,9,-0.1916219,herbal
+IT2a-n.txt,as transcribed,leaf,all,A,6,herbal,199,8,-0.1996955,herbal
+IT2a-n.txt,as transcribed,leaf,all,A,7,herbal,135,11,-0.1276297,herbal
+IT2a-n.txt,as transcribed,leaf,all,A,8,herbal,265,7,-0.188994,herbal
+IT2a-n.txt,as transcribed,leaf,all,B,9,herbal,168,2,-0.2351269,herbal
+IT2a-n.txt,as transcribed,leaf,all,B,10,herbal,145,2,-0.2228626,herbal
+IT2a-n.txt,as transcribed,leaf,all,B,11,herbal,104,1,-0.2386952,herbal
+IT2a-n.txt,as transcribed,leaf,all,B,13,herbal,145,0,-0.217397,herbal
+IT2a-n.txt,as transcribed,leaf,all,B,14,herbal,145,3,-0.1838741,herbal
+IT2a-n.txt,as transcribed,leaf,all,B,15,herbal,162,4,-0.2471794,herbal
+IT2a-n.txt,as transcribed,leaf,all,B,16,herbal,150,2,-0.1971452,herbal
+IT2a-n.txt,as transcribed,leaf,all,C,17,herbal,207,27,0.002511,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,C,18,herbal,154,1,-0.1414735,herbal
+IT2a-n.txt,as transcribed,leaf,all,C,19,herbal,153,2,-0.2069761,herbal
+IT2a-n.txt,as transcribed,leaf,all,C,20,herbal,174,11,-0.2031965,herbal
+IT2a-n.txt,as transcribed,leaf,all,C,21,herbal,151,15,-0.1901216,herbal
+IT2a-n.txt,as transcribed,leaf,all,C,22,herbal,181,4,-0.1992244,herbal
+IT2a-n.txt,as transcribed,leaf,all,C,23,herbal,195,4,-0.0876456,herbal
+IT2a-n.txt,as transcribed,leaf,all,C,24,herbal,186,17,-0.0465473,herbal
+IT2a-n.txt,as transcribed,leaf,all,D,25,herbal,105,0,-0.1705757,herbal
+IT2a-n.txt,as transcribed,leaf,all,D,27,herbal,149,8,-0.1879963,herbal
+IT2a-n.txt,as transcribed,leaf,all,D,28,herbal,135,5,-0.2112267,herbal
+IT2a-n.txt,as transcribed,leaf,all,D,29,herbal,160,6,-0.2446093,herbal
+IT2a-n.txt,as transcribed,leaf,all,D,30,herbal,158,20,-0.0849503,herbal
+IT2a-n.txt,as transcribed,leaf,all,D,32,herbal,162,7,-0.1789346,herbal
+IT2a-n.txt,as transcribed,leaf,all,E,35,herbal,179,3,-0.1890857,herbal
+IT2a-n.txt,as transcribed,leaf,all,E,36,herbal,133,1,-0.2082991,herbal
+IT2a-n.txt,as transcribed,leaf,all,E,37,herbal,165,3,-0.1832716,herbal
+IT2a-n.txt,as transcribed,leaf,all,E,38,herbal,106,5,-0.1158147,herbal
+IT2a-n.txt,as transcribed,leaf,all,F,42,herbal,253,10,-0.1835536,herbal
+IT2a-n.txt,as transcribed,leaf,all,F,44,herbal,171,5,-0.1685069,herbal
+IT2a-n.txt,as transcribed,leaf,all,F,45,herbal,173,5,-0.140087,herbal
+IT2a-n.txt,as transcribed,leaf,all,F,47,herbal,164,6,-0.1602899,herbal
+IT2a-n.txt,as transcribed,leaf,all,G,49,herbal,256,31,-0.1762021,herbal
+IT2a-n.txt,as transcribed,leaf,all,G,51,herbal,165,24,-0.0270952,herbal
+IT2a-n.txt,as transcribed,leaf,all,G,52,herbal,143,12,-0.0948862,herbal
+IT2a-n.txt,as transcribed,leaf,all,G,53,herbal,131,9,-0.1005821,herbal
+IT2a-n.txt,as transcribed,leaf,all,G,54,herbal,201,14,0.0216948,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,G,56,herbal,186,5,-0.1946584,herbal
+IT2a-n.txt,as transcribed,leaf,all,O,87,herbal,187,56,0.0096499,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,O,88,pharmaceutical,266,85,0.1073923,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,O,89,pharmaceutical,647,129,-0.0172016,herbal
+IT2a-n.txt,as transcribed,leaf,all,O,90,herbal,284,80,0.0809192,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,Q,93,herbal,239,35,-0.050682,herbal
+IT2a-n.txt,as transcribed,leaf,all,Q,96,herbal,147,51,0.0708422,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,S,99,pharmaceutical,309,74,0.1427088,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,S,100,pharmaceutical,168,49,0.0103004,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,S,101,pharmaceutical,382,100,0.1155806,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,all,S,102,pharmaceutical,510,156,0.1881127,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,omit_eo,A,1,herbal,90,2,-0.0076802,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,A,2,herbal,160,6,-0.1513179,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,A,3,herbal,197,27,-0.0584274,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,A,4,herbal,147,13,-0.1843248,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,A,5,herbal,100,9,-0.1579733,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,A,6,herbal,199,8,-0.1601841,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,A,7,herbal,135,11,-0.0972396,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,A,8,herbal,265,7,-0.1275336,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,B,9,herbal,168,2,-0.1759922,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,B,10,herbal,145,2,-0.1584102,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,B,11,herbal,104,1,-0.1890772,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,B,13,herbal,145,0,-0.167375,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,B,14,herbal,145,3,-0.1352956,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,B,15,herbal,162,4,-0.1915218,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,B,16,herbal,150,2,-0.1469116,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,C,17,herbal,207,27,0.0126882,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,omit_eo,C,18,herbal,154,1,-0.1011023,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,C,19,herbal,153,2,-0.1423726,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,C,20,herbal,174,11,-0.1716393,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,C,21,herbal,151,15,-0.1590959,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,C,22,herbal,181,4,-0.1363669,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,C,23,herbal,195,4,-0.0315801,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,C,24,herbal,186,17,-0.0503208,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,D,25,herbal,105,0,-0.1117457,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,D,27,herbal,149,8,-0.1490825,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,D,28,herbal,135,5,-0.1758818,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,D,29,herbal,160,6,-0.2016361,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,D,30,herbal,158,20,-0.0546281,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,D,32,herbal,162,7,-0.1111172,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,E,35,herbal,179,3,-0.1362223,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,E,36,herbal,133,1,-0.1515379,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,E,37,herbal,165,3,-0.1191152,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,E,38,herbal,106,5,-0.0496191,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,F,42,herbal,253,10,-0.1268109,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,F,44,herbal,171,5,-0.1505495,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,F,45,herbal,173,5,-0.115681,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,F,47,herbal,164,6,-0.1005712,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,G,49,herbal,256,31,-0.1526053,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,G,51,herbal,165,24,-0.0045975,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,G,52,herbal,143,12,-0.0742964,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,G,53,herbal,131,9,-0.0603079,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,G,54,herbal,201,14,0.0673258,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,omit_eo,G,56,herbal,186,5,-0.1314544,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,O,87,herbal,187,56,-0.016153,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,O,88,pharmaceutical,266,85,0.0677839,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,omit_eo,O,89,pharmaceutical,647,129,-0.0229429,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,O,90,herbal,284,80,0.0586973,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,omit_eo,Q,93,herbal,239,35,-0.0253091,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,Q,96,herbal,147,51,0.0404811,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,omit_eo,S,99,pharmaceutical,309,74,0.1093307,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,omit_eo,S,100,pharmaceutical,168,49,-0.0683351,herbal
+IT2a-n.txt,as transcribed,leaf,omit_eo,S,101,pharmaceutical,382,100,0.084519,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,omit_eo,S,102,pharmaceutical,510,156,0.1258691,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,A,1,herbal,90,2,-0.2010623,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,A,2,herbal,160,6,-0.2013944,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,A,3,herbal,197,27,-0.061577,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,A,4,herbal,147,13,-0.1598749,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,A,5,herbal,100,9,-0.1567116,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,A,6,herbal,199,8,-0.2014531,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,A,7,herbal,135,11,-0.1739338,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,A,8,herbal,265,7,-0.2011534,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,B,9,herbal,168,2,-0.200838,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,B,10,herbal,145,2,-0.200879,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,B,11,herbal,104,1,-0.2007882,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,B,13,herbal,145,0,-0.2005792,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,B,14,herbal,145,3,-0.201029,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,B,15,herbal,162,4,-0.2011159,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,B,16,herbal,150,2,-0.200869,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,C,17,herbal,207,27,-0.074963,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,C,18,herbal,154,1,-0.2007203,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,C,19,herbal,153,2,-0.2008634,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,C,20,herbal,174,11,-0.2019535,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,C,21,herbal,151,15,-0.1378331,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,C,22,herbal,181,4,-0.2010596,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,C,23,herbal,195,4,-0.2010251,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,C,24,herbal,186,17,-0.1538855,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,D,25,herbal,105,0,-0.2005792,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,D,27,herbal,149,8,-0.2017464,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,D,28,herbal,135,5,-0.2013843,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,D,29,herbal,160,6,-0.2013944,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,D,30,herbal,158,20,-0.0827518,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,D,32,herbal,162,7,-0.2015185,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,E,35,herbal,179,3,-0.2009435,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,E,36,herbal,133,1,-0.2007426,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,E,37,herbal,165,3,-0.2009744,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,E,38,herbal,106,5,-0.2016046,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,F,42,herbal,253,10,-0.2014384,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,F,44,herbal,171,5,-0.2012148,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,F,45,herbal,173,5,-0.2012075,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,F,47,herbal,164,6,-0.2013745,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,G,49,herbal,256,31,-0.0938482,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,G,51,herbal,165,24,-0.044597,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,G,52,herbal,143,12,-0.1690117,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,G,53,herbal,131,9,-0.19977,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,G,54,herbal,201,14,-0.1978505,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,G,56,herbal,186,5,-0.2011636,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,O,87,herbal,187,56,0.2070893,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,O,88,pharmaceutical,266,85,0.1920632,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,O,89,pharmaceutical,647,129,0.047516,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,O,90,herbal,284,80,0.2067029,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,Q,93,herbal,239,35,-0.0425976,herbal
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,Q,96,herbal,147,51,0.2081213,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,S,99,pharmaceutical,309,74,0.135737,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,S,100,pharmaceutical,168,49,0.1976396,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,S,101,pharmaceutical,382,100,0.1847924,pharmaceutical
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,S,102,pharmaceutical,510,156,0.1947965,pharmaceutical

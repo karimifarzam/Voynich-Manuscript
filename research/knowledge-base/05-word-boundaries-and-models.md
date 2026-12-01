@@ -22,7 +22,7 @@ Compiled 2026-12-01. Every URL was retrieved through Exa in this session. Quotes
 - The two glyphs flanking a position predict whether a space stands there (held-out AUC 0.980). Same source — "The raw flanking pair alone also predicts space presence out of quire: held-out AUC is 0.980"
 - Caniatti and Claude (October 2026) describe the text as a chain of glyphs with weak spaces: re-cutting it yields attested words half the time, against 6.5% in languages. [preprint] https://voynichizer.com/research/Caniatti_Claude_2026_Voynich_writing_system_v1.pdf — "half of the wrongly cut pieces are nevertheless words that exist in the Voynich (50%), against 6.5% in languages"
 - The rectangle data are Apache-licensed. [specialist blog] https://github.com/voynichese/voynichese/blob/wiki/DataSets.md — "available for download as a collection of XML files, under the Apache License 2.0"
-- **This repository:** doubtful spaces measure 0.3 pixels on average, clear spaces 6.0, drawing gaps 63. The link falls from 0.45 bits at touching words to zero at gaps of 15 to 18 pixels, about two characters.
+- **This repository:** Word rectangles give mean gaps of 0.3 pixels at doubtful spaces, 6.0 at clear spaces and 63 at drawings. For Takahashi the overall association decreases from 0.45 excess bits at a box gap of zero to −0.005 at 15–18 pixels. In that wider bin, the specific difference in `q` rates after `y` versus other endings remains 4.4 percentage points (95% page-bootstrap interval 0.6–8.8). [Gap results](../../boundaries/junction-by-distance.csv)
 
 ## 3. Line breaks and drawings
 
@@ -36,7 +36,7 @@ Compiled 2026-12-01. Every URL was retrieved through Exa in this session. Quotes
 - They could not rule out a transcription artefact for the drawing effect. Same source — "without the images we cannot separate what the scribe did from what the transcribers read (for example the q dropping after a drawing)"
 - Their code and data are not public. Same source — "The repository is currently private"
 - They report that successive lines avoid the same opening (observed over expected 0.51) and that words are copied from the line immediately above. Same source — "Ratio of observed to expected identical starts: Voynich 0.51; languages median 0.95"
-- **This repository:** zero at line breaks, zero at drawings (−0.000 and 0.019 bits in the two editions), 0 of 400 displaced layouts as low as the real one, identical-start ratio 0.53, and `q` on 1 of 168 zodiac labels and 0 of 70 plant-fragment labels. Words after a drawing differ from line starts in avoiding `q` and gallows.
+- **This repository:** The overall word-edge association is small at line breaks and drawings. At drawings, the two editions give −0.000 and 0.019 excess bits. The raw associations at drawing and line breaks were below all 400 within-page shifts. Other results include an identical-start ratio of 0.53, and `q` on 1 of 168 zodiac labels and 0 of 70 fragment labels among eligible openings.
 
 ## 4. Models of how the text was produced
 
@@ -60,14 +60,14 @@ Compiled 2026-12-01. Every URL was retrieved through Exa in this session. Quotes
 
 1. Rigid word structure and low conditional entropy.
 2. Weak dependence between whole neighbouring words.
-3. A strong link between the last glyph of a word and the first glyph of the next, confined to words written close together.
-4. Its absence across line breaks, drawings and paragraph breaks.
+3. A strong link between the last glyph of a word and the first glyph of the next at close word-box gaps.
+4. Much smaller estimates of that overall association across line breaks, drawings and paragraph breaks.
 5. Position-specific forms: paragraph-opening gallows, line-start `y`, `d`, `s`, line-end `m`, bare `o` openings on labels.
 6. Successive lines that avoid the same opening.
 7. A vocabulary in which about 70% of word types occur once.
 8. Gradual drift of vocabulary through the book, with two poles (Currier A and B).
 
-Published generators and ciphers meet items 1, 2 and partly 8. None meets 3 to 7 together.
+The tested models reproduce several word-level statistics. The cited comparisons do not document a model reproducing items 3–7 together. A match would establish that those statistics can arise under the model; attributing it to the historical scribes would require independent evidence.
 
 ## Not verified
 
@@ -75,3 +75,7 @@ Published generators and ciphers meet items 1, 2 and partly 8. None meets 3 to 7
 - Caniatti and Claude's comparisons with 79 scribes cannot be rerun, because their repository is private.
 - The Amador García preprint was not opened.
 - No peer-reviewed publication of the 2026 boundary results was found by 1 December 2026.
+
+## Direct comparison added on 1 December
+
+Voynichizer v21 was published on 4 October 2026. Its arrangement step explicitly scores adjacent-word features. A fresh read-back in this investigation recovered the public 608-byte message, and the released fixture has 0.189 bits of page-shuffle-corrected edge dependence within lines and 0.003 across a line break. This is direct evidence that the aggregate edge/line contrast can coexist with a count-based message channel. The fixture supplies no drawing or gap widths. Comparisons of more specific geometry or claims about the historical book require different evidence. [Measured comparison](../../boundaries/published-generator-notes.md) · [Dated upstream version](https://github.com/AndreottiVIII/voynichizzatore/commit/4b1383c4320e7448e98f0d106bce4163374c4d7f)

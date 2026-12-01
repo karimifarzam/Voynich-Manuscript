@@ -1,0 +1,9 @@
+edition,boundary,pairs,panels,mi_observed,mi_page_shuffle,mi_excess,page_shuffle_p,n_after_y,n_other,q_after_y_pct,q_after_other_pct,difference_pp,bootstrap_low_pp,bootstrap_high_pp
+Voynichizer v21 fixture,all within line,30838,204,0.2025,0.0134,0.1891,0.0050,12002,18836,30.445,5.866,24.578,22.766,26.204
+Voynichizer v21 fixture,line within paragraph,3198,204,0.0531,0.0504,0.0027,0.2150,1184,2014,13.682,14.399,-0.717,-2.754,1.895
+ZL,all within line,28640,204,0.2114,0.0137,0.1976,0.0050,11740,16900,28.160,7.237,20.923,18.556,22.881
+ZL,clear within line,25666,204,0.1824,0.0145,0.1678,0.0050,11013,14653,29.592,8.162,21.430,19.079,23.437
+ZL,line within paragraph,2926,203,0.0452,0.0507,-0.0055,0.8950,1116,1810,16.219,14.420,1.799,-0.705,4.026
+IT,all within line,29770,204,0.1895,0.0134,0.1761,0.0050,12315,17455,27.730,7.419,20.311,17.955,22.290
+IT,clear within line,29006,204,0.1957,0.0133,0.1823,0.0050,11971,17035,28.402,7.532,20.870,18.506,22.847
+IT,line within paragraph,3186,203,0.0440,0.0471,-0.0031,0.7550,1202,1984,16.223,14.617,1.606,-0.664,3.708

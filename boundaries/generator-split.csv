@@ -1,0 +1,5 @@
+edition,split,physical_quires,page_or_panel_headers,clean_generated_slots,paragraph_slots,distinct_attested_words,first_label_slots,measured_ordinary_pairs
+ZL,train,2 4 6 8 10 12 14 20,93,17432,17097,4364,278,11924
+ZL,test,1 3 5 7 9 11 13 15 17 19,134,16918,16179,3992,646,10629
+IT,train,2 4 6 8 10 12 14 20,91,17508,17284,4645,178,14967
+IT,test,1 3 5 7 9 11 13 15 17 19,134,17279,16487,4310,682,13501

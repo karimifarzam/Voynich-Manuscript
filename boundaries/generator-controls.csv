@@ -1,0 +1,9 @@
+fixture,model,boundary,training_pairs,held_out_pairs,held_out_bits,generated_mean,generated_p025,generated_p975,replicas
+planted clear-space link,layout only,clear,3600,3600,0.371902,-0.000041,-0.000311,0.000372,32
+planted clear-space link,layout only,gap,300,300,-0.001859,0.000176,-0.003341,0.012767,32
+planted clear-space link,edge,clear,3600,3600,0.371902,0.414956,0.390526,0.440833,32
+planted clear-space link,edge,gap,300,300,-0.001859,-0.000169,-0.003388,0.010705,32
+independent openings,layout only,clear,3600,3600,-0.000276,0.000051,-0.000253,0.000740,32
+independent openings,layout only,gap,300,300,-0.001859,-0.000353,-0.004224,0.007222,32
+independent openings,edge,clear,3600,3600,-0.000276,0.000158,-0.000242,0.001358,32
+independent openings,edge,gap,300,300,-0.001859,-0.000311,-0.003745,0.011830,32

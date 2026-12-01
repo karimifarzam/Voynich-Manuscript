@@ -1,0 +1,19 @@
+edition,spacing,holdout,method,herbal_correct,herbal_n,pharma_correct,pharma_n,balanced_accuracy
+ZL3b-n.txt,split,quire,all,43,47,4,6,0.79078
+ZL3b-n.txt,split,quire,omit_eo,42,47,4,6,0.780142
+ZL3b-n.txt,split,quire,eo_rate_only,44,47,6,6,0.968085
+ZL3b-n.txt,split,leaf,all,42,47,5,6,0.863475
+ZL3b-n.txt,split,leaf,omit_eo,42,47,5,6,0.863475
+ZL3b-n.txt,split,leaf,eo_rate_only,44,47,6,6,0.968085
+ZL3b-n.txt,join,quire,all,43,47,4,6,0.79078
+ZL3b-n.txt,join,quire,omit_eo,42,47,3,6,0.696809
+ZL3b-n.txt,join,quire,eo_rate_only,44,47,6,6,0.968085
+ZL3b-n.txt,join,leaf,all,43,47,5,6,0.874113
+ZL3b-n.txt,join,leaf,omit_eo,42,47,4,6,0.780142
+ZL3b-n.txt,join,leaf,eo_rate_only,44,47,6,6,0.968085
+IT2a-n.txt,as transcribed,quire,all,43,47,4,6,0.79078
+IT2a-n.txt,as transcribed,quire,omit_eo,42,47,4,6,0.780142
+IT2a-n.txt,as transcribed,quire,eo_rate_only,44,47,6,6,0.968085
+IT2a-n.txt,as transcribed,leaf,all,42,47,5,6,0.863475
+IT2a-n.txt,as transcribed,leaf,omit_eo,43,47,4,6,0.79078
+IT2a-n.txt,as transcribed,leaf,eo_rate_only,44,47,6,6,0.968085

@@ -1,6 +1,6 @@
 # What separates two words changes how they depend on each other
 
-The earlier study in this repository found that a word beginning `qo` follows a word ending in `y` far more often than the same word without the `q` does. This folder asks where that dependence holds. The answer is narrow: it holds between two words written side by side with a small space between them, and nowhere else.
+The earlier study found that a spelling beginning with `qo` follows a word ending in `y` more often than the same base spelling without the `q`. Here the overall association between the last and first signs is strongest across narrow spaces. Its estimate is close to zero across drawings and line breaks. The specific `y`–`q` contrast remains detectable at some wider spaces.
 
 | Between the two words | Information shared by the last sign and the next first sign | `q` after a word ending in `y` | `q` after any other ending |
 |---|---|---|---|
@@ -16,7 +16,7 @@ Zandbergen–Landini edition, 31,991 pairs of neighbouring words in paragraph te
 
 ## Prior work
 
-The dependence itself is old knowledge. Currier described it in 1976, Reddy and Knight measured it in 2011, and Smith and Ponzi tabulated the favoured and avoided pairs in 2019. Three 2026 preprints sharpened it. Rozanova and Temerev showed that doubtful spaces behave like the inside of a word and are physically narrower. Schwartz showed that no published generator reproduces the dependence. Caniatti and Claude reported in October 2026 that it stops at the line break and at a drawing, and that labels almost never carry `qo`. Their repository is private and their paper states that, without page images, they could not tell whether the drawing effect was real or a transcription artefact.
+Currier described the dependence in 1976, Reddy and Knight measured it in 2011, and Smith and Ponzi tabulated the favoured and avoided pairs in 2019. Rozanova and Temerev found narrower word-box gaps and word-internal patterns at doubtful spaces. Their tested generators and Schwartz’s model missed the overall edge association. Caniatti and Claude reported weaker dependence across line breaks and drawings and rare `qo` on labels. Their paper identifies a possible transcription effect at drawings and their repository is private.
 
 This folder is an independent, public replication of those boundary results on the two checksum-verified editions kept here. It adds two measurements that use positions on the page images, and a prediction test on unseen quires. [Sources](../research/knowledge-base/05-word-boundaries-and-models.md)
 
@@ -35,13 +35,13 @@ The transliterations record a space or a drawing. They do not record how wide a 
 | Drawing, under 45 | 357 | 0.01 (p = 0.31) | 1.5 |
 | Drawing, 45 or more | 397 | −0.01 (p = 0.65) | 1.4 |
 
-The dependence is already gone at ordinary spaces two characters wide, with no drawing involved. A drawing ends the dependence because it puts distance between the words. The same decline appears in each Currier language and when the Zandbergen–Landini edition is aligned instead. [Table](junction-by-distance.csv) · [Coverage](distance-coverage.csv)
+At clear or doubtful spaces 15–18 pixels wide, the overall measure stays close to its shuffled baseline. For the specific `y`–`q` pair, the share beginning with `q` is still higher after `y` by 4.4 percentage points in Takahashi (95% page-bootstrap interval 0.6–8.8) and 5.2 in Zandbergen–Landini (0.3–9.5). The smaller drawing samples leave room for weaker effects. Distance, glyph shape and drawing placement can covary. [Table](junction-by-distance.csv) · [Coverage](distance-coverage.csv)
 
-The measured width of a space depends on the shapes beside it, because a plume or a tall stem moves the edge of a rectangle. A second test removes that. An additive model gives every ending and every opening its own shift in pixels. What remains for each pair of signs is compared with how much more often than chance the pair occurs. Across 75 pair types the correlation is −0.61 (1,000 shuffles, p = 0.001). Each doubling of a pair's frequency over chance goes with about half a pixel less space. Favoured pairs such as `y` then `k` are written tighter than their shapes predict. Avoided pairs such as `r` then `q` or `y` then `a` are written wider. [Summary](pair-gap-summary.csv) · [Every pair](pair-gaps.csv)
+The shapes beside a space affect its measured width because a plume or tall stem moves the edge of a word rectangle. A model adjusts for the average contribution of each ending and opening separately. Across 75 pair types, the remaining gap correlates with how often the pair occurs relative to chance (−0.61, 1,000 shuffles, p = 0.001). Each doubling of relative frequency accompanies about half a pixel less space. Pair-specific geometry and the construction of the boxes could contribute to the residual. [Summary](pair-gap-summary.csv) · [Every pair](pair-gaps.csv)
 
-## 2. The text was fitted to the layout
+## 2. Word-edge associations at the recorded boundaries
 
-A text that exists before it is written out cannot know where the lines will break or where a plant will intrude. Its statistics at those places must match its statistics elsewhere. A displacement test checks this for the manuscript. Each page keeps its words in order, and its sequence of boundaries is slid along them by a random offset, so each drawing gap and line break lands on a different pair of neighbours.
+The displacement test asks whether the recorded boundaries could be shifted along the text without changing the word-edge pattern. Each page keeps its words in order. A random offset moves its sequence of drawing gaps, line breaks and other boundaries to different pairs of neighbours.
 
 | Boundary | Real layout | 400 displaced layouts | Displaced at or below real |
 |---|---|---|---|
@@ -49,7 +49,7 @@ A text that exists before it is written out cannot know where the lines will bre
 | Line break | 0.04 | 0.22 (0.20 to 0.25) | 0 |
 | Paragraph break | 0.17 | 0.39 (0.31 to 0.46) | 0 |
 
-These are uncorrected values, which a small sample inflates equally in every arrangement. The real drawing gaps and line breaks fall where neighbouring words are unrelated, and no displaced layout comes close. The word sequence depends on the layout. Whoever chose the word forms did so while placing them on this page, or on a draft with the same lines and drawings. [Table](layout-displacement.csv) · [Same-line comparison](junction-gap-matched.csv)
+These are uncorrected mutual-information estimates. For each boundary class shown, the real value lies below all 400 shifted-layout values. The recorded boundaries therefore align with distinctive word edges. Lineation inherited from an exemplar, breaks chosen at phrase boundaries, and spelling choices made at the page are all compatible with such an alignment. [Table](layout-displacement.csv) · [Same-line comparison](junction-gap-matched.csv)
 
 Latin prose poured into the manuscript's lines shows a weak dependence that does not respect the layout, as expected. Its small classes are too noisy to carry weight. [Latin control](junction-latin-control.csv)
 
@@ -81,15 +81,15 @@ This runs the first follow-up proposed in the research handoff. A word is eligib
 | + last sign of the left neighbour | 0.827 | 0.095 (0.080 to 0.110) |
 | + opening of the line above | 0.822 | 0.100 (0.086 to 0.114) |
 
-9,436 words on 202 pages, Zandbergen–Landini. The Takahashi edition gives 0.100 as well. The gain is positive in 14 of 15 held-out quires, with an interval clear of zero in nine, and in each of hands 1, 2, 3 and 5 (0.08 to 0.12 bits). Dropping words whose left neighbour is the same or a one-edit spelling leaves it at 0.106, so repetition does not produce it. [Pooled](q-held-out.csv) · [By quire](q-held-out-by-quire.csv) · [By hand](q-held-out-by-hand.csv) · [Fitted effects](q-context-effects.csv)
+9,436 words on 202 pages, Zandbergen–Landini. The Takahashi edition gives 0.100 as well. The gain is positive in 14 of 15 held-out quires, with an interval clear of zero in nine, and in each of hands 1, 2, 3 and 5 (0.08 to 0.12 bits). The gain remains 0.106 after removing words identical to, or one edit from, their left neighbour. Other forms of repetition remain possible. [Pooled](q-held-out.csv) · [By quire](q-held-out-by-quire.csv) · [By hand](q-held-out-by-hand.csv) · [Fitted effects](q-context-effects.csv)
 
 The same model scores labels. Treated as words after a drawing, 250 eligible labels should include 33 with `q`. Treated as line starts they should include 142. Six do. Labels are the extreme case of a word with nothing beside it. [Label scores](q-labels.csv)
 
 Layout explains about a tenth of the choice. Most of the uncertainty about `q` remains, so the sign is conditioned by its surroundings without being determined by them.
 
-## 5. The earlier ending result is the same effect
+## 5. Predictive value of word endings at different boundaries
 
-The ending study found that `-dy`, `-ey` and `-ol` help predict the following word. Inside a line those three endings share 0.023 bits with the next word (p = 0.002). Across a line break they share −0.001 bits (p = 0.52). A grammatical link between neighbouring words would cross the line break. This one does not, so it is better read as the left-hand side of the same junction. [Table](ending-reach.csv)
+The ending study found that `-dy`, `-ey` and `-ol` help predict the following word. Inside a line these endings share 0.023 excess bits with the next word (p = 0.002). Across a line break the estimate is −0.001 bits (p = 0.52). These estimates describe a line-sensitive association. Identifying a grammatical role would require independent evidence about how words and lines were formed. [Table](ending-reach.csv)
 
 ## 6. The earlier label lookups stay null
 
@@ -97,9 +97,9 @@ The corpus study looked up each plant-fragment label verbatim in the paragraphs 
 
 ## What this supports
 
-- The initial `q`, and the pairings of endings and openings generally, were decided while writing, with the nearest ink in view. A reading that gives `q` a fixed plaintext value has to explain why that value appears after a neighbouring `y`, at the start of a line, and almost never beside a drawing or on a label.
-- A fixed text copied out with arbitrary line breaks is ruled out for these features, in any language and under any cipher that ignores the page.
-- Three accounts remain. The text may be meaningless and generated in place. It may carry a message in an encoding with free choices that the scribe settled by habit. It may have been composed for this layout line by line. These tests cannot separate them.
+- Layout and the preceding ending help predict `q` on held-out quires. A sign can have a fixed reading and still have context-dependent frequencies.
+- The observed boundaries give a different pattern from random cyclic shifts of those boundaries within pages. The test leaves the timing and purpose of the line breaks open.
+- A meaningful text, a context-sensitive encoding and a procedure that generates word-like strings can each give rise to positional patterns. Reproducing an observed statistic establishes that a procedure can produce it. The manuscript’s meaning requires separate evidence.
 
 ## Limits
 
@@ -119,3 +119,5 @@ python scripts/reproduce.py labels-q      # label lookup with the initial q igno
 ```
 
 `ivtff.py` reads the two editions and keeps separators, line positions, paragraph marks and page variables. `common.py` holds the shuffle and resampling routines. NumPy is the only dependency. Seeds are fixed. Word rectangles are in [inputs/geometry](../inputs/geometry), with their licence and provenance.
+
+The [mechanism study](../research/MECHANISMS.md) extends the tests with fitted models, the public read-back fixture and direct controls on layout.

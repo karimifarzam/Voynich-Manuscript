@@ -1,0 +1,4 @@
+edition,spacing,replicates,random_mean,random_p025,random_p975,omitted_eo_score,random_at_or_below
+ZL3b-n.txt,split,199,0.793605,0.696809,0.874645,0.780142,66
+ZL3b-n.txt,join,199,0.74828,0.683599,0.874113,0.696809,24
+IT2a-n.txt,as transcribed,199,0.773914,0.706915,0.874645,0.780142,68

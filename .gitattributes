@@ -5,3 +5,4 @@
 transcriptions/*.txt -text
 inputs/latin/sections.jsonl -text
 inputs/geometry/word-boxes.csv -text
+inputs/voynichizer/*.txt -text

@@ -10,7 +10,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
-# All ordinary analysis programs accept one of these three interfaces.
+# Describe each original analysis program’s command-line interface.
 ANALYSES = {
     'inventory': ('corpus/analyze.py', 'flags'),
     'gallows': ('corpus/gallows.py', 'flags'),
@@ -24,7 +24,7 @@ ANALYSES = {
     'signs': ('patterns/signs/compare_signs.py', 'positional'),
     'latin': ('patterns/transfer/test_transfer.py', 'latin'),
     'zodiac': ('patterns/zodiac/compare_wheels.py', 'flags'),
-    'calendar': ('decipherment/calendar/positions.py', 'calendar'),
+    'calendar': ('decipherment/calendar/positions.py', 'output-only'),
     'names': ('decipherment/names/test_names.py', 'flags'),
     'q': ('decipherment/nulls/q-prefix.py', 'flags'),
     'endings': ('decipherment/paradigms/ending_test.py', 'flags'),
@@ -33,6 +33,13 @@ ANALYSES = {
     'body-column': ('decipherment/ring/f66-rows.py', 'column'),
     'outer-column': ('decipherment/ring/f66-left.py', 'column'),
     'objects': ('decipherment/objects/test_object_scores.py', 'objects'),
+    'section-spelling': ('corpus/section_spelling.py', 'flags'),
+    'published-generator': ('boundaries/published_generator.py', 'flags'),
+    'layout-generator': ('boundaries/generator.py', 'flags'),
+    'copying': ('boundaries/copying.py', 'flags'),
+    'variants': ('boundaries/variants.py', 'flags'),
+    'ink-pilot': ('boundaries/ink/score.py', 'output-only'),
+    'vertical': ('boundaries/vertical.py', 'flags'),
     'junction': ('boundaries/junction.py', 'flags'),
     'distance': ('boundaries/distance.py', 'flags'),
     'registers': ('boundaries/registers.py', 'flags'),
@@ -74,7 +81,7 @@ def run(name, scratch):
         command += ['--inputs', TRANSCRIPTIONS, '--output', out]
     if interface == 'latin':
         command += ['--latin-snapshot', ROOT / 'inputs/latin/sections.jsonl']
-    if interface == 'calendar':
+    if interface == 'output-only':
         command += ['--output', out]
     if interface == 'positional':
         command += [TRANSCRIPTIONS, out]

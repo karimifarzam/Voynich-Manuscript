@@ -88,11 +88,11 @@ pics([(114,None,'f57v. Four runs of seventeen signs encircle the central figures
 section('A physical connection that survives inspection')
 body('The ring and the column share two rare-looking marks. The numbers also invite a reading: 34 is twice 17. A direct test of the sequence gets only four of the 34 places right, even after picking the most favorable starting point and direction. The drawings and writing on this sheet may share a local repertoire of signs. Their order gives us no lookup key.')
 section('A rule that travels, and where it stops')
-body('Two otherwise identical spellings can differ by an initial sign transcribed q. Among closely comparable cases, 77.5% of prefixed spellings follow a word ending in y, compared with 41.9% of unprefixed spellings. The effect is long known. It holds only between words written side by side. Across a line break or a drawing it vanishes.')
+body('Two otherwise identical spellings can differ by an initial sign transcribed q. Among closely comparable cases, 77.5% of prefixed spellings follow a word ending in y, compared with 41.9% of unprefixed spellings. The overall word-edge association is strongest at close spaces and much weaker across drawings or line breaks.')
 links(('Original ring, Yale',yale(114)),('Original column, Yale',yale(119)),('EVA transcription conventions','https://www.voynich.nu/transcr.html'))
 body('The companion atlas covers all 209 scans. EVA is a modern notation for written shapes. Read oky and daiin as spellings in that notation. Both transcriptions describe the same manuscript.')
 
-body('Three 2026 preprints, by Rozanova and Temerev, Schwartz, and Caniatti and Claude, measure this dependence and find it in no published generator or cipher. The companion boundary study replicates them and adds distances measured on the page.')
+body('Three 2026 preprints examine word-edge dependence. Models tested by Rozanova and Temerev and by Schwartz missed the pattern. Caniatti and Claude studied line breaks and drawings. The companion boundary study estimates gap widths from word rectangles.')
 links(('Rozanova and Temerev','https://arxiv.org/abs/2608.17096'),('Schwartz','https://bootloops.ai/voynich.pdf'),('Caniatti and Claude','https://voynichizer.com/research/Caniatti_Claude_2026_Voynich_writing_system_v1.pdf'))
 
 mark('What convinced earlier decipherers?', 'Four precedents')
@@ -139,7 +139,7 @@ table(['Transcription','Prefixed form follows y','Bare form follows y'],[
 ],[166,170,CW-336])
 body('In 9,999 shuffles preserving these matched sets, none matched the observed association when the final characters of preceding words were tested together. A single counterexample tells us something equally important about its meaning. On f108v the sixth word of two lines follows exactly the same spelling, yet one takes q and the other does not.')
 excerpt('f108v.50     okeedy  [qokeedy]  checkhy<br/>f108v.8      okeedy  [okeedy]   chedal')
-body('A rigid rule that inserts q after y fails here. The boundary study shows that the dependence fades as the two words stand further apart and is gone at two character widths. It predicts q on unseen quires, and it is absent after a drawing and on labels. The choice was made while writing, with the neighbouring ink in view.')
+body('The proportions rule out obligatory insertion of q after y. At gaps of 15–18 pixels between word boxes, the overall measure approaches the shuffle baseline while a smaller y–q contrast remains. Context predicts q in held-out quires. A fixed reading could still vary in frequency with context.')
 links(('Compare the lines on f108v, Yale',yale(194)),('Smith and Ponzi, 2019','https://doi.org/10.1080/01611194.2019.1596998'),('Reddy and Knight, 2011','https://aclanthology.org/W11-1511.pdf'))
 section('Endings give a smaller clue to the next word')
 body('Using only even-numbered quires, the most productive trio selected by the analysis was -dy, -ey and -ol. In the odd-numbered quires the same alternatives occur on 27 stems held out of the discovery stage in Zandbergen–Landini. Selected counts appear below.')

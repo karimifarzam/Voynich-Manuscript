@@ -29,7 +29,7 @@ def main():
         for name, coords in [('roots', (29,108,759,297)), ('leaves', (29,370,759,520))]:
             pix = plate[0].get_pixmap(clip=pymupdf.Rect(coords), matrix=pymupdf.Matrix(2,2))
             pix.save(BUILD / (name + '.png'))
-    for filename in ('atlas.py', 'survey.py', 'paired.py', 'decipherment.py', 'boundaries.py'):
+    for filename in ('atlas.py', 'survey.py', 'paired.py', 'decipherment.py', 'boundaries.py', 'mechanisms.py'):
         subprocess.run([sys.executable, HERE / filename], check=True)
     atlas_marks = [
         ('Cover and first herbal pages', 1), ('Herbal and transitional leaves', 9),
@@ -43,7 +43,7 @@ def main():
     append_plates('paired-body.pdf', ['two-repeated-captions.pdf', 'paired-watercourses.pdf'],
                   [[1, title, i] for i, title in enumerate(titles, 9)], 'paired-readings.pdf')
     for name in ('voynich-study.pdf', 'folio-atlas.pdf', 'paired-readings.pdf', 'decipherment-study.pdf',
-                 'boundary-study.pdf'):
+                 'boundary-study.pdf', 'mechanism-study.pdf'):
         with pymupdf.open(BUILD / name) as doc:
             print(f'{name}: {len(doc)} pages')
 

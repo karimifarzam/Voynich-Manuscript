@@ -1,6 +1,6 @@
 # Reproducing the analyses
 
-The pinned environment is Python 3.12 with NumPy and lxml at the versions in [requirements.txt](../requirements.txt). The replay was also verified on Python 3.13 with NumPy 2.5. The quick check uses only the standard library. The primary scan, both IVTFF editions, the normalized Latin comparison passages and the word rectangles are included. The replay reads local files and takes about two minutes.
+The pinned environment is Python 3.12 with NumPy and lxml at the versions in [requirements.txt](../requirements.txt). The earlier boundary release was also verified on Python 3.13 with NumPy 2.5. The quick check uses only the standard library. The primary scan, both IVTFF editions, normalized Latin controls, word rectangles and the published Voynichizer fixture are included. The replay reads local files. The new fixed-seed simulation runs can take several minutes.
 
 ```sh
 python3 scripts/reproduce.py quick
@@ -18,9 +18,12 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 | `q`, `endings`, `objects` | Word-boundary effects, held-out spelling families and the masked botanical judgments. |
 | `calendar`, `names`, `ring-order`, `body-column`, `outer-column` | Separate hypotheses about readable names, ordinal positions and manuscript layout. |
 | `junction`, `distance`, `registers`, `predict-q`, `labels-q` | The boundary study: the link between neighbouring words by kind of boundary and by measured gap, openings by context, prediction of `q` on held-out quires, and the label lookup with `q` ignored. |
-| `all` | All 26 analyses and all 91 computational result tables from the four studies. |
+| `published-generator`, `layout-generator`, `copying` | Public known-message fixture, conditions for reproducing edge dependence and a fitted copying control. |
+| `variants`, `vertical`, `section-spelling` | Variation across a drawing, coordinate-aligned words across lines, and the eo spelling confound. |
+| `ink-pilot` | Score all 111 image candidates using the archived measurements and masked judgments. Optional image re-extraction is documented in [the pilot method](../boundaries/ink/README.md). |
+| `all` | All 33 registered numerical analyses and 112 reference tables. The output names for each program are listed in the expected table inventory. |
 
-The runner verifies the five source-input hashes, executes each original analysis in a fresh temporary directory, verifies the names of the output tables, and compares every CSV row and cell with the reference version. It tolerates platform line endings. A mismatch exits with a failing status. To keep intermediate files or alter a parameter, run the experiment’s original script with its documented arguments. The original CSVs remain available in Git. [Input hashes](input-sha256.txt) · [Expected tables per analysis](expected-tables.csv)
+The runner verifies the source-input hashes, executes each original analysis in a fresh temporary directory, verifies the names of the output tables, and compares every CSV row and cell with the reference version. It tolerates platform line endings. A mismatch exits with a failing status. To keep intermediate files or alter a parameter, run the experiment’s original script with its documented arguments. The original CSVs remain available in Git. [Input hashes](input-sha256.txt) · [Expected tables per analysis](expected-tables.csv)
 
 ### Inspect one published result
 

@@ -1,0 +1,112 @@
+blind_id,status,reason
+1,excluded,body height or mixed rows
+2,retained,two distinct word groups in the body band
+3,retained,two distinct word groups in the body band
+4,retained,two distinct word groups in the body band
+5,excluded,body height or mixed rows
+6,retained,two distinct word groups in the body band
+7,retained,two distinct word groups in the body band
+8,excluded,strokes within one visual word
+9,retained,two distinct word groups in the body band
+10,retained,two distinct word groups in the body band
+11,excluded,body height or mixed rows
+12,excluded,body height or mixed rows
+13,retained,two distinct word groups in the body band
+14,retained,two distinct word groups in the body band
+15,retained,two distinct word groups in the body band
+16,retained,two distinct word groups in the body band
+17,excluded,stain or unresolved flanking ink
+18,retained,two distinct word groups in the body band
+19,retained,two distinct word groups in the body band
+20,retained,two distinct word groups in the body band
+21,excluded,body height or mixed rows
+22,retained,two distinct word groups in the body band
+23,retained,two distinct word groups in the body band
+24,retained,two distinct word groups in the body band
+25,retained,two distinct word groups in the body band
+26,retained,two distinct word groups in the body band
+27,retained,two distinct word groups in the body band
+28,excluded,other-line stroke in interval
+29,excluded,body height or mixed rows
+30,excluded,strokes within one visual word
+31,retained,two distinct word groups in the body band
+32,retained,two distinct word groups in the body band
+33,retained,two distinct word groups in the body band
+34,retained,two distinct word groups in the body band
+35,excluded,no bounded gap at predicted position
+36,excluded,strokes within one visual word
+37,retained,two distinct word groups in the body band
+38,retained,two distinct word groups in the body band
+39,retained,two distinct word groups in the body band
+40,excluded,strokes within one visual word
+41,excluded,stain or unresolved flanking ink
+42,retained,two distinct word groups in the body band
+43,retained,two distinct word groups in the body band
+44,retained,two distinct word groups in the body band
+45,excluded,body height or mixed rows
+46,retained,two distinct word groups in the body band
+47,retained,two distinct word groups in the body band
+48,excluded,body height or mixed rows
+49,retained,two distinct word groups in the body band
+50,retained,two distinct word groups in the body band
+51,retained,two distinct word groups in the body band
+52,retained,two distinct word groups in the body band
+53,retained,two distinct word groups in the body band
+54,retained,two distinct word groups in the body band
+55,retained,two distinct word groups in the body band
+56,excluded,strokes within one visual word
+57,retained,two distinct word groups in the body band
+58,retained,two distinct word groups in the body band
+59,excluded,no bounded gap at predicted position
+60,excluded,no bounded gap at predicted position
+61,retained,two distinct word groups in the body band
+62,excluded,body height or mixed rows
+63,retained,two distinct word groups in the body band
+64,retained,two distinct word groups in the body band
+65,excluded,other-line stroke in interval
+66,retained,two distinct word groups in the body band
+67,excluded,body height or mixed rows
+68,retained,two distinct word groups in the body band
+69,excluded,body height or mixed rows
+70,retained,two distinct word groups in the body band
+71,excluded,body height or mixed rows
+72,retained,two distinct word groups in the body band
+73,retained,two distinct word groups in the body band
+74,retained,two distinct word groups in the body band
+75,retained,two distinct word groups in the body band
+76,retained,two distinct word groups in the body band
+77,retained,two distinct word groups in the body band
+78,excluded,other-line stroke in interval
+79,excluded,body height or mixed rows
+80,retained,two distinct word groups in the body band
+81,retained,two distinct word groups in the body band
+82,excluded,body height or mixed rows
+83,retained,two distinct word groups in the body band
+84,excluded,stain or unresolved flanking ink
+85,retained,two distinct word groups in the body band
+86,retained,two distinct word groups in the body band
+87,retained,two distinct word groups in the body band
+88,retained,two distinct word groups in the body band
+89,retained,two distinct word groups in the body band
+90,excluded,stain or unresolved flanking ink
+91,retained,two distinct word groups in the body band
+92,excluded,other-line stroke in interval
+93,excluded,no bounded gap at predicted position
+94,excluded,body height or mixed rows
+95,excluded,strokes within one visual word
+96,retained,two distinct word groups in the body band
+97,retained,two distinct word groups in the body band
+98,excluded,body height or mixed rows
+99,excluded,strokes within one visual word
+100,retained,two distinct word groups in the body band
+101,excluded,body height or mixed rows
+102,retained,two distinct word groups in the body band
+103,retained,two distinct word groups in the body band
+104,excluded,other-line stroke in interval
+105,retained,two distinct word groups in the body band
+106,excluded,strokes within one visual word
+107,retained,two distinct word groups in the body band
+108,excluded,body height or mixed rows
+109,retained,two distinct word groups in the body band
+110,retained,two distinct word groups in the body band
+111,retained,two distinct word groups in the body band

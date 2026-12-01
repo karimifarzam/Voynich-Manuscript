@@ -1,0 +1,9 @@
+This is the test text of the Voynichizer.
+
+If you are reading these lines after pulling them out of a manuscript written on another computer, reading back works
+across machines: the character of each page, the word weights and the arithmetic coding gave the same numbers here and
+there. The text contains accented letters (à, è, é, ì, ò, ù, ñ, ü), numbers (1404, 1438, 240 leaves) and a few signs
+(—, «», ’), to check that everything comes back, byte for byte.
+
+A herbal, a sky of stars, women in green pools, roots in jars: nobody knows what the book says, or whether it says
+anything at all.
