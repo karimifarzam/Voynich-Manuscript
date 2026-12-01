@@ -15,6 +15,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
 | `sukkot-connections`, `sukkot-plants`, `sukkot-names` | Compare figure, plant-fragment and zodiac labels in both editions, trace the f83r captions, validate all 129 herbal assessments, and test the historical Hebrew plant names under a common key. [Report and figures](../interpretation/sukkot/README.md) |
+| `bridal-plant-phrases` | Search for the two Song of Songs phrases about flowers and water in the bathing gathering and the rest of the prose, across both transcriptions. [Design and results](../interpretation/bridal-plants/phrases/README.md) |
 | `bridal-counts`, `bridal-names`, `bridal-prayer` | Count complete picture groups, test Hebrew title and ornament lists on f68r2 and search continuous writing for a six-word prayer. [Source predictions and results](../interpretation/bridal-ornaments/README.md) |
 | `feminine-labels` | Test Leah/Rachel against the paired labels on f75v in both editions and compare their spelling with every reassignment of lower labels. [Numbered image, controls and results](../interpretation/feminine/test/README.md) |
 | `ranking-gatherings`, `ranking-entries` | Check illustration changes at numbered gathering edges and vocabulary recurrence across marked entries. [Ranking, methods and controls](../interpretation/ranking/README.md) |

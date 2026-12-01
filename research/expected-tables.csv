@@ -8,6 +8,8 @@ bridal-counts,summary.csv
 bridal-counts,zodiac-figures.csv
 bridal-names,bounds.csv
 bridal-names,captions.csv
+bridal-plant-phrases,hits.csv
+bridal-plant-phrases,results.csv
 bridal-prayer,candidates.csv
 bridal-prayer,results.csv
 calendar,free-phase-tests.csv

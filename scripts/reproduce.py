@@ -18,6 +18,7 @@ ANALYSES = {
     'sukkot-names': ('interpretation/sukkot/names/check.py', 'output-only'),
     'bridal-counts': ('interpretation/bridal-ornaments/counts/count.py', 'output-only'),
     'bridal-names': ('interpretation/bridal-ornaments/books/compare.py', 'output-only'),
+    'bridal-plant-phrases': ('interpretation/bridal-plants/phrases/check.py', 'output-only'),
     'bridal-prayer': ('interpretation/bridal-ornaments/prayer/check.py', 'output-only'),
     'feminine-labels': ('interpretation/feminine/test/columns.py', 'output-only'),
     'ranking-gatherings': ('interpretation/ranking/gatherings/check.py', 'output-only'),
