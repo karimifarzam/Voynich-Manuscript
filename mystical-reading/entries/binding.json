@@ -1,0 +1,32 @@
+[
+  {
+    "panel": "surface-1",
+    "title": "Outer front cover",
+    "reading": "This worn parchment cover has no visible title. The first imagined words appear beside the opening leaf, f1r.",
+    "anchor": "The photograph shows the binding from the outside, with creases and attachment points along the spine."
+  },
+  {
+    "panel": "surface-2",
+    "title": "Inside front cover",
+    "reading": "A Yale University Library gift bookplate names Hans P. Kraus. It belongs to the modern history of the book.",
+    "anchor": "The printed bookplate and collection marks are visible on the pastedown."
+  },
+  {
+    "panel": "surface-207",
+    "title": "Rear flyleaf",
+    "reading": "The flyleaf is largely blank. The last imagined entry appears beside the preceding manuscript leaf, f116v.",
+    "anchor": "Two diagonal creases cross the light surface, with further layers visible at the outer edge."
+  },
+  {
+    "panel": "surface-208",
+    "title": "Inside back cover",
+    "reading": "Faint handwriting survives near the lower right. Its date and purpose are uncertain.",
+    "anchor": "The photograph shows both the rear flyleaf and the inner binding, divided by a hinge."
+  },
+  {
+    "panel": "surface-209",
+    "title": "Outer back cover",
+    "reading": "The final photograph records the condition of the binding. The mottled parchment carries no visible passage.",
+    "anchor": "Wrinkles, a bordered edge and scattered dark marks are visible on the outer cover."
+  }
+]

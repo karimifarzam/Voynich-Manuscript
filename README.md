@@ -26,6 +26,7 @@ A Mandaic astrological text describes women’s nativities, and a field account 
 
 ## Find the evidence
 
+- **Read the imagined mystical edition.** Each surviving panel sits beside a conjectural English passage written under a Hebrew or Aramaic Kabbalistic premise. [Illustrated PDF and folio index](mystical-reading/README.md)
 - **Inspect a page.** Start with the [227-panel reader](interpretation/reader/README.md), the [illustrated atlas](interpretation/reader-atlas.pdf) or the [original facsimile](facsimile/Voynich_Manuscript.pdf). The [28 reconstructions](interpretation/reconstructions/README.md) are identified as conjectural.
 - **Look up a word or symbol.** Use the [searchable word index](lexicon/README.md), [written-sign catalogue](interpretation/signs/CATALOG.md) or [picture dictionary](interpretation/motifs/README.md). EVA records written shapes whose sounds are unknown.
 - **Review the whole project.** The [directory](DIRECTORY.md) maps every research folder. The [publication catalogue](publication/README.md) lists every PDF. For earlier assessments and corrections, use the [study history](research/STUDY-HISTORY.md) and [audit](research/AUDIT.md).
