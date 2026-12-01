@@ -14,6 +14,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `razim-names`, `razim-variants`, `razim-bands` | Test twelve named rulers against f67r2, compare variant spellings and all equal-size sets of suffix positions, and shuffle the zodiac labels within each drawn band. |
 | `cluster-text`, `cluster-shape` | Search for the star-group and connector labels in both editions, and compare the original ink with two fixed astronomical templates. |
 | `lost-sections`, `page-register`, `passage-register` | Hide surviving leaves to test section predictions and reconstruct the folio, scan, region and line indexes in the reading atlas. |
 | `exact-spacing` | Compares disputed and agreed gaps at the same two glyphs in the same local context, retaining exclusions and both readers’ measurements. |

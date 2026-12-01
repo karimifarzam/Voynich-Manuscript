@@ -1,0 +1,66 @@
+mode,unit,reading,bands,occurrences,loci
+IT split,one label,okal,2,3,f72r2.9 | f72r2.11 | f73v.27
+IT split,one label,okalar,2,2,f72r2.8 | f72r3.22
+IT split,one label,okaldy,2,2,f72r2.27 | f72v3.18
+IT split,one label,okaly,3,4,f70v2.8 | f72r2.10 | f72r2.18 | f72v3.17
+IT split,one label,okam,2,2,f72r2.25 | f72v3.4
+IT split,one label,okaram,2,2,f70v2.27 | f72r2.3
+IT split,one label,okary,2,2,f72v3.27 | f73r.23
+IT split,one label,okedy,2,2,f72v1.28 | f73r.3
+IT split,one label,okeey ary,2,2,f72r1.16 | f72r2.12
+IT split,one label,okeody,3,4,f72v2.15 | f73r.7 | f73v.6 | f73v.13
+IT split,one label,okeoly,2,2,f70v2.18 | f72v1.5
+IT split,one label,okeos,3,3,f73r.20 | f73r.32 | f73v.19
+IT split,one label,okoly,2,2,f70v1.13 | f72v3.9
+IT split,one label,oky,3,3,f72v3.22 | f73r.26 | f73v.25
+IT split,one label,otal,2,2,f72r2.23 | f73r.28
+IT split,one label,otal dar,2,2,f70v2.11 | f71r.17
+IT split,one label,otaly,3,3,f70v2.15 | f72v3.31 | f73r.6
+IT split,one label,otaraldy,2,2,f72r1.8 | f72r2.7
+IT split,one label,otoly,2,2,f72v3.10 | f73r.1
+ZL split,one label,oeedy,2,2,f72v3.25 | f72v2.23
+ZL split,one label,oeeodaiin,2,2,f72r3.10 | f72v2.3
+ZL split,one label,okal,3,4,f72r2.9 | f72r2.11 | f72v1.16 | f73v.27
+ZL split,one label,okalar,2,2,f72r2.8 | f72r3.22
+ZL split,one label,okaldy,2,2,f72r2.27 | f72v3.18
+ZL split,one label,okaly,2,4,f72r2.10 | f72r2.18 | f72v3.9 | f72v3.17
+ZL split,one label,okam,2,2,f72r2.25 | f72v3.4
+ZL split,one label,okaram,2,2,f70v2.27 | f72r2.3
+ZL split,one label,okary,2,2,f72v3.27 | f73r.23
+ZL split,one label,okeey,2,2,f72v1.25 | f73r.10
+ZL split,one label,okeey ary,2,2,f72r1.16 | f72r2.12
+ZL split,one label,okeody,3,3,f72v2.15 | f73r.7 | f73v.6
+ZL split,one label,okeoly,2,2,f70v2.18 | f72v1.5
+ZL split,one label,okeos,2,2,f73r.20 | f73v.19
+ZL split,one label,oky,3,3,f72v3.22 | f73r.26 | f73v.25
+ZL split,one label,okydy,2,2,f70v2.19 | f72v1.24
+ZL split,one label,otal,2,2,f72r2.23 | f73r.28
+ZL split,one label,otalaiin,2,2,f70v1.14 | f71v.15
+ZL split,one label,otaldar,2,2,f70v2.11 | f71r.17
+ZL split,one label,otaly,5,5,f70v2.15 | f70v1.6 | f72v3.31 | f73r.1 | f73r.6
+ZL split,one label,otaraldy,2,2,f72r1.8 | f72r2.7
+ZL split,one label,otedy,2,2,f73r.3 | f73v.23
+ZL split,one label,oteody,2,2,f73v.2 | f73v.13
+ZL joined,one label,oeedy,2,2,f72v3.25 | f72v2.23
+ZL joined,one label,oeeodaiin,2,2,f72r3.10 | f72v2.3
+ZL joined,one label,okal,3,4,f72r2.9 | f72r2.11 | f72v1.16 | f73v.27
+ZL joined,one label,okalar,2,2,f72r2.8 | f72r3.22
+ZL joined,one label,okaldy,2,2,f72r2.27 | f72v3.18
+ZL joined,one label,okaly,2,4,f72r2.10 | f72r2.18 | f72v3.9 | f72v3.17
+ZL joined,one label,okam,2,2,f72r2.25 | f72v3.4
+ZL joined,one label,okaram,2,2,f70v2.27 | f72r2.3
+ZL joined,one label,okary,2,2,f72v3.27 | f73r.23
+ZL joined,one label,okeey,2,2,f72v1.25 | f73r.10
+ZL joined,one label,okeey ary,2,2,f72r1.16 | f72r2.12
+ZL joined,one label,okeody,3,3,f72v2.15 | f73r.7 | f73v.6
+ZL joined,one label,okeoly,2,2,f70v2.18 | f72v1.5
+ZL joined,one label,okeos,2,2,f73r.20 | f73v.19
+ZL joined,one label,oky,3,3,f72v3.22 | f73r.26 | f73v.25
+ZL joined,one label,okydy,2,2,f70v2.19 | f72v1.24
+ZL joined,one label,otal,2,2,f72r2.23 | f73r.28
+ZL joined,one label,otalaiin,2,2,f70v1.14 | f71v.15
+ZL joined,one label,otaldar,2,2,f70v2.11 | f71r.17
+ZL joined,one label,otaly,5,5,f70v2.15 | f70v1.6 | f72v3.31 | f73r.1 | f73r.6
+ZL joined,one label,otaraldy,2,2,f72r1.8 | f72r2.7
+ZL joined,one label,otedy,2,2,f73r.3 | f73v.23
+ZL joined,one label,oteody,2,2,f73v.2 | f73v.13

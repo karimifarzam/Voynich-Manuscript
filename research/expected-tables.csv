@@ -185,3 +185,9 @@ cluster-text,coverage.csv
 cluster-text,substring.csv
 cluster-shape,pairwise.csv
 cluster-shape,results.csv
+razim-names,results.csv
+razim-variants,variants.csv
+razim-bands,groups.csv
+razim-bands,neighbors.csv
+razim-bands,shared.csv
+razim-bands,summary.csv

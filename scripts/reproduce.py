@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'razim-names': ('interpretation/sefer-ha-razim/month-names/check.py', 'csv:results.csv'),
+    'razim-variants': ('interpretation/sefer-ha-razim/month-names/variants.py', 'csv:variants.csv'),
+    'razim-bands': ('interpretation/sefer-ha-razim/text/bands.py', 'output-only'),
     'cluster-text': ('interpretation/pleiades/text/compare.py', 'output-only'),
     'cluster-shape': ('interpretation/pleiades/geometry/compare.py', 'output-only'),
     'lost-sections': ('interpretation/calibration/check.py', 'output-only'),
@@ -102,6 +105,8 @@ def run(name, scratch):
         command += ['--inputs', TRANSCRIPTIONS, '--output', out]
     if interface == 'latin':
         command += ['--latin-snapshot', ROOT / 'inputs/latin/sections.jsonl']
+    if interface.startswith('csv:'):
+        command += ['--output', out / interface.removeprefix('csv:')]
     if interface == 'output-only':
         command += ['--output', out]
     if interface == 'positional':
