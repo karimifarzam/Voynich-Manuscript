@@ -535,14 +535,14 @@ def hypothesis(g, pics, rows, counts_by):
         (74, 'Trunk', 'God’s four-letter name'),
         (94, 'Root', 'the highest name,<br>the source')))
     ideas = ''.join(f'<div class="gd-i"><h4>{E(a)}</h4><p>{E(q)}</p><span>{E(src)}</span></div>' for a, q, src in (
-        ('The divine powers are a tree', '“The powers of the Holy One … resemble a tree”, and it bears fruit “by means of the waters”.', 'Bahir §119 · Provence, about 1180'),
+        ('The divine powers are a tree', '“The powers of the Holy One … resemble a tree”, and it bears fruit “by means of the waters”.', 'Bahir §119 · Provence, late 1100s'),
         ('The Shekhinah is the garden', '“We establish greenery and put walls around it, drawing water into it … and bringing forth all kinds of plants.”', 'Ezra of Gerona on Song of Songs 4:12 · Catalonia, before 1245'),
         ('Every herb has a power above', '“Every kind of herb has its counterpart above.”', 'Zohar II 15b · Castile, 1280s'),
         ('And the knowledge is hidden', '“The Holy One has purposely hidden this wisdom from men.”', 'Zohar II 80b')))
     out.append(g.add('garden', 'hypothesis', 'A locked garden', f'''
       <div class="gd-wrap">
         <div class="gd" id="gd-plate">
-          <div class="gd-h">Gikatilla’s tree of divine names, about 1290, on a Voynich plant</div>
+          <div class="gd-h">Gikatilla’s tree of divine names, late 1200s, on a Voynich plant</div>
           <div class="gd-row">
             <div class="gd-photo"><img src="{im('garden-f2r')}" alt=""><div class="main-cap">Folio 2r</div></div>
             <div class="gd-mid">{parts}</div>
