@@ -7,6 +7,7 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import zipfile
 
 import numpy as np
 
@@ -88,6 +89,16 @@ def verify_artifacts(work):
         HERE / "explorer/word-explorer.html"
     ).read_text(encoding="utf-8"):
         raise ValueError("Rebuilt explorer differs")
+    for archive_path in (
+        explorer.with_suffix(".zip"),
+        HERE / "explorer/word-explorer.zip",
+    ):
+        with zipfile.ZipFile(archive_path) as archive:
+            if (
+                archive.namelist() != ["word-explorer.html"]
+                or archive.read("word-explorer.html") != explorer.read_bytes()
+            ):
+                raise ValueError("Packaged explorer differs")
     print(
         f"Verified {len(list(data.iterdir()))} concordance artifacts, four sparse indexes and the word explorer."
     )

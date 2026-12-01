@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import zipfile
 from itertools import groupby
 from pathlib import Path
 import sys
@@ -89,6 +90,10 @@ def main():
     args.output.write_text(
         template.replace("CORPUS_DATA_HERE", encoded), encoding="utf-8"
     )
+    info = zipfile.ZipInfo("word-explorer.html", date_time=(1980, 1, 1, 0, 0, 0))
+    info.compress_type = zipfile.ZIP_DEFLATED
+    with zipfile.ZipFile(args.output.with_suffix(".zip"), "w") as archive:
+        archive.writestr(info, args.output.read_bytes())
     print(f"{args.output}: {args.output.stat().st_size:,} bytes")
 
 
