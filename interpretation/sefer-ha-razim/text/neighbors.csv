@@ -1,0 +1,695 @@
+mode,face,band,left,right,left_reading,right_reading,left_suffix,right_suffix,same_complete_label,distinct_same_suffix
+IT split,f70v2,outer,f70v2.2,f70v2.3,otalalg,okasy,l g,s y,0,0
+IT split,f70v2,outer,f70v2.3,f70v2.4,okasy,otar,s y,a r,0,0
+IT split,f70v2,outer,f70v2.4,f70v2.5,otar,oty,a r,t y,0,0
+IT split,f70v2,outer,f70v2.5,f70v2.6,oty,oky ody,t y,d y,0,0
+IT split,f70v2,outer,f70v2.6,f70v2.7,oky ody,oty or,d y,o r,0,0
+IT split,f70v2,outer,f70v2.7,f70v2.8,oty or,okaly,o r,l y,0,0
+IT split,f70v2,outer,f70v2.8,f70v2.9,okaly,otody,l y,d y,0,0
+IT split,f70v2,outer,f70v2.9,f70v2.10,otody,otald,d y,l d,0,0
+IT split,f70v2,outer,f70v2.10,f70v2.11,otald,otal dar,l d,a r,0,0
+IT split,f70v2,outer,f70v2.11,f70v2.12,otal dar,okody,a r,d y,0,0
+IT split,f70v2,outer,f70v2.12,f70v2.13,okody,opys am,d y,a m,0,0
+IT split,f70v2,outer,f70v2.13,f70v2.14,opys am,chckhhy,a m,h y,0,0
+IT split,f70v2,outer,f70v2.14,f70v2.15,chckhhy,otaly,h y,l y,0,0
+IT split,f70v2,outer,f70v2.15,f70v2.16,otaly,otal rar,l y,a r,0,0
+IT split,f70v2,outer,f70v2.16,f70v2.17,otal rar,otal dy,a r,d y,0,0
+IT split,f70v2,outer,f70v2.17,f70v2.18,otal dy,okeoly,d y,l y,0,0
+IT split,f70v2,outer,f70v2.18,f70v2.19,okeoly,okydy,l y,d y,0,0
+IT split,f70v2,outer,f70v2.19,f70v2.20,okydy,okees,d y,e s,0,0
+IT split,f70v2,inner,f70v2.22,f70v2.23,sar am,otaral,a m,a l,0,0
+IT split,f70v2,inner,f70v2.23,f70v2.24,otaral,otalar,a l,a r,0,0
+IT split,f70v2,inner,f70v2.24,f70v2.25,otalar,otalam,a r,a m,0,0
+IT split,f70v2,inner,f70v2.25,f70v2.26,otalam,dolaram,a m,a m,0,1
+IT split,f70v2,inner,f70v2.26,f70v2.27,dolaram,okaram,a m,a m,0,1
+IT split,f70v2,inner,f70v2.27,f70v2.28,okaram,oteosal,a m,a l,0,0
+IT split,f70v2,inner,f70v2.28,f70v2.29,oteosal,salols,a l,l s,0,0
+IT split,f70v2,inner,f70v2.29,f70v2.30,salols,okaldal,l s,a l,0,0
+IT split,f70v2,inner,f70v2.30,f70v2.31,okaldal,ykolaiin,a l,i n,0,0
+IT split,f70v1,outer,f70v1.2,f70v1.3,otalchy tar am dy,opchey sal,d y,a l,0,0
+IT split,f70v1,outer,f70v1.3,f70v1.4,opchey sal,otokaiman,a l,a n,0,0
+IT split,f70v1,outer,f70v1.4,f70v1.5,otokaiman,okalal,a n,a l,0,0
+IT split,f70v1,outer,f70v1.5,f70v1.6,okalal,otyly,a l,l y,0,0
+IT split,f70v1,outer,f70v1.6,f70v1.7,otyly,oalcheg,l y,e g,0,0
+IT split,f70v1,outer,f70v1.7,f70v1.8,oalcheg,otchodals,e g,l s,0,0
+IT split,f70v1,outer,f70v1.8,f70v1.9,otchodals,okolshy,l s,sh y,0,0
+IT split,f70v1,outer,f70v1.9,f70v1.10,okolshy,otshshdy,sh y,d y,0,0
+IT split,f70v1,outer,f70v1.10,f70v1.11,otshshdy,otol ypsharal,d y,a l,0,0
+IT split,f70v1,inner,f70v1.13,f70v1.14,okoly,otolaiin,l y,i n,0,0
+IT split,f70v1,inner,f70v1.14,f70v1.15,otolaiin,oteo alols asaly,i n,l y,0,0
+IT split,f70v1,inner,f70v1.15,f70v1.16,oteo alols asaly,oteoeey otal okeal ar,l y,a r,0,0
+IT split,f70v1,inner,f70v1.16,f70v1.17,oteoeey otal okeal ar,oteas araydy,a r,d y,0,0
+IT split,f71r,outer,f71r.2,f71r.3,oteos arar,okldam,a r,a m,0,0
+IT split,f71r,outer,f71r.3,f71r.4,okldam,oteoaldy,a m,d y,0,0
+IT split,f71r,outer,f71r.4,f71r.5,oteoaldy,oteolar,d y,a r,0,0
+IT split,f71r,outer,f71r.5,f71r.6,oteolar,okeoaly,a r,l y,0,0
+IT split,f71r,outer,f71r.6,f71r.7,okeoaly,otaleky,l y,k y,0,0
+IT split,f71r,outer,f71r.7,f71r.8,otaleky,otalsar,k y,a r,0,0
+IT split,f71r,outer,f71r.8,f71r.9,otalsar,chsary,a r,r y,0,0
+IT split,f71r,outer,f71r.9,f71r.10,chsary,oteotey sary,r y,r y,0,1
+IT split,f71r,outer,f71r.10,f71r.11,oteotey sary,otalaly,r y,l y,0,0
+IT split,f71r,inner,f71r.13,f71r.14,otol chdy,otoloaram,d y,a m,0,0
+IT split,f71r,inner,f71r.14,f71r.15,otoloaram,oteeol,a m,o l,0,0
+IT split,f71r,inner,f71r.15,f71r.16,oteeol,otolchd,o l,ch d,0,0
+IT split,f71r,inner,f71r.16,f71r.17,otolchd,otal dar,ch d,a r,0,0
+IT split,f71v,outer,f71v.2,f71v.3,char orom,chfaly,o m,l y,0,0
+IT split,f71v,outer,f71v.3,f71v.4,chfaly,okolar,l y,a r,0,0
+IT split,f71v,outer,f71v.4,f71v.5,okolar,otchody,a r,d y,0,0
+IT split,f71v,outer,f71v.5,f71v.6,otchody,olcphy,d y,cph y,0,0
+IT split,f71v,outer,f71v.6,f71v.7,olcphy,otaiin,cph y,i n,0,0
+IT split,f71v,outer,f71v.7,f71v.8,otaiin,okaraiin,i n,i n,0,1
+IT split,f71v,outer,f71v.8,f71v.9,okaraiin,okar ar aly,i n,l y,0,0
+IT split,f71v,outer,f71v.9,f71v.10,okar ar aly,opalar am dan,l y,a n,0,0
+IT split,f71v,outer,f71v.10,f71v.11,opalar am dan,opalor ar,a n,a r,0,0
+IT split,f71v,inner,f71v.13,f71v.14,ofacfom,otalody,o m,d y,0,0
+IT split,f71v,inner,f71v.14,f71v.15,otalody,otalaiin,d y,i n,0,0
+IT split,f71v,inner,f71v.15,f71v.16,otalaiin,otar shor,i n,o r,0,0
+IT split,f71v,inner,f71v.16,f71v.17,otar shor,sholshdy,o r,d y,0,0
+IT split,f72r1,outer,f72r1.2,f72r1.3,oshodody,chdaiirsainy,d y,n y,0,0
+IT split,f72r1,outer,f72r1.3,f72r1.4,chdaiirsainy,oaiin ar ary,n y,r y,0,0
+IT split,f72r1,outer,f72r1.4,f72r1.5,oaiin ar ary,okalam,r y,a m,0,0
+IT split,f72r1,outer,f72r1.5,f72r1.6,okalam,ytal shda,a m,d a,0,0
+IT split,f72r1,outer,f72r1.6,f72r1.7,ytal shda,char alf,d a,l f,0,0
+IT split,f72r1,outer,f72r1.7,f72r1.8,char alf,otaraldy,l f,d y,0,0
+IT split,f72r1,outer,f72r1.8,f72r1.9,otaraldy,otaiin otain,d y,i n,0,0
+IT split,f72r1,outer,f72r1.9,f72r1.10,otaiin otain,otalef as ainam,i n,a m,0,0
+IT split,f72r1,outer,f72r1.10,f72r1.11,otalef as ainam,ochol charam,a m,a m,0,1
+IT split,f72r1,inner,f72r1.13,f72r1.14,ofaralar,otchoshy,a r,sh y,0,0
+IT split,f72r1,inner,f72r1.14,f72r1.15,otchoshy,otchdal,sh y,a l,0,0
+IT split,f72r1,inner,f72r1.15,f72r1.16,otchdal,okeey ary,a l,r y,0,0
+IT split,f72r1,inner,f72r1.16,f72r1.17,okeey ary,otainy,r y,n y,0,0
+IT split,f72r2,top,f72r2.1,f72r2.2,ofchdady,oklairdy,d y,d y,0,1
+IT split,f72r2,top,f72r2.2,f72r2.3,oklairdy,okaram,d y,a m,0,0
+IT split,f72r2,top,f72r2.3,f72r2.4,okaram,okairy,a m,r y,0,0
+IT split,f72r2,top,f72r2.4,f72r2.5,okairy,okeolar,r y,a r,0,0
+IT split,f72r2,middle,f72r2.7,f72r2.8,otaraldy,okalar,d y,a r,0,0
+IT split,f72r2,middle,f72r2.8,f72r2.9,okalar,okal,a r,a l,0,0
+IT split,f72r2,middle,f72r2.9,f72r2.10,okal,okaly,a l,l y,0,0
+IT split,f72r2,middle,f72r2.10,f72r2.11,okaly,okal,l y,a l,0,0
+IT split,f72r2,middle,f72r2.11,f72r2.12,okal,okeey ary,a l,r y,0,0
+IT split,f72r2,middle,f72r2.12,f72r2.13,okeey ary,oteeary,r y,r y,0,1
+IT split,f72r2,middle,f72r2.13,f72r2.14,oteeary,otair dy,r y,d y,0,0
+IT split,f72r2,middle,f72r2.14,f72r2.15,otair dy,okaircham,d y,a m,0,0
+IT split,f72r2,middle,f72r2.15,f72r2.16,okaircham,okeal,a m,a l,0,0
+IT split,f72r2,middle,f72r2.16,f72r2.17,okeal,otarar,a l,a r,0,0
+IT split,f72r2,middle,f72r2.17,f72r2.18,otarar,okaly,a r,l y,0,0
+IT split,f72r2,middle,f72r2.18,f72r2.19,okaly,orary,l y,r y,0,0
+IT split,f72r2,middle,f72r2.20,f72r2.21,okyd,otolam,y d,a m,0,0
+IT split,f72r2,inner,f72r2.23,f72r2.24,otal,salal,a l,a l,0,1
+IT split,f72r2,inner,f72r2.24,f72r2.25,salal,okam,a l,a m,0,0
+IT split,f72r2,inner,f72r2.25,f72r2.26,okam,otalshy,a m,sh y,0,0
+IT split,f72r2,inner,f72r2.26,f72r2.27,otalshy,okaldy,sh y,d y,0,0
+IT split,f72r2,inner,f72r2.27,f72r2.28,okaldy,chosar,d y,a r,0,0
+IT split,f72r2,inner,f72r2.28,f72r2.29,chosar,otam,a r,a m,0,0
+IT split,f72r2,inner,f72r2.29,f72r2.30,otam,ainaly,a m,l y,0,0
+IT split,f72r2,inner,f72r2.30,f72r2.31,ainaly,okar cham,l y,a m,0,0
+IT split,f72r3,outer,f72r3.2,f72r3.3,olkalaiin,olalsy,i n,s y,0,0
+IT split,f72r3,outer,f72r3.3,f72r3.4,olalsy,or aiin am,s y,a m,0,0
+IT split,f72r3,outer,f72r3.4,f72r3.5,or aiin am,os as sheeen,a m,e n,0,0
+IT split,f72r3,outer,f72r3.5,f72r3.6,os as sheeen,otosaiin,e n,i n,0,0
+IT split,f72r3,outer,f72r3.6,f72r3.7,otosaiin,opoiisooin al aes,i n,e s,0,0
+IT split,f72r3,outer,f72r3.7,f72r3.8,opoiisooin al aes,ypaiin aloly,e s,l y,0,0
+IT split,f72r3,outer,f72r3.8,f72r3.9,ypaiin aloly,oteey daiin,l y,i n,0,0
+IT split,f72r3,outer,f72r3.9,f72r3.10,oteey daiin,oeeeodaiin,i n,i n,0,1
+IT split,f72r3,outer,f72r3.10,f72r3.11,oeeeodaiin,ofsholdy,i n,d y,0,0
+IT split,f72r3,outer,f72r3.11,f72r3.12,ofsholdy,opoeey okaiin,d y,i n,0,0
+IT split,f72r3,outer,f72r3.12,f72r3.13,opoeey okaiin,ykolairol,i n,o l,0,0
+IT split,f72r3,middle,f72r3.15,f72r3.16,or alkam,ytairal,a m,a l,0,0
+IT split,f72r3,middle,f72r3.16,f72r3.17,ytairal,oeees aiin,a l,i n,0,0
+IT split,f72r3,middle,f72r3.17,f72r3.18,oeees aiin,ory,i n,r y,0,0
+IT split,f72r3,middle,f72r3.18,f72r3.19,ory,ochey fydy,r y,d y,0,0
+IT split,f72r3,middle,f72r3.19,f72r3.20,ochey fydy,ofais o seesaly,d y,l y,0,0
+IT split,f72r3,middle,f72r3.20,f72r3.21,ofais o seesaly,ykairaiin oiral,l y,a l,0,0
+IT split,f72r3,middle,f72r3.21,f72r3.22,ykairaiin oiral,okalar,a l,a r,0,0
+IT split,f72r3,middle,f72r3.22,f72r3.23,okalar,orara,a r,r a,0,0
+IT split,f72r3,middle,f72r3.23,f72r3.24,orara,oeaiin olaikhy,r a,h y,0,0
+IT split,f72r3,middle,f72r3.24,f72r3.25,oeaiin olaikhy,olfsheoral,h y,a l,0,0
+IT split,f72r3,inner,f72r3.27,f72r3.28,opalal,yfary,a l,r y,0,0
+IT split,f72r3,inner,f72r3.28,f72r3.29,yfary,osaiisal,r y,a l,0,0
+IT split,f72r3,inner,f72r3.29,f72r3.30,osaiisal,ytoar shor,a l,o r,0,0
+IT split,f72r3,inner,f72r3.30,f72r3.31,ytoar shor,octho,o r,cth o,0,0
+IT split,f72r3,inner,f72r3.31,f72r3.32,octho,oral,cth o,a l,0,0
+IT split,f72r3,inner,f72r3.32,f72r3.33,oral,oletal,a l,a l,0,1
+IT split,f72v3,outer,f72v3.2,f72v3.3,ogeom,oreeey,o m,e y,0,0
+IT split,f72v3,outer,f72v3.3,f72v3.4,oreeey,okam,e y,a m,0,0
+IT split,f72v3,outer,f72v3.4,f72v3.5,okam,okey,a m,e y,0,0
+IT split,f72v3,outer,f72v3.5,f72v3.6,okey,oteeeody,e y,d y,0,0
+IT split,f72v3,outer,f72v3.6,f72v3.7,oteeeody,okyeeshy,d y,sh y,0,0
+IT split,f72v3,outer,f72v3.9,f72v3.10,okoly,otoly,l y,l y,0,1
+IT split,f72v3,outer,f72v3.10,f72v3.11,otoly,ofalals,l y,l s,0,0
+IT split,f72v3,outer,f72v3.11,f72v3.12,ofalals,reeeos ocfhey,l s,e y,0,0
+IT split,f72v3,outer,f72v3.12,f72v3.13,reeeos ocfhey,daiin chcpy,e y,p y,0,0
+IT split,f72v3,outer,f72v3.13,f72v3.14,daiin chcpy,oteey dchyr,p y,y r,0,0
+IT split,f72v3,outer,f72v3.14,f72v3.15,oteey dchyr,cheolpy,y r,p y,0,0
+IT split,f72v3,outer,f72v3.15,f72v3.16,cheolpy,okeeol,p y,o l,0,0
+IT split,f72v3,outer,f72v3.16,f72v3.17,okeeol,okaly,o l,l y,0,0
+IT split,f72v3,outer,f72v3.17,f72v3.18,okaly,okaldy,l y,d y,0,0
+IT split,f72v3,inner,f72v3.21,f72v3.22,sholeey,oky,e y,k y,0,0
+IT split,f72v3,inner,f72v3.22,f72v3.23,oky,chcthhy,k y,h y,0,0
+IT split,f72v3,inner,f72v3.23,f72v3.24,chcthhy,loly,h y,l y,0,0
+IT split,f72v3,inner,f72v3.24,f72v3.25,loly,oeemy,l y,m y,0,0
+IT split,f72v3,inner,f72v3.25,f72v3.26,oeemy,odair an,m y,a n,0,0
+IT split,f72v3,inner,f72v3.26,f72v3.27,odair an,okary,a n,r y,0,0
+IT split,f72v3,inner,f72v3.27,f72v3.28,okary,oecs aiin,r y,i n,0,0
+IT split,f72v3,inner,f72v3.28,f72v3.29,oecs aiin,oteesod,i n,o d,0,0
+IT split,f72v3,inner,f72v3.29,f72v3.30,oteesod,epal,o d,a l,0,0
+IT split,f72v3,inner,f72v3.30,f72v3.31,epal,otaly,a l,l y,0,0
+IT split,f72v3,inner,f72v3.31,f72v3.32,otaly,otoly yty,l y,t y,0,0
+IT split,f72v2,outer,f72v2.2,f72v2.3,oeedey,oeeo daiin,e y,i n,0,0
+IT split,f72v2,outer,f72v2.3,f72v2.4,oeeo daiin,okeoram,i n,a m,0,0
+IT split,f72v2,outer,f72v2.4,f72v2.5,okeoram,airolm,a m,l m,0,0
+IT split,f72v2,outer,f72v2.5,f72v2.6,airolm,oshesy,l m,s y,0,0
+IT split,f72v2,outer,f72v2.6,f72v2.7,oshesy,okeory,s y,r y,0,0
+IT split,f72v2,outer,f72v2.7,f72v2.8,okeory,cheoekcy,r y,c y,0,0
+IT split,f72v2,outer,f72v2.8,f72v2.9,cheoekcy,eeoeety,c y,t y,0,0
+IT split,f72v2,outer,f72v2.9,f72v2.10,eeoeety,sheoeky,t y,k y,0,0
+IT split,f72v2,outer,f72v2.10,f72v2.11,sheoeky,oteodar,k y,a r,0,0
+IT split,f72v2,outer,f72v2.11,f72v2.12,oteodar,ofchdysd,a r,s d,0,0
+IT split,f72v2,outer,f72v2.12,f72v2.13,ofchdysd,oeeod,s d,o d,0,0
+IT split,f72v2,outer,f72v2.13,f72v2.14,oeeod,yteody,o d,d y,0,0
+IT split,f72v2,outer,f72v2.14,f72v2.15,yteody,okeody,d y,d y,0,1
+IT split,f72v2,outer,f72v2.15,f72v2.16,okeody,okeoldy,d y,d y,0,1
+IT split,f72v2,outer,f72v2.16,f72v2.17,okeoldy,ykeeol,d y,o l,0,0
+IT split,f72v2,outer,f72v2.17,f72v2.18,ykeeol,opaiinar,o l,a r,0,0
+IT split,f72v2,outer,f72v2.18,f72v2.19,opaiinar,eeeoloy,a r,o y,0,0
+IT split,f72v2,inner,f72v2.21,f72v2.22,okaiin,oekeol,i n,o l,0,0
+IT split,f72v2,inner,f72v2.22,f72v2.23,oekeol,oeedy,o l,d y,0,0
+IT split,f72v2,inner,f72v2.23,f72v2.24,oeedy,opalg,d y,l g,0,0
+IT split,f72v2,inner,f72v2.24,f72v2.25,opalg,okeeom,l g,o m,0,0
+IT split,f72v2,inner,f72v2.25,f72v2.26,okeeom,olkar,o m,a r,0,0
+IT split,f72v2,inner,f72v2.26,f72v2.27,olkar,oeedaly,a r,l y,0,0
+IT split,f72v2,inner,f72v2.29,f72v2.30,ofcheay,yteedy,a y,d y,0,0
+IT split,f72v2,inner,f72v2.30,f72v2.31,yteedy,oraiin,d y,i n,0,0
+IT split,f72v2,inner,f72v2.31,f72v2.32,oraiin,okeo rar,i n,a r,0,0
+IT split,f72v1,outer,f72v1.2,f72v1.3,oeeoty,octhy,t y,cth y,0,0
+IT split,f72v1,outer,f72v1.3,f72v1.4,octhy,oteoly,cth y,l y,0,0
+IT split,f72v1,outer,f72v1.4,f72v1.5,oteoly,okeoly,l y,l y,0,1
+IT split,f72v1,outer,f72v1.5,f72v1.6,okeoly,oeees,l y,e s,0,0
+IT split,f72v1,outer,f72v1.6,f72v1.7,oeees,ocfshy,e s,sh y,0,0
+IT split,f72v1,outer,f72v1.7,f72v1.8,ocfshy,oees,sh y,e s,0,0
+IT split,f72v1,outer,f72v1.8,f72v1.9,oees,okeeoly,e s,l y,0,0
+IT split,f72v1,outer,f72v1.9,f72v1.10,okeeoly,odal,l y,a l,0,0
+IT split,f72v1,outer,f72v1.10,f72v1.11,odal,aiinod,a l,o d,0,0
+IT split,f72v1,outer,f72v1.11,f72v1.12,aiinod,odody,o d,d y,0,0
+IT split,f72v1,outer,f72v1.12,f72v1.13,odody,oteod,d y,o d,0,0
+IT split,f72v1,outer,f72v1.13,f72v1.14,oteod,yteod,o d,o d,0,1
+IT split,f72v1,outer,f72v1.14,f72v1.15,yteod,okchedy,o d,d y,0,0
+IT split,f72v1,outer,f72v1.15,f72v1.16,okchedy,okyl,d y,y l,0,0
+IT split,f72v1,outer,f72v1.16,f72v1.17,okyl,ytaly,y l,l y,0,0
+IT split,f72v1,outer,f72v1.17,f72v1.18,ytaly,ocheos,l y,o s,0,0
+IT split,f72v1,outer,f72v1.18,f72v1.19,ocheos,oteofy,o s,f y,0,0
+IT split,f72v1,outer,f72v1.19,f72v1.20,oteofy,cheoepy,f y,p y,0,0
+IT split,f72v1,outer,f72v1.20,f72v1.21,cheoepy,ykeedy,p y,d y,0,0
+IT split,f72v1,inner,f72v1.23,f72v1.24,oeeoly,okady,l y,d y,0,0
+IT split,f72v1,inner,f72v1.24,f72v1.25,okady,okeey,d y,e y,0,0
+IT split,f72v1,inner,f72v1.25,f72v1.26,okeey,oiiny,e y,n y,0,0
+IT split,f72v1,inner,f72v1.26,f72v1.27,oiiny,oeey,n y,e y,0,0
+IT split,f72v1,inner,f72v1.27,f72v1.28,oeey,okedy,e y,d y,0,0
+IT split,f72v1,inner,f72v1.28,f72v1.29,okedy,ypain,d y,i n,0,0
+IT split,f72v1,inner,f72v1.29,f72v1.30,ypain,okalair,i n,i r,0,0
+IT split,f72v1,inner,f72v1.30,f72v1.31,okalair,oeeody,i r,d y,0,0
+IT split,f72v1,inner,f72v1.31,f72v1.32,oeeody,okeol,d y,o l,0,0
+IT split,f73r,top,f73r.1,f73r.2,otoly,chockhy,l y,ckh y,0,0
+IT split,f73r,top,f73r.2,f73r.3,chockhy,okedy,ckh y,d y,0,0
+IT split,f73r,top,f73r.3,f73r.4,okedy,yteeody,d y,d y,0,1
+IT split,f73r,outer,f73r.6,f73r.7,otaly,okeody,l y,d y,0,0
+IT split,f73r,outer,f73r.7,f73r.8,okeody,oteedyl,d y,y l,0,0
+IT split,f73r,outer,f73r.8,f73r.9,oteedyl,okesdy,y l,d y,0,0
+IT split,f73r,outer,f73r.9,f73r.10,okesdy,okery,d y,r y,0,0
+IT split,f73r,outer,f73r.10,f73r.11,okery,oksedy,r y,d y,0,0
+IT split,f73r,outer,f73r.11,f73r.12,oksedy,ykeeory,d y,r y,0,0
+IT split,f73r,outer,f73r.12,f73r.13,ykeeory,oteeosy,r y,s y,0,0
+IT split,f73r,outer,f73r.13,f73r.14,oteeosy,shekal,s y,a l,0,0
+IT split,f73r,outer,f73r.14,f73r.15,shekal,oteedyg,a l,y g,0,0
+IT split,f73r,outer,f73r.15,f73r.16,oteedyg,okedal,y g,a l,0,0
+IT split,f73r,outer,f73r.16,f73r.17,okedal,chdy,a l,d y,0,0
+IT split,f73r,outer,f73r.17,f73r.18,chdy,dalshey,d y,e y,0,0
+IT split,f73r,outer,f73r.18,f73r.19,dalshey,opaiin,e y,i n,0,0
+IT split,f73r,outer,f73r.19,f73r.20,opaiin,okeos,i n,o s,0,0
+IT split,f73r,outer,f73r.20,f73r.21,okeos,otey,o s,e y,0,0
+IT split,f73r,inner,f73r.25,f73r.26,ootady,oky,d y,k y,0,0
+IT split,f73r,inner,f73r.26,f73r.27,oky,chefy,k y,f y,0,0
+IT split,f73r,inner,f73r.27,f73r.28,chefy,otal,f y,a l,0,0
+IT split,f73r,inner,f73r.28,f73r.29,otal,shek,a l,e k,0,0
+IT split,f73r,inner,f73r.29,f73r.30,shek,ar,e k,a r,0,0
+IT split,f73r,inner,f73r.30,f73r.31,ar,kar,a r,a r,0,1
+IT split,f73r,inner,f73r.31,f73r.32,kar,okeos,a r,o s,0,0
+IT split,f73v,top,f73v.1,f73v.2,okol,oteody,o l,d y,0,0
+IT split,f73v,top,f73v.2,f73v.3,oteody,oteody,d y,d y,1,0
+IT split,f73v,top,f73v.3,f73v.4,oteody,cheody,d y,d y,0,1
+IT split,f73v,outer,f73v.6,f73v.7,okeody,sheol,d y,o l,0,0
+IT split,f73v,outer,f73v.7,f73v.8,sheol,odees,o l,e s,0,0
+IT split,f73v,outer,f73v.8,f73v.9,odees,ecsy,e s,s y,0,0
+IT split,f73v,outer,f73v.9,f73v.10,ecsy,ykeor,s y,o r,0,0
+IT split,f73v,outer,f73v.10,f73v.11,ykeor,opals,o r,l s,0,0
+IT split,f73v,outer,f73v.11,f73v.12,opals,ykeody,l s,d y,0,0
+IT split,f73v,outer,f73v.12,f73v.13,ykeody,okeody,d y,d y,0,1
+IT split,f73v,outer,f73v.13,f73v.14,okeody,ypaiin,d y,i n,0,0
+IT split,f73v,outer,f73v.16,f73v.17,ofcheesy,oraiiny,s y,n y,0,0
+IT split,f73v,outer,f73v.17,f73v.18,oraiiny,ykeeody,n y,d y,0,0
+IT split,f73v,outer,f73v.18,f73v.19,ykeeody,okeos,d y,o s,0,0
+IT split,f73v,outer,f73v.19,f73v.20,okeos,ykeear,o s,a r,0,0
+IT split,f73v,outer,f73v.20,f73v.21,ykeear,qokeoly,a r,l y,0,0
+IT split,f73v,inner,f73v.23,f73v.24,otedy,ched,d y,e d,0,0
+IT split,f73v,inner,f73v.24,f73v.25,ched,oky,e d,k y,0,0
+IT split,f73v,inner,f73v.25,f73v.26,oky,oiair,k y,i r,0,0
+IT split,f73v,inner,f73v.26,f73v.27,oiair,okal,i r,a l,0,0
+IT split,f73v,inner,f73v.27,f73v.28,okal,ykey,a l,e y,0,0
+IT split,f73v,inner,f73v.28,f73v.29,ykey,ykeeo,e y,e o,0,0
+IT split,f73v,inner,f73v.29,f73v.30,ykeeo,okeod,e o,o d,0,0
+IT split,f73v,inner,f73v.30,f73v.31,okeod,ykey,o d,e y,0,0
+IT split,f73v,inner,f73v.31,f73v.32,ykey,ypal,e y,a l,0,0
+ZL split,f70v2,outer,f70v2.2,f70v2.3,otalalg,ykary,l g,r y,0,0
+ZL split,f70v2,outer,f70v2.5,f70v2.6,oty,oky ody,t y,d y,0,0
+ZL split,f70v2,outer,f70v2.6,f70v2.7,oky ody,oty ar,d y,a r,0,0
+ZL split,f70v2,outer,f70v2.7,f70v2.8,oty ar,okala,a r,l a,0,0
+ZL split,f70v2,outer,f70v2.8,f70v2.9,okala,otody,l a,d y,0,0
+ZL split,f70v2,outer,f70v2.9,f70v2.10,otody,otald,d y,l d,0,0
+ZL split,f70v2,outer,f70v2.10,f70v2.11,otald,otaldar,l d,a r,0,0
+ZL split,f70v2,outer,f70v2.11,f70v2.12,otaldar,okody,a r,d y,0,0
+ZL split,f70v2,outer,f70v2.12,f70v2.13,okody,opysam,d y,a m,0,0
+ZL split,f70v2,outer,f70v2.15,f70v2.16,otaly,otal arar,l y,a r,0,0
+ZL split,f70v2,outer,f70v2.16,f70v2.17,otal arar,otaldy,a r,d y,0,0
+ZL split,f70v2,outer,f70v2.17,f70v2.18,otaldy,okeoly,d y,l y,0,0
+ZL split,f70v2,outer,f70v2.18,f70v2.19,okeoly,okydy,l y,d y,0,0
+ZL split,f70v2,inner,f70v2.22,f70v2.23,otar am,otar al,a m,a l,0,0
+ZL split,f70v2,inner,f70v2.23,f70v2.24,otar al,otalar,a l,a r,0,0
+ZL split,f70v2,inner,f70v2.24,f70v2.25,otalar,otalam,a r,a m,0,0
+ZL split,f70v2,inner,f70v2.25,f70v2.26,otalam,dolaram,a m,a m,0,1
+ZL split,f70v2,inner,f70v2.26,f70v2.27,dolaram,okaram,a m,a m,0,1
+ZL split,f70v2,inner,f70v2.27,f70v2.28,okaram,oteosal,a m,a l,0,0
+ZL split,f70v2,inner,f70v2.28,f70v2.29,oteosal,salols,a l,l s,0,0
+ZL split,f70v2,inner,f70v2.29,f70v2.30,salols,okaldal,l s,a l,0,0
+ZL split,f70v2,inner,f70v2.30,f70v2.31,okaldal,ykolaiin,a l,i n,0,0
+ZL split,f70v1,outer,f70v1.2,f70v1.3,otalchy tar am dy,opchey sal,d y,a l,0,0
+ZL split,f70v1,outer,f70v1.3,f70v1.4,opchey sal,otakaizan,a l,a n,0,0
+ZL split,f70v1,outer,f70v1.4,f70v1.5,otakaizan,okalal,a n,a l,0,0
+ZL split,f70v1,outer,f70v1.5,f70v1.6,okalal,otaly,a l,l y,0,0
+ZL split,f70v1,outer,f70v1.6,f70v1.7,otaly,oalcheg,l y,e g,0,0
+ZL split,f70v1,outer,f70v1.7,f70v1.8,oalcheg,otchodals,e g,l s,0,0
+ZL split,f70v1,outer,f70v1.8,f70v1.9,otchodals,okolshy,l s,sh y,0,0
+ZL split,f70v1,outer,f70v1.9,f70v1.10,okolshy,otshshdy,sh y,d y,0,0
+ZL split,f70v1,outer,f70v1.10,f70v1.11,otshshdy,otal ypsharal,d y,a l,0,0
+ZL split,f70v1,inner,f70v1.13,f70v1.14,okoly,otalaiin,l y,i n,0,0
+ZL split,f70v1,inner,f70v1.14,f70v1.15,otalaiin,oteo alals araly,i n,l y,0,0
+ZL split,f70v1,inner,f70v1.15,f70v1.16,oteo alals araly,oteoeey otal okealar,l y,a r,0,0
+ZL split,f70v1,inner,f70v1.16,f70v1.17,oteoeey otal okealar,otear araydy,a r,d y,0,0
+ZL split,f71r,outer,f71r.2,f71r.3,oteos arar,okldam,a r,a m,0,0
+ZL split,f71r,outer,f71r.3,f71r.4,okldam,oteoaldy,a m,d y,0,0
+ZL split,f71r,outer,f71r.4,f71r.5,oteoaldy,oteolar,d y,a r,0,0
+ZL split,f71r,outer,f71r.5,f71r.6,oteolar,okeoaly,a r,l y,0,0
+ZL split,f71r,outer,f71r.6,f71r.7,okeoaly,otaleky,l y,k y,0,0
+ZL split,f71r,outer,f71r.7,f71r.8,otaleky,otalsar,k y,a r,0,0
+ZL split,f71r,outer,f71r.8,f71r.9,otalsar,cheary,a r,r y,0,0
+ZL split,f71r,outer,f71r.9,f71r.10,cheary,oteotey rary,r y,r y,0,1
+ZL split,f71r,outer,f71r.10,f71r.11,oteotey rary,otalaly,r y,l y,0,0
+ZL split,f71r,inner,f71r.13,f71r.14,otolchdy,otoloaram,d y,a m,0,0
+ZL split,f71r,inner,f71r.14,f71r.15,otoloaram,oteeol,a m,o l,0,0
+ZL split,f71r,inner,f71r.15,f71r.16,oteeol,otolchd,o l,ch d,0,0
+ZL split,f71r,inner,f71r.16,f71r.17,otolchd,otaldar,ch d,a r,0,0
+ZL split,f71v,outer,f71v.2,f71v.3,char arom,chfaly,o m,l y,0,0
+ZL split,f71v,outer,f71v.3,f71v.4,chfaly,okolar,l y,a r,0,0
+ZL split,f71v,outer,f71v.4,f71v.5,okolar,otchody,a r,d y,0,0
+ZL split,f71v,outer,f71v.5,f71v.6,otchody,alcphy,d y,cph y,0,0
+ZL split,f71v,outer,f71v.6,f71v.7,alcphy,otaiin,cph y,i n,0,0
+ZL split,f71v,outer,f71v.7,f71v.8,otaiin,okaraiin,i n,i n,0,1
+ZL split,f71v,outer,f71v.8,f71v.9,okaraiin,otar ar aly,i n,l y,0,0
+ZL split,f71v,outer,f71v.9,f71v.10,otar ar aly,opalar am dan,l y,a n,0,0
+ZL split,f71v,outer,f71v.10,f71v.11,opalar am dan,opalor ar,a n,a r,0,0
+ZL split,f71v,inner,f71v.14,f71v.15,otalody,otalaiin,d y,i n,0,0
+ZL split,f72r1,outer,f72r1.3,f72r1.4,chdaiirdainy,oaiin ar ary,n y,r y,0,0
+ZL split,f72r1,outer,f72r1.4,f72r1.5,oaiin ar ary,okalam,r y,a m,0,0
+ZL split,f72r1,outer,f72r1.5,f72r1.6,okalam,ytalshdy,a m,d y,0,0
+ZL split,f72r1,outer,f72r1.6,f72r1.7,ytalshdy,char alif,d y,i f,0,0
+ZL split,f72r1,outer,f72r1.7,f72r1.8,char alif,otaraldy,i f,d y,0,0
+ZL split,f72r1,outer,f72r1.8,f72r1.9,otaraldy,otaiin otain,d y,i n,0,0
+ZL split,f72r1,outer,f72r1.9,f72r1.10,otaiin otain,otalef ys ainam,i n,a m,0,0
+ZL split,f72r1,outer,f72r1.10,f72r1.11,otalef ys ainam,ochol sharam,a m,a m,0,1
+ZL split,f72r1,inner,f72r1.13,f72r1.14,ofaralar,otchoshy,a r,sh y,0,0
+ZL split,f72r1,inner,f72r1.14,f72r1.15,otchoshy,otchdal,sh y,a l,0,0
+ZL split,f72r1,inner,f72r1.15,f72r1.16,otchdal,okeey ary,a l,r y,0,0
+ZL split,f72r1,inner,f72r1.16,f72r1.17,okeey ary,otainy,r y,n y,0,0
+ZL split,f72r2,top,f72r2.1,f72r2.2,ofchdamy,oklairdy,m y,d y,0,0
+ZL split,f72r2,top,f72r2.2,f72r2.3,oklairdy,okaram,d y,a m,0,0
+ZL split,f72r2,top,f72r2.3,f72r2.4,okaram,okairy,a m,r y,0,0
+ZL split,f72r2,top,f72r2.4,f72r2.5,okairy,okealar,r y,a r,0,0
+ZL split,f72r2,middle,f72r2.7,f72r2.8,otaraldy,okalar,d y,a r,0,0
+ZL split,f72r2,middle,f72r2.8,f72r2.9,okalar,okal,a r,a l,0,0
+ZL split,f72r2,middle,f72r2.9,f72r2.10,okal,okaly,a l,l y,0,0
+ZL split,f72r2,middle,f72r2.10,f72r2.11,okaly,okal,l y,a l,0,0
+ZL split,f72r2,middle,f72r2.11,f72r2.12,okal,okeey ary,a l,r y,0,0
+ZL split,f72r2,middle,f72r2.12,f72r2.13,okeey ary,oteeary,r y,r y,0,1
+ZL split,f72r2,middle,f72r2.13,f72r2.14,oteeary,otair dy,r y,d y,0,0
+ZL split,f72r2,middle,f72r2.14,f72r2.15,otair dy,okaircham,d y,a m,0,0
+ZL split,f72r2,middle,f72r2.15,f72r2.16,okaircham,okeal,a m,a l,0,0
+ZL split,f72r2,middle,f72r2.18,f72r2.19,okaly,orary,l y,r y,0,0
+ZL split,f72r2,middle,f72r2.20,f72r2.21,okyd,otolam,y d,a m,0,0
+ZL split,f72r2,inner,f72r2.23,f72r2.24,otal,ralal,a l,a l,0,1
+ZL split,f72r2,inner,f72r2.24,f72r2.25,ralal,okam,a l,a m,0,0
+ZL split,f72r2,inner,f72r2.25,f72r2.26,okam,otalshy,a m,sh y,0,0
+ZL split,f72r2,inner,f72r2.26,f72r2.27,otalshy,okaldy,sh y,d y,0,0
+ZL split,f72r2,inner,f72r2.27,f72r2.28,okaldy,chosar,d y,a r,0,0
+ZL split,f72r2,inner,f72r2.28,f72r2.29,chosar,otam,a r,a m,0,0
+ZL split,f72r2,inner,f72r2.29,f72r2.30,otam,ainaly,a m,l y,0,0
+ZL split,f72r2,inner,f72r2.30,f72r2.31,ainaly,okarcham,l y,a m,0,0
+ZL split,f72r3,outer,f72r3.2,f72r3.3,olkalaiin,olalsy,i n,s y,0,0
+ZL split,f72r3,outer,f72r3.3,f72r3.4,olalsy,oraiinam,s y,a m,0,0
+ZL split,f72r3,outer,f72r3.4,f72r3.5,oraiinam,osarsheeeo,a m,e o,0,0
+ZL split,f72r3,outer,f72r3.8,f72r3.9,ypaiin alaly,oteey daiin,l y,i n,0,0
+ZL split,f72r3,outer,f72r3.9,f72r3.10,oteey daiin,oeeodaiin,i n,i n,0,1
+ZL split,f72r3,outer,f72r3.10,f72r3.11,oeeodaiin,ofsholdy,i n,d y,0,0
+ZL split,f72r3,outer,f72r3.11,f72r3.12,ofsholdy,opoeey okaiin,d y,i n,0,0
+ZL split,f72r3,outer,f72r3.12,f72r3.13,opoeey okaiin,ykolairol,i n,o l,0,0
+ZL split,f72r3,middle,f72r3.15,f72r3.16,oralkam,ytairal,a m,a l,0,0
+ZL split,f72r3,middle,f72r3.18,f72r3.19,ory,ochey fydy,r y,d y,0,0
+ZL split,f72r3,middle,f72r3.21,f72r3.22,ykaraiin airal,okalar,a l,a r,0,0
+ZL split,f72r3,middle,f72r3.22,f72r3.23,okalar,orara,a r,r a,0,0
+ZL split,f72r3,inner,f72r3.27,f72r3.28,opalal,yfary,a l,r y,0,0
+ZL split,f72r3,inner,f72r3.28,f72r3.29,yfary,oraiiral,r y,a l,0,0
+ZL split,f72r3,inner,f72r3.29,f72r3.30,oraiiral,ytoar shar,a l,a r,0,0
+ZL split,f72r3,inner,f72r3.30,f72r3.31,ytoar shar,octho,a r,cth o,0,0
+ZL split,f72r3,inner,f72r3.31,f72r3.32,octho,aral,cth o,a l,0,0
+ZL split,f72r3,inner,f72r3.32,f72r3.33,aral,oletal,a l,a l,0,1
+ZL split,f72v3,outer,f72v3.2,f72v3.3,ocham,orchey,a m,e y,0,0
+ZL split,f72v3,outer,f72v3.3,f72v3.4,orchey,okam,e y,a m,0,0
+ZL split,f72v3,outer,f72v3.4,f72v3.5,okam,okey,a m,e y,0,0
+ZL split,f72v3,outer,f72v3.5,f72v3.6,okey,otcheody,e y,d y,0,0
+ZL split,f72v3,outer,f72v3.6,f72v3.7,otcheody,okyeeshy,d y,sh y,0,0
+ZL split,f72v3,outer,f72v3.13,f72v3.14,daiin chepy,oteey deeal,p y,a l,0,0
+ZL split,f72v3,outer,f72v3.14,f72v3.15,oteey deeal,chealpy,a l,p y,0,0
+ZL split,f72v3,outer,f72v3.15,f72v3.16,chealpy,okeeol,p y,o l,0,0
+ZL split,f72v3,outer,f72v3.16,f72v3.17,okeeol,okaly,o l,l y,0,0
+ZL split,f72v3,outer,f72v3.17,f72v3.18,okaly,okaldy,l y,d y,0,0
+ZL split,f72v3,outer,f72v3.18,f72v3.19,okaldy,okeolyd,d y,y d,0,0
+ZL split,f72v3,inner,f72v3.21,f72v3.22,choleey,oky,e y,k y,0,0
+ZL split,f72v3,inner,f72v3.24,f72v3.25,laly,oeedy,l y,d y,0,0
+ZL split,f72v3,inner,f72v3.25,f72v3.26,oeedy,odairan,d y,a n,0,0
+ZL split,f72v3,inner,f72v3.26,f72v3.27,odairan,okary,a n,r y,0,0
+ZL split,f72v3,inner,f72v3.27,f72v3.28,okary,oeesaiin,r y,i n,0,0
+ZL split,f72v3,inner,f72v3.28,f72v3.29,oeesaiin,oteesed,i n,e d,0,0
+ZL split,f72v3,inner,f72v3.29,f72v3.30,oteesed,opal,e d,a l,0,0
+ZL split,f72v3,inner,f72v3.30,f72v3.31,opal,otaly,a l,l y,0,0
+ZL split,f72v3,inner,f72v3.31,f72v3.32,otaly,otaly yty,l y,t y,0,0
+ZL split,f72v2,outer,f72v2.2,f72v2.3,oeedey,oeeodaiin,e y,i n,0,0
+ZL split,f72v2,outer,f72v2.3,f72v2.4,oeeodaiin,okeoram,i n,a m,0,0
+ZL split,f72v2,outer,f72v2.4,f72v2.5,okeoram,air aim,a m,i m,0,0
+ZL split,f72v2,outer,f72v2.5,f72v2.6,air aim,oshesy,i m,s y,0,0
+ZL split,f72v2,outer,f72v2.10,f72v2.11,sheoeky,oteodar,k y,a r,0,0
+ZL split,f72v2,outer,f72v2.11,f72v2.12,oteodar,ofchdysd,a r,s d,0,0
+ZL split,f72v2,outer,f72v2.12,f72v2.13,ofchdysd,oteoyd,s d,y d,0,0
+ZL split,f72v2,outer,f72v2.13,f72v2.14,oteoyd,yteody,y d,d y,0,0
+ZL split,f72v2,outer,f72v2.14,f72v2.15,yteody,okeody,d y,d y,0,1
+ZL split,f72v2,outer,f72v2.15,f72v2.16,okeody,okeoldy,d y,d y,0,1
+ZL split,f72v2,outer,f72v2.16,f72v2.17,okeoldy,ykeeor,d y,o r,0,0
+ZL split,f72v2,inner,f72v2.22,f72v2.23,ockhol,oeedy,o l,d y,0,0
+ZL split,f72v2,inner,f72v2.23,f72v2.24,oeedy,opalg,d y,l g,0,0
+ZL split,f72v2,inner,f72v2.24,f72v2.25,opalg,okeeom,l g,o m,0,0
+ZL split,f72v2,inner,f72v2.25,f72v2.26,okeeom,olkar,o m,a r,0,0
+ZL split,f72v2,inner,f72v2.26,f72v2.27,olkar,oeedaly,a r,l y,0,0
+ZL split,f72v2,inner,f72v2.27,f72v2.28,oeedaly,cheosy,l y,s y,0,0
+ZL split,f72v2,inner,f72v2.28,f72v2.29,cheosy,ofcheay,s y,a y,0,0
+ZL split,f72v2,inner,f72v2.29,f72v2.30,ofcheay,yteedy,a y,d y,0,0
+ZL split,f72v1,outer,f72v1.2,f72v1.3,oeeoty,octhy,t y,cth y,0,0
+ZL split,f72v1,outer,f72v1.3,f72v1.4,octhy,oteoly,cth y,l y,0,0
+ZL split,f72v1,outer,f72v1.4,f72v1.5,oteoly,okeoly,l y,l y,0,1
+ZL split,f72v1,outer,f72v1.5,f72v1.6,okeoly,oeees,l y,e s,0,0
+ZL split,f72v1,outer,f72v1.8,f72v1.9,oees,okeeoly,e s,l y,0,0
+ZL split,f72v1,outer,f72v1.9,f72v1.10,okeeoly,odal,l y,a l,0,0
+ZL split,f72v1,outer,f72v1.10,f72v1.11,odal,aiinod,a l,o d,0,0
+ZL split,f72v1,outer,f72v1.13,f72v1.14,oteod,yteod,o d,o d,0,1
+ZL split,f72v1,outer,f72v1.16,f72v1.17,okal,ytaly,a l,l y,0,0
+ZL split,f72v1,outer,f72v1.17,f72v1.18,ytaly,oeeeos,l y,o s,0,0
+ZL split,f72v1,outer,f72v1.18,f72v1.19,oeeeos,oteofy,o s,f y,0,0
+ZL split,f72v1,outer,f72v1.19,f72v1.20,oteofy,cheoepy,f y,p y,0,0
+ZL split,f72v1,outer,f72v1.20,f72v1.21,cheoepy,ykeedy,p y,d y,0,0
+ZL split,f72v1,inner,f72v1.23,f72v1.24,oeeoly,okydy,l y,d y,0,0
+ZL split,f72v1,inner,f72v1.24,f72v1.25,okydy,okeey,d y,e y,0,0
+ZL split,f72v1,inner,f72v1.25,f72v1.26,okeey,oiiny,e y,n y,0,0
+ZL split,f72v1,inner,f72v1.26,f72v1.27,oiiny,oeey,n y,e y,0,0
+ZL split,f72v1,inner,f72v1.27,f72v1.28,oeey,okedy,e y,d y,0,0
+ZL split,f72v1,inner,f72v1.28,f72v1.29,okedy,ypaim,d y,i m,0,0
+ZL split,f72v1,inner,f72v1.29,f72v1.30,ypaim,okalair,i m,i r,0,0
+ZL split,f72v1,inner,f72v1.30,f72v1.31,okalair,oeeody,i r,d y,0,0
+ZL split,f72v1,inner,f72v1.31,f72v1.32,oeeody,okeol,d y,o l,0,0
+ZL split,f73r,top,f73r.1,f73r.2,otaly,chockhy,l y,ckh y,0,0
+ZL split,f73r,top,f73r.2,f73r.3,chockhy,otedy,ckh y,d y,0,0
+ZL split,f73r,top,f73r.3,f73r.4,otedy,yteeody,d y,d y,0,1
+ZL split,f73r,outer,f73r.6,f73r.7,otaly,okeody,l y,d y,0,0
+ZL split,f73r,outer,f73r.7,f73r.8,okeody,oteedyl,d y,y l,0,0
+ZL split,f73r,outer,f73r.10,f73r.11,okeey,okeedy,e y,d y,0,0
+ZL split,f73r,outer,f73r.11,f73r.12,okeedy,ykeeory,d y,r y,0,0
+ZL split,f73r,outer,f73r.12,f73r.13,ykeeory,oteeosy,r y,s y,0,0
+ZL split,f73r,outer,f73r.13,f73r.14,oteeosy,shekal,s y,a l,0,0
+ZL split,f73r,outer,f73r.14,f73r.15,shekal,oteedyy,a l,y y,0,0
+ZL split,f73r,outer,f73r.17,f73r.18,chdy,dalshey,d y,e y,0,0
+ZL split,f73r,outer,f73r.18,f73r.19,dalshey,opaiin,e y,i n,0,0
+ZL split,f73r,outer,f73r.19,f73r.20,opaiin,okeos,i n,o s,0,0
+ZL split,f73r,outer,f73r.20,f73r.21,okeos,otey,o s,e y,0,0
+ZL split,f73r,inner,f73r.23,f73r.24,okary,okeeody,r y,d y,0,0
+ZL split,f73r,inner,f73r.24,f73r.25,okeeody,oyteedy,d y,d y,0,1
+ZL split,f73r,inner,f73r.25,f73r.26,oyteedy,oky,d y,k y,0,0
+ZL split,f73r,inner,f73r.26,f73r.27,oky,chefy,k y,f y,0,0
+ZL split,f73r,inner,f73r.27,f73r.28,chefy,otal,f y,a l,0,0
+ZL split,f73r,inner,f73r.28,f73r.29,otal,chek,a l,e k,0,0
+ZL split,f73r,inner,f73r.29,f73r.30,chek,ar,e k,a r,0,0
+ZL split,f73r,inner,f73r.30,f73r.31,ar,kar,a r,a r,0,1
+ZL split,f73r,inner,f73r.31,f73r.32,kar,okeeos,a r,o s,0,0
+ZL split,f73v,top,f73v.1,f73v.2,okol,oteody,o l,d y,0,0
+ZL split,f73v,top,f73v.2,f73v.3,oteody,oteedy,d y,d y,0,1
+ZL split,f73v,top,f73v.3,f73v.4,oteedy,eeeody,d y,d y,0,1
+ZL split,f73v,outer,f73v.6,f73v.7,okeody,sheol,d y,o l,0,0
+ZL split,f73v,outer,f73v.7,f73v.8,sheol,odees,o l,e s,0,0
+ZL split,f73v,outer,f73v.10,f73v.11,okeor,ofals,o r,l s,0,0
+ZL split,f73v,outer,f73v.11,f73v.12,ofals,ykeody,l s,d y,0,0
+ZL split,f73v,outer,f73v.12,f73v.13,ykeody,oteody,d y,d y,0,1
+ZL split,f73v,outer,f73v.13,f73v.14,oteody,ypaiin,d y,i n,0,0
+ZL split,f73v,outer,f73v.16,f73v.17,ofcheesy,oraiiny,s y,n y,0,0
+ZL split,f73v,outer,f73v.17,f73v.18,oraiiny,ykeeody,n y,d y,0,0
+ZL split,f73v,outer,f73v.18,f73v.19,ykeeody,okeos,d y,o s,0,0
+ZL split,f73v,outer,f73v.19,f73v.20,okeos,ykeear,o s,a r,0,0
+ZL split,f73v,outer,f73v.20,f73v.21,ykeear,qokeoly,a r,l y,0,0
+ZL split,f73v,inner,f73v.23,f73v.24,otedy,eeed,d y,e d,0,0
+ZL split,f73v,inner,f73v.24,f73v.25,eeed,oky,e d,k y,0,0
+ZL split,f73v,inner,f73v.27,f73v.28,okal,ykey,a l,e y,0,0
+ZL split,f73v,inner,f73v.28,f73v.29,ykey,ykeee,e y,e e,0,0
+ZL split,f73v,inner,f73v.29,f73v.30,ykeee,okeod,e e,o d,0,0
+ZL split,f73v,inner,f73v.30,f73v.31,okeod,ykey,o d,e y,0,0
+ZL split,f73v,inner,f73v.31,f73v.32,ykey,ypal,e y,a l,0,0
+ZL joined,f70v2,outer,f70v2.2,f70v2.3,otalalg,ykary,l g,r y,0,0
+ZL joined,f70v2,outer,f70v2.5,f70v2.6,oty,oky ody,t y,d y,0,0
+ZL joined,f70v2,outer,f70v2.6,f70v2.7,oky ody,oty ar,d y,a r,0,0
+ZL joined,f70v2,outer,f70v2.7,f70v2.8,oty ar,okala,a r,l a,0,0
+ZL joined,f70v2,outer,f70v2.8,f70v2.9,okala,otody,l a,d y,0,0
+ZL joined,f70v2,outer,f70v2.9,f70v2.10,otody,otald,d y,l d,0,0
+ZL joined,f70v2,outer,f70v2.10,f70v2.11,otald,otaldar,l d,a r,0,0
+ZL joined,f70v2,outer,f70v2.11,f70v2.12,otaldar,okody,a r,d y,0,0
+ZL joined,f70v2,outer,f70v2.12,f70v2.13,okody,opysam,d y,a m,0,0
+ZL joined,f70v2,outer,f70v2.15,f70v2.16,otaly,otal arar,l y,a r,0,0
+ZL joined,f70v2,outer,f70v2.16,f70v2.17,otal arar,otaldy,a r,d y,0,0
+ZL joined,f70v2,outer,f70v2.17,f70v2.18,otaldy,okeoly,d y,l y,0,0
+ZL joined,f70v2,outer,f70v2.18,f70v2.19,okeoly,okydy,l y,d y,0,0
+ZL joined,f70v2,inner,f70v2.22,f70v2.23,otar am,otaral,a m,a l,0,0
+ZL joined,f70v2,inner,f70v2.23,f70v2.24,otaral,otalar,a l,a r,0,0
+ZL joined,f70v2,inner,f70v2.24,f70v2.25,otalar,otalam,a r,a m,0,0
+ZL joined,f70v2,inner,f70v2.25,f70v2.26,otalam,dolaram,a m,a m,0,1
+ZL joined,f70v2,inner,f70v2.26,f70v2.27,dolaram,okaram,a m,a m,0,1
+ZL joined,f70v2,inner,f70v2.27,f70v2.28,okaram,oteosal,a m,a l,0,0
+ZL joined,f70v2,inner,f70v2.28,f70v2.29,oteosal,salols,a l,l s,0,0
+ZL joined,f70v2,inner,f70v2.29,f70v2.30,salols,okaldal,l s,a l,0,0
+ZL joined,f70v2,inner,f70v2.30,f70v2.31,okaldal,ykolaiin,a l,i n,0,0
+ZL joined,f70v1,outer,f70v1.2,f70v1.3,otalchy tar am dy,opchey sal,d y,a l,0,0
+ZL joined,f70v1,outer,f70v1.3,f70v1.4,opchey sal,otakaizan,a l,a n,0,0
+ZL joined,f70v1,outer,f70v1.4,f70v1.5,otakaizan,okalal,a n,a l,0,0
+ZL joined,f70v1,outer,f70v1.5,f70v1.6,okalal,otaly,a l,l y,0,0
+ZL joined,f70v1,outer,f70v1.6,f70v1.7,otaly,oalcheg,l y,e g,0,0
+ZL joined,f70v1,outer,f70v1.7,f70v1.8,oalcheg,otchodals,e g,l s,0,0
+ZL joined,f70v1,outer,f70v1.8,f70v1.9,otchodals,okolshy,l s,sh y,0,0
+ZL joined,f70v1,outer,f70v1.9,f70v1.10,okolshy,otshshdy,sh y,d y,0,0
+ZL joined,f70v1,outer,f70v1.10,f70v1.11,otshshdy,otal ypsharal,d y,a l,0,0
+ZL joined,f70v1,inner,f70v1.13,f70v1.14,okoly,otalaiin,l y,i n,0,0
+ZL joined,f70v1,inner,f70v1.14,f70v1.15,otalaiin,oteo alals araly,i n,l y,0,0
+ZL joined,f70v1,inner,f70v1.15,f70v1.16,oteo alals araly,oteoeey otal okealar,l y,a r,0,0
+ZL joined,f70v1,inner,f70v1.16,f70v1.17,oteoeey otal okealar,otear araydy,a r,d y,0,0
+ZL joined,f71r,outer,f71r.2,f71r.3,oteos arar,okldam,a r,a m,0,0
+ZL joined,f71r,outer,f71r.3,f71r.4,okldam,oteoaldy,a m,d y,0,0
+ZL joined,f71r,outer,f71r.4,f71r.5,oteoaldy,oteolar,d y,a r,0,0
+ZL joined,f71r,outer,f71r.5,f71r.6,oteolar,okeoaly,a r,l y,0,0
+ZL joined,f71r,outer,f71r.6,f71r.7,okeoaly,otaleky,l y,k y,0,0
+ZL joined,f71r,outer,f71r.7,f71r.8,otaleky,otalsar,k y,a r,0,0
+ZL joined,f71r,outer,f71r.8,f71r.9,otalsar,cheary,a r,r y,0,0
+ZL joined,f71r,outer,f71r.9,f71r.10,cheary,oteotey rary,r y,r y,0,1
+ZL joined,f71r,outer,f71r.10,f71r.11,oteotey rary,otalaly,r y,l y,0,0
+ZL joined,f71r,inner,f71r.13,f71r.14,otolchdy,otoloaram,d y,a m,0,0
+ZL joined,f71r,inner,f71r.14,f71r.15,otoloaram,oteeol,a m,o l,0,0
+ZL joined,f71r,inner,f71r.15,f71r.16,oteeol,otolchd,o l,ch d,0,0
+ZL joined,f71r,inner,f71r.16,f71r.17,otolchd,otaldar,ch d,a r,0,0
+ZL joined,f71v,outer,f71v.2,f71v.3,char arom,chfaly,o m,l y,0,0
+ZL joined,f71v,outer,f71v.3,f71v.4,chfaly,okolar,l y,a r,0,0
+ZL joined,f71v,outer,f71v.4,f71v.5,okolar,otchody,a r,d y,0,0
+ZL joined,f71v,outer,f71v.5,f71v.6,otchody,alcphy,d y,cph y,0,0
+ZL joined,f71v,outer,f71v.6,f71v.7,alcphy,otaiin,cph y,i n,0,0
+ZL joined,f71v,outer,f71v.7,f71v.8,otaiin,okaraiin,i n,i n,0,1
+ZL joined,f71v,outer,f71v.8,f71v.9,okaraiin,otar araly,i n,l y,0,0
+ZL joined,f71v,outer,f71v.9,f71v.10,otar araly,opalar am dan,l y,a n,0,0
+ZL joined,f71v,outer,f71v.10,f71v.11,opalar am dan,opalor ar,a n,a r,0,0
+ZL joined,f71v,inner,f71v.14,f71v.15,otalody,otalaiin,d y,i n,0,0
+ZL joined,f72r1,outer,f72r1.3,f72r1.4,chdaiirdainy,oaiinarary,n y,r y,0,0
+ZL joined,f72r1,outer,f72r1.4,f72r1.5,oaiinarary,okalam,r y,a m,0,0
+ZL joined,f72r1,outer,f72r1.5,f72r1.6,okalam,ytalshdy,a m,d y,0,0
+ZL joined,f72r1,outer,f72r1.6,f72r1.7,ytalshdy,char alif,d y,i f,0,0
+ZL joined,f72r1,outer,f72r1.7,f72r1.8,char alif,otaraldy,i f,d y,0,0
+ZL joined,f72r1,outer,f72r1.8,f72r1.9,otaraldy,otaiin otain,d y,i n,0,0
+ZL joined,f72r1,outer,f72r1.9,f72r1.10,otaiin otain,otalefys ainam,i n,a m,0,0
+ZL joined,f72r1,outer,f72r1.10,f72r1.11,otalefys ainam,ocholsharam,a m,a m,0,1
+ZL joined,f72r1,inner,f72r1.13,f72r1.14,ofaralar,otchoshy,a r,sh y,0,0
+ZL joined,f72r1,inner,f72r1.14,f72r1.15,otchoshy,otchdal,sh y,a l,0,0
+ZL joined,f72r1,inner,f72r1.15,f72r1.16,otchdal,okeey ary,a l,r y,0,0
+ZL joined,f72r1,inner,f72r1.16,f72r1.17,okeey ary,otainy,r y,n y,0,0
+ZL joined,f72r2,top,f72r2.1,f72r2.2,ofchdamy,oklairdy,m y,d y,0,0
+ZL joined,f72r2,top,f72r2.2,f72r2.3,oklairdy,okaram,d y,a m,0,0
+ZL joined,f72r2,top,f72r2.3,f72r2.4,okaram,okairy,a m,r y,0,0
+ZL joined,f72r2,top,f72r2.4,f72r2.5,okairy,okealar,r y,a r,0,0
+ZL joined,f72r2,middle,f72r2.7,f72r2.8,otaraldy,okalar,d y,a r,0,0
+ZL joined,f72r2,middle,f72r2.8,f72r2.9,okalar,okal,a r,a l,0,0
+ZL joined,f72r2,middle,f72r2.9,f72r2.10,okal,okaly,a l,l y,0,0
+ZL joined,f72r2,middle,f72r2.10,f72r2.11,okaly,okal,l y,a l,0,0
+ZL joined,f72r2,middle,f72r2.11,f72r2.12,okal,okeey ary,a l,r y,0,0
+ZL joined,f72r2,middle,f72r2.12,f72r2.13,okeey ary,oteeary,r y,r y,0,1
+ZL joined,f72r2,middle,f72r2.13,f72r2.14,oteeary,otairdy,r y,d y,0,0
+ZL joined,f72r2,middle,f72r2.14,f72r2.15,otairdy,okaircham,d y,a m,0,0
+ZL joined,f72r2,middle,f72r2.15,f72r2.16,okaircham,okeal,a m,a l,0,0
+ZL joined,f72r2,middle,f72r2.18,f72r2.19,okaly,orary,l y,r y,0,0
+ZL joined,f72r2,middle,f72r2.20,f72r2.21,okyd,otolam,y d,a m,0,0
+ZL joined,f72r2,inner,f72r2.23,f72r2.24,otal,ralal,a l,a l,0,1
+ZL joined,f72r2,inner,f72r2.24,f72r2.25,ralal,okam,a l,a m,0,0
+ZL joined,f72r2,inner,f72r2.25,f72r2.26,okam,otalshy,a m,sh y,0,0
+ZL joined,f72r2,inner,f72r2.26,f72r2.27,otalshy,okaldy,sh y,d y,0,0
+ZL joined,f72r2,inner,f72r2.27,f72r2.28,okaldy,chosar,d y,a r,0,0
+ZL joined,f72r2,inner,f72r2.28,f72r2.29,chosar,otam,a r,a m,0,0
+ZL joined,f72r2,inner,f72r2.29,f72r2.30,otam,ainaly,a m,l y,0,0
+ZL joined,f72r2,inner,f72r2.30,f72r2.31,ainaly,okarcham,l y,a m,0,0
+ZL joined,f72r3,outer,f72r3.2,f72r3.3,olkalaiin,olalsy,i n,s y,0,0
+ZL joined,f72r3,outer,f72r3.3,f72r3.4,olalsy,oraiinam,s y,a m,0,0
+ZL joined,f72r3,outer,f72r3.4,f72r3.5,oraiinam,osarsheeeo,a m,e o,0,0
+ZL joined,f72r3,outer,f72r3.8,f72r3.9,ypaiin alaly,oteeydaiin,l y,i n,0,0
+ZL joined,f72r3,outer,f72r3.9,f72r3.10,oteeydaiin,oeeodaiin,i n,i n,0,1
+ZL joined,f72r3,outer,f72r3.10,f72r3.11,oeeodaiin,ofsholdy,i n,d y,0,0
+ZL joined,f72r3,outer,f72r3.11,f72r3.12,ofsholdy,opoeey okaiin,d y,i n,0,0
+ZL joined,f72r3,outer,f72r3.12,f72r3.13,opoeey okaiin,ykolairol,i n,o l,0,0
+ZL joined,f72r3,middle,f72r3.15,f72r3.16,oralkam,ytairal,a m,a l,0,0
+ZL joined,f72r3,middle,f72r3.18,f72r3.19,ory,ocheyfydy,r y,d y,0,0
+ZL joined,f72r3,middle,f72r3.21,f72r3.22,ykaraiin airal,okalar,a l,a r,0,0
+ZL joined,f72r3,middle,f72r3.22,f72r3.23,okalar,orara,a r,r a,0,0
+ZL joined,f72r3,inner,f72r3.27,f72r3.28,opalal,yfary,a l,r y,0,0
+ZL joined,f72r3,inner,f72r3.28,f72r3.29,yfary,oraiiral,r y,a l,0,0
+ZL joined,f72r3,inner,f72r3.29,f72r3.30,oraiiral,ytoar shar,a l,a r,0,0
+ZL joined,f72r3,inner,f72r3.30,f72r3.31,ytoar shar,octho,a r,cth o,0,0
+ZL joined,f72r3,inner,f72r3.31,f72r3.32,octho,aral,cth o,a l,0,0
+ZL joined,f72r3,inner,f72r3.32,f72r3.33,aral,oletal,a l,a l,0,1
+ZL joined,f72v3,outer,f72v3.2,f72v3.3,ocham,orchey,a m,e y,0,0
+ZL joined,f72v3,outer,f72v3.3,f72v3.4,orchey,okam,e y,a m,0,0
+ZL joined,f72v3,outer,f72v3.4,f72v3.5,okam,okey,a m,e y,0,0
+ZL joined,f72v3,outer,f72v3.5,f72v3.6,okey,otcheody,e y,d y,0,0
+ZL joined,f72v3,outer,f72v3.6,f72v3.7,otcheody,okyeeshy,d y,sh y,0,0
+ZL joined,f72v3,outer,f72v3.13,f72v3.14,daiinchepy,oteey deeal,p y,a l,0,0
+ZL joined,f72v3,outer,f72v3.14,f72v3.15,oteey deeal,chealpy,a l,p y,0,0
+ZL joined,f72v3,outer,f72v3.15,f72v3.16,chealpy,okeeol,p y,o l,0,0
+ZL joined,f72v3,outer,f72v3.16,f72v3.17,okeeol,okaly,o l,l y,0,0
+ZL joined,f72v3,outer,f72v3.17,f72v3.18,okaly,okaldy,l y,d y,0,0
+ZL joined,f72v3,outer,f72v3.18,f72v3.19,okaldy,okeolyd,d y,y d,0,0
+ZL joined,f72v3,inner,f72v3.21,f72v3.22,choleey,oky,e y,k y,0,0
+ZL joined,f72v3,inner,f72v3.24,f72v3.25,laly,oeedy,l y,d y,0,0
+ZL joined,f72v3,inner,f72v3.25,f72v3.26,oeedy,odairan,d y,a n,0,0
+ZL joined,f72v3,inner,f72v3.26,f72v3.27,odairan,okary,a n,r y,0,0
+ZL joined,f72v3,inner,f72v3.27,f72v3.28,okary,oeesaiin,r y,i n,0,0
+ZL joined,f72v3,inner,f72v3.28,f72v3.29,oeesaiin,oteesed,i n,e d,0,0
+ZL joined,f72v3,inner,f72v3.29,f72v3.30,oteesed,opal,e d,a l,0,0
+ZL joined,f72v3,inner,f72v3.30,f72v3.31,opal,otaly,a l,l y,0,0
+ZL joined,f72v3,inner,f72v3.31,f72v3.32,otaly,otalyyty,l y,t y,0,0
+ZL joined,f72v2,outer,f72v2.2,f72v2.3,oeedey,oeeodaiin,e y,i n,0,0
+ZL joined,f72v2,outer,f72v2.3,f72v2.4,oeeodaiin,okeoram,i n,a m,0,0
+ZL joined,f72v2,outer,f72v2.4,f72v2.5,okeoram,airaim,a m,i m,0,0
+ZL joined,f72v2,outer,f72v2.5,f72v2.6,airaim,oshesy,i m,s y,0,0
+ZL joined,f72v2,outer,f72v2.10,f72v2.11,sheoeky,oteodar,k y,a r,0,0
+ZL joined,f72v2,outer,f72v2.11,f72v2.12,oteodar,ofchdysd,a r,s d,0,0
+ZL joined,f72v2,outer,f72v2.12,f72v2.13,ofchdysd,oteoyd,s d,y d,0,0
+ZL joined,f72v2,outer,f72v2.13,f72v2.14,oteoyd,yteody,y d,d y,0,0
+ZL joined,f72v2,outer,f72v2.14,f72v2.15,yteody,okeody,d y,d y,0,1
+ZL joined,f72v2,outer,f72v2.15,f72v2.16,okeody,okeoldy,d y,d y,0,1
+ZL joined,f72v2,outer,f72v2.16,f72v2.17,okeoldy,ykeeor,d y,o r,0,0
+ZL joined,f72v2,inner,f72v2.22,f72v2.23,ockhol,oeedy,o l,d y,0,0
+ZL joined,f72v2,inner,f72v2.23,f72v2.24,oeedy,opalg,d y,l g,0,0
+ZL joined,f72v2,inner,f72v2.24,f72v2.25,opalg,okeeom,l g,o m,0,0
+ZL joined,f72v2,inner,f72v2.25,f72v2.26,okeeom,olkar,o m,a r,0,0
+ZL joined,f72v2,inner,f72v2.26,f72v2.27,olkar,oeedaly,a r,l y,0,0
+ZL joined,f72v2,inner,f72v2.27,f72v2.28,oeedaly,cheosy,l y,s y,0,0
+ZL joined,f72v2,inner,f72v2.28,f72v2.29,cheosy,ofcheay,s y,a y,0,0
+ZL joined,f72v2,inner,f72v2.29,f72v2.30,ofcheay,yteedy,a y,d y,0,0
+ZL joined,f72v1,outer,f72v1.2,f72v1.3,oeeoty,octhy,t y,cth y,0,0
+ZL joined,f72v1,outer,f72v1.3,f72v1.4,octhy,oteoly,cth y,l y,0,0
+ZL joined,f72v1,outer,f72v1.4,f72v1.5,oteoly,okeoly,l y,l y,0,1
+ZL joined,f72v1,outer,f72v1.5,f72v1.6,okeoly,oeees,l y,e s,0,0
+ZL joined,f72v1,outer,f72v1.8,f72v1.9,oees,okeeoly,e s,l y,0,0
+ZL joined,f72v1,outer,f72v1.9,f72v1.10,okeeoly,odal,l y,a l,0,0
+ZL joined,f72v1,outer,f72v1.10,f72v1.11,odal,aiinod,a l,o d,0,0
+ZL joined,f72v1,outer,f72v1.13,f72v1.14,oteod,yteod,o d,o d,0,1
+ZL joined,f72v1,outer,f72v1.16,f72v1.17,okal,ytaly,a l,l y,0,0
+ZL joined,f72v1,outer,f72v1.17,f72v1.18,ytaly,oeeeos,l y,o s,0,0
+ZL joined,f72v1,outer,f72v1.18,f72v1.19,oeeeos,oteofy,o s,f y,0,0
+ZL joined,f72v1,outer,f72v1.19,f72v1.20,oteofy,cheoepy,f y,p y,0,0
+ZL joined,f72v1,outer,f72v1.20,f72v1.21,cheoepy,ykeedy,p y,d y,0,0
+ZL joined,f72v1,inner,f72v1.23,f72v1.24,oeeoly,okydy,l y,d y,0,0
+ZL joined,f72v1,inner,f72v1.24,f72v1.25,okydy,okeey,d y,e y,0,0
+ZL joined,f72v1,inner,f72v1.25,f72v1.26,okeey,oiiny,e y,n y,0,0
+ZL joined,f72v1,inner,f72v1.26,f72v1.27,oiiny,oeey,n y,e y,0,0
+ZL joined,f72v1,inner,f72v1.27,f72v1.28,oeey,okedy,e y,d y,0,0
+ZL joined,f72v1,inner,f72v1.28,f72v1.29,okedy,ypaim,d y,i m,0,0
+ZL joined,f72v1,inner,f72v1.29,f72v1.30,ypaim,okalair,i m,i r,0,0
+ZL joined,f72v1,inner,f72v1.30,f72v1.31,okalair,oeeody,i r,d y,0,0
+ZL joined,f72v1,inner,f72v1.31,f72v1.32,oeeody,okeol,d y,o l,0,0
+ZL joined,f73r,top,f73r.1,f73r.2,otaly,chockhy,l y,ckh y,0,0
+ZL joined,f73r,top,f73r.2,f73r.3,chockhy,otedy,ckh y,d y,0,0
+ZL joined,f73r,top,f73r.3,f73r.4,otedy,yteeody,d y,d y,0,1
+ZL joined,f73r,outer,f73r.6,f73r.7,otaly,okeody,l y,d y,0,0
+ZL joined,f73r,outer,f73r.7,f73r.8,okeody,oteedyl,d y,y l,0,0
+ZL joined,f73r,outer,f73r.10,f73r.11,okeey,okeedy,e y,d y,0,0
+ZL joined,f73r,outer,f73r.11,f73r.12,okeedy,ykeeory,d y,r y,0,0
+ZL joined,f73r,outer,f73r.12,f73r.13,ykeeory,oteeosy,r y,s y,0,0
+ZL joined,f73r,outer,f73r.13,f73r.14,oteeosy,shekal,s y,a l,0,0
+ZL joined,f73r,outer,f73r.14,f73r.15,shekal,oteedyy,a l,y y,0,0
+ZL joined,f73r,outer,f73r.17,f73r.18,chdy,dalshey,d y,e y,0,0
+ZL joined,f73r,outer,f73r.18,f73r.19,dalshey,opaiin,e y,i n,0,0
+ZL joined,f73r,outer,f73r.19,f73r.20,opaiin,okeos,i n,o s,0,0
+ZL joined,f73r,outer,f73r.20,f73r.21,okeos,otey,o s,e y,0,0
+ZL joined,f73r,inner,f73r.23,f73r.24,okary,okeeody,r y,d y,0,0
+ZL joined,f73r,inner,f73r.24,f73r.25,okeeody,oyteedy,d y,d y,0,1
+ZL joined,f73r,inner,f73r.25,f73r.26,oyteedy,oky,d y,k y,0,0
+ZL joined,f73r,inner,f73r.26,f73r.27,oky,chefy,k y,f y,0,0
+ZL joined,f73r,inner,f73r.27,f73r.28,chefy,otal,f y,a l,0,0
+ZL joined,f73r,inner,f73r.28,f73r.29,otal,chek,a l,e k,0,0
+ZL joined,f73r,inner,f73r.29,f73r.30,chek,ar,e k,a r,0,0
+ZL joined,f73r,inner,f73r.30,f73r.31,ar,kar,a r,a r,0,1
+ZL joined,f73r,inner,f73r.31,f73r.32,kar,okeeos,a r,o s,0,0
+ZL joined,f73v,top,f73v.1,f73v.2,okol,oteody,o l,d y,0,0
+ZL joined,f73v,top,f73v.2,f73v.3,oteody,oteedy,d y,d y,0,1
+ZL joined,f73v,top,f73v.3,f73v.4,oteedy,eeeody,d y,d y,0,1
+ZL joined,f73v,outer,f73v.6,f73v.7,okeody,sheol,d y,o l,0,0
+ZL joined,f73v,outer,f73v.7,f73v.8,sheol,odees,o l,e s,0,0
+ZL joined,f73v,outer,f73v.10,f73v.11,okeor,ofals,o r,l s,0,0
+ZL joined,f73v,outer,f73v.11,f73v.12,ofals,ykeody,l s,d y,0,0
+ZL joined,f73v,outer,f73v.12,f73v.13,ykeody,oteody,d y,d y,0,1
+ZL joined,f73v,outer,f73v.13,f73v.14,oteody,ypaiin,d y,i n,0,0
+ZL joined,f73v,outer,f73v.14,f73v.15,ypaiin,yfaiiny,i n,n y,0,0
+ZL joined,f73v,outer,f73v.15,f73v.16,yfaiiny,ofcheesy,n y,s y,0,0
+ZL joined,f73v,outer,f73v.16,f73v.17,ofcheesy,oraiiny,s y,n y,0,0
+ZL joined,f73v,outer,f73v.17,f73v.18,oraiiny,ykeeody,n y,d y,0,0
+ZL joined,f73v,outer,f73v.18,f73v.19,ykeeody,okeos,d y,o s,0,0
+ZL joined,f73v,outer,f73v.19,f73v.20,okeos,ykeear,o s,a r,0,0
+ZL joined,f73v,outer,f73v.20,f73v.21,ykeear,qokeoly,a r,l y,0,0
+ZL joined,f73v,inner,f73v.23,f73v.24,otedy,eeed,d y,e d,0,0
+ZL joined,f73v,inner,f73v.24,f73v.25,eeed,oky,e d,k y,0,0
+ZL joined,f73v,inner,f73v.27,f73v.28,okal,ykey,a l,e y,0,0
+ZL joined,f73v,inner,f73v.28,f73v.29,ykey,ykeee,e y,e e,0,0
+ZL joined,f73v,inner,f73v.29,f73v.30,ykeee,okeod,e e,o d,0,0
+ZL joined,f73v,inner,f73v.30,f73v.31,okeod,ykey,o d,e y,0,0
+ZL joined,f73v,inner,f73v.31,f73v.32,ykey,ypal,e y,a l,0,0

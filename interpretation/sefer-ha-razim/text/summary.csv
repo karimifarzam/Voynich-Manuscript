@@ -1,0 +1,4 @@
+mode,panels,drawn_groups,transcribed_figure_labels,explicit_blank_figures,excluded_central_star_loci,eligible_figure_labels,eligible_neighbor_pairs,distinct_label_suffix_matches,null_mean,null_central_95_low,null_central_95_high,excess_p,sorted_fixture_hits,fixture_excess_p,observed_complete_label_types,types_multiple_groups,observed_ordered_pair_types,pair_types_multiple_groups,draws,seed
+IT split,12,28,298,1,1,293,260,19,20.335,14,27,0.691,36,0.0001,264,19,260,0,9999,20261201
+ZL split,12,28,298,1,1,269,216,19,19.037,13,26,0.5553,37,0.0001,236,23,216,0,9999,20261201
+ZL joined,12,28,298,1,1,270,218,19,19.925,13,27,0.654,42,0.0001,237,23,218,0,9999,20261201
