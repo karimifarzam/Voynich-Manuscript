@@ -1,0 +1,49 @@
+edition,uncertain_spaces,area,units,line_order,word_start_edge,excluded,eligible,all_known,match6,match12,match18,match42,maximum
+IT,split,Q20,characters,down,left,0,1807,1753,132,0,0,0,10
+IT,split,Q20,characters,down,right,0,1807,1755,9,0,0,0,7
+IT,split,Q20,characters,up,left,0,1807,1755,104,0,0,0,8
+IT,split,Q20,characters,up,right,0,1807,1753,18,0,0,0,7
+IT,split,Q20,grouped,down,left,0,1807,1753,147,0,0,0,10
+IT,split,Q20,grouped,down,right,0,1807,1755,9,0,0,0,7
+IT,split,Q20,grouped,up,left,0,1807,1755,132,0,0,0,8
+IT,split,Q20,grouped,up,right,0,1807,1753,18,0,0,0,7
+IT,split,other quires,characters,down,left,0,5193,4957,239,0,0,0,9
+IT,split,other quires,characters,down,right,0,5193,4947,19,0,0,0,7
+IT,split,other quires,characters,up,left,0,5193,4947,267,0,0,0,9
+IT,split,other quires,characters,up,right,0,5193,4957,17,0,0,0,7
+IT,split,other quires,grouped,down,left,0,5193,4957,406,0,0,0,10
+IT,split,other quires,grouped,down,right,0,5193,4947,19,0,0,0,7
+IT,split,other quires,grouped,up,left,0,5193,4947,427,0,0,0,10
+IT,split,other quires,grouped,up,right,0,5193,4957,17,0,0,0,7
+ZL,join,Q20,characters,down,left,0,1347,348,125,0,0,0,10
+ZL,join,Q20,characters,down,right,0,1347,382,8,0,0,0,7
+ZL,join,Q20,characters,up,left,0,1347,382,99,0,0,0,10
+ZL,join,Q20,characters,up,right,0,1347,348,15,0,0,0,7
+ZL,join,Q20,grouped,down,left,0,1347,348,137,0,0,0,10
+ZL,join,Q20,grouped,down,right,0,1347,382,8,0,0,0,7
+ZL,join,Q20,grouped,up,left,0,1347,382,121,0,0,0,10
+ZL,join,Q20,grouped,up,right,0,1347,348,15,0,0,0,7
+ZL,join,other quires,characters,down,left,0,4261,1433,240,0,0,0,9
+ZL,join,other quires,characters,down,right,0,4261,1298,32,0,0,0,7
+ZL,join,other quires,characters,up,left,0,4261,1298,278,0,0,0,9
+ZL,join,other quires,characters,up,right,0,4261,1433,27,0,0,0,8
+ZL,join,other quires,grouped,down,left,0,4261,1433,376,2,0,0,13
+ZL,join,other quires,grouped,down,right,0,4261,1298,32,0,0,0,7
+ZL,join,other quires,grouped,up,left,0,4261,1298,395,0,0,0,10
+ZL,join,other quires,grouped,up,right,0,4261,1433,27,0,0,0,8
+ZL,split,Q20,characters,down,left,0,1683,507,175,0,0,0,11
+ZL,split,Q20,characters,down,right,0,1683,526,21,0,0,0,8
+ZL,split,Q20,characters,up,left,0,1683,526,144,0,0,0,10
+ZL,split,Q20,characters,up,right,0,1683,507,28,0,0,0,7
+ZL,split,Q20,grouped,down,left,0,1683,507,195,0,0,0,11
+ZL,split,Q20,grouped,down,right,0,1683,526,21,0,0,0,8
+ZL,split,Q20,grouped,up,left,0,1683,526,170,0,0,0,10
+ZL,split,Q20,grouped,up,right,0,1683,507,28,0,0,0,7
+ZL,split,other quires,characters,down,left,0,5066,1821,339,0,0,0,10
+ZL,split,other quires,characters,down,right,0,5066,1669,44,0,0,0,8
+ZL,split,other quires,characters,up,left,0,5066,1669,372,0,0,0,10
+ZL,split,other quires,characters,up,right,0,5066,1821,36,0,0,0,8
+ZL,split,other quires,grouped,down,left,0,5066,1821,501,3,0,0,13
+ZL,split,other quires,grouped,down,right,0,5066,1669,44,0,0,0,8
+ZL,split,other quires,grouped,up,left,0,5066,1669,518,0,0,0,10
+ZL,split,other quires,grouped,up,right,0,5066,1821,36,0,0,0,8

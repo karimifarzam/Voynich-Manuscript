@@ -1,0 +1,25 @@
+register,positions,first_locus,last_locus
+f70v2 outer,19,f70v2.2,f70v2.20
+f70v2 inner,10,f70v2.22,f70v2.31
+f70v1 outer,10,f70v1.2,f70v1.11
+f70v1 inner,5,f70v1.13,f70v1.17
+f71r outer,10,f71r.2,f71r.11
+f71r inner,5,f71r.13,f71r.17
+f71v outer,10,f71v.2,f71v.11
+f71v inner,5,f71v.13,f71v.17
+f72r1 outer,10,f72r1.2,f72r1.11
+f72r1 inner,5,f72r1.13,f72r1.17
+f72r2 middle,16,f72r2.7,f72r2.21
+f72r2 inner,9,f72r2.23,f72r2.31
+f72r3 outer,12,f72r3.2,f72r3.13
+f72r3 inner,7,f72r3.27,f72r3.33
+f72v3 outer,18,f72v3.2,f72v3.19
+f72v3 inner,12,f72v3.21,f72v3.32
+f72v2 outer,18,f72v2.2,f72v2.19
+f72v2 inner,12,f72v2.21,f72v2.32
+f72v1 outer,20,f72v1.2,f72v1.21
+f72v1 inner,10,f72v1.23,f72v1.32
+f73r outer,16,f73r.6,f73r.21
+f73r inner,10,f73r.23,f73r.32
+f73v outer,16,f73v.6,f73v.21
+f73v inner,10,f73v.23,f73v.32
