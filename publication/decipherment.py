@@ -87,13 +87,13 @@ body('A decipherment earns confidence when a choice made on one page works on an
 pics([(114,None,'f57v. Four runs of seventeen signs encircle the central figures.'),(119,None,'f66r. A narrow column contains thirty-four isolated entries. These pages are on opposite halves of the same sheet.')],210)
 section('A physical connection that survives inspection')
 body('The ring and the column share two rare-looking marks. The numbers also invite a reading: 34 is twice 17. A direct test of the sequence gets only four of the 34 places right, even after picking the most favorable starting point and direction. The drawings and writing on this sheet may share a local repertoire of signs. Their order gives us no lookup key.')
-section('A rule that travels further')
-body('In ordinary prose, two otherwise identical spellings can differ by an initial sign transcribed q. Among closely comparable cases, 77.5% of prefixed spellings follow a word ending in y, compared with 41.9% of unprefixed spellings. The preceding spelling carries information about the form that follows. On the very same folio, the same preceding word occurs before both forms.')
+section('A rule that travels, and where it stops')
+body('Two otherwise identical spellings can differ by an initial sign transcribed q. Among closely comparable cases, 77.5% of prefixed spellings follow a word ending in y, compared with 41.9% of unprefixed spellings. The effect is long known. It holds only between words written side by side. Across a line break or a drawing it vanishes.')
 links(('Original ring, Yale',yale(114)),('Original column, Yale',yale(119)),('EVA transcription conventions','https://www.voynich.nu/transcr.html'))
 body('The companion atlas covers all 209 scans. EVA is a modern notation for written shapes. Read oky and daiin as spellings in that notation. Both transcriptions describe the same manuscript.')
 
-body('An October 2026 preliminary paper by Matthew D. Schwartz reports that a copying-and-reuse model reproduces many manuscript statistics but misses the dependence across word boundaries. The author flags AI-generated material still under validation.')
-links(('Schwartz, preliminary manuscript, October 1, 2026','https://bootloops.ai/voynich.pdf'))
+body('Three 2026 preprints, by Rozanova and Temerev, Schwartz, and Caniatti and Claude, measure this dependence and find it in no published generator or cipher. The companion boundary study replicates them and adds distances measured on the page.')
+links(('Rozanova and Temerev','https://arxiv.org/abs/2608.17096'),('Schwartz','https://bootloops.ai/voynich.pdf'),('Caniatti and Claude','https://voynichizer.com/research/Caniatti_Claude_2026_Voynich_writing_system_v1.pdf'))
 
 mark('What convinced earlier decipherers?', 'Four precedents')
 section('Linear B  /  A vessel, a grammatical number and a numeral')
@@ -139,14 +139,14 @@ table(['Transcription','Prefixed form follows y','Bare form follows y'],[
 ],[166,170,CW-336])
 body('In 9,999 shuffles preserving these matched sets, none matched the observed association when the final characters of preceding words were tested together. A single counterexample tells us something equally important about its meaning. On f108v the sixth word of two lines follows exactly the same spelling, yet one takes q and the other does not.')
 excerpt('f108v.50     okeedy  [qokeedy]  checkhy<br/>f108v.8      okeedy  [okeedy]   chedal')
-body('A rigid rule that inserts q after y fails here. We can treat q as a clue to the writing across a space. A conditioned filler, an optional spelling, a meaningful distinction or a copying habit could each produce such behaviour.')
+body('A rigid rule that inserts q after y fails here. The boundary study shows that the dependence fades as the two words stand further apart and is gone at two character widths. It predicts q on unseen quires, and it is absent after a drawing and on labels. The choice was made while writing, with the neighbouring ink in view.')
 links(('Compare the lines on f108v, Yale',yale(194)),('Smith and Ponzi, 2019','https://doi.org/10.1080/01611194.2019.1596998'),('Reddy and Knight, 2011','https://aclanthology.org/W11-1511.pdf'))
 section('Endings give a smaller clue to the next word')
 body('Using only even-numbered quires, the most productive trio selected by the analysis was -dy, -ey and -ol. In the odd-numbered quires the same alternatives occur on 27 stems held out of the discovery stage in Zandbergen–Landini. Selected counts appear below.')
 table(['Reserved stem','Ending -dy','Ending -ey','Ending -ol'],[
  ['oke','okedy × 51','okeey × 52','okeol × 41'],['qote','qotedy × 47','qoteey × 13','qoteol × 6'],['tch','tchdy × 6','tchey × 9','tchol × 8']
 ],[112,130,130,CW-372])
-body('In the reserved sample, daiin followed an -ol form in 18 of 202 opportunities and a -dy form in 4 of 431. A stricter comparison that also matched stems, hand, quire and other factors found a small gain over shuffled endings, 0.043 bits per occurrence in one edition and 0.035 in the other. Reversing the quire split produced a different trio without a reliable effect. Removing near-repeated neighbours also weakened the result. The table identifies graphic families. Assigning them tense, case or sound would outrun the evidence.')
+body('In the reserved sample, daiin followed an -ol form in 18 of 202 opportunities and a -dy form in 4 of 431. A stricter comparison that also matched stems, hand, quire and other factors found a small gain over shuffled endings, 0.043 bits per occurrence in one edition and 0.035 in the other. Reversing the quire split produced a different trio without a reliable effect. Across a line break the three endings tell nothing about the next word, so this is the same neighbour effect seen from the left. Assigning the endings tense, case or sound would outrun the evidence.')
 links(('Transcription catalogue and editions','https://www.voynich.nu/transcr.html'))
 
 mark('A wheel and a list on one sheet', 'f57v and f66r')
@@ -178,9 +178,9 @@ section('A working legend for reading the manuscript')
 table(['When you see…','What the evidence currently supports'],[
  ['A repeated sequence on a wheel','Treat an uncertain sign as a recoverable position. Allow deliberate variation between copies.'],
  ['The same caption next to two objects','Look for a shared referent or property. The object’s outline alone gives an unreliable definition.'],
- ['A qo-form beside the corresponding o-form','Examine the preceding word. Its ending changes the odds of q even within a single page and line position.'],
+ ['A qo-form beside the corresponding o-form','Examine the preceding word and its distance. A close neighbour ending in y favours q. After a drawing and on labels, q is rare.'],
  ['Several words with the same changing endings','Keep a family of candidate forms together. Check neighbours and immediate copying before proposing grammar.']
 ],[184,CW-184])
-body('The strongest result concerns spelling across a word boundary. Short labels also point to particular items, but the property they name remains unknown. The literal message is still undeciphered.')
+body('The strongest result concerns spelling across a word boundary, and it depends on the layout of the page. Short labels point to particular items, but the property they name remains unknown. The literal message is still undeciphered.')
 links(('Original page, Yale',yale(119)),('Manuscript record','https://collections.library.yale.edu/catalog/2002046'))
 finish();c.showPage();c.save()
