@@ -1,0 +1,100 @@
+edition,scope,leaf,blocks,panels,effect_pp
+IT,quire 20,103,2,f103r f103v,-0.474199
+IT,quire 20,104,2,f104r f104v,-0.049519
+IT,quire 20,105,3,f105r f105v,-0.267176
+IT,quire 20,106,3,f106r f106v,0.362341
+IT,quire 20,107,2,f107r f107v,-0.390098
+IT,quire 20,108,2,f108r f108v,0.080071
+IT,quire 20,111,2,f111r f111v,0.045152
+IT,quire 20,112,2,f112r f112v,-0.393336
+IT,quire 20,113,2,f113r f113v,0.228019
+IT,quire 20,114,3,f114r f114v,-0.254546
+IT,quire 20,115,3,f115r f115v,0.165501
+IT,quire 20,116,1,f116r,0.429166
+IT,other quires,3,1,f3v,0.0
+IT,other quires,5,1,f5r,-2.827381
+IT,other quires,10,1,f10v,-0.178571
+IT,other quires,11,1,f11r,-0.78125
+IT,other quires,16,2,f16r f16v,-1.041667
+IT,other quires,19,1,f19v,0.0
+IT,other quires,20,1,f20r,0.0
+IT,other quires,21,1,f21r,0.0
+IT,other quires,23,1,f23r,0.0
+IT,other quires,31,2,f31r f31v,-0.641534
+IT,other quires,34,1,f34v,1.076389
+IT,other quires,39,1,f39r,-0.580808
+IT,other quires,43,2,f43r f43v,-0.804774
+IT,other quires,44,2,f44r f44v,-0.238095
+IT,other quires,45,1,f45r,-0.595238
+IT,other quires,46,1,f46r,-0.288942
+IT,other quires,47,1,f47r,0.049603
+IT,other quires,49,1,f49r,2.083333
+IT,other quires,55,1,f55r,1.176698
+IT,other quires,58,2,f58r f58v,0.219008
+IT,other quires,66,2,f66r f66v,-0.142625
+IT,other quires,75,1,f75v,-1.319809
+IT,other quires,76,2,f76r f76v,-0.249224
+IT,other quires,77,2,f77r f77v,-0.330139
+IT,other quires,78,2,f78r f78v,0.492913
+IT,other quires,79,2,f79r f79v,0.334802
+IT,other quires,80,2,f80r f80v,0.166121
+IT,other quires,81,2,f81r f81v,-0.212457
+IT,other quires,82,1,f82v,0.083475
+IT,other quires,83,1,f83r,0.13741
+IT,other quires,84,2,f84r f84v,-0.307663
+IT,other quires,85,2,f85r1,-0.003569
+IT,other quires,86,2,f86v6 f86v5,0.15036
+IT,other quires,87,1,f87r,0.0
+IT,other quires,88,1,f88v,0.680272
+IT,other quires,89,1,f89v1,1.082251
+IT,other quires,95,3,f95r1 f95r2 f95v1,0.932067
+IT,other quires,101,1,f101r,0.197628
+IT,other quires,102,2,f102v2 f102v1,-4.043722
+ZL,quire 20,103,2,f103r f103v,-0.3836
+ZL,quire 20,104,2,f104r f104v,-0.200709
+ZL,quire 20,105,2,f105r f105v,-0.0027
+ZL,quire 20,106,2,f106r f106v,0.363473
+ZL,quire 20,107,2,f107r f107v,-0.587321
+ZL,quire 20,108,2,f108r f108v,-0.2538
+ZL,quire 20,111,2,f111r f111v,0.319976
+ZL,quire 20,112,2,f112r f112v,-0.29205
+ZL,quire 20,113,2,f113r f113v,0.253356
+ZL,quire 20,114,3,f114r f114v,-0.197415
+ZL,quire 20,115,3,f115r f115v,0.138946
+ZL,quire 20,116,1,f116r,0.353397
+ZL,other quires,3,2,f3r f3v,1.62037
+ZL,other quires,5,1,f5r,-3.174603
+ZL,other quires,10,1,f10v,-0.833333
+ZL,other quires,11,1,f11r,-0.892857
+ZL,other quires,16,2,f16r f16v,-1.785714
+ZL,other quires,20,1,f20r,0.0
+ZL,other quires,21,1,f21r,0.595238
+ZL,other quires,23,1,f23r,-1.136364
+ZL,other quires,31,2,f31r f31v,0.084175
+ZL,other quires,34,1,f34v,1.235119
+ZL,other quires,39,1,f39r,0.843254
+ZL,other quires,43,2,f43r f43v,-0.915536
+ZL,other quires,44,2,f44r f44v,-0.066138
+ZL,other quires,45,1,f45r,-0.694444
+ZL,other quires,46,1,f46r,0.471764
+ZL,other quires,47,1,f47r,-1.458333
+ZL,other quires,49,1,f49r,2.5
+ZL,other quires,55,1,f55r,0.975162
+ZL,other quires,58,2,f58r f58v,0.462812
+ZL,other quires,66,2,f66r f66v,-0.158987
+ZL,other quires,75,1,f75v,-0.217439
+ZL,other quires,76,2,f76r f76v,-0.499911
+ZL,other quires,77,2,f77r f77v,-0.038909
+ZL,other quires,79,2,f79r f79v,0.35792
+ZL,other quires,80,2,f80r f80v,0.259102
+ZL,other quires,81,2,f81r f81v,-1.020157
+ZL,other quires,82,1,f82v,-0.238034
+ZL,other quires,83,1,f83r,0.237977
+ZL,other quires,84,2,f84r f84v,0.128562
+ZL,other quires,85,2,f85r1,-0.234162
+ZL,other quires,86,2,f86v6 f86v5,-0.000876
+ZL,other quires,87,1,f87r,0.0
+ZL,other quires,88,1,f88v,0.680272
+ZL,other quires,89,3,f89r1 f89v2 f89v1,-0.674587
+ZL,other quires,95,3,f95r1 f95r2 f95v1,0.964742
+ZL,other quires,101,1,f101r,0.381566

@@ -13,12 +13,45 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'sukkot-connections': ('interpretation/sukkot/connections/check.py', 'output-only'),
+    'sukkot-plants': ('interpretation/sukkot/herbal/check.py', 'output-only'),
+    'sukkot-names': ('interpretation/sukkot/names/check.py', 'output-only'),
+    'bridal-counts': ('interpretation/bridal-ornaments/counts/count.py', 'output-only'),
+    'bridal-names': ('interpretation/bridal-ornaments/books/compare.py', 'output-only'),
+    'bridal-plant-phrases': ('interpretation/bridal-plants/phrases/check.py', 'output-only'),
+    'bridal-prayer': ('interpretation/bridal-ornaments/prayer/check.py', 'output-only'),
+    'feminine-labels': ('interpretation/feminine/test/columns.py', 'output-only'),
+    'ranking-gatherings': ('interpretation/ranking/gatherings/check.py', 'output-only'),
+    'ranking-entries': ('interpretation/ranking/test/returns.py', 'output-only'),
+    'purpose-local': ('interpretation/purpose/test/local.py', 'output-only'),
+    'hannig-prefix': ('interpretation/hannig/test/check.py', 'output-only'),
+    'herbal-headings': ('interpretation/skinner-claim/headings/check.py', 'output-only'),
+    'kabbalah-acrostic': ('interpretation/jewish-mysticism/acrostic/check.py', 'output-only'),
+    'kabbalah-zodiac': ('interpretation/jewish-mysticism/zodiac/check.py', 'output-only'),
+    'kabbalah-rose': ('interpretation/jewish-mysticism/rose/check.py', 'output-only'),
+    'kabbalah-circles': ('interpretation/jewish-mysticism/names/cyclic/scan_circles.py', 'output-only'),
+    'kabbalah-gates': ('interpretation/jewish-mysticism/gates/check.py', 'output-only'),
+    'kabbalah-names': ('interpretation/jewish-mysticism/names/scan.py', 'output-only'),
+    'cipher-degree-prefix': ('interpretation/astromagia-ciphers/prefix/check.py', 'output-only'),
+    'cipher-degrees': ('interpretation/astromagia-ciphers/degrees/check.py', 'output-only'),
+    'cipher-formula': ('interpretation/astromagia-ciphers/formula/search.py', 'output-only'),
+    'cipher-spacing': ('interpretation/astromagia-ciphers/spacing/check.py', 'output-only'),
+    'cipher-fontana': ('interpretation/astromagia-ciphers/test/compare.py', 'output-only'),
+    'razim-names': ('interpretation/sefer-ha-razim/month-names/check.py', 'csv:results.csv'),
+    'razim-variants': ('interpretation/sefer-ha-razim/month-names/variants.py', 'csv:variants.csv'),
+    'razim-bands': ('interpretation/sefer-ha-razim/text/bands.py', 'output-only'),
+    'cluster-text': ('interpretation/pleiades/text/compare.py', 'output-only'),
+    'cluster-shape': ('interpretation/pleiades/geometry/compare.py', 'output-only'),
+    'lost-sections': ('interpretation/calibration/check.py', 'output-only'),
+    'passage-register': ('interpretation/reader/passages.py', 'output-only'),
+    'page-register': ('interpretation/reader/build.py', 'output-only'),
     'exact-spacing': ('lexicon/spacing/analyze.py', 'output-only'),
     'word-order': ('lexicon/order/compare.py', 'flags'),
     'lexical-roles': ('lexicon/role/probe.py', 'flags'),
     'planetary-bounds': ('lexicon/anchors/planetary_bounds.py', 'flags'),
     'visual-transfer': ('lexicon/transfer/transfer.py', 'output-only'),
     'inventory': ('corpus/analyze.py', 'flags'),
+    'label-census': ('corpus/label_census.py', 'output-only'),
     'gallows': ('corpus/gallows.py', 'flags'),
     'plant-cribs': ('cribs/check_plant_labels.py', 'stdout'),
     'entries': ('patterns/entries/entries.py', 'flags'),
@@ -97,6 +130,8 @@ def run(name, scratch):
         command += ['--inputs', TRANSCRIPTIONS, '--output', out]
     if interface == 'latin':
         command += ['--latin-snapshot', ROOT / 'inputs/latin/sections.jsonl']
+    if interface.startswith('csv:'):
+        command += ['--output', out / interface.removeprefix('csv:')]
     if interface == 'output-only':
         command += ['--output', out]
     if interface == 'positional':

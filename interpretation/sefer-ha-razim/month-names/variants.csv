@@ -1,0 +1,577 @@
+edition,EVA_units,first_name_position_in_traversal,order_step,reverse_caption,test,eligible_sites,score,longest_exact_circular_run,example_site_loci,example_ending_units,example_ending_ring_total
+ZL,grouped,1,1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,1,1,0,shared_2_unit_ending,5,4,,f67r2.52 f67r2.53 f67r2.61 f67r2.63,a r,4
+ZL,grouped,1,1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+ZL,grouped,2,1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,2,1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.63,a r,4
+ZL,grouped,2,1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,grouped,3,1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,3,1,0,shared_2_unit_ending,5,2,,f67r2.61 f67r2.63,a r,4
+ZL,grouped,3,1,0,shared_3_unit_ending,4,1,,f67r2.59,d l y,1
+ZL,grouped,4,1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,4,1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+ZL,grouped,4,1,0,shared_3_unit_ending,4,1,,f67r2.58,a l g,1
+ZL,grouped,5,1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,5,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+ZL,grouped,5,1,0,shared_3_unit_ending,4,1,,f67r2.57,r d y,1
+ZL,grouped,6,1,0,nine_complete_names,9,0,0,,,
+ZL,grouped,6,1,0,shared_2_unit_ending,5,1,,f67r2.52,a r,4
+ZL,grouped,6,1,0,shared_3_unit_ending,4,1,,f67r2.56,i i n,1
+ZL,grouped,7,1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,7,1,0,shared_2_unit_ending,5,1,,f67r2.55,a l,2
+ZL,grouped,7,1,0,shared_3_unit_ending,4,1,,f67r2.55,d a l,2
+ZL,grouped,8,1,0,nine_complete_names,9,1,1,f67r2.58,,
+ZL,grouped,8,1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+ZL,grouped,8,1,0,shared_3_unit_ending,4,1,,f67r2.54,d a l,2
+ZL,grouped,9,1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,9,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+ZL,grouped,9,1,0,shared_3_unit_ending,4,1,,f67r2.53,d a r,2
+ZL,grouped,10,1,0,nine_complete_names,9,1,1,f67r2.61,,
+ZL,grouped,10,1,0,shared_2_unit_ending,5,2,,f67r2.54 f67r2.55,a l,2
+ZL,grouped,10,1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+ZL,grouped,11,1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,11,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.63,a r,4
+ZL,grouped,11,1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+ZL,grouped,12,1,0,nine_complete_names,9,1,1,f67r2.58,,
+ZL,grouped,12,1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.53,a r,4
+ZL,grouped,12,1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,grouped,1,1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,1,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,1,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,grouped,2,1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,2,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,2,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,grouped,3,1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,3,1,1,shared_2_unit_ending,5,3,,f67r2.55 f67r2.59 f67r2.61,t y,3
+ZL,grouped,3,1,1,shared_3_unit_ending,4,1,,f67r2.59,ch t y,1
+ZL,grouped,4,1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,4,1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+ZL,grouped,4,1,1,shared_3_unit_ending,4,1,,f67r2.58,d o ch,1
+ZL,grouped,5,1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,5,1,1,shared_2_unit_ending,5,2,,f67r2.59 f67r2.61,t y,3
+ZL,grouped,5,1,1,shared_3_unit_ending,4,1,,f67r2.57,a t o,1
+ZL,grouped,6,1,1,nine_complete_names,9,0,0,,,
+ZL,grouped,6,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,6,1,1,shared_3_unit_ending,4,1,,f67r2.56,l o t,1
+ZL,grouped,7,1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,7,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+ZL,grouped,7,1,1,shared_3_unit_ending,4,1,,f67r2.55,o t y,2
+ZL,grouped,8,1,1,nine_complete_names,9,1,1,f67r2.58,,
+ZL,grouped,8,1,1,shared_2_unit_ending,5,2,,f67r2.57 f67r2.62,t o,2
+ZL,grouped,8,1,1,shared_3_unit_ending,4,1,,f67r2.54,a s y,1
+ZL,grouped,9,1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,9,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.61,t y,3
+ZL,grouped,9,1,1,shared_3_unit_ending,4,1,,f67r2.53,d ch d,1
+ZL,grouped,10,1,1,nine_complete_names,9,1,1,f67r2.61,,
+ZL,grouped,10,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,10,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,grouped,11,1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,11,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+ZL,grouped,11,1,1,shared_3_unit_ending,4,1,,f67r2.53,d ch d,1
+ZL,grouped,12,1,1,nine_complete_names,9,1,1,f67r2.58,,
+ZL,grouped,12,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,12,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,grouped,1,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,1,-1,0,shared_2_unit_ending,5,3,,f67r2.52 f67r2.53 f67r2.63,a r,4
+ZL,grouped,1,-1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+ZL,grouped,2,-1,0,nine_complete_names,9,0,0,,,
+ZL,grouped,2,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.53,a r,4
+ZL,grouped,2,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,grouped,3,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,3,-1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+ZL,grouped,3,-1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+ZL,grouped,4,-1,0,nine_complete_names,9,1,1,f67r2.58,,
+ZL,grouped,4,-1,0,shared_2_unit_ending,5,2,,f67r2.54 f67r2.55,a l,2
+ZL,grouped,4,-1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+ZL,grouped,5,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,5,-1,0,shared_2_unit_ending,5,1,,f67r2.55,a l,2
+ZL,grouped,5,-1,0,shared_3_unit_ending,4,1,,f67r2.55,d a l,2
+ZL,grouped,6,-1,0,nine_complete_names,9,0,0,,,
+ZL,grouped,6,-1,0,shared_2_unit_ending,5,1,,f67r2.52,a r,4
+ZL,grouped,6,-1,0,shared_3_unit_ending,4,1,,f67r2.56,i i n,1
+ZL,grouped,7,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,7,-1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+ZL,grouped,7,-1,0,shared_3_unit_ending,4,1,,f67r2.57,r d y,1
+ZL,grouped,8,-1,0,nine_complete_names,9,1,1,f67r2.58,,
+ZL,grouped,8,-1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+ZL,grouped,8,-1,0,shared_3_unit_ending,4,1,,f67r2.58,a l g,1
+ZL,grouped,9,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,9,-1,0,shared_2_unit_ending,5,2,,f67r2.61 f67r2.63,a r,4
+ZL,grouped,9,-1,0,shared_3_unit_ending,4,1,,f67r2.59,d l y,1
+ZL,grouped,10,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,10,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.61,a r,4
+ZL,grouped,10,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,grouped,11,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,11,-1,0,shared_2_unit_ending,5,3,,f67r2.53 f67r2.61 f67r2.63,a r,4
+ZL,grouped,11,-1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+ZL,grouped,12,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,12,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.63,a r,4
+ZL,grouped,12,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,grouped,1,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,1,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+ZL,grouped,1,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,grouped,2,-1,1,nine_complete_names,9,0,0,,,
+ZL,grouped,2,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,2,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,grouped,3,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,3,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.61,t y,3
+ZL,grouped,3,-1,1,shared_3_unit_ending,4,1,,f67r2.53,d ch d,1
+ZL,grouped,4,-1,1,nine_complete_names,9,1,1,f67r2.58,,
+ZL,grouped,4,-1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+ZL,grouped,4,-1,1,shared_3_unit_ending,4,1,,f67r2.54,a s y,1
+ZL,grouped,5,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,5,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+ZL,grouped,5,-1,1,shared_3_unit_ending,4,1,,f67r2.55,o t y,2
+ZL,grouped,6,-1,1,nine_complete_names,9,0,0,,,
+ZL,grouped,6,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,6,-1,1,shared_3_unit_ending,4,1,,f67r2.56,l o t,1
+ZL,grouped,7,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,7,-1,1,shared_2_unit_ending,5,2,,f67r2.59 f67r2.61,t y,3
+ZL,grouped,7,-1,1,shared_3_unit_ending,4,1,,f67r2.57,a t o,1
+ZL,grouped,8,-1,1,nine_complete_names,9,1,1,f67r2.58,,
+ZL,grouped,8,-1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+ZL,grouped,8,-1,1,shared_3_unit_ending,4,1,,f67r2.58,d o ch,1
+ZL,grouped,9,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,9,-1,1,shared_2_unit_ending,5,3,,f67r2.55 f67r2.59 f67r2.61,t y,3
+ZL,grouped,9,-1,1,shared_3_unit_ending,4,1,,f67r2.59,ch t y,1
+ZL,grouped,10,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,grouped,10,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,10,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,grouped,11,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,11,-1,1,shared_2_unit_ending,5,2,,f67r2.57 f67r2.62,t o,2
+ZL,grouped,11,-1,1,shared_3_unit_ending,4,1,,f67r2.53,d ch d,1
+ZL,grouped,12,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,grouped,12,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,grouped,12,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,individual,1,1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,1,1,0,shared_2_unit_ending,5,4,,f67r2.52 f67r2.53 f67r2.61 f67r2.63,a r,4
+ZL,individual,1,1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+ZL,individual,2,1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,2,1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.63,a r,4
+ZL,individual,2,1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,individual,3,1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,3,1,0,shared_2_unit_ending,5,2,,f67r2.61 f67r2.63,a r,4
+ZL,individual,3,1,0,shared_3_unit_ending,4,1,,f67r2.59,d l y,1
+ZL,individual,4,1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,4,1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+ZL,individual,4,1,0,shared_3_unit_ending,4,1,,f67r2.58,a l g,1
+ZL,individual,5,1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,5,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+ZL,individual,5,1,0,shared_3_unit_ending,4,1,,f67r2.57,r d y,1
+ZL,individual,6,1,0,nine_complete_names,9,1,1,f67r2.60,,
+ZL,individual,6,1,0,shared_2_unit_ending,5,1,,f67r2.52,a r,4
+ZL,individual,6,1,0,shared_3_unit_ending,4,1,,f67r2.56,i i n,1
+ZL,individual,7,1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,7,1,0,shared_2_unit_ending,5,1,,f67r2.55,a l,2
+ZL,individual,7,1,0,shared_3_unit_ending,4,1,,f67r2.55,d a l,2
+ZL,individual,8,1,0,nine_complete_names,9,0,0,,,
+ZL,individual,8,1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+ZL,individual,8,1,0,shared_3_unit_ending,4,1,,f67r2.54,d a l,2
+ZL,individual,9,1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,9,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+ZL,individual,9,1,0,shared_3_unit_ending,4,1,,f67r2.53,d a r,2
+ZL,individual,10,1,0,nine_complete_names,9,1,1,f67r2.60,,
+ZL,individual,10,1,0,shared_2_unit_ending,5,2,,f67r2.54 f67r2.55,a l,2
+ZL,individual,10,1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+ZL,individual,11,1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,11,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.63,a r,4
+ZL,individual,11,1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+ZL,individual,12,1,0,nine_complete_names,9,0,0,,,
+ZL,individual,12,1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.53,a r,4
+ZL,individual,12,1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,individual,1,1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,1,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,1,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,individual,2,1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,2,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,2,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,individual,3,1,1,nine_complete_names,9,1,1,f67r2.53,,
+ZL,individual,3,1,1,shared_2_unit_ending,5,3,,f67r2.55 f67r2.59 f67r2.61,t y,3
+ZL,individual,3,1,1,shared_3_unit_ending,4,1,,f67r2.59,c t y,1
+ZL,individual,4,1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,4,1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+ZL,individual,4,1,1,shared_3_unit_ending,4,1,,f67r2.58,o h c,1
+ZL,individual,5,1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,5,1,1,shared_2_unit_ending,5,2,,f67r2.59 f67r2.61,t y,3
+ZL,individual,5,1,1,shared_3_unit_ending,4,1,,f67r2.57,a t o,1
+ZL,individual,6,1,1,nine_complete_names,9,1,1,f67r2.60,,
+ZL,individual,6,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,6,1,1,shared_3_unit_ending,4,1,,f67r2.56,l o t,1
+ZL,individual,7,1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,7,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+ZL,individual,7,1,1,shared_3_unit_ending,4,1,,f67r2.55,o t y,2
+ZL,individual,8,1,1,nine_complete_names,9,0,0,,,
+ZL,individual,8,1,1,shared_2_unit_ending,5,2,,f67r2.57 f67r2.62,t o,2
+ZL,individual,8,1,1,shared_3_unit_ending,4,1,,f67r2.54,a s y,1
+ZL,individual,9,1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,9,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.61,t y,3
+ZL,individual,9,1,1,shared_3_unit_ending,4,1,,f67r2.53,h c d,1
+ZL,individual,10,1,1,nine_complete_names,9,1,1,f67r2.60,,
+ZL,individual,10,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,10,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,individual,11,1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,11,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+ZL,individual,11,1,1,shared_3_unit_ending,4,1,,f67r2.53,h c d,1
+ZL,individual,12,1,1,nine_complete_names,9,1,1,f67r2.53,,
+ZL,individual,12,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,12,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,individual,1,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,1,-1,0,shared_2_unit_ending,5,3,,f67r2.52 f67r2.53 f67r2.63,a r,4
+ZL,individual,1,-1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+ZL,individual,2,-1,0,nine_complete_names,9,1,1,f67r2.60,,
+ZL,individual,2,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.53,a r,4
+ZL,individual,2,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,individual,3,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,3,-1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+ZL,individual,3,-1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+ZL,individual,4,-1,0,nine_complete_names,9,1,1,f67r2.61,,
+ZL,individual,4,-1,0,shared_2_unit_ending,5,2,,f67r2.54 f67r2.55,a l,2
+ZL,individual,4,-1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+ZL,individual,5,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,5,-1,0,shared_2_unit_ending,5,1,,f67r2.55,a l,2
+ZL,individual,5,-1,0,shared_3_unit_ending,4,1,,f67r2.55,d a l,2
+ZL,individual,6,-1,0,nine_complete_names,9,1,1,f67r2.60,,
+ZL,individual,6,-1,0,shared_2_unit_ending,5,1,,f67r2.52,a r,4
+ZL,individual,6,-1,0,shared_3_unit_ending,4,1,,f67r2.56,i i n,1
+ZL,individual,7,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,7,-1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+ZL,individual,7,-1,0,shared_3_unit_ending,4,1,,f67r2.57,r d y,1
+ZL,individual,8,-1,0,nine_complete_names,9,0,0,,,
+ZL,individual,8,-1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+ZL,individual,8,-1,0,shared_3_unit_ending,4,1,,f67r2.58,a l g,1
+ZL,individual,9,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,9,-1,0,shared_2_unit_ending,5,2,,f67r2.61 f67r2.63,a r,4
+ZL,individual,9,-1,0,shared_3_unit_ending,4,1,,f67r2.59,d l y,1
+ZL,individual,10,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,10,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.61,a r,4
+ZL,individual,10,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,individual,11,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,11,-1,0,shared_2_unit_ending,5,3,,f67r2.53 f67r2.61 f67r2.63,a r,4
+ZL,individual,11,-1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+ZL,individual,12,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,12,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.63,a r,4
+ZL,individual,12,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+ZL,individual,1,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,1,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+ZL,individual,1,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,individual,2,-1,1,nine_complete_names,9,1,1,f67r2.53,,
+ZL,individual,2,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,2,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,individual,3,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,3,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.61,t y,3
+ZL,individual,3,-1,1,shared_3_unit_ending,4,1,,f67r2.53,h c d,1
+ZL,individual,4,-1,1,nine_complete_names,9,1,1,f67r2.61,,
+ZL,individual,4,-1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+ZL,individual,4,-1,1,shared_3_unit_ending,4,1,,f67r2.54,a s y,1
+ZL,individual,5,-1,1,nine_complete_names,9,1,1,f67r2.53,,
+ZL,individual,5,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+ZL,individual,5,-1,1,shared_3_unit_ending,4,1,,f67r2.55,o t y,2
+ZL,individual,6,-1,1,nine_complete_names,9,1,1,f67r2.60,,
+ZL,individual,6,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,6,-1,1,shared_3_unit_ending,4,1,,f67r2.56,l o t,1
+ZL,individual,7,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,7,-1,1,shared_2_unit_ending,5,2,,f67r2.59 f67r2.61,t y,3
+ZL,individual,7,-1,1,shared_3_unit_ending,4,1,,f67r2.57,a t o,1
+ZL,individual,8,-1,1,nine_complete_names,9,0,0,,,
+ZL,individual,8,-1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+ZL,individual,8,-1,1,shared_3_unit_ending,4,1,,f67r2.58,o h c,1
+ZL,individual,9,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,9,-1,1,shared_2_unit_ending,5,3,,f67r2.55 f67r2.59 f67r2.61,t y,3
+ZL,individual,9,-1,1,shared_3_unit_ending,4,1,,f67r2.59,c t y,1
+ZL,individual,10,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+ZL,individual,10,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,10,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+ZL,individual,11,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,11,-1,1,shared_2_unit_ending,5,2,,f67r2.57 f67r2.62,t o,2
+ZL,individual,11,-1,1,shared_3_unit_ending,4,1,,f67r2.53,h c d,1
+ZL,individual,12,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+ZL,individual,12,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+ZL,individual,12,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,grouped,1,1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,1,1,0,shared_2_unit_ending,5,4,,f67r2.52 f67r2.53 f67r2.61 f67r2.63,a r,4
+IT,grouped,1,1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+IT,grouped,2,1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,2,1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.63,a r,4
+IT,grouped,2,1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,grouped,3,1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,3,1,0,shared_2_unit_ending,5,2,,f67r2.61 f67r2.63,a r,4
+IT,grouped,3,1,0,shared_3_unit_ending,4,1,,f67r2.59,d y y,1
+IT,grouped,4,1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,4,1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+IT,grouped,4,1,0,shared_3_unit_ending,4,1,,f67r2.58,a l g,1
+IT,grouped,5,1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,5,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+IT,grouped,5,1,0,shared_3_unit_ending,4,1,,f67r2.57,r d y,1
+IT,grouped,6,1,0,nine_complete_names,9,0,0,,,
+IT,grouped,6,1,0,shared_2_unit_ending,5,1,,f67r2.52,a r,4
+IT,grouped,6,1,0,shared_3_unit_ending,4,1,,f67r2.56,i i n,1
+IT,grouped,7,1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,7,1,0,shared_2_unit_ending,5,1,,f67r2.55,a l,2
+IT,grouped,7,1,0,shared_3_unit_ending,4,1,,f67r2.55,d a l,2
+IT,grouped,8,1,0,nine_complete_names,9,1,1,f67r2.58,,
+IT,grouped,8,1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+IT,grouped,8,1,0,shared_3_unit_ending,4,1,,f67r2.54,d a l,2
+IT,grouped,9,1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,9,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+IT,grouped,9,1,0,shared_3_unit_ending,4,1,,f67r2.53,d a r,2
+IT,grouped,10,1,0,nine_complete_names,9,1,1,f67r2.61,,
+IT,grouped,10,1,0,shared_2_unit_ending,5,2,,f67r2.54 f67r2.55,a l,2
+IT,grouped,10,1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+IT,grouped,11,1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,11,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.63,a r,4
+IT,grouped,11,1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+IT,grouped,12,1,0,nine_complete_names,9,1,1,f67r2.58,,
+IT,grouped,12,1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.53,a r,4
+IT,grouped,12,1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,grouped,1,1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,1,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,1,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,grouped,2,1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,2,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,2,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,grouped,3,1,1,nine_complete_names,9,1,1,f67r2.53,,
+IT,grouped,3,1,1,shared_2_unit_ending,5,3,,f67r2.55 f67r2.59 f67r2.61,t y,3
+IT,grouped,3,1,1,shared_3_unit_ending,4,1,,f67r2.59,ch t y,1
+IT,grouped,4,1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,4,1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+IT,grouped,4,1,1,shared_3_unit_ending,4,1,,f67r2.58,d o ch,1
+IT,grouped,5,1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,5,1,1,shared_2_unit_ending,5,2,,f67r2.59 f67r2.61,t y,3
+IT,grouped,5,1,1,shared_3_unit_ending,4,1,,f67r2.57,a t o,1
+IT,grouped,6,1,1,nine_complete_names,9,0,0,,,
+IT,grouped,6,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,6,1,1,shared_3_unit_ending,4,1,,f67r2.56,l o t,1
+IT,grouped,7,1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,7,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+IT,grouped,7,1,1,shared_3_unit_ending,4,1,,f67r2.55,o t y,2
+IT,grouped,8,1,1,nine_complete_names,9,1,1,f67r2.58,,
+IT,grouped,8,1,1,shared_2_unit_ending,5,2,,f67r2.57 f67r2.62,t o,2
+IT,grouped,8,1,1,shared_3_unit_ending,4,1,,f67r2.54,a s y,1
+IT,grouped,9,1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,9,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.61,t y,3
+IT,grouped,9,1,1,shared_3_unit_ending,4,1,,f67r2.53,o ch d,1
+IT,grouped,10,1,1,nine_complete_names,9,1,1,f67r2.61,,
+IT,grouped,10,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,10,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,grouped,11,1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,11,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+IT,grouped,11,1,1,shared_3_unit_ending,4,1,,f67r2.53,o ch d,1
+IT,grouped,12,1,1,nine_complete_names,9,1,1,f67r2.53,,
+IT,grouped,12,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,12,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,grouped,1,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,1,-1,0,shared_2_unit_ending,5,3,,f67r2.52 f67r2.53 f67r2.63,a r,4
+IT,grouped,1,-1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+IT,grouped,2,-1,0,nine_complete_names,9,0,0,,,
+IT,grouped,2,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.53,a r,4
+IT,grouped,2,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,grouped,3,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,3,-1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+IT,grouped,3,-1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+IT,grouped,4,-1,0,nine_complete_names,9,1,1,f67r2.58,,
+IT,grouped,4,-1,0,shared_2_unit_ending,5,2,,f67r2.54 f67r2.55,a l,2
+IT,grouped,4,-1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+IT,grouped,5,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,5,-1,0,shared_2_unit_ending,5,1,,f67r2.55,a l,2
+IT,grouped,5,-1,0,shared_3_unit_ending,4,1,,f67r2.55,d a l,2
+IT,grouped,6,-1,0,nine_complete_names,9,0,0,,,
+IT,grouped,6,-1,0,shared_2_unit_ending,5,1,,f67r2.52,a r,4
+IT,grouped,6,-1,0,shared_3_unit_ending,4,1,,f67r2.56,i i n,1
+IT,grouped,7,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,7,-1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+IT,grouped,7,-1,0,shared_3_unit_ending,4,1,,f67r2.57,r d y,1
+IT,grouped,8,-1,0,nine_complete_names,9,1,1,f67r2.58,,
+IT,grouped,8,-1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+IT,grouped,8,-1,0,shared_3_unit_ending,4,1,,f67r2.58,a l g,1
+IT,grouped,9,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,9,-1,0,shared_2_unit_ending,5,2,,f67r2.61 f67r2.63,a r,4
+IT,grouped,9,-1,0,shared_3_unit_ending,4,1,,f67r2.59,d y y,1
+IT,grouped,10,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,10,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.61,a r,4
+IT,grouped,10,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,grouped,11,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,11,-1,0,shared_2_unit_ending,5,3,,f67r2.53 f67r2.61 f67r2.63,a r,4
+IT,grouped,11,-1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+IT,grouped,12,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,12,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.63,a r,4
+IT,grouped,12,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,grouped,1,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,1,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+IT,grouped,1,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,grouped,2,-1,1,nine_complete_names,9,1,1,f67r2.53,,
+IT,grouped,2,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,2,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,grouped,3,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,3,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.61,t y,3
+IT,grouped,3,-1,1,shared_3_unit_ending,4,1,,f67r2.53,o ch d,1
+IT,grouped,4,-1,1,nine_complete_names,9,1,1,f67r2.58,,
+IT,grouped,4,-1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+IT,grouped,4,-1,1,shared_3_unit_ending,4,1,,f67r2.54,a s y,1
+IT,grouped,5,-1,1,nine_complete_names,9,1,1,f67r2.53,,
+IT,grouped,5,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+IT,grouped,5,-1,1,shared_3_unit_ending,4,1,,f67r2.55,o t y,2
+IT,grouped,6,-1,1,nine_complete_names,9,0,0,,,
+IT,grouped,6,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,6,-1,1,shared_3_unit_ending,4,1,,f67r2.56,l o t,1
+IT,grouped,7,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,7,-1,1,shared_2_unit_ending,5,2,,f67r2.59 f67r2.61,t y,3
+IT,grouped,7,-1,1,shared_3_unit_ending,4,1,,f67r2.57,a t o,1
+IT,grouped,8,-1,1,nine_complete_names,9,1,1,f67r2.58,,
+IT,grouped,8,-1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+IT,grouped,8,-1,1,shared_3_unit_ending,4,1,,f67r2.58,d o ch,1
+IT,grouped,9,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,9,-1,1,shared_2_unit_ending,5,3,,f67r2.55 f67r2.59 f67r2.61,t y,3
+IT,grouped,9,-1,1,shared_3_unit_ending,4,1,,f67r2.59,ch t y,1
+IT,grouped,10,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,grouped,10,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,10,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,grouped,11,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,11,-1,1,shared_2_unit_ending,5,2,,f67r2.57 f67r2.62,t o,2
+IT,grouped,11,-1,1,shared_3_unit_ending,4,1,,f67r2.53,o ch d,1
+IT,grouped,12,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,grouped,12,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,grouped,12,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,individual,1,1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,1,1,0,shared_2_unit_ending,5,4,,f67r2.52 f67r2.53 f67r2.61 f67r2.63,a r,4
+IT,individual,1,1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+IT,individual,2,1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,2,1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.63,a r,4
+IT,individual,2,1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,individual,3,1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,3,1,0,shared_2_unit_ending,5,2,,f67r2.61 f67r2.63,a r,4
+IT,individual,3,1,0,shared_3_unit_ending,4,1,,f67r2.59,d y y,1
+IT,individual,4,1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,4,1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+IT,individual,4,1,0,shared_3_unit_ending,4,1,,f67r2.58,a l g,1
+IT,individual,5,1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,5,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+IT,individual,5,1,0,shared_3_unit_ending,4,1,,f67r2.57,r d y,1
+IT,individual,6,1,0,nine_complete_names,9,1,1,f67r2.60,,
+IT,individual,6,1,0,shared_2_unit_ending,5,1,,f67r2.52,a r,4
+IT,individual,6,1,0,shared_3_unit_ending,4,1,,f67r2.56,i i n,1
+IT,individual,7,1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,7,1,0,shared_2_unit_ending,5,1,,f67r2.55,a l,2
+IT,individual,7,1,0,shared_3_unit_ending,4,1,,f67r2.55,d a l,2
+IT,individual,8,1,0,nine_complete_names,9,0,0,,,
+IT,individual,8,1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+IT,individual,8,1,0,shared_3_unit_ending,4,1,,f67r2.54,d a l,2
+IT,individual,9,1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,9,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+IT,individual,9,1,0,shared_3_unit_ending,4,1,,f67r2.53,d a r,2
+IT,individual,10,1,0,nine_complete_names,9,1,1,f67r2.60,,
+IT,individual,10,1,0,shared_2_unit_ending,5,2,,f67r2.54 f67r2.55,a l,2
+IT,individual,10,1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+IT,individual,11,1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,11,1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.63,a r,4
+IT,individual,11,1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+IT,individual,12,1,0,nine_complete_names,9,0,0,,,
+IT,individual,12,1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.53,a r,4
+IT,individual,12,1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,individual,1,1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,1,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,1,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,individual,2,1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,2,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,2,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,individual,3,1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,3,1,1,shared_2_unit_ending,5,3,,f67r2.55 f67r2.59 f67r2.61,t y,3
+IT,individual,3,1,1,shared_3_unit_ending,4,1,,f67r2.59,c t y,1
+IT,individual,4,1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,4,1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+IT,individual,4,1,1,shared_3_unit_ending,4,1,,f67r2.58,o h c,1
+IT,individual,5,1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,5,1,1,shared_2_unit_ending,5,2,,f67r2.59 f67r2.61,t y,3
+IT,individual,5,1,1,shared_3_unit_ending,4,1,,f67r2.57,a t o,1
+IT,individual,6,1,1,nine_complete_names,9,1,1,f67r2.60,,
+IT,individual,6,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,6,1,1,shared_3_unit_ending,4,1,,f67r2.56,l o t,1
+IT,individual,7,1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,7,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+IT,individual,7,1,1,shared_3_unit_ending,4,1,,f67r2.55,o t y,2
+IT,individual,8,1,1,nine_complete_names,9,0,0,,,
+IT,individual,8,1,1,shared_2_unit_ending,5,2,,f67r2.57 f67r2.62,t o,2
+IT,individual,8,1,1,shared_3_unit_ending,4,1,,f67r2.54,a s y,1
+IT,individual,9,1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,9,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.61,t y,3
+IT,individual,9,1,1,shared_3_unit_ending,4,1,,f67r2.53,h c d,1
+IT,individual,10,1,1,nine_complete_names,9,1,1,f67r2.60,,
+IT,individual,10,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,10,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,individual,11,1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,11,1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+IT,individual,11,1,1,shared_3_unit_ending,4,1,,f67r2.53,h c d,1
+IT,individual,12,1,1,nine_complete_names,9,0,0,,,
+IT,individual,12,1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,12,1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,individual,1,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,1,-1,0,shared_2_unit_ending,5,3,,f67r2.52 f67r2.53 f67r2.63,a r,4
+IT,individual,1,-1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+IT,individual,2,-1,0,nine_complete_names,9,1,1,f67r2.60,,
+IT,individual,2,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.53,a r,4
+IT,individual,2,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,individual,3,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,3,-1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+IT,individual,3,-1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+IT,individual,4,-1,0,nine_complete_names,9,1,1,f67r2.61,,
+IT,individual,4,-1,0,shared_2_unit_ending,5,2,,f67r2.54 f67r2.55,a l,2
+IT,individual,4,-1,0,shared_3_unit_ending,4,2,,f67r2.54 f67r2.55,d a l,2
+IT,individual,5,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,5,-1,0,shared_2_unit_ending,5,1,,f67r2.55,a l,2
+IT,individual,5,-1,0,shared_3_unit_ending,4,1,,f67r2.55,d a l,2
+IT,individual,6,-1,0,nine_complete_names,9,1,1,f67r2.60,,
+IT,individual,6,-1,0,shared_2_unit_ending,5,1,,f67r2.52,a r,4
+IT,individual,6,-1,0,shared_3_unit_ending,4,1,,f67r2.56,i i n,1
+IT,individual,7,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,7,-1,0,shared_2_unit_ending,5,2,,f67r2.53 f67r2.61,a r,4
+IT,individual,7,-1,0,shared_3_unit_ending,4,1,,f67r2.57,r d y,1
+IT,individual,8,-1,0,nine_complete_names,9,0,0,,,
+IT,individual,8,-1,0,shared_2_unit_ending,5,1,,f67r2.54,a l,2
+IT,individual,8,-1,0,shared_3_unit_ending,4,1,,f67r2.58,a l g,1
+IT,individual,9,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,9,-1,0,shared_2_unit_ending,5,2,,f67r2.61 f67r2.63,a r,4
+IT,individual,9,-1,0,shared_3_unit_ending,4,1,,f67r2.59,d y y,1
+IT,individual,10,-1,0,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,10,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.61,a r,4
+IT,individual,10,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,individual,11,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,11,-1,0,shared_2_unit_ending,5,3,,f67r2.53 f67r2.61 f67r2.63,a r,4
+IT,individual,11,-1,0,shared_3_unit_ending,4,2,,f67r2.53 f67r2.63,d a r,2
+IT,individual,12,-1,0,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,12,-1,0,shared_2_unit_ending,5,2,,f67r2.52 f67r2.63,a r,4
+IT,individual,12,-1,0,shared_3_unit_ending,4,1,,f67r2.52,e a r,1
+IT,individual,1,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,1,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+IT,individual,1,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,individual,2,-1,1,nine_complete_names,9,1,1,f67r2.60,,
+IT,individual,2,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,2,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,individual,3,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,3,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.61,t y,3
+IT,individual,3,-1,1,shared_3_unit_ending,4,1,,f67r2.53,h c d,1
+IT,individual,4,-1,1,nine_complete_names,9,1,1,f67r2.61,,
+IT,individual,4,-1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+IT,individual,4,-1,1,shared_3_unit_ending,4,1,,f67r2.54,a s y,1
+IT,individual,5,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,5,-1,1,shared_2_unit_ending,5,2,,f67r2.55 f67r2.59,t y,3
+IT,individual,5,-1,1,shared_3_unit_ending,4,1,,f67r2.55,o t y,2
+IT,individual,6,-1,1,nine_complete_names,9,1,1,f67r2.60,,
+IT,individual,6,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,6,-1,1,shared_3_unit_ending,4,1,,f67r2.56,l o t,1
+IT,individual,7,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,7,-1,1,shared_2_unit_ending,5,2,,f67r2.59 f67r2.61,t y,3
+IT,individual,7,-1,1,shared_3_unit_ending,4,1,,f67r2.57,a t o,1
+IT,individual,8,-1,1,nine_complete_names,9,0,0,,,
+IT,individual,8,-1,1,shared_2_unit_ending,5,1,,f67r2.54,s y,1
+IT,individual,8,-1,1,shared_3_unit_ending,4,1,,f67r2.58,o h c,1
+IT,individual,9,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,9,-1,1,shared_2_unit_ending,5,3,,f67r2.55 f67r2.59 f67r2.61,t y,3
+IT,individual,9,-1,1,shared_3_unit_ending,4,1,,f67r2.59,c t y,1
+IT,individual,10,-1,1,nine_complete_names,9,1,1,f67r2.55,,
+IT,individual,10,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,10,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1
+IT,individual,11,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,11,-1,1,shared_2_unit_ending,5,2,,f67r2.57 f67r2.62,t o,2
+IT,individual,11,-1,1,shared_3_unit_ending,4,1,,f67r2.53,h c d,1
+IT,individual,12,-1,1,nine_complete_names,9,1,1,f67r2.57,,
+IT,individual,12,-1,1,shared_2_unit_ending,5,1,,f67r2.52,o q,1
+IT,individual,12,-1,1,shared_3_unit_ending,4,1,,f67r2.52,t o q,1

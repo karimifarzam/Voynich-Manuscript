@@ -1,0 +1,2 @@
+design,edition,strata,panels,distinct_physical_leaves,panel_caption_types,local_types_found,local_prose_occurrences,observed_pct,other_panels_only_pct,permutation_mean_pct,difference_pp,null_low_pct,null_high_pct,assignments,assignments_at_least_observed,upper_p
+synthetic,IT,1,4,4,8,8,8,100.0,50.0,62.5,37.5,50.0,100.0,24,1,0.0416667

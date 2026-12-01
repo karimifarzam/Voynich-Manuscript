@@ -1,0 +1,9 @@
+edition,parsing,direction,total_loci,eligible_loci,correct_sign_sets,wrong_sign_sets,max_joint_signs,maximizing_locus_sets,synthetic_positive
+ZL,grouped,forward,298,270,4,49,1,13,10
+ZL,grouped,reverse,298,270,5,51,2,5,10
+ZL,constituent,forward,298,270,4,41,1,10,10
+ZL,constituent,reverse,298,270,5,42,2,3,10
+IT,grouped,forward,298,294,6,55,2,11,10
+IT,grouped,reverse,298,294,7,57,2,12,10
+IT,constituent,forward,298,294,6,46,2,4,10
+IT,constituent,reverse,298,294,7,47,2,6,10

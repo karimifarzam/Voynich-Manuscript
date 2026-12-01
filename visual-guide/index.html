@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>The Voynich Manuscript Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: full-width bands on alternating neutral grounds, one idea and one visual per band,
+   a 980px reading column, oversized headlines, a single green accent taken from the earlier guide. */
+:root{
+  --bg:#fbfbfd; --alt:#f5f5f7; --card:#ffffff; --fg:#1d1d1f; --fg2:#6e6e73; --line:#d2d2d7;
+  --accent:#1f6b5a; --accent-soft:#e3f0ec; --track:#e8e8ed; --grid:#e3e3e8;
+  --s1:#257de0; --s2:#f47230; --warn:#9a4a1c;
+  --hero-bg:#0b0f0e; --hero-fg:#f5f5f7; --hero-fg2:#c7c9c8;
+  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Inter,Arial,sans-serif;
+  --text:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#000000; --alt:#0d0d0f; --card:#1c1c1e; --fg:#f5f5f7; --fg2:#a1a1a6; --line:#38383d;
+  --accent:#58c7a9; --accent-soft:#12302a; --track:#2c2c2e; --grid:#2a2a2d;
+  --s1:#338ced; --s2:#e76624; --warn:#e39a6b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#000000; --alt:#0d0d0f; --card:#1c1c1e; --fg:#f5f5f7; --fg2:#a1a1a6; --line:#38383d;
+  --accent:#58c7a9; --accent-soft:#12302a; --track:#2c2c2e; --grid:#2a2a2d;
+  --s1:#338ced; --s2:#e76624; --warn:#e39a6b; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--text);font-size:17px;line-height:1.47;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(64px,10vw,120px)} .band.alt{background:var(--alt)}
+.eyebrow{font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 .6rem}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.022em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.6rem,7.4vw,5rem);line-height:1.04}
+h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.07}
+h3{font-size:1.32rem;line-height:1.2;letter-spacing:-.012em}
+.lede{font-size:clamp(1.15rem,2.2vw,1.45rem);line-height:1.38;color:var(--fg2);max-width:36em;margin:1.1rem 0 0;font-weight:400}
+p{margin:.7rem 0 0;max-width:40em} .small{font-size:.86rem;color:var(--fg2)} .small a{font-weight:500}
+code{font-family:var(--mono);font-size:.92em;background:var(--track);padding:.08em .34em;border-radius:5px}
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:1.4rem;align-items:center;height:48px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{color:var(--fg);font-size:.8rem;opacity:.82} nav a:hover{opacity:1;text-decoration:none} nav .brand{font-weight:600;opacity:1;margin-right:auto;padding-right:1rem}
+/* hero */
+.hero{position:relative;background:var(--hero-bg);color:var(--hero-fg);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%;opacity:.5}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,14,.35),rgba(11,15,14,.55) 45%,var(--hero-bg) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-block:clamp(90px,16vw,190px) clamp(56px,8vw,96px)}
+.hero .eyebrow{color:#8fdcc6} .hero .lede{color:var(--hero-fg2)} .hero .small{color:var(--hero-fg2)} .hero a{color:#8fdcc6}
+/* grids */
+.grid{display:grid;gap:18px;margin-top:2.6rem} .g4{grid-template-columns:repeat(4,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+.grid>*{min-width:0}
+@media (max-width:860px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.g3,.g2{grid-template-columns:1fr}}
+.stat b{display:block;white-space:nowrap;font-family:var(--display);font-size:clamp(1.75rem,4vw,2.7rem);font-weight:600;letter-spacing:-.03em;line-height:1.05;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:.5rem;color:var(--fg2);font-size:.95rem}
+.tile{background:var(--card);border-radius:22px;overflow:hidden} .alt .tile{background:var(--card)} .band:not(.alt) .tile{background:var(--alt)}
+.tile .pad{padding:20px 22px 22px} .tile img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.tile h3{font-size:1.08rem} .tile p{font-size:.93rem;color:var(--fg2);margin-top:.35rem}
+figure{margin:2.6rem 0 0} figure img{display:block;width:100%;border-radius:22px} figcaption{margin-top:.8rem;font-size:.86rem;color:var(--fg2);max-width:46em}
+/* timeline */
+.time{margin-top:2.6rem;border-top:1px solid var(--line)} .time div{display:grid;grid-template-columns:9.5rem 1fr;gap:1.2rem;padding:1.05rem 0;border-bottom:1px solid var(--line)}
+.time dt,.time .when{font-family:var(--display);font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent)} .time .what b{display:block} .time .what span{color:var(--fg2);font-size:.95rem}
+@media (max-width:600px){.time div{grid-template-columns:1fr;gap:.2rem}}
+/* charts */
+.chart{background:var(--card);border-radius:22px;padding:26px 26px 22px;margin-top:2.2rem} .band:not(.alt) .chart{background:var(--alt)}
+.chart h3{font-size:1.02rem;letter-spacing:0} .chart .sub{font-size:.86rem;color:var(--fg2);margin:.25rem 0 1.1rem;max-width:none}
+.legend{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.84rem;color:var(--fg2);margin-bottom:.9rem} .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.42rem;vertical-align:-1px}
+.rows{display:grid;gap:14px} .row{display:grid;grid-template-columns:minmax(8rem,15rem) 1fr;gap:14px;align-items:center}
+.row .name{font-size:.93rem} .bars{display:grid;gap:4px}
+.bar{display:grid;grid-template-columns:1fr 3.6rem;gap:10px;align-items:center} .bar .trk{position:relative;height:12px}
+.bar .fill{position:absolute;left:0;top:0;height:12px;border-radius:0 4px 4px 0;min-width:2px}
+.bar .val{font-size:.84rem;font-variant-numeric:tabular-nums;color:var(--fg)}
+@media (max-width:600px){.row{grid-template-columns:1fr;gap:6px}.chart{padding:20px 16px}}
+svg text{font-family:var(--text);fill:var(--fg2);font-size:12px} svg .lab{fill:var(--fg);font-weight:500}
+.svgbox{overflow-x:auto} .svgbox svg{display:block;width:100%;min-width:520px;height:auto}
+details{margin-top:1rem;font-size:.86rem} summary{cursor:pointer;color:var(--accent);font-weight:500} table{border-collapse:collapse;margin-top:.7rem;font-variant-numeric:tabular-nums} th,td{padding:.32rem .8rem .32rem 0;text-align:left;border-bottom:1px solid var(--line);font-weight:400} th{color:var(--fg2);font-size:.8rem}
+.tablebox{overflow-x:auto}
+#tip{position:fixed;z-index:20;pointer-events:none;background:var(--fg);color:var(--bg);font-size:.8rem;padding:.42rem .62rem;border-radius:9px;max-width:16rem;line-height:1.3}
+/* test cards */
+.test{background:var(--card);border-radius:22px;padding:24px} .band:not(.alt) .test{background:var(--alt)}
+.test .q{font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--fg2)} .test h3{margin-top:.45rem;font-size:1.16rem} .test p{font-size:.93rem;color:var(--fg2)}
+.pair{margin-top:1rem;display:grid;gap:6px} .pair div{display:grid;grid-template-columns:5.6rem 1fr 3.4rem;gap:8px;align-items:center;font-size:.8rem;color:var(--fg2)}
+.pair .trk{height:10px;background:var(--track);border-radius:5px;overflow:hidden} .pair .trk i{display:block;height:10px;border-radius:5px;background:var(--fg2)} .pair .real i{background:var(--accent)} .pair b{color:var(--fg);font-weight:500;font-variant-numeric:tabular-nums}
+.verdict{display:inline-block;margin-top:.9rem;font-size:.78rem;font-weight:600;padding:.22rem .6rem;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+/* explanations */
+.seg{display:inline-flex;background:var(--track);border-radius:11px;padding:3px;margin-top:2rem;flex-wrap:wrap}
+.seg button{font:inherit;font-size:.88rem;border:0;background:transparent;color:var(--fg);padding:.48rem .95rem;border-radius:9px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--card);box-shadow:0 1px 4px rgba(0,0,0,.14);font-weight:600}
+.opt{background:var(--card);border-radius:26px;padding:clamp(22px,4vw,38px);margin-top:18px} .band:not(.alt) .opt{background:var(--alt)}
+.opt .head{display:flex;gap:1.2rem;align-items:baseline;flex-wrap:wrap} .opt .rank{font-family:var(--display);font-size:.84rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.opt h3{font-size:clamp(1.4rem,3vw,1.9rem);margin-top:.3rem}
+.weight{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;margin-top:1.1rem} .weight .trk{height:14px;background:var(--track);border-radius:7px;overflow:hidden} .weight .trk i{display:block;height:14px;background:var(--accent);border-radius:7px;transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.weight b{font-family:var(--display);font-size:1.5rem;font-weight:600;font-variant-numeric:tabular-nums;min-width:3.6rem;text-align:right}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:1.3rem} .cols>*{min-width:0} @media (max-width:700px){.cols{grid-template-columns:1fr}}
+.cols h4{margin:0;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--fg2);font-weight:600} .cols ul{margin:.5rem 0 0;padding-left:1.1rem} .cols li{font-size:.95rem;margin-top:.4rem}
+.witness{margin-top:1.3rem;padding-top:1.1rem;border-top:1px solid var(--line);font-size:.93rem;color:var(--fg2)} .witness b{color:var(--fg)}
+.other{margin-top:18px;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;font-size:.95rem;color:var(--fg2)} .other b{font-family:var(--display);font-size:1.1rem;color:var(--fg);font-variant-numeric:tabular-nums}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px} .compare img{aspect-ratio:1/1;object-fit:cover;border-radius:16px;width:100%;display:block}
+.list{margin-top:2rem;border-top:1px solid var(--line)} .list details{margin:0;padding:1rem 0;border-bottom:1px solid var(--line);font-size:1rem} .list summary{color:var(--fg);font-weight:600;font-family:var(--display);font-size:1.08rem} .list p{color:var(--fg2);font-size:.95rem}
+.refs{columns:2;column-gap:40px;margin-top:2rem;font-size:.9rem;padding-left:1.1rem} .refs li{break-inside:avoid;margin-bottom:.55rem;color:var(--fg2)} @media (max-width:700px){.refs{columns:1}}
+footer{padding-block:40px 56px;border-top:1px solid var(--line);font-size:.82rem;color:var(--fg2)}
+@media (prefers-reduced-motion: reduce){.weight .trk i{transition:none} html{scroll-behavior:auto}}
+html{scroll-behavior:smooth} section[id]{scroll-margin-top:60px}
+</style>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a class="brand" href="#top">Voynich Manuscript</a>
+  <a href="#book">The book</a><a href="#writing">The writing</a><a href="#page">The page</a><a href="#tests">New tests</a><a href="#explanations">Three explanations</a><a href="#sources">Sources</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <img src="img/hero.jpg" alt="Folio 33v of the Voynich Manuscript: two large flower heads above lines of unread script">
+  <div class="wrap">
+    <p class="eyebrow">Beinecke MS 408 · Research notebook</p>
+    <h1>The book nobody can read.</h1>
+    <p class="lede">Six centuries old, about 240 pages, written in a script found nowhere else. This guide shows what has been measured, what failed, and the three explanations still standing.</p>
+    <p class="small" style="margin-top:1.6rem">Evidence current to 1 December 2026 · Folio 33v, Yale University Library · <a href="https://collections.library.yale.edu/catalog/2002046">See the original</a></p>
+  </div>
+</header>
+
+<section class="band" id="glance"><div class="wrap">
+  <p class="eyebrow">At a glance</p>
+  <h2>Securely medieval. Still unread.</h2>
+  <div class="grid g4">
+    <div class="stat"><b>1404–1438</b><span>Radiocarbon range of the calfskin, at 95% confidence</span></div>
+    <div class="stat"><b>102</b><span>Leaves surviving of 116 numbered</span></div>
+    <div class="stat"><b>≈38,000</b><span>Words, in about 8,000 distinct spellings</span></div>
+    <div class="stat"><b>0</b><span>Words with an accepted translation</span></div>
+  </div>
+  <p class="small" style="margin-top:2rem">The date is for the parchment. The ink of the text and the drawings is the same iron-gall ink. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/knowledge-base/01-physical.md">Physical evidence, with sources</a></p>
+</div></section>
+
+<section class="band alt" id="book"><div class="wrap">
+  <p class="eyebrow">The book</p>
+  <h2>Six kinds of page.</h2>
+  <p class="lede">The names describe the pictures. The writing supplies no titles that anyone can verify.</p>
+  <div class="grid g3">
+    <div class="tile"><img src="img/herbal.jpg" alt="A single large plant drawn from root to flower"><div class="pad"><h3>Herbal</h3><p>129 panels. One plant to a page, text fitted around it.</p></div></div>
+    <div class="tile"><img src="img/zodiac.jpg" alt="A wheel of small figures around a crossbowman"><div class="pad"><h3>Zodiac</h3><p>12 wheels. Thirty labelled figures ring each sign.</p></div></div>
+    <div class="tile"><img src="img/bathing.jpg" alt="Small nude figures standing in green pools"><div class="pad"><h3>Bathing</h3><p>19 faces. Figures in pools joined by tubes.</p></div></div>
+    <div class="tile"><img src="img/cosmological.jpg" alt="A circular diagram with stars and winding arms"><div class="pad"><h3>Cosmological</h3><p>Wheels, stars and a nine-part foldout.</p></div></div>
+    <div class="tile"><img src="img/pharmaceutical.jpg" alt="Rows of plant parts beside tall containers"><div class="pad"><h3>Pharmaceutical</h3><p>16 panels. Plant parts lined up beside jars.</p></div></div>
+    <div class="tile"><img src="img/starred.jpg" alt="Dense paragraphs with small stars in the margin"><div class="pad"><h3>Starred paragraphs</h3><p>23 faces of short entries, each marked by a star.</p></div></div>
+  </div>
+  <dl class="time" aria-label="What can be dated and traced">
+    <div><dt class="when">1404–1438</dt><dd class="what" style="margin:0"><b>The parchment</b><span>Four leaves sampled at the University of Arizona in 2009.</span></dd></div>
+    <div><dt class="when">1608–1622</dt><dd class="what" style="margin:0"><b>A name on the first page</b><span>Jakub Horčický of Tepenec, imperial pharmacist in Prague. The earliest secure owner.</span></dd></div>
+    <div><dt class="when">1639</dt><dd class="what" style="margin:0"><b>A letter asking for help</b><span>Georg Baresch writes to Athanasius Kircher about a book in unknown writing.</span></dd></div>
+    <div><dt class="when">1665</dt><dd class="what" style="margin:0"><b>Sent to Rome</b><span>Johannes Marcus Marci passes the book to Kircher and repeats a rumour that Rudolf II paid 600 ducats for it.</span></dd></div>
+    <div><dt class="when">1912 → 1969</dt><dd class="what" style="margin:0"><b>Voynich, Kraus, Yale</b><span>Bought from the Jesuits by Wilfrid Voynich, sold in 1961, given to Yale in 1969.</span></dd></div>
+  </dl>
+  <p class="small" style="margin-top:1.2rem">Nothing documents the book before Prague. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/knowledge-base/02-provenance-claims.md">Ownership, link by link</a></p>
+</div></section>
+
+<section class="band" id="writing"><div class="wrap">
+  <p class="eyebrow">The writing</p>
+  <h2>It looks like language. It does not behave like one.</h2>
+  <p class="lede">The letters below are EVA, a modern way of typing the shapes. They assign no sounds.</p>
+  <div class="grid g3">
+    <div class="stat"><b>1.9–2.6</b><span>Bits needed to guess the next character. Every one of 311 language samples needs 2.8 or more.</span></div>
+    <div class="stat"><b>&lt;1%</b><span>Of a word's identity is predicted by the word before it. Ordinary prose manages 2–10%.</span></div>
+    <div class="stat"><b>≈70%</b><span>Of distinct spellings occur exactly once. No published generator or cipher reaches that.</span></div>
+  </div>
+  <p class="small" style="margin-top:2rem">Sources: <a href="https://arxiv.org/abs/2010.14697">Lindemann and Bowern</a>, <a href="https://arxiv.org/abs/2608.17096">Rozanova and Temerev</a>, <a href="https://bootloops.ai/voynich.pdf">Schwartz</a>. The last two are 2026 preprints.</p>
+</div></section>
+
+<section class="band alt" id="page"><div class="wrap">
+  <p class="eyebrow">The page</p>
+  <h2>The words were fitted to the page.</h2>
+  <p class="lede">The last sign of a word helps predict the first sign of the next. That link exists only between words written side by side.</p>
+  <figure><img src="img/stems.jpg" alt="Lines of script on folio 33v interrupted by two flower stems">
+    <figcaption>Folio 33v. Each line passes two flower stems. Words on either side of a stem are neighbours in reading order, but they behave as strangers.</figcaption></figure>
+  <div class="chart"><h3>How much the end of one word tells you about the start of the next</h3>
+    <p class="sub">Shared information in bits, after subtracting a same-page shuffle. Hover or tap a bar for the count.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Zandbergen–Landini edition</span><span><i style="background:var(--s2)"></i>Takahashi edition</span></div>
+    <div class="rows" id="c-boundary"></div>
+    <details><summary>View as table</summary><div class="tablebox" id="t-boundary"></div></details>
+  </div>
+  <div class="chart"><h3>The link fades with distance</h3>
+    <p class="sub">The same measure against the measured gap between two words. One character is about 9 pixels wide.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Zandbergen–Landini</span><span><i style="background:var(--s2)"></i>Takahashi</span></div>
+    <div class="svgbox" id="c-distance"></div>
+    <details><summary>View as table</summary><div class="tablebox" id="t-distance"></div></details>
+  </div>
+  <div class="chart"><h3>Where a word gets its initial <code>q</code></h3>
+    <p class="sub">Share of words opening <code>ok</code>, <code>ot</code>, <code>op</code> or <code>of</code> that carry a <code>q</code> in front.</p>
+    <div class="rows" id="c-contexts"></div>
+  </div>
+  <p style="margin-top:2rem">A text that exists before it is written out cannot know where a line will end or where a plant will intrude. Sliding each page's layout along its own words 400 times never reproduced the real pattern. Whoever chose these word forms did so while placing them on the page.</p>
+  <p class="small">The link was known from 1976, and three 2026 preprints reported that it stops at line breaks and drawings. This project replicated them in public and added the distances. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/boundaries/README.md">Methods and tables</a> · <a href="https://doi.org/10.1080/01611194.2019.1596998">Smith and Ponzi 2019</a> · <a href="https://voynichizer.com/research/Caniatti_Claude_2026_Voynich_writing_system_v1.pdf">Caniatti and Claude 2026</a></p>
+</div></section>
+
+<section class="band" id="tests"><div class="wrap">
+  <p class="eyebrow">New since the last guide</p>
+  <h2>Seven tests that could have settled it.</h2>
+  <p class="lede">Each was specified before it was scored. Most came back null, and the nulls narrow the field.</p>
+  <div class="grid g2">
+    <div class="test"><span class="q">Does the pattern prove there is no message?</span><h3>No. A modern book keeps its message when the pattern is erased.</h3>
+      <p>A published Voynich-like book hides 608 bytes. Shuffling its words within each page wiped out the neighbour link and every byte still decoded.</p>
+      <div class="pair"><div><span>Link before</span><span class="trk"><i style="width:95%"></i></span><b>0.189</b></div><div class="real"><span>Link after</span><span class="trk"><i style="width:1%"></i></span><b>≈0</b></div></div>
+      <span class="verdict">Pattern and message are separate questions</span></div>
+    <div class="test"><span class="q">Can a small procedure write it?</span><h3>Close up, yes. Everywhere else, no.</h3>
+      <p>A generator trained on even quires matched the link at the closest spaces (0.361 against 0.359 bits). It kept too much at wide spaces and coined too few one-off words.</p>
+      <div class="pair"><div class="real"><span>Manuscript</span><span class="trk"><i style="width:66.3%"></i></span><b>66%</b></div><div><span>Generator</span><span class="trk"><i style="width:40.3%"></i></span><b>40%</b></div></div>
+      <span class="verdict">Share of spellings used once</span></div>
+    <div class="test"><span class="q">Do the starred entries stay on a subject?</span><h3>Words return no more often inside an entry than across a break.</h3>
+      <p>A recipe should repeat its ingredient. Two lines apart, a word returns 0.65% of the time within an entry and 0.69% across one. A simple copier does the same.</p>
+      <div class="pair"><div class="real"><span>Within</span><span class="trk"><i style="width:64.7%"></i></span><b>0.65%</b></div><div><span>Across</span><span class="trk"><i style="width:69%"></i></span><b>0.69%</b></div></div>
+      <span class="verdict">No sign of recipes in the wording</span></div>
+    <div class="test"><span class="q">Do labels point into the text beside them?</span><h3>Slightly. This is the best trace of content.</h3>
+      <p>On 15 matched leaves, about 14% of a panel's caption spellings recur in its own prose, against 10% on comparable panels. The odds of that by chance are about 1 in 20.</p>
+      <div class="pair"><div class="real"><span>Own panel</span><span class="trk"><i style="width:71%"></i></span><b>14%</b></div><div><span>Other panels</span><span class="trk"><i style="width:52%"></i></span><b>10%</b></div></div>
+      <span class="verdict">Weak, and a copier could do it too</span></div>
+    <div class="test"><span class="q">Are plant labels headings?</span><h3>No two labels ever open consecutive entries.</h3>
+      <p>A readable Hebrew herbal lists its pictured plants as headings in order. Across 194 Voynich label positions, not one two-name run matched the paragraph openings.</p>
+      <span class="verdict">Rules out a plain plant index</span></div>
+    <div class="test"><span class="q">Was each word copied from the one above?</span><h3>Not from the word directly above.</h3>
+      <p>A word matches the one physically above it 5.9% of the time, and its neighbours 5.6%. Lines do avoid opening like the line before, at half the chance rate.</p>
+      <span class="verdict">Bounds one kind of copying</span></div>
+  </div>
+  <p class="small" style="margin-top:1.6rem">A seventh test checked the spacing in ink. Two readers could mark stroke endpoints at 12 of 14 disputed word breaks, and a human survey of 47 gaps agreed with the page coordinates (rank correlation 0.62). <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/MECHANISMS.md">Mechanism study</a> · <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/SPACING.md">Spacing study</a> · <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/interpretation/ranking/test/README.md">Entry test</a> · <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/interpretation/purpose/test/README.md">Label test</a></p>
+</div></section>
+
+<section class="band alt" id="explanations"><div class="wrap">
+  <p class="eyebrow">Three explanations</p>
+  <h2>What is it most likely to be?</h2>
+  <p class="lede">The pictures and the writing point in different directions. Choose which evidence to trust and watch the order change.</p>
+  <div class="seg" role="group" aria-label="Evidence to weigh">
+    <button type="button" id="lens-all" aria-pressed="true" data-lens="all">All the evidence</button>
+    <button type="button" id="lens-pictures" aria-pressed="false" data-lens="pictures">Pictures and period books</button>
+    <button type="button" id="lens-writing" aria-pressed="false" data-lens="writing">Tests on the writing</button>
+  </div>
+  <p class="small" id="lens-note" style="margin-top:.9rem"></p>
+
+  <article class="opt" data-opt="rule">
+    <div class="head"><span class="rank">Handbook in form, writing made by rule</span></div>
+    <h3>It was built to look like a medical book. Most of the text was never sentences.</h3>
+    <div class="weight"><span class="trk"><i></i></span><b></b></div>
+    <div class="cols">
+      <div><h4>For</h4><ul><li>Word forms depend on the layout, down to the width of a space.</li><li>Entries do not stay on a subject, and whole words barely predict their neighbours.</li><li>A copy-and-modify process beat every one-key cipher tested on held-out statistics.</li></ul></div>
+      <div><h4>Against</h4><ul><li>No procedure yet reproduces the one-off spellings or the line starts.</li><li>Labels recur slightly more in their own page's prose.</li><li>It does not explain why these pictures were chosen, or for whom.</li></ul></div>
+    </div>
+    <p class="witness"><b>Closest witnesses.</b> Volunteers asked to invent writing reproduce many of its statistics, and a hand-run cipher can make Latin look like it. Neither shows the neighbour rules. <a href="https://ceur-ws.org/Vol-3313/paper4.pdf">Gaskell and Bowern</a> · <a href="https://doi.org/10.1080/01611194.2019.1596999">Timm and Schinner</a> · <a href="https://arxiv.org/abs/2610.34499v2">Zhang and Sheng</a></p>
+  </article>
+
+  <article class="opt" data-opt="handbook">
+    <div class="head"><span class="rank">A working health handbook in a lost notation</span></div>
+    <h3>Plants, baths and the calendar, written in a system whose readers died out.</h3>
+    <div class="weight"><span class="trk"><i></i></span><b></b></div>
+    <div class="cols">
+      <div><h4>For</h4><ul><li>A signed handbook of 1443 puts a zodiac body, rules for bathing by the Moon and dosed remedies in one volume.</li><li>129 plant pages and rows of plant parts beside jars suit a book of remedies.</li><li>Physicians of the period did write sensitive chapters in secret letters.</li></ul></div>
+      <div><h4>Against</h4><ul><li>No dose, number or instruction has been read.</li><li>Labels fail as plant headings, and entries show no recurring subject.</li><li>A fixed text would not change its spelling at a drawing or a line end.</li></ul></div>
+    </div>
+    <div class="cols" style="align-items:center">
+      <div class="compare"><img src="img/voynich-f9v.jpg" alt="Voynich folio 9v, a plant with blue flowers"><img src="img/carrara.jpg" alt="Carrara Herbal folio 94r, a violet with its roots"></div>
+      <p class="witness" style="margin:0;border:0;padding:0"><b>Closest witnesses.</b> Left, Voynich f9v. Right, the violet in the Carrara Herbal, Padua, about 1400, which has a readable heading. The handbook is Penn LJS 463, written by Heinrich Stegmüller in 1443. <a href="https://archive.org/details/ljs463">Penn LJS 463</a> · <a href="https://doi.org/10.1093/shm/hkad099">Brewer and Lewis</a> · <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/interpretation/purpose/handbooks.md">Folio by folio</a></p>
+    </div>
+  </article>
+
+  <article class="opt" data-opt="teaching">
+    <div class="head"><span class="rank">A teaching collection on nature and the heavens</span></div>
+    <h3>Diagrams that show how plants, stars and bodies correspond, with labels as cues.</h3>
+    <div class="weight"><span class="trk"><i></i></span><b></b></div>
+    <div class="cols">
+      <div><h4>For</h4><ul><li>The wheels follow rules: with its emblem covered, six of ten zodiac panels can still be named from their place in the series, all correctly.</li><li>One ring repeats 17 positions four times, and the foldout links nine roundels by paths.</li><li>Books of nature were bound with medical collections.</li></ul></div>
+      <div><h4>Against</h4><ul><li>It is too general to explain 129 pages of single plants.</li><li>No naming system found on one diagram labels another.</li><li>Like the handbook, it needs the running text to mean something.</li></ul></div>
+    </div>
+    <div class="cols" style="align-items:center">
+      <div class="compare"><img src="img/voynich-gemini.jpg" alt="Voynich Gemini: a clothed pair at the centre of a wheel"><img src="img/bologna-gemini.jpg" alt="A calendar page from Bologna with a clothed pair labelled Gemini"></div>
+      <p class="witness" style="margin:0;border:0;padding:0"><b>Closest witnesses.</b> Left, Voynich f72r2. Right, a Bolognese calendar of about 1390 that names the same pair in Latin. Konrad von Megenberg's Book of Nature covers people, heavens, plants and springs in one volume. <a href="https://digi.ub.uni-heidelberg.de/cpg300/0748">Heidelberg Cpg 300</a> · <a href="https://www.e-codices.unifr.ch/en/list/one/fmb/cb-0103">Bodmer 103</a></p>
+    </div>
+  </article>
+
+  <div class="other"><span>Everything else: an unknown language written plainly, a modern forgery, a coded Hebrew or Romance text, a ritual book.</span><b id="w-other"></b></div>
+  <p class="small" style="margin-top:1.4rem">These weights are one reader's judgement and are not measurements. The evidence cannot produce probabilities. The repository's ranking, which leans on the pictures, puts the working handbook first. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/interpretation/ranking/README.md">Full ranking and its reasoning</a></p>
+</div></section>
+
+<section class="band" id="others"><div class="wrap">
+  <p class="eyebrow">Also checked</p>
+  <h2>Where the other theories land.</h2>
+  <p>The project’s current investigation focuses on a possible Jewish mystical handbook. <a href="https://github.com/karimifarzam/Voynich-Manuscript#six-claims-and-what-supports-them">Read the evidence for each of the six claims</a>.</p>
+  <div class="list">
+    <details><summary>Jewish mysticism, Sefer ha-Razim and the Pleiades</summary><p>The medieval sources connect stars, birth and healing. A seven-star cluster on f68r3 is a candidate for the Pleiades. Its caption has no verified reading. A test of traditional divine names found that all 999 shuffled orders matched the primary transcription at least as well. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/hypothesis/stars-and-symbols.md">See the diagrams and caption tests</a>.</p></details>
+    <details><summary>A manual for surviving a flood</summary><p>A medieval ark plan shows where to keep people, animals and fodder. The manuscript has no comparably clear vessel, warning or provisions. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/interpretation/purpose/flood.md">Comparison</a></p></details>
+    <details><summary>Women’s ritual bathing and the Shekhinah</summary><p>The <em>Zohar</em> describes a bride and her attendants immersing at a fragrant spring and then adorning the bride. A contemporary Italian bath book shows women at a named therapeutic spring. On Voynich f83v a figure directs a spray toward her face. An identifiable bride receiving adornments would help distinguish the ritual interpretation. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/hypothesis/ritual-and-purpose.md">Compare the texts and pictures</a>.</p></details>
+    <details><summary>A coded Hebrew text (Hannig) or proto-Romance (Cheshire)</summary><p>Hannig's rule for one prefix forces six identical Hebrew verb forms in a row on f108v, which two Hebrew control texts never show. Cheshire's reading was rejected by Romance philologists and his university withdrew its announcement. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/interpretation/hannig/README.md">Hannig check</a></p></details>
+    <details><summary>One alphabet from the zodiac names, or labels as day numbers</summary><p>A single letter-for-letter key fits at most two of ten Latin sign names. The same label sits five places apart on one wheel and three on another. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/decipherment-study.pdf">Decipherment study</a></p></details>
+    <details><summary>A modern forgery</summary><p>The parchment is early fifteenth century, the ink is period iron-gall, and letters describe the book in 1639 and 1665. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/knowledge-base/01-physical.md">Physical evidence</a></p></details>
+  </div>
+</div></section>
+
+<section class="band alt" id="next"><div class="wrap">
+  <p class="eyebrow">What would change the order</p>
+  <h2>Three results worth waiting for.</h2>
+  <div class="grid g3">
+    <div class="tile"><div class="pad"><h3>A procedure that writes the whole profile</h3><p>One short rule set that produces the one-off spellings, the line starts and the labels on unseen pages would put the rule-made reading well ahead.</p></div></div>
+    <div class="tile"><div class="pad"><h3>A reading that predicts</h3><p>A fixed key that names a dose, a plant or a date on a leaf held back in advance would settle it for the handbook.</p></div></div>
+    <div class="tile"><div class="pad"><h3>A rule that crosses diagrams</h3><p>A naming scheme learned on one wheel that labels another correctly would lift the teaching collection.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="sources"><div class="wrap">
+  <p class="eyebrow">Sources</p>
+  <h2>Check everything.</h2>
+  <p class="lede">Every number here comes from a table in the repository or a source below. The 2026 items marked preprint have not been peer reviewed.</p>
+  <ol class="refs">
+    <li><a href="https://collections.library.yale.edu/catalog/2002046">Yale, Beinecke MS 408</a>. Catalogue and images.</li>
+    <li><a href="https://voynich.nu/">René Zandbergen, voynich.nu</a>. Descriptions, letters and transliterations.</li>
+    <li><a href="https://doi.org/10.1146/annurev-linguistics-011619-030613">Bowern and Lindemann 2021</a>. The linguistics of the manuscript.</li>
+    <li><a href="https://arxiv.org/abs/2010.14697">Lindemann and Bowern 2020</a>. Character entropy in 311 languages.</li>
+    <li><a href="https://doi.org/10.1080/01611194.2019.1596998">Smith and Ponzi 2019</a>. Glyph combinations across word breaks.</li>
+    <li><a href="https://doi.org/10.1080/01611194.2019.1596999">Timm and Schinner 2020</a>. A copy-and-modify generator.</li>
+    <li><a href="https://ceur-ws.org/Vol-3313/paper4.pdf">Gaskell and Bowern 2022</a>. Invented writing by 42 volunteers.</li>
+    <li><a href="https://doi.org/10.1080/01611194.2025.2566408">Greshko 2025</a>. The Naibbe cipher.</li>
+    <li><a href="https://arxiv.org/abs/2608.17096">Rozanova and Temerev 2026</a>. Units of the script. Preprint.</li>
+    <li><a href="https://bootloops.ai/voynich.pdf">Schwartz 2026</a>. How the manuscript was written. Preliminary.</li>
+    <li><a href="https://voynichizer.com/research/Caniatti_Claude_2026_Voynich_writing_system_v1.pdf">Caniatti and Claude 2026</a>. The manuscript as a writing system. Preprint.</li>
+    <li><a href="https://arxiv.org/abs/2610.34499v2">Zhang and Sheng 2026</a>. Calibrated tests of language. Preprint.</li>
+    <li><a href="https://doi.org/10.1093/shm/hkad099">Brewer and Lewis 2024</a>. Hartlieb and the encipherment of women's secrets.</li>
+    <li><a href="https://archive.org/details/ljs463">Penn LJS 463</a>. Heinrich Stegmüller's handbook, 1443.</li>
+    <li><a href="https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/results">Gheuens 2026</a>. Reader survey of word spaces.</li>
+    <li><a href="https://github.com/voynichese/voynichese/blob/wiki/DataSets.md">Voynichese project</a>. Word positions on the page images, Apache License 2.0.</li>
+  </ol>
+  <p class="small" style="margin-top:1.6rem">Images of MS 408: Beinecke Rare Book and Manuscript Library, Yale University. Carrara Herbal: British Library, Egerton MS 2020, f. 94r. Calendar: J. Paul Getty Museum, Ms. 34, f. 3r. <a href="https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/visual-sources/README.md">Full credits</a> · <a href="https://github.com/karimifarzam/Voynich-Manuscript">Repository, data and code</a></p>
+</div></section>
+
+<footer><div class="wrap">This guide was produced in an AI-assisted investigation. Two transcriptions of one manuscript were analysed separately. Their agreement tests sensitivity to how the ink is read and is not independent confirmation.</div></footer>
+<div id="tip" hidden></div>
+
+<script>
+const D = {"boundary":[{"label":"Doubtful, very narrow space","ZL":[0.5025,0.4465,0.5329,2293]},{"label":"Clear space","ZL":[0.1679,0.154,0.1811,25666],"IT":[0.1823,0.1704,0.1967,29006]},{"label":"A drawing between the words","ZL":[-0.0003,-0.0336,0.0353,681],"IT":[0.0193,-0.0202,0.0593,764]},{"label":"Line break","ZL":[-0.0054,-0.0186,0.0097,2926],"IT":[-0.0036,-0.0136,0.0122,3186]},{"label":"Paragraph break","ZL":[0.0232,-0.0292,0.086,425],"IT":[0.0159,-0.0214,0.0753,471]}],"distance":{"labels":["0","3","6","9","12","15 to 18","drawing, nearer","drawing, farther"],"ZL":[[0.4527,2430,6.88],[0.3028,5711,7.41],[0.1567,7001,4.95],[0.0657,4551,3.43],[0.0552,1716,3.66],[0.0067,540,1.94],[0.0034,264,2.68],[-0.0189,297,1.52]],"IT":[[0.4462,3340,7.17],[0.2934,7107,7.24],[0.1439,8612,4.64],[0.0614,5645,3.42],[0.0576,2116,2.94],[-0.0047,682,1.75],[0.0122,357,1.49],[-0.0084,397,1.4]]},"contexts":[{"label":"After a close neighbour ending in y","with":2767,"of":4282,"share":0.646},{"label":"At the start of a line","with":387,"of":574,"share":0.674},{"label":"After a close neighbour ending otherwise","with":946,"of":3051,"share":0.31},{"label":"Directly after a drawing","with":22,"of":151,"share":0.146},{"label":"Label beside a zodiac figure","with":1,"of":168,"share":0.006},{"label":"Label beside a plant fragment","with":0,"of":70,"share":0.0}],"held":{"base":0.9222,"gain":0.1002,"words":9436}};
+const tip = document.getElementById('tip');
+function showTip(e, text){ tip.textContent = text; tip.hidden = false;
+  const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 10), y = Math.max(e.clientY - tip.offsetHeight - 12, 8);
+  tip.style.left = x + 'px'; tip.style.top = y + 'px'; }
+function bindTip(el, text){ el.addEventListener('pointermove', e => showTip(e, text)); el.addEventListener('pointerleave', () => tip.hidden = true);
+  el.setAttribute('tabindex', '0'); el.setAttribute('aria-label', text);
+  el.addEventListener('focus', () => { const r = el.getBoundingClientRect(); showTip({clientX: r.left + r.width / 2, clientY: r.top}, text); });
+  el.addEventListener('blur', () => tip.hidden = true); }
+const fmt = v => (Math.abs(v) < 0.005 ? 0 : v).toFixed(2);
+const ED = [['ZL', 'Zandbergen–Landini', 'var(--s1)'], ['IT', 'Takahashi', 'var(--s2)']];
+
+// bars by kind of boundary
+(function(){ const box = document.getElementById('c-boundary'), max = 0.55; let t = '<table><tr><th>Between the words</th><th>ZL bits (95% interval)</th><th>ZL pairs</th><th>IT bits</th><th>IT pairs</th></tr>';
+  D.boundary.forEach(r => { const row = document.createElement('div'); row.className = 'row'; row.innerHTML = '<div class="name">' + r.label + '</div><div class="bars"></div>';
+    ED.forEach(([k, name, color]) => { if (!r[k]) return; const [v, lo, hi, n] = r[k]; const b = document.createElement('div'); b.className = 'bar';
+      b.innerHTML = '<span class="trk"><span class="fill" style="width:' + Math.max(v, 0) / max * 100 + '%;background:' + color + '"></span></span><span class="val">' + fmt(v) + '</span>';
+      bindTip(b, name + ': ' + fmt(v) + ' bits (' + fmt(lo) + ' to ' + fmt(hi) + '), ' + n.toLocaleString() + ' pairs'); row.lastChild.appendChild(b); });
+    box.appendChild(row);
+    t += '<tr><td>' + r.label + '</td><td>' + (r.ZL ? fmt(r.ZL[0]) + ' (' + fmt(r.ZL[1]) + ' to ' + fmt(r.ZL[2]) + ')' : 'not marked') + '</td><td>' + (r.ZL ? r.ZL[3].toLocaleString() : '') + '</td><td>' + (r.IT ? fmt(r.IT[0]) : 'not marked') + '</td><td>' + (r.IT ? r.IT[3].toLocaleString() : '') + '</td></tr>'; });
+  document.getElementById('t-boundary').innerHTML = t + '</table>'; })();
+
+// line chart by measured gap
+(function(){ const W = 720, H = 300, L = 44, R = 16, T = 18, B = 54, labels = D.distance.labels, n = labels.length, ymax = 0.5;
+  const x = i => L + (i + 0.5) * (W - L - R) / n, y = v => T + (1 - (Math.max(v, -0.02) + 0.02) / (ymax + 0.02)) * (H - T - B);
+  let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Shared information falls from about 0.45 bits at touching words to zero at 15 to 18 pixels and at drawings">';
+  [0, 0.1, 0.2, 0.3, 0.4, 0.5].forEach(v => { s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--grid)" stroke-width="1"/><text x="' + (L - 8) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + v.toFixed(1) + '</text>'; });
+  const split = (x(5) + x(6)) / 2; s += '<line x1="' + split + '" x2="' + split + '" y1="' + T + '" y2="' + (H - B) + '" stroke="var(--grid)" stroke-width="1"/>';
+  labels.forEach((l, i) => { s += '<text x="' + x(i) + '" y="' + (H - B + 18) + '" text-anchor="middle">' + (i < 6 ? l : (i === 6 ? 'nearer' : 'farther')) + '</text>'; });
+  s += '<text class="lab" x="' + (x(0) + x(5)) / 2 + '" y="' + (H - 12) + '" text-anchor="middle">Space between the words, pixels</text><text class="lab" x="' + (x(6) + x(7)) / 2 + '" y="' + (H - 12) + '" text-anchor="middle">Across a drawing</text>';
+  ED.forEach(([k, name, color], e) => { const pts = D.distance[k], dx = e ? 4 : -4;
+    s += '<polyline fill="none" stroke="' + color + '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="' + pts.slice(0, 6).map((p, i) => (x(i) + dx) + ',' + y(p[0])).join(' ') + '"/>';
+    pts.forEach((p, i) => { s += '<circle data-k="' + k + '" data-i="' + i + '" cx="' + (x(i) + dx) + '" cy="' + y(p[0]) + '" r="5" fill="' + color + '" stroke="var(--card)" stroke-width="2"/>'; }); });
+  s += '<text class="lab" x="' + (x(0) + 14) + '" y="' + (y(D.distance.ZL[0][0]) - 8) + '">' + fmt(D.distance.ZL[0][0]) + ' bits when words touch</text></svg>';
+  const box = document.getElementById('c-distance'); box.innerHTML = s;
+  box.querySelectorAll('circle').forEach(c => { const k = c.dataset.k, i = +c.dataset.i, p = D.distance[k][i];
+    bindTip(c, (k === 'ZL' ? 'Zandbergen–Landini' : 'Takahashi') + ', ' + (i < 6 ? labels[i] + ' px' : labels[i]) + ': ' + fmt(p[0]) + ' bits, ' + p[1].toLocaleString() + ' pairs'); });
+  let t = '<table><tr><th>Gap</th><th>ZL bits</th><th>ZL pairs</th><th>IT bits</th><th>IT pairs</th></tr>';
+  labels.forEach((l, i) => { t += '<tr><td>' + l + '</td><td>' + fmt(D.distance.ZL[i][0]) + '</td><td>' + D.distance.ZL[i][1].toLocaleString() + '</td><td>' + fmt(D.distance.IT[i][0]) + '</td><td>' + D.distance.IT[i][1].toLocaleString() + '</td></tr>'; });
+  document.getElementById('t-distance').innerHTML = t + '</table>'; })();
+
+// q share by context
+(function(){ const box = document.getElementById('c-contexts');
+  D.contexts.forEach(r => { const row = document.createElement('div'); row.className = 'row';
+    row.innerHTML = '<div class="name">' + r.label + '</div><div class="bars"><div class="bar"><span class="trk"><span class="fill" style="width:' + r.share * 100 + '%;background:var(--accent)"></span></span><span class="val">' + Math.round(r.share * 100) + '%</span></div></div>';
+    bindTip(row.querySelector('.bar'), r.with.toLocaleString() + ' of ' + r.of.toLocaleString() + ' words'); box.appendChild(row); }); })();
+
+// the three explanations under three ways of weighing the evidence
+const LENS = { all: {rule: 40, handbook: 35, teaching: 15, other: 10, note: 'Weighing everything, the first two are close. The writing tests tip it towards text made by rule, inside a book designed as a health handbook.'},
+  pictures: {handbook: 50, teaching: 35, rule: 10, other: 5, note: 'Judged by its pictures and by dated books like it, this is a health handbook first.'},
+  writing: {rule: 55, handbook: 20, teaching: 15, other: 10, note: 'Judged by the tests on its text alone, writing made by rule leads clearly.'} };
+function setLens(name){ const w = LENS[name], host = document.querySelector('#explanations .wrap'), cards = [...host.querySelectorAll('.opt')];
+  cards.sort((a, b) => w[b.dataset.opt] - w[a.dataset.opt]).forEach((c, i) => { host.insertBefore(c, host.querySelector('.other'));
+    c.querySelector('.weight i').style.width = w[c.dataset.opt] + '%'; c.querySelector('.weight b').textContent = w[c.dataset.opt] + '%';
+    c.querySelector('.rank').textContent = (i + 1) + ' · ' + c.querySelector('.rank').textContent.replace(/^\d · /, ''); });
+  document.getElementById('w-other').textContent = w.other + '%'; document.getElementById('lens-note').textContent = w.note;
+  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lens === name))); }
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => setLens(b.dataset.lens)));
+setLens('all');
+</script>
+
+</body>
+</html>

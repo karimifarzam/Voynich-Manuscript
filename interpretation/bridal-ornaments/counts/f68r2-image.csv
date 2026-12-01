@@ -1,0 +1,5 @@
+zone,star_motifs,with_nearby_inscription,without_nearby_inscription
+left border,11,0,11
+right border,12,0,12
+interior,36,24,12
+whole field,59,24,35

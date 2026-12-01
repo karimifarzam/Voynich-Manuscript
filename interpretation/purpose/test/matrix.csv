@@ -1,0 +1,211 @@
+design,edition,label_panel,prose_panel,rarefied_tokens,caption_types,actual_prose_size,complete_label_types_found,expected_percent
+different leaves,IT,f67r2,f67r2,28,13,33,0,0.0
+different leaves,IT,f67r2,f68r1,28,13,28,0,0.0
+different leaves,IT,f68r1,f67r2,28,23,33,0,0.0
+different leaves,IT,f68r1,f68r1,28,23,28,1,4.34783
+different leaves,IT,f75v,f75v,258,27,312,6,20.81203
+different leaves,IT,f75v,f77r,258,27,315,6,20.07111
+different leaves,IT,f75v,f78r,258,27,287,9,31.41823
+different leaves,IT,f75v,f80r,258,27,431,9,25.00814
+different leaves,IT,f75v,f82v,258,27,298,7,24.36712
+different leaves,IT,f75v,f83v,258,27,258,7,25.92593
+different leaves,IT,f75v,f84r,258,27,346,8,26.32405
+different leaves,IT,f77r,f75v,258,9,312,3,29.43221
+different leaves,IT,f77r,f77r,258,9,315,1,9.10053
+different leaves,IT,f77r,f78r,258,9,287,1,11.1007
+different leaves,IT,f77r,f80r,258,9,431,2,13.3024
+different leaves,IT,f77r,f82v,258,9,298,1,9.61969
+different leaves,IT,f77r,f83v,258,9,258,1,11.11111
+different leaves,IT,f77r,f84r,258,9,346,3,27.6788
+different leaves,IT,f78r,f75v,258,4,312,0,0.0
+different leaves,IT,f78r,f77r,258,4,315,0,0.0
+different leaves,IT,f78r,f78r,258,4,287,0,0.0
+different leaves,IT,f78r,f80r,258,4,431,1,14.9652
+different leaves,IT,f78r,f82v,258,4,298,0,0.0
+different leaves,IT,f78r,f83v,258,4,258,1,25.0
+different leaves,IT,f78r,f84r,258,4,346,0,0.0
+different leaves,IT,f80r,f75v,258,7,312,1,11.81319
+different leaves,IT,f80r,f77r,258,7,315,0,0.0
+different leaves,IT,f80r,f78r,258,7,287,2,25.68442
+different leaves,IT,f80r,f80r,258,7,431,2,21.923
+different leaves,IT,f80r,f82v,258,7,298,0,0.0
+different leaves,IT,f80r,f83v,258,7,258,1,14.28571
+different leaves,IT,f80r,f84r,258,7,346,3,37.3913
+different leaves,IT,f82v,f75v,258,11,312,2,16.56341
+different leaves,IT,f82v,f77r,258,11,315,2,14.89177
+different leaves,IT,f82v,f78r,258,11,287,3,26.25568
+different leaves,IT,f82v,f80r,258,11,431,3,19.96914
+different leaves,IT,f82v,f82v,258,11,298,5,41.61297
+different leaves,IT,f82v,f83v,258,11,258,3,27.27273
+different leaves,IT,f82v,f84r,258,11,346,4,31.15414
+different leaves,IT,f83v,f75v,258,4,312,1,20.67308
+different leaves,IT,f83v,f77r,258,4,315,1,24.85823
+different leaves,IT,f83v,f78r,258,4,287,1,22.47387
+different leaves,IT,f83v,f80r,258,4,431,2,38.36524
+different leaves,IT,f83v,f82v,258,4,298,1,21.6443
+different leaves,IT,f83v,f83v,258,4,258,2,50.0
+different leaves,IT,f83v,f84r,258,4,346,1,18.64162
+different leaves,IT,f84r,f75v,258,8,312,2,22.77469
+different leaves,IT,f84r,f77r,258,8,315,3,30.71429
+different leaves,IT,f84r,f78r,258,8,287,3,37.46486
+different leaves,IT,f84r,f80r,258,8,431,4,29.93039
+different leaves,IT,f84r,f82v,258,8,298,3,32.46644
+different leaves,IT,f84r,f83v,258,8,258,1,12.5
+different leaves,IT,f84r,f84r,258,8,346,3,36.69235
+different leaves,IT,f88r,f88r,134,13,134,1,7.69231
+different leaves,IT,f88r,f89r2,134,13,220,0,0.0
+different leaves,IT,f89r2,f88r,134,13,134,1,7.69231
+different leaves,IT,f89r2,f89r2,134,13,220,2,9.37063
+different leaves,IT,f99r,f99r,92,24,162,2,4.73251
+different leaves,IT,f99r,f100r,92,24,92,0,0.0
+different leaves,IT,f99r,f101v,92,24,167,1,2.29541
+different leaves,IT,f99r,f102v2,92,24,159,2,5.84415
+different leaves,IT,f100r,f99r,92,13,162,0,0.0
+different leaves,IT,f100r,f100r,92,13,92,0,0.0
+different leaves,IT,f100r,f101v,92,13,167,0,0.0
+different leaves,IT,f100r,f102v2,92,13,159,0,0.0
+different leaves,IT,f101v,f99r,92,10,162,1,5.67901
+different leaves,IT,f101v,f100r,92,10,92,0,0.0
+different leaves,IT,f101v,f101v,92,10,167,0,0.0
+different leaves,IT,f101v,f102v2,92,10,159,0,0.0
+different leaves,IT,f102v2,f99r,92,12,162,0,0.0
+different leaves,IT,f102v2,f100r,92,12,92,0,0.0
+different leaves,IT,f102v2,f101v,92,12,167,2,11.2558
+different leaves,IT,f102v2,f102v2,92,12,159,1,7.72604
+different leaves,ZL,f67r2,f67r2,28,13,36,0,0.0
+different leaves,ZL,f67r2,f68r1,28,13,28,0,0.0
+different leaves,ZL,f68r1,f67r2,28,23,36,0,0.0
+different leaves,ZL,f68r1,f68r1,28,23,28,1,4.34783
+different leaves,ZL,f75v,f75v,253,27,311,8,27.38358
+different leaves,ZL,f75v,f77r,253,27,314,8,26.44966
+different leaves,ZL,f75v,f78r,253,27,279,11,38.88547
+different leaves,ZL,f75v,f80r,253,27,427,9,26.47065
+different leaves,ZL,f75v,f82v,253,27,303,9,31.28072
+different leaves,ZL,f75v,f83v,253,27,253,8,29.62963
+different leaves,ZL,f75v,f84r,253,27,348,12,36.32962
+different leaves,ZL,f77r,f75v,253,9,311,3,29.11995
+different leaves,ZL,f77r,f77r,253,9,314,1,8.95258
+different leaves,ZL,f77r,f78r,253,9,279,1,11.10304
+different leaves,ZL,f77r,f80r,253,9,427,2,15.85579
+different leaves,ZL,f77r,f82v,253,9,303,0,0.0
+different leaves,ZL,f77r,f83v,253,9,253,1,11.11111
+different leaves,ZL,f77r,f84r,253,9,348,3,27.26283
+different leaves,ZL,f78r,f75v,253,4,311,0,0.0
+different leaves,ZL,f78r,f77r,253,4,314,0,0.0
+different leaves,ZL,f78r,f78r,253,4,279,0,0.0
+different leaves,ZL,f78r,f80r,253,4,427,1,14.81265
+different leaves,ZL,f78r,f82v,253,4,303,0,0.0
+different leaves,ZL,f78r,f83v,253,4,253,1,25.0
+different leaves,ZL,f78r,f84r,253,4,348,0,0.0
+different leaves,ZL,f80r,f75v,253,7,311,1,11.6215
+different leaves,ZL,f80r,f77r,253,7,314,0,0.0
+different leaves,ZL,f80r,f78r,253,7,279,2,25.90886
+different leaves,ZL,f80r,f80r,253,7,427,2,21.79333
+different leaves,ZL,f80r,f82v,253,7,303,1,11.92834
+different leaves,ZL,f80r,f83v,253,7,253,1,14.28571
+different leaves,ZL,f80r,f84r,253,7,348,2,26.45855
+different leaves,ZL,f82v,f75v,253,11,311,2,17.81359
+different leaves,ZL,f82v,f77r,253,11,314,2,14.64968
+different leaves,ZL,f82v,f78r,253,11,279,3,26.34276
+different leaves,ZL,f82v,f80r,253,11,427,2,14.47106
+different leaves,ZL,f82v,f82v,253,11,303,4,33.08112
+different leaves,ZL,f82v,f83v,253,11,253,3,27.27273
+different leaves,ZL,f82v,f84r,253,11,348,4,30.72458
+different leaves,ZL,f83v,f75v,253,4,311,1,20.33762
+different leaves,ZL,f83v,f77r,253,4,314,1,24.82395
+different leaves,ZL,f83v,f78r,253,4,279,1,22.67025
+different leaves,ZL,f83v,f80r,253,4,427,2,38.13833
+different leaves,ZL,f83v,f82v,253,4,303,1,20.87459
+different leaves,ZL,f83v,f83v,253,4,253,2,50.0
+different leaves,ZL,f83v,f84r,253,4,348,1,18.17529
+different leaves,ZL,f84r,f75v,253,8,311,2,22.59113
+different leaves,ZL,f84r,f77r,253,8,314,3,30.21497
+different leaves,ZL,f84r,f78r,253,8,279,3,37.37709
+different leaves,ZL,f84r,f80r,253,8,427,4,29.62529
+different leaves,ZL,f84r,f82v,253,8,303,2,20.87459
+different leaves,ZL,f84r,f83v,253,8,253,1,12.5
+different leaves,ZL,f84r,f84r,253,8,348,3,34.07845
+different leaves,ZL,f88r,f88r,130,13,130,1,7.69231
+different leaves,ZL,f88r,f89r2,130,13,208,0,0.0
+different leaves,ZL,f89r2,f88r,130,13,130,1,7.69231
+different leaves,ZL,f89r2,f89r2,130,13,208,2,9.61538
+different leaves,ZL,f99r,f99r,84,24,155,2,4.51613
+different leaves,ZL,f99r,f100r,84,24,84,0,0.0
+different leaves,ZL,f99r,f101v,84,24,168,1,2.08333
+different leaves,ZL,f99r,f102v2,84,24,159,2,4.40252
+different leaves,ZL,f100r,f99r,84,13,155,0,0.0
+different leaves,ZL,f100r,f100r,84,13,84,0,0.0
+different leaves,ZL,f100r,f101v,84,13,168,0,0.0
+different leaves,ZL,f100r,f102v2,84,13,159,1,4.06386
+different leaves,ZL,f101v,f99r,84,10,155,1,5.41935
+different leaves,ZL,f101v,f100r,84,10,84,0,0.0
+different leaves,ZL,f101v,f101v,84,10,168,0,0.0
+different leaves,ZL,f101v,f102v2,84,10,159,0,0.0
+different leaves,ZL,f102v2,f99r,84,12,155,0,0.0
+different leaves,ZL,f102v2,f100r,84,12,84,0,0.0
+different leaves,ZL,f102v2,f101v,84,12,168,2,10.42914
+different leaves,ZL,f102v2,f102v2,84,12,159,1,7.47732
+"same leaf, recto and verso",IT,f77r,f77r,315,9,315,1,11.11111
+"same leaf, recto and verso",IT,f77r,f77v,315,9,325,1,10.76923
+"same leaf, recto and verso",IT,f77v,f77r,315,3,315,0,0.0
+"same leaf, recto and verso",IT,f77v,f77v,315,3,325,0,0.0
+"same leaf, recto and verso",IT,f82r,f82r,270,6,270,1,16.66667
+"same leaf, recto and verso",IT,f82r,f82v,270,6,298,1,15.10067
+"same leaf, recto and verso",IT,f82v,f82r,270,11,270,1,9.09091
+"same leaf, recto and verso",IT,f82v,f82v,270,11,298,5,42.80753
+"same leaf, recto and verso",IT,f83r,f83r,258,3,309,0,0.0
+"same leaf, recto and verso",IT,f83r,f83v,258,3,258,0,0.0
+"same leaf, recto and verso",IT,f83v,f83r,258,4,309,0,0.0
+"same leaf, recto and verso",IT,f83v,f83v,258,4,258,2,50.0
+"same leaf, recto and verso",IT,f88r,f88r,132,13,134,1,7.5775
+"same leaf, recto and verso",IT,f88r,f88v,132,13,132,1,7.69231
+"same leaf, recto and verso",IT,f88v,f88r,132,9,134,1,10.94527
+"same leaf, recto and verso",IT,f88v,f88v,132,9,132,0,0.0
+"same leaf, recto and verso",IT,f89r2,f89r2,153,13,220,2,10.6993
+"same leaf, recto and verso",IT,f89r2,f89v2,153,13,153,0,0.0
+"same leaf, recto and verso",IT,f89v2,f89r2,153,7,220,1,12.97456
+"same leaf, recto and verso",IT,f89v2,f89v2,153,7,153,1,14.28571
+"same leaf, recto and verso",IT,f99r,f99r,147,24,162,2,7.56173
+"same leaf, recto and verso",IT,f99r,f99v,147,24,147,2,8.33333
+"same leaf, recto and verso",IT,f99v,f99r,147,18,162,1,5.04115
+"same leaf, recto and verso",IT,f99v,f99v,147,18,147,1,5.55556
+"same leaf, recto and verso",IT,f100r,f100r,76,13,92,0,0.0
+"same leaf, recto and verso",IT,f100r,f100v,76,13,76,0,0.0
+"same leaf, recto and verso",IT,f100v,f100r,76,10,92,0,0.0
+"same leaf, recto and verso",IT,f100v,f100v,76,10,76,0,0.0
+"same leaf, recto and verso",IT,f102r2,f102r2,129,2,129,0,0.0
+"same leaf, recto and verso",IT,f102r2,f102v2,129,2,159,0,0.0
+"same leaf, recto and verso",IT,f102v2,f102r2,129,12,129,2,16.66667
+"same leaf, recto and verso",IT,f102v2,f102v2,129,12,159,1,8.28186
+"same leaf, recto and verso",ZL,f77r,f77r,313,9,314,1,11.07573
+"same leaf, recto and verso",ZL,f77r,f77v,313,9,313,1,11.11111
+"same leaf, recto and verso",ZL,f77v,f77r,313,3,314,0,0.0
+"same leaf, recto and verso",ZL,f77v,f77v,313,3,313,0,0.0
+"same leaf, recto and verso",ZL,f82r,f82r,267,6,267,1,16.66667
+"same leaf, recto and verso",ZL,f82r,f82v,267,6,303,1,14.68647
+"same leaf, recto and verso",ZL,f82v,f82r,267,11,267,1,9.09091
+"same leaf, recto and verso",ZL,f82v,f82v,267,11,303,4,34.0641
+"same leaf, recto and verso",ZL,f83r,f83r,253,3,304,0,0.0
+"same leaf, recto and verso",ZL,f83r,f83v,253,3,253,0,0.0
+"same leaf, recto and verso",ZL,f83v,f83r,253,4,304,0,0.0
+"same leaf, recto and verso",ZL,f83v,f83v,253,4,253,2,50.0
+"same leaf, recto and verso",ZL,f88r,f88r,125,13,130,1,7.39645
+"same leaf, recto and verso",ZL,f88r,f88v,125,13,125,1,7.69231
+"same leaf, recto and verso",ZL,f88v,f88r,125,9,130,1,10.68376
+"same leaf, recto and verso",ZL,f88v,f88v,125,9,125,0,0.0
+"same leaf, recto and verso",ZL,f89r2,f89r2,161,13,208,2,11.90828
+"same leaf, recto and verso",ZL,f89r2,f89v2,161,13,161,0,0.0
+"same leaf, recto and verso",ZL,f89v2,f89r2,161,7,208,1,13.56838
+"same leaf, recto and verso",ZL,f89v2,f89v2,161,7,161,1,14.28571
+"same leaf, recto and verso",ZL,f99r,f99r,143,24,155,2,7.68817
+"same leaf, recto and verso",ZL,f99r,f99v,143,24,143,1,4.16667
+"same leaf, recto and verso",ZL,f99v,f99r,143,18,155,1,5.12545
+"same leaf, recto and verso",ZL,f99v,f99v,143,18,143,2,11.11111
+"same leaf, recto and verso",ZL,f100r,f100r,77,13,84,0,0.0
+"same leaf, recto and verso",ZL,f100r,f100v,77,13,77,0,0.0
+"same leaf, recto and verso",ZL,f100v,f100r,77,10,84,0,0.0
+"same leaf, recto and verso",ZL,f100v,f100v,77,10,77,0,0.0
+"same leaf, recto and verso",ZL,f102r2,f102r2,132,2,132,0,0.0
+"same leaf, recto and verso",ZL,f102r2,f102v2,132,2,159,0,0.0
+"same leaf, recto and verso",ZL,f102v2,f102r2,132,12,132,1,8.33333
+"same leaf, recto and verso",ZL,f102v2,f102v2,132,12,159,1,8.29625

@@ -1,0 +1,5 @@
+edition,locus,uncertain_spaces,spacing_combinations,drawing_gaps,exact_matches,possible_with_unknown_endpoints
+ZL,fRos.20,7,128,without drawing gaps,0,0
+ZL,fRos.20,7,128,allow crossing gaps,0,0
+ZL,fRos.122,3,8,without drawing gaps,0,6
+ZL,fRos.122,3,8,allow crossing gaps,0,6

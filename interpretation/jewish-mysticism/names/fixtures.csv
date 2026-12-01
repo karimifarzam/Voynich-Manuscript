@@ -1,0 +1,7 @@
+fixture,strict,up_to_one_gap
+whole,7,7
+fixed prefix,7,7
+fixed suffix,7,7
+reverse order and reverse each name,7,7
+one genuinely missing middle site,3,6
+"same-shaped individual names, inconsistent shared key",reject,reject

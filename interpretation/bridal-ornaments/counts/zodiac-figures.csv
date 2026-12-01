@@ -1,0 +1,41 @@
+folio,band,figure_positions
+f70v1,inner,5
+f70v1,outer,10
+f70v2,inner,10
+f70v2,outer,19
+f71r,inner,5
+f71r,outer,10
+f71v,inner,5
+f71v,outer,10
+f72r1,inner,5
+f72r1,outer,10
+f72r2,inner,9
+f72r2,middle,16
+f72r2,top,5
+f72r3,inner,7
+f72r3,middle,11
+f72r3,outer,12
+f72v1,inner,10
+f72v1,outer,20
+f72v2,inner,12
+f72v2,outer,18
+f72v3,inner,12
+f72v3,outer,18
+f73r,inner,10
+f73r,outer,16
+f73r,top,4
+f73v,inner,10
+f73v,outer,16
+f73v,top,4
+f70v1,whole panel,15
+f70v2,whole panel,29
+f71r,whole panel,15
+f71v,whole panel,15
+f72r1,whole panel,15
+f72r2,whole panel,30
+f72r3,whole panel,30
+f72v1,whole panel,30
+f72v2,whole panel,30
+f72v3,whole panel,30
+f73r,whole panel,30
+f73v,whole panel,30

@@ -1,0 +1,7 @@
+edition,uncertain_gaps,entry_area,all_labels,clean_labels,entry_starts,matching_label_start_pairs,runs_of_at_least_two,max_run
+ZL,split,pharmaceutical,194,175,44,0,0,0
+ZL,split,quire 20,194,175,285,0,0,0
+ZL,joined,pharmaceutical,194,175,44,0,0,0
+ZL,joined,quire 20,194,175,285,0,0,0
+IT,split,pharmaceutical,194,187,46,1,0,1
+IT,split,quire 20,194,187,285,0,0,0

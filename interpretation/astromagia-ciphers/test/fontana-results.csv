@@ -1,0 +1,5 @@
+sample,words,observed,bijection_score,reversed_null_low,reversed_null_median,reversed_null_high,excess_flips_p
+all,87,0.042636,0.042636,-0.006282,-0.000668,0.010024,0.0002
+f22v,25,0.058333,,,,,
+f26v,23,0.075099,,,,,
+f27r,39,0.047233,,,,,

@@ -1,0 +1,13 @@
+mode,units,span,eligible,length_4_6_4,outer_words_equal,forward_outer_pattern,forward_strict,reverse_outer_pattern,reverse_strict
+IT split,grouped,within line,24453,236,10,0,0,0,0
+IT split,grouped,across two lines,6065,46,1,0,0,0,0
+IT split,constituent,within line,24453,129,8,0,0,0,0
+IT split,constituent,across two lines,6065,33,1,0,0,0,0
+ZL split,grouped,within line,23139,208,9,0,0,0,0
+ZL split,grouped,across two lines,5136,34,0,0,0,0,0
+ZL split,constituent,within line,23139,112,7,0,0,0,0
+ZL split,constituent,across two lines,5136,26,1,0,0,0,0
+ZL joined,grouped,within line,20824,196,9,0,0,0,0
+ZL joined,grouped,across two lines,5078,36,0,0,0,0,0
+ZL joined,constituent,within line,20824,102,7,0,0,0,0
+ZL joined,constituent,across two lines,5078,22,1,0,0,0,0

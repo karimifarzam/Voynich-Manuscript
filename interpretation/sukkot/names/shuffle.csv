@@ -1,0 +1,7 @@
+edition,matched_species,pooled_assignments,observed_one_panel,shuffled_mean,shuffled_min,shuffled_max,upper_tail,shuffles,seed
+ZL3b,2,87,10,12.439,2,25,0.7480,999,681067
+ZL3b,3,0,0,0.000,0,0,1.0000,999,681067
+ZL3b,4,0,0,0.000,0,0,1.0000,999,681067
+IT2a,2,68,12,9.645,2,22,0.2630,999,681067
+IT2a,3,0,0,0.000,0,0,1.0000,999,681067
+IT2a,4,0,0,0.000,0,0,1.0000,999,681067

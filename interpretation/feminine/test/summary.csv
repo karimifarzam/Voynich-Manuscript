@@ -1,0 +1,17 @@
+edition,doubtful_gaps,signs,control,columns,upper_lower_identical,repeated_clean_word_types,repeated_complete_pair_types,observed_similarity,mean_reassignment_similarity,null_low,null_high,assignments,at_least_observed,exact_upper_fraction,actual_3_3,actual_names_fit,wrong_pairs,wrong_3_3,wrong_names_fit
+IT,split,grouped,all reassignments,9,0,,0,0.277778,0.244033,0.111111,0.377778,362880,115524,0.3183532,2,0,72,4,0
+IT,split,grouped,neighbor swaps,9,0,,0,0.277778,0.290741,0.255556,0.325926,16,12,0.75,2,0,72,4,0
+IT,split,constituent,all reassignments,9,0,,0,0.261111,0.235597,0.107407,0.37037,362880,128193,0.3532655,1,0,72,3,0
+IT,split,constituent,neighbor swaps,9,0,,0,0.261111,0.285185,0.261111,0.309259,16,16,1.0,1,0,72,3,0
+IT,join,grouped,all reassignments,9,0,,0,0.277778,0.244033,0.111111,0.377778,362880,115524,0.3183532,2,0,72,4,0
+IT,join,grouped,neighbor swaps,9,0,,0,0.277778,0.290741,0.255556,0.325926,16,12,0.75,2,0,72,4,0
+IT,join,constituent,all reassignments,9,0,,0,0.261111,0.235597,0.107407,0.37037,362880,128193,0.3532655,1,0,72,3,0
+IT,join,constituent,neighbor swaps,9,0,,0,0.261111,0.285185,0.261111,0.309259,16,16,1.0,1,0,72,3,0
+ZL,split,grouped,all reassignments,9,0,daldy,0,0.277778,0.244033,0.111111,0.377778,362880,115524,0.3183532,2,0,72,4,0
+ZL,split,grouped,neighbor swaps,9,0,daldy,0,0.277778,0.290741,0.255556,0.325926,16,12,0.75,2,0,72,4,0
+ZL,split,constituent,all reassignments,9,0,daldy,0,0.261111,0.235597,0.107407,0.37037,362880,128193,0.3532655,1,0,72,3,0
+ZL,split,constituent,neighbor swaps,9,0,daldy,0,0.261111,0.285185,0.261111,0.309259,16,16,1.0,1,0,72,3,0
+ZL,join,grouped,all reassignments,10,0,daldy,0,0.31,0.252667,0.13,0.38,3628800,697164,0.1921197,2,0,90,4,0
+ZL,join,grouped,neighbor swaps,10,0,daldy,0,0.31,0.3,0.246667,0.353333,32,14,0.4375,2,0,90,4,0
+ZL,join,constituent,all reassignments,10,0,daldy,0,0.285,0.242833,0.126667,0.366667,3628800,907956,0.2502083,1,0,90,3,0
+ZL,join,constituent,neighbor swaps,10,0,daldy,0,0.285,0.29,0.251667,0.328333,32,24,0.75,1,0,90,3,0

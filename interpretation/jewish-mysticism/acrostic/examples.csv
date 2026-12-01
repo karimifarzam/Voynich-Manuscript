@@ -1,0 +1,49 @@
+edition,uncertain_spaces,area,units,line_order,word_start_edge,best_prefix,start_zero_based_slot,end_zero_based_slot,window_edges
+IT,split,Q20,characters,down,left,10,f111v.37#2,f111v.41#2,o q s d t c k l r y o c o q c c q o l d q c c q c l s q c l y l c c c s q q l o l t
+IT,split,Q20,characters,down,right,7,f111v.5#2,f111v.9#10,n o d m y l r n d n l y y l y r o l n n l y l y n l n n y m r y n y l n y y l y o m
+IT,split,Q20,characters,up,left,8,f111r.15#10,f111r.11#1,t p d o l y a s o t o p c l q l l o l a c o d s o c t c d d q o l l o q o a s c d l
+IT,split,Q20,characters,up,right,7,f103r.4#0,f103r.1#1,y m ? r t l n l r y y l y k n y ? n r y l y r p l y y y k n y l l n l y l y y y y y
+IT,split,Q20,grouped,down,left,10,f111v.37#2,f111v.41#2,o q sh d t ch k l r y o ch o q ch ch q o l d q ch ch q ch l sh q ch l y l ch ch ch sh q q l o l t
+IT,split,Q20,grouped,down,right,7,f111v.5#2,f111v.9#10,n o d m y l r n d n l y y l y r o l n n l y l y n l n n y m r y n y l n y y l y o m
+IT,split,Q20,grouped,up,left,8,f105v.38#2,f105v.34#6,a o y ckh sh q l ch o t sh o a a l sh o q y o ch d ch o d o l o ch a o ch o a k sh d ch q d o o
+IT,split,Q20,grouped,up,right,7,f103r.4#0,f103r.1#1,y m ? r t l n l r y y l y k n y ? n r y l y r p l y y y k n y l l n l y l y y y y y
+IT,split,other quires,characters,down,left,9,f19r.4#2,f19r.11#3,c s k o t q d r y s s d o d q k c d c d o c d d c d s q d d y t s d c c y c q q c c
+IT,split,other quires,characters,down,right,7,f43v.1#8,f43v.4#0,n o l r t y a y y r y y y y y r y y y y y y y n y y y y y t y y m y r y y y n s y y
+IT,split,other quires,characters,up,left,9,f43r.4#0,f43r.1#2,d y t k o a s c q c o o y y o s o s o ? k c q d a y y o y a c d a o d o d d s t y c
+IT,split,other quires,characters,up,right,7,f66r.75#4,f66r.71#2,l s y r o m n y y y y y y n r o y l y y y l d d y y y y d l y y y y y y y l l y y l
+IT,split,other quires,grouped,down,left,10,f6v.8#3,f6v.17#3,q o d ch cth s ? y k l ch o cth d y sh q cth y cth s ch o o q ch cth t ch s o ch s o o cth cth cth y ch ckh cth
+IT,split,other quires,grouped,down,right,7,f43v.1#8,f43v.4#0,n o l r t y a y y r y y y y y r y y y y y y y n y y y y y t y y m y r y y y n s y y
+IT,split,other quires,grouped,up,left,10,f81v.15#2,f81v.11#7,o sh s q r ch l d y c d o q q l y d y y d y i q y o q o ch sh q y ch l y o q o o y q o o
+IT,split,other quires,grouped,up,right,7,f66r.75#4,f66r.71#2,l s y r o m n y y y y y y n r o y l y y y l d d y y y y d l y y y y y y y l l y y l
+ZL,join,Q20,characters,down,left,10,f111v.37#3,f111v.41#7,q s d t k l r y o c o q c c q o l d q c c q c l s q c l y l c c c s q q l o t o o c
+ZL,join,Q20,characters,down,right,7,f106r.42#4,f106r.46#0,y ? ? r s l n l r r n y n l l m r y n l y n y y l y ? r n r n n l l y n r n y y n n
+ZL,join,Q20,characters,up,left,10,f115v.17#0,f115v.13#4,? c k l r d a q y s l q q l r l s c q q c l c q r r a r o l l s c q q l l p p r t p
+ZL,join,Q20,characters,up,right,7,f116r.44#5,f116r.40#6,r l y n ? ? m y y r n n y y r l r ? m n y y n n n y n o n y y y n n n r r r r y y y
+ZL,join,Q20,grouped,down,left,10,f111v.37#3,f111v.41#7,q sh d t k l r y o ch o q ch ch q o l d q ch ch q ch l sh q ch l y l ch ch ch sh q q l o t o o ch
+ZL,join,Q20,grouped,down,right,7,f106r.42#4,f106r.46#0,y ? ? r s l n l r r n y n l l m r y n l y n y y l y ? r n r n n l l y n r n y y n n
+ZL,join,Q20,grouped,up,left,10,f115v.17#0,f115v.13#4,? ch k l r d a q y sh l q q l r l s ch q q ch l ch q r r a r o l l sh ch q q l l p p r t p
+ZL,join,Q20,grouped,up,right,7,f116r.44#5,f116r.40#6,r l y n ? ? m y y r n n y y r l r ? m n y y n n n y n o n y y y n n n r r r r y y y
+ZL,join,other quires,characters,down,left,9,f15v.5#5,f15v.12#3,s q c k o r a ? ? s ? c s c t o y c o o o s d o c c c k s c c c q s c c d c d c c c
+ZL,join,other quires,characters,down,right,7,f35v.7#6,f35v.17#1,n ? o l r d y o r n n o n y r y n n s d n d n r r d r l n r y n h y l l n y n y y n
+ZL,join,other quires,characters,up,left,9,f51r.12#6,f51r.4#1,p t ? q ? ? y ? s q k s o t d d q d q q o o ? c q o y e k q q y c y y t q o q t d ?
+ZL,join,other quires,characters,up,right,8,f49r.21#3,f49r.14#1,l y r ? n s ? o s o n l y y r o y y o d l r y l y y y l y y y ? ? n y l l n l r r y
+ZL,join,other quires,grouped,down,left,13,f15v.5#3,f15v.12#1,y cth s q ch k o r a ? ? sh ? ch s ch t o y ch o o o sh d o ch ch ch k s ch cth cth q s ch ch d cth d cth
+ZL,join,other quires,grouped,down,right,7,f35v.7#6,f35v.17#1,n ? o l r d y o r n n o n y r y n n s d n d n r r d r l n r y n ch y l l n y n y y n
+ZL,join,other quires,grouped,up,left,10,f81v.24#3,f81v.19#0,o q ch s t d l sh ? y o sh q d r o q q o ch d l ch s l q l l ch q l q o q ch ch q l q l q s
+ZL,join,other quires,grouped,up,right,8,f49r.21#3,f49r.14#1,l y r ? n s ? o s o n l y y r o y y o d l r y l y y y l y y y ? ? n y l l n l r r y
+ZL,split,Q20,characters,down,left,11,f111v.37#3,f111v.41#1,q s d t c k l r a y o a c o q c c q o l d q c c q c l s q c l y l c c c s q q l o l
+ZL,split,Q20,characters,down,right,8,f113v.28#6,f113v.31#1,? h ? n l y r g r r l n y r a n y y y l m y n n l r n l o n r y y l n n n n y k r l
+ZL,split,Q20,characters,up,left,10,f104v.40#5,f104v.37#9,o q y ? a k c l r s c k a l a y ? a a o c c q q c o a c o a c o p y c s k s o a s q
+ZL,split,Q20,characters,up,right,7,f115v.27#10,f115v.24#0,m l d n r y t y n o n r r y s l y l r y y y s y y y n n s y n s m y o l d s n y y o
+ZL,split,Q20,grouped,down,left,11,f111v.37#3,f111v.41#1,q sh d t ch k l r a y o a ch o q ch ch q o l d q ch ch q ch l sh q ch l y l ch ch ch sh q q l o l
+ZL,split,Q20,grouped,down,right,8,f113v.28#6,f113v.31#1,? sh ? n l y r g r r l n y r a n y y y l m y n n l r n l o n r y y l n n n n y k r l
+ZL,split,Q20,grouped,up,left,10,f104v.40#5,f104v.37#9,o q y ? a k ch l r sh ch k a l a y ? a a o ch ch q q ch o a ch o a ch o p y ch sh k s o a sh q
+ZL,split,Q20,grouped,up,right,7,f115v.27#10,f115v.24#0,m l d n r y t y n o n r r y s l y l r y y y s y y y n n s y n s m y o l d s n y y o
+ZL,split,other quires,characters,down,left,10,f15v.6#0,f15v.12#2,q c k o r a ? ? s ? c s c t o y c o o o s d o o c c c k s c c c q s o c c d c d c c
+ZL,split,other quires,characters,down,right,8,f102v2.17#7,f102v2.21#11,d y ? h ? r s o y y l l r s n s l o r o l o s ? o r o ? y y l l y y y y l o r o n y
+ZL,split,other quires,characters,up,left,10,f51r.12#6,f51r.5#3,p t ? q ? k ? y ? s q k s o t d d q d q q o o ? c q o y a e k q q y d c y y t q o q
+ZL,split,other quires,characters,up,right,8,f49r.21#3,f49r.14#3,l y r ? n s ? o s o n l y y r o y t y o d l r y l y y y l l y y y ? ? n y l l n l r
+ZL,split,other quires,grouped,down,left,13,f15v.5#3,f15v.11#5,y cth s q ch k o r a ? ? sh ? ch s ch t o y ch o o o sh d o o ch ch ch k s ch cth cth q s o ch ch d cth
+ZL,split,other quires,grouped,down,right,8,f102v2.17#7,f102v2.21#11,d y ? ch ? r s o y y l l r s n s l o r o l o s ? o r o ? y y l l y y y y l o r o n y
+ZL,split,other quires,grouped,up,left,10,f51r.12#6,f51r.5#3,p t ? q ? k ? y ? sh q k sh o t d d q d q q o o ? ckh q o y a e k q q y d ch y y t q o q
+ZL,split,other quires,grouped,up,right,8,f49r.21#3,f49r.14#3,l y r ? n s ? o s o n l y y r o y t y o d l r y l y y y l l y y y ? ? n y l l n l r

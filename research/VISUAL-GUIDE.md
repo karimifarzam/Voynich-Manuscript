@@ -55,4 +55,4 @@ python boundaries/matched-pairs/census.py
 python boundaries/matched-pairs/widths.py
 python publication/visual_guide.py
 ```
- [Reproduction guide](REPRODUCING.md) · [Full previous handoff](HANDOFF.md)
+ [Reproduction guide](REPRODUCING.md) · [Previous studies](STUDY-HISTORY.md) · [Current handoff](HANDOFF.md)

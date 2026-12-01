@@ -1,0 +1,28 @@
+mode,group,loci,slots,clean_slots,labels,clean_labels
+IT ordinary spaces,Q13 figure label,63,68,68,63,63
+IT ordinary spaces,Q13 other label,15,15,15,15,15
+IT ordinary spaces,Q13 other writing,792,6777,6773,0,0
+IT ordinary spaces,Q13 tube or tub label,47,55,55,47,46
+IT ordinary spaces,elsewhere other label,446,524,506,446,423
+IT ordinary spaces,elsewhere other writing,3494,29047,28943,0,0
+IT ordinary spaces,source panel,22,102,100,12,12
+IT ordinary spaces,zodiac figure label,299,367,363,299,295
+IT ordinary spaces,zodiac other writing,36,963,936,0,0
+ZL split commas,Q13 figure label,63,65,62,63,60
+ZL split commas,Q13 other label,15,15,15,15,15
+ZL split commas,Q13 other writing,792,6821,6689,0,0
+ZL split commas,Q13 tube or tub label,47,56,51,47,42
+ZL split commas,elsewhere other label,593,697,622,593,515
+ZL split commas,elsewhere other writing,3518,29950,28835,0,0
+ZL split commas,source panel,22,106,101,12,12
+ZL split commas,zodiac figure label,299,350,321,299,271
+ZL split commas,zodiac other writing,36,966,912,0,0
+ZL joined commas,Q13 figure label,63,64,61,63,60
+ZL joined commas,Q13 other label,15,15,15,15,15
+ZL joined commas,Q13 other writing,792,6346,6214,0,0
+ZL joined commas,Q13 tube or tub label,47,53,48,47,42
+ZL joined commas,elsewhere other label,593,666,591,593,515
+ZL joined commas,elsewhere other writing,3518,27840,26730,0,0
+ZL joined commas,source panel,22,98,94,12,12
+ZL joined commas,zodiac figure label,299,336,307,299,271
+ZL joined commas,zodiac other writing,36,860,807,0,0

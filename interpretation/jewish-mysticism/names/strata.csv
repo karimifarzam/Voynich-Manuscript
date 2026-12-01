@@ -1,0 +1,73 @@
+view,missing_mode,domain,placement,observed_max,alignments_at_max
+ZL split grouped,strict,star fields,whole,1,416
+ZL split grouped,strict,star fields,prefix,3,1
+ZL split grouped,strict,star fields,suffix,3,22
+ZL split grouped,strict,zodiac figures,whole,1,1892
+ZL split grouped,strict,zodiac figures,prefix,3,5
+ZL split grouped,strict,zodiac figures,suffix,3,47
+ZL split grouped,up to one gap,star fields,whole,1,416
+ZL split grouped,up to one gap,star fields,prefix,3,1
+ZL split grouped,up to one gap,star fields,suffix,3,22
+ZL split grouped,up to one gap,zodiac figures,whole,1,1892
+ZL split grouped,up to one gap,zodiac figures,prefix,3,8
+ZL split grouped,up to one gap,zodiac figures,suffix,3,47
+IT split grouped,strict,star fields,whole,1,624
+IT split grouped,strict,star fields,prefix,3,1
+IT split grouped,strict,star fields,suffix,3,18
+IT split grouped,strict,zodiac figures,whole,2,80
+IT split grouped,strict,zodiac figures,prefix,3,17
+IT split grouped,strict,zodiac figures,suffix,4,1
+IT split grouped,up to one gap,star fields,whole,1,624
+IT split grouped,up to one gap,star fields,prefix,3,1
+IT split grouped,up to one gap,star fields,suffix,3,18
+IT split grouped,up to one gap,zodiac figures,whole,2,80
+IT split grouped,up to one gap,zodiac figures,prefix,3,17
+IT split grouped,up to one gap,zodiac figures,suffix,4,1
+ZL joined grouped,strict,star fields,whole,1,416
+ZL joined grouped,strict,star fields,prefix,3,1
+ZL joined grouped,strict,star fields,suffix,3,22
+ZL joined grouped,strict,zodiac figures,whole,1,1892
+ZL joined grouped,strict,zodiac figures,prefix,3,5
+ZL joined grouped,strict,zodiac figures,suffix,3,49
+ZL joined grouped,up to one gap,star fields,whole,1,416
+ZL joined grouped,up to one gap,star fields,prefix,3,1
+ZL joined grouped,up to one gap,star fields,suffix,3,22
+ZL joined grouped,up to one gap,zodiac figures,whole,1,1892
+ZL joined grouped,up to one gap,zodiac figures,prefix,3,8
+ZL joined grouped,up to one gap,zodiac figures,suffix,3,49
+ZL split constituent,strict,star fields,whole,0,0
+ZL split constituent,strict,star fields,prefix,3,3
+ZL split constituent,strict,star fields,suffix,3,27
+ZL split constituent,strict,zodiac figures,whole,1,1248
+ZL split constituent,strict,zodiac figures,prefix,3,5
+ZL split constituent,strict,zodiac figures,suffix,3,56
+ZL split constituent,up to one gap,star fields,whole,0,0
+ZL split constituent,up to one gap,star fields,prefix,3,3
+ZL split constituent,up to one gap,star fields,suffix,3,27
+ZL split constituent,up to one gap,zodiac figures,whole,1,1248
+ZL split constituent,up to one gap,zodiac figures,prefix,3,11
+ZL split constituent,up to one gap,zodiac figures,suffix,3,56
+IT split constituent,strict,star fields,whole,0,0
+IT split constituent,strict,star fields,prefix,3,3
+IT split constituent,strict,star fields,suffix,3,28
+IT split constituent,strict,zodiac figures,whole,1,1248
+IT split constituent,strict,zodiac figures,prefix,3,13
+IT split constituent,strict,zodiac figures,suffix,4,1
+IT split constituent,up to one gap,star fields,whole,0,0
+IT split constituent,up to one gap,star fields,prefix,3,3
+IT split constituent,up to one gap,star fields,suffix,3,28
+IT split constituent,up to one gap,zodiac figures,whole,1,1248
+IT split constituent,up to one gap,zodiac figures,prefix,3,13
+IT split constituent,up to one gap,zodiac figures,suffix,4,1
+ZL joined constituent,strict,star fields,whole,0,0
+ZL joined constituent,strict,star fields,prefix,3,3
+ZL joined constituent,strict,star fields,suffix,3,27
+ZL joined constituent,strict,zodiac figures,whole,1,1248
+ZL joined constituent,strict,zodiac figures,prefix,3,5
+ZL joined constituent,strict,zodiac figures,suffix,3,58
+ZL joined constituent,up to one gap,star fields,whole,0,0
+ZL joined constituent,up to one gap,star fields,prefix,3,3
+ZL joined constituent,up to one gap,star fields,suffix,3,27
+ZL joined constituent,up to one gap,zodiac figures,whole,1,1248
+ZL joined constituent,up to one gap,zodiac figures,prefix,3,11
+ZL joined constituent,up to one gap,zodiac figures,suffix,3,58

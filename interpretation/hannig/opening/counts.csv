@@ -1,0 +1,26 @@
+edition,uncertain_spaces,hannig_proposed,exact_form,occurrences,panels
+GC,split,groaned,fa19s,1,1
+GC,split,farmer,9hae,12,10
+GC,split,times,Akam,3,3
+GC,split,Abolays or Abulafia?,98ayai29,1,1
+GC,split,Maimonides?,81am,4,4
+GC,join,groaned,fa19s,1,1
+GC,join,farmer,9hae,12,10
+GC,join,times,Akam,3,3
+GC,join,Abolays or Abulafia?,98ayai29,1,1
+GC,join,Maimonides?,81am,4,4
+IT,as transcribed,groaned,fachys,1,1
+IT,as transcribed,farmer,ykal,16,14
+IT,as transcribed,times,ataiin,1,1
+IT,as transcribed,Abolays or Abulafia?,ydaraishy,1,1
+IT,as transcribed,Maimonides?,dchaiin,5,5
+ZL,split,groaned,fachys,1,1
+ZL,split,farmer,ykal,11,10
+ZL,split,times,ataiin,1,1
+ZL,split,Abolays or Abulafia?,ydaraishy,1,1
+ZL,split,Maimonides?,dchaiin,5,5
+ZL,join,groaned,fachys,1,1
+ZL,join,farmer,ykal,14,13
+ZL,join,times,ataiin,1,1
+ZL,join,Abolays or Abulafia?,ydaraishy,1,1
+ZL,join,Maimonides?,dchaiin,5,5

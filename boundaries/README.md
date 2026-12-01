@@ -14,6 +14,19 @@ Zandbergen–Landini edition, 31,991 pairs of neighbouring words in paragraph te
 
 "Shared information" is the mutual information between the last sign of one word and the first sign of the next, minus the value obtained after shuffling the second words among the pairs of the same page. A sign is one EVA character, except that `ch`, `sh`, `cth`, `ckh`, `cph` and `cfh` count as one. EVA is a way of typing the shapes. It assigns no sounds.
 
+## Browse the spacing studies
+
+| Question | Evidence |
+|---|---|
+| How do readers decide where words divide? | [Reader survey matched to the scans](reader-spaces/README.md) · [Stroke measurements at disputed boundaries](stroke-endpoints/README.md) |
+| How large are the ink gaps themselves? | [Six-page pilot](ink/README.md) · [Two-reader audit on another six folios](ink-width/README.md) · [Tightest and widest spaces on the same line](line-width/README.md) |
+| Does a relation survive on new examples? | [Gap widths for held-out glyph pairs](shape-transfer/README.md) · [Word position across gatherings](placement-transfer/README.md) · [Unseen spelling combinations](productivity/README.md) |
+| Which properties can a model reproduce? | [Generator and boundary patterns](generator-notes.md) · [Predictions by gap width](width-model/README.md) · [Local copying](copying-notes.md) |
+| What happens in a text with a known message? | [Published generator comparison](published-generator-notes.md) · [Layout and message-recovery controls](message-controls/README.md) |
+| What changes across drawings and lines? | [Spelling variants](variant-notes.md) · [Vertical position](vertical-notes.md) |
+
+The [spacing report](../spacing-study.pdf) places these experiments alongside the reader survey. For the project’s interpretations and guides, see the [research overview](../README.md).
+
 ## Prior work
 
 Currier described the dependence in 1976, Reddy and Knight measured it in 2011, and Smith and Ponzi tabulated the favoured and avoided pairs in 2019. Rozanova and Temerev found narrower word-box gaps and word-internal patterns at doubtful spaces. Their tested generators and Schwartz’s model missed the overall edge association. Caniatti and Claude reported weaker dependence across line breaks and drawings and rare `qo` on labels. Their paper identifies a possible transcription effect at drawings and their repository is private.

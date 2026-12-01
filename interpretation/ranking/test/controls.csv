@@ -1,0 +1,3 @@
+edition,scope,observed_pp,positive_fixture_pp,copy_replicas,copy_low_pp,copy_mean_pp,copy_high_pp,copy_at_least_observed,copy_upper_rank
+IT,quire 20,-0.043219,100.0,199,-0.117651,-0.023002,0.081528,127,0.64
+ZL,quire 20,-0.040704,100.0,199,-0.107142,-0.024034,0.074911,124,0.625

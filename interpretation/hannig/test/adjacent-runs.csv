@@ -1,0 +1,493 @@
+mode,section,locus,first_original_slot,last_original_slot,length,words
+IT split,herbal,f5r.6,3,5,3,qoeeey qoykeeey qoeor
+IT split,herbal,f10v.6,3,5,3,qoty qotoiin qokol
+IT split,herbal,f18v.4,0,2,3,qotchy qokay qokchy
+IT split,herbal,f20r.9,2,4,3,qotchey qokchey qocphy
+IT split,herbal,f26v.5,2,5,4,qoteedy qokody qotedy qotedy
+IT split,herbal,f30r.4,0,2,3,qokechy qoko qopchar
+IT split,herbal,f41r.10,6,8,3,qokeedy qokedy qokeg
+IT split,herbal,f43r.12,4,6,3,qotedy qokehdy qokody
+IT split,herbal,f44r.9,3,6,4,qoky qotchy qokchy qoky
+IT split,herbal,f45r.2,2,4,3,qoky qokol qokaiin
+IT split,herbal,f51v.6,2,4,3,qocphy qokol qotaiin
+IT split,stars,f58v.4,5,7,3,qokal qokaiin qokaly
+IT split,stars,f58v.10,4,6,3,qotalom qokal qokaiin
+IT split,stars,f58v.32,1,3,3,qoty qokar qokey
+IT split,text,f66r.54,0,3,4,qokeeody qokeody qokeody qokar
+IT split,text,f66r.57,3,5,3,qokeody qokshy qopaiin
+IT split,text,f66r.60,3,5,3,qokchedy qofchy qoty
+IT split,text,f66r.73,1,3,3,qoteeod qotol qoky
+IT split,astronomical,f68r2.4,3,5,3,qoeeckhy qockheol qokeol
+IT split,biological,f75r.13,3,6,4,qokedy qokedy qokedy qokain
+IT split,biological,f75r.37,3,5,3,qokedy qokchdy qokechdy
+IT split,biological,f75r.38,0,4,5,qokeedy qokeedy qokedy qokedy qokeedy
+IT split,biological,f75v.14,2,4,3,qokedy qokedy qokaly
+IT split,biological,f75v.45,6,8,3,qokeed qokeey qokeey
+IT split,biological,f75v.47,6,8,3,qokedy qokeedy qokar
+IT split,text,f76r.3,1,3,3,qokeey qokey qokeed
+IT split,text,f76r.6,1,3,3,qokeedy qopchedy qokeeo
+IT split,text,f76r.16,7,9,3,qokeedy qotey qotain
+IT split,text,f76r.19,1,3,3,qolchey qokeey qokeey
+IT split,text,f76r.20,4,6,3,qokey qolchey qotain
+IT split,text,f76r.26,2,4,3,qokey qolchedy qolain
+IT split,text,f76r.52,1,3,3,qokedy qokeedy qokedy
+IT split,biological,f76v.18,1,4,4,qockhedy qodeey qolkeedy qokedy
+IT split,biological,f76v.23,1,3,3,qokeedy qoteey qokol
+IT split,biological,f77r.10,4,6,3,qotaiin qotedy qokol
+IT split,biological,f77r.17,0,2,3,qoteedy qoteedy qokedy
+IT split,biological,f77r.19,3,6,4,qokeedy qokeedy qokar qokeey
+IT split,biological,f77r.20,2,4,3,qokeedy qoteey qokain
+IT split,biological,f77r.21,2,4,3,qokeedy qokedy qokeey
+IT split,biological,f77r.26,0,2,3,qoteedy qokeedy qokaiin
+IT split,biological,f77r.29,2,4,3,qokeedy qokeedy qotal
+IT split,biological,f77r.31,2,5,4,qokeey qotedy qotedy qotary
+IT split,biological,f77r.41,2,4,3,qolchey qotedy qotal
+IT split,biological,f77r.42,0,4,5,qokeedy qotedy qokeedy qokeedy qokeey
+IT split,biological,f77r.43,3,5,3,qotaiin qoteedy qotedy
+IT split,biological,f77v.6,6,9,4,qopshedy qotedy qotedy qokedy
+IT split,biological,f77v.8,2,4,3,qokeedy qodykey qokedy
+IT split,biological,f78r.34,1,3,3,qokeedy qopchedy qokaly
+IT split,biological,f78v.13,2,4,3,qokedy qokey qol
+IT split,biological,f79r.9,5,8,4,qolchey qoty qokal qokam
+IT split,biological,f79r.24,0,3,4,qokshedy qolkeey qolkeedy qokedy
+IT split,biological,f79r.29,1,3,3,qochey qody qokal
+IT split,biological,f79v.2,0,2,3,qoteedy qokchey qoty
+IT split,biological,f79v.4,0,2,3,qokeedy qokeedy qotain
+IT split,biological,f79v.5,0,2,3,qolkeedy qokedy qotol
+IT split,biological,f79v.7,0,2,3,qokshey qokeedy qol
+IT split,biological,f79v.9,3,5,3,qokeedy qokechey qol
+IT split,biological,f79v.12,2,6,5,qokedy qoteedy qokedy qoltedy qotedy
+IT split,biological,f79v.19,4,6,3,qokedy qokedy qokedy
+IT split,biological,f80r.13,6,8,3,qokain qokar qokain
+IT split,biological,f80r.14,4,6,3,qokain qotchy qotal
+IT split,biological,f80r.35,8,10,3,qoty qokaiin qokady
+IT split,biological,f80v.1,2,4,3,qokeedy qotedy qotol
+IT split,biological,f80v.4,0,2,3,qokedy qokar qokain
+IT split,biological,f80v.8,5,7,3,qokchdy qokchdy qoty
+IT split,biological,f80v.23,3,5,3,qopshedy qoteedy qotol
+IT split,biological,f80v.24,1,4,4,qokeey qokey qoty qotol
+IT split,biological,f81r.9,0,2,3,qoteesy qotedy qokeedy
+IT split,biological,f82r.11,1,3,3,qokedy qopol qotedor
+IT split,biological,f82r.29,6,8,3,qotedy qoty qoty
+IT split,biological,f82v.7,6,9,4,qotal qoty qokal qokedy
+IT split,biological,f82v.8,4,6,3,qokey qokedy qokol
+IT split,biological,f83r.7,6,8,3,qokedy qoteedy qoteedy
+IT split,biological,f83r.20,1,3,3,qoteedy qokeey qokedy
+IT split,biological,f83r.25,0,3,4,qokeedy qolchey qokeey qokedy
+IT split,biological,f83v.4,4,6,3,qotedy qokeedy qokedar
+IT split,biological,f83v.14,3,5,3,qolchedy qolchdy qol
+IT split,biological,f83v.19,0,3,4,qolchedy qolteedy qokeedy qokal
+IT split,biological,f84r.15,3,5,3,qokedy qokeedy qokedy
+IT split,biological,f84r.17,5,7,3,qotedy qokeedy qokeey
+IT split,biological,f84r.19,3,5,3,qolkeey qotedy qokain
+IT split,biological,f84r.22,5,7,3,qokedy qokeedy qokeedy
+IT split,biological,f84v.30,3,5,3,qokedy qokey qokeoly
+IT split,text,f86v6.30,5,8,4,qopar qopchedy qopydaiin qopary
+IT split,pharmaceutical,f88r.19,3,5,3,qoekol qoekol qockhoy
+IT split,herbal,f90r1.8,5,7,3,qokeey qodar qokeed
+IT split,herbal,f93v.2,1,3,3,qotody qotchol qocthody
+IT split,pharmaceutical,f100r.14,2,5,4,qoteey qokeody qoteold qokeol
+IT split,pharmaceutical,f102v1.20,2,4,3,qokeey qoeeol qokeody
+IT split,stars,f103r.37,1,5,5,qokeey qokeodair qokshy qokeedy qokeedy
+IT split,stars,f103r.48,2,4,3,qotolaiin qokeey qokeey
+IT split,stars,f103v.5,6,8,3,qopchdy qotedy qokain
+IT split,stars,f104r.12,1,3,3,qotchedy qokoeey qoteode
+IT split,stars,f104r.20,1,3,3,qocthey qokchdy qokaiin
+IT split,stars,f104r.36,3,5,3,qotaly qotsheod qotechy
+IT split,stars,f104v.11,4,7,4,qokchd qotol qokol qokol
+IT split,stars,f104v.13,2,4,3,qoeechdy qokeol qotaiin
+IT split,stars,f104v.15,2,5,4,qokeochy qokchy qotcheo qotcheo
+IT split,stars,f104v.20,3,7,5,qokeey qochey qotcheedy qotchedy qokol
+IT split,stars,f104v.22,1,4,4,qokchedy qotchy qokchedy qokchd
+IT split,stars,f104v.23,1,4,4,qokchey qochey qodeey qodaiin
+IT split,stars,f105r.6,3,5,3,qopchedy qody qoteody
+IT split,stars,f105r.7,5,7,3,qodaiiin qokeed qokeey
+IT split,stars,f105r.21,2,4,3,qoeey qokedy qokedal
+IT split,stars,f105r.28,3,5,3,qoteedy qoeey qokeedy
+IT split,stars,f105v.32,6,8,3,qoeedeody qokaiin qotedais
+IT split,stars,f106r.8,5,7,3,qotor qoteedo qoteedy
+IT split,stars,f106r.18,7,9,3,qopchy qotolchy qoty
+IT split,stars,f106v.15,5,7,3,qokchdy qotshdy qokchdy
+IT split,stars,f106v.38,3,6,4,qokeey qokeedal qokchkeey qol
+IT split,stars,f107r.45,2,4,3,qockhy qokeedy qokokil
+IT split,stars,f107v.9,3,5,3,qokain qokedy qokaiin
+IT split,stars,f107v.14,3,5,3,qokar qokal qokal
+IT split,stars,f107v.29,3,5,3,qokeey qokchedy qotyshey
+IT split,stars,f107v.47,3,5,3,qokey qokey qokeey
+IT split,stars,f108r.6,2,5,4,qo qokeey qokeey qokeedy
+IT split,stars,f108r.24,4,6,3,qotedy qoked qotedy
+IT split,stars,f108r.31,2,5,4,qokedy qokeedy qokoy qotedy
+IT split,stars,f108r.31,7,9,3,qokedy qokedy qokal
+IT split,stars,f108r.42,1,3,3,qokeey qokeedy qokeey
+IT split,stars,f108r.48,7,9,3,qokedy qokeedy qokeedy
+IT split,stars,f108r.49,2,4,3,qokeedy qokeedy qokeo
+IT split,stars,f108v.4,2,4,3,qokeed qotedy qoteedy
+IT split,stars,f108v.6,5,7,3,qokeedy qokeey qokar
+IT split,stars,f108v.13,2,4,3,qokeey qokeedy qokeey
+IT split,stars,f108v.40,2,7,6,qokeedy qokeedy qokeedy qotey qokeey qokeey
+IT split,stars,f108v.42,7,9,3,qokey qokeedy qoteedy
+IT split,stars,f108v.45,5,7,3,qokeedy qokeedy qokey
+IT split,stars,f111r.22,6,8,3,qoain qochedy qokeor
+IT split,stars,f111r.29,9,12,4,qokeedy qokedy qoteedy qod
+IT split,stars,f111r.30,0,2,3,qockhedy qokeechy qotchey
+IT split,stars,f111r.42,0,2,3,qokeol qokeel qokeeol
+IT split,stars,f111v.2,7,9,3,qokedy qopchedy qokedam
+IT split,stars,f111v.5,6,8,3,qokeey qokeedy qokeol
+IT split,stars,f111v.9,7,9,3,qokeey qokey qokain
+IT split,stars,f112r.16,3,5,3,qokeey qokeeey qokedain
+IT split,stars,f112r.19,6,8,3,qokey qokeey qoko
+IT split,stars,f112v.18,4,7,4,qokeedy qokeeey qokeeody qotam
+IT split,stars,f114r.40,1,3,3,qotey qoedaiin qokchedy
+IT split,stars,f114r.42,4,6,3,qotar qotchey qotaiin
+IT split,stars,f114v.8,6,8,3,qoeedy qotey qotaiin
+IT split,stars,f114v.14,3,5,3,qopchedy qopchedy qokchedy
+IT split,stars,f114v.30,1,4,4,qoochy qolcheey qoteey qotaiin
+IT split,stars,f114v.36,5,7,3,qopchol qopaiin qotar
+IT split,stars,f115r.2,2,4,3,qokeeo qoky qokeeor
+IT split,stars,f115r.5,4,7,4,qodain qoteedy qokedy qokeed
+IT split,stars,f115r.6,1,3,3,qotchdy qokedy qokar
+IT split,stars,f115r.9,1,3,3,qoteeedy qokeedy qoteo
+IT split,stars,f115r.11,4,6,3,qokaiin qokcheedy qototeeey
+IT split,stars,f115r.12,1,3,3,qokeedain qokechdy qodaiin
+IT split,stars,f115r.13,1,3,3,qoolkeedy qokchedy qotchd
+IT split,stars,f115r.32,3,5,3,qokeey qokeedy qoaiin
+IT split,stars,f115r.42,5,7,3,qorshy qokain qokain
+IT split,stars,f115r.43,3,5,3,qotchedy qokchedy qokchedy
+IT split,stars,f115v.3,1,3,3,qokchedy qokshedy qotchey
+IT split,stars,f115v.6,3,5,3,qokchdain qotain qokor
+IT split,stars,f115v.22,5,7,3,qokeedy qokeedy qotedy
+IT split,stars,f115v.26,7,9,3,qokeeeos qolkeedy qokar
+IT split,stars,f115v.44,2,4,3,qokey qokchey qokchey
+IT split,stars,f116r.7,4,6,3,qo qokain qoteey
+IT split,stars,f116r.8,3,5,3,qokeey qokain qotody
+IT split,stars,f116r.35,1,3,3,qokeey qokain qokeey
+ZL split,herbal,f5r.6,3,5,3,qoeeey qoykeeey qoeor
+ZL split,herbal,f10v.6,3,5,3,qoty qotoiin qokol
+ZL split,herbal,f18v.4,0,2,3,qotchy qokay qokchy
+ZL split,herbal,f20r.9,2,4,3,qotchey qokchey qocphy
+ZL split,herbal,f26v.5,2,5,4,qoteedy qokody qotedy qotedy
+ZL split,herbal,f30r.4,0,2,3,qokechy qoko qop
+ZL split,herbal,f41r.10,5,7,3,qokeedy qokedy qokeg
+ZL split,herbal,f43r.12,4,6,3,qotedy qokeedy qokody
+ZL split,herbal,f44r.9,3,6,4,qoky qotchy qokchy qokyd
+ZL split,herbal,f45r.2,2,4,3,qoky qokol qokaiin
+ZL split,stars,f58v.4,6,8,3,qokal qokaiin qokaly
+ZL split,stars,f58v.10,4,6,3,qotalom qokals qokaiin
+ZL split,stars,f58v.32,1,3,3,qoty qokar qokey
+ZL split,text,f66r.54,0,3,4,qokeeody qokeody qokeody qokar
+ZL split,text,f66r.57,3,5,3,qokeody qokshy qopaiin
+ZL split,text,f66r.60,3,5,3,qokchedy qopchy qoty
+ZL split,text,f66r.73,1,3,3,qoteeod qotol qoky
+ZL split,astronomical,f68r2.4,3,5,3,qoeeckhy qockheol qokeol
+ZL split,biological,f75r.13,3,6,4,qokedy qokedy qokedy qokain
+ZL split,biological,f75r.37,3,5,3,qokedy qokeedy qokechdy
+ZL split,biological,f75r.38,0,4,5,qokeedy qokeedy qokedy qokedy qokeedy
+ZL split,biological,f75r.42,1,4,4,qokedy qokeedy qoteey qoteedy
+ZL split,biological,f75v.14,2,4,3,qokedy qokedy qokaly
+ZL split,biological,f75v.45,6,8,3,qokeed qokeey qokeey
+ZL split,biological,f75v.47,6,8,3,qokedy qokeedy qotar
+ZL split,text,f76r.3,1,3,3,qokeey qokey qokeed
+ZL split,text,f76r.6,1,3,3,qokeedy qopchedy qokeeo
+ZL split,text,f76r.16,7,9,3,qokeedy qotey qotain
+ZL split,text,f76r.19,1,3,3,qolchey qokeey qokeey
+ZL split,text,f76r.20,4,6,3,qokey qolchey qotain
+ZL split,text,f76r.26,2,4,3,qokey qolchedy qolain
+ZL split,text,f76r.52,1,3,3,qokedy qokeedy qokedy
+ZL split,biological,f76v.18,1,4,4,qockhedy qodeey qolkeedy qokedy
+ZL split,biological,f76v.23,1,3,3,qokeedy qotchy qokol
+ZL split,biological,f77r.10,3,5,3,qotaiin qotedy qokol
+ZL split,biological,f77r.17,0,2,3,qoteedy qoteedy qokedy
+ZL split,biological,f77r.19,3,6,4,qokeedy qokeedy qokar qokeey
+ZL split,biological,f77r.20,2,4,3,qokeedy qoteey qokain
+ZL split,biological,f77r.21,2,4,3,qokeedy qokedy qokeey
+ZL split,biological,f77r.26,0,2,3,qoteedy qokeedy qokaiin
+ZL split,biological,f77r.29,2,4,3,qokeedy qokeedy qotal
+ZL split,biological,f77r.31,2,5,4,qokeey qotedy qotedy qotary
+ZL split,biological,f77r.34,3,5,3,qolchedy qokaiin qokaiin
+ZL split,biological,f77r.41,2,4,3,qolchey qotedy qotal
+ZL split,biological,f77r.42,0,4,5,qokeedy qotedy qokeedy qokeedy qokeey
+ZL split,biological,f77r.43,4,6,3,qotaiin qoteedy qotedy
+ZL split,biological,f77v.6,6,9,4,qopshedy qotedy qotedy qokedy
+ZL split,biological,f77v.8,2,4,3,qokeedy qodykey qokedy
+ZL split,biological,f77v.32,1,3,3,qolshedy qokalchedy qokaiin
+ZL split,biological,f78r.34,1,3,3,qokeedy qopchedy qokaly
+ZL split,biological,f78v.13,2,4,3,qokedy qokey qol
+ZL split,biological,f79r.9,5,8,4,qolchey qoty qokal qokam
+ZL split,biological,f79r.24,0,3,4,qokshedy qolkeey qolkeedy qokedy
+ZL split,biological,f79r.29,1,3,3,qochey qody qokal
+ZL split,biological,f79v.2,0,2,3,qoteedy qokchey qoty
+ZL split,biological,f79v.4,0,2,3,qokeedy qokeedy qotain
+ZL split,biological,f79v.5,0,2,3,qolkeedy qokedy qotal
+ZL split,biological,f79v.7,0,2,3,qokshey qokeedy qol
+ZL split,biological,f79v.9,3,5,3,qokeedy qokechey qol
+ZL split,biological,f79v.12,2,6,5,qokedy qoteedy qokedy qoltedy qotedy
+ZL split,biological,f79v.19,4,6,3,qokedy qokedy qokedy
+ZL split,biological,f80r.13,6,8,3,qokaiin qokar qokain
+ZL split,biological,f80r.14,4,6,3,qokain qotchy qotal
+ZL split,biological,f80r.22,3,5,3,qokalkeol qoky qokal
+ZL split,biological,f80r.35,9,11,3,qoty qokain qokady
+ZL split,biological,f80v.1,2,4,3,qokeedy qotedy qotolfchedy
+ZL split,biological,f80v.4,0,2,3,qokedy qokar qokain
+ZL split,biological,f80v.8,5,7,3,qokchdy qokchdy qoty
+ZL split,biological,f80v.23,3,5,3,qopshedy qoteedy qotol
+ZL split,biological,f80v.24,1,4,4,qokeey qokey qoty qotol
+ZL split,biological,f81r.9,0,2,3,qoteesy qotedy qokeedy
+ZL split,biological,f82r.11,1,3,3,qokedy qopol qotedor
+ZL split,biological,f82r.29,7,9,3,qotedy qoty qoty
+ZL split,biological,f82v.7,7,10,4,qotal qoty qokal qokedy
+ZL split,biological,f82v.8,4,6,3,qokey qokedy qokol
+ZL split,biological,f83r.7,7,9,3,qokedy qoteedy qoteedy
+ZL split,biological,f83r.20,1,3,3,qoteedy qokeey qokedy
+ZL split,biological,f83r.25,0,3,4,qokeedy qolchey qokeey qokedy
+ZL split,biological,f83v.4,4,6,3,qotedy qokeedy qokedar
+ZL split,biological,f83v.14,3,5,3,qolchedy qolchdy qol
+ZL split,biological,f83v.19,0,3,4,qolchedy qolteedy qokeedy qokal
+ZL split,biological,f84r.15,3,5,3,qokedy qokeedy qokedy
+ZL split,biological,f84r.17,5,7,3,qotedy qokeedy qokeey
+ZL split,biological,f84r.19,3,5,3,qolkeey qotedy qokain
+ZL split,biological,f84r.22,5,7,3,qokedy qokeedy qokeedy
+ZL split,biological,f84v.30,3,5,3,qokedy qokey qokeoly
+ZL split,text,f86v6.30,5,8,4,qopar qopchedy qopydaiin qopary
+ZL split,pharmaceutical,f88r.19,3,5,3,qoekol qoekol qockhol
+ZL split,herbal,f90r1.8,5,7,3,qokeey qodar qokeed
+ZL split,herbal,f93v.2,1,3,3,qotody qotchol qocthody
+ZL split,pharmaceutical,f100r.14,2,5,4,qoteey qokeody qoteold qokeol
+ZL split,pharmaceutical,f102v1.20,2,4,3,qokeey qoeeol qokeody
+ZL split,stars,f103r.37,1,5,5,qokeey qokeodair qokshy qokeedy qokchdy
+ZL split,stars,f103r.48,2,4,3,qotolaiin qokeey qokeey
+ZL split,stars,f103v.5,6,8,3,qopchdy qotedy qokaiin
+ZL split,stars,f104r.12,1,3,3,qotchedy qokoeey qoteode
+ZL split,stars,f104r.20,1,3,3,qocthey qokchdy qokaiin
+ZL split,stars,f104r.36,3,5,3,qotaly qotsheod qotechy
+ZL split,stars,f104v.11,4,7,4,qokchd qotol qokol qokol
+ZL split,stars,f104v.13,2,4,3,qoeechdy qokeol qotaiin
+ZL split,stars,f104v.15,2,5,4,qokeochy qokchy qotcheo qotcheo
+ZL split,stars,f104v.20,3,7,5,qokeey qochey qotcheedy qotchedy qokol
+ZL split,stars,f104v.22,1,4,4,qokchedy qotchy qokchedy qokchd
+ZL split,stars,f104v.23,1,4,4,qokchey qochey qodeey qodaiin
+ZL split,stars,f105r.6,3,5,3,qopchedy qody qoteody
+ZL split,stars,f105r.7,5,7,3,qodaiiin qokeed qokeey
+ZL split,stars,f105r.21,2,4,3,qoeey qokedy qokedal
+ZL split,stars,f105r.28,3,5,3,qoteedy qoeey qokeedy
+ZL split,stars,f105v.32,5,7,3,qoeedeody qokaiin qotedair
+ZL split,stars,f106r.8,6,8,3,qotor qoteedo qoteedy
+ZL split,stars,f106r.18,7,9,3,qopchy qotolchy qoty
+ZL split,stars,f106v.15,4,6,3,qokchdy qotshdy qokchdy
+ZL split,stars,f106v.38,3,6,4,qokeey qokeedal qotchkeey qol
+ZL split,stars,f107r.45,2,4,3,qockhy qokeedy qokokil
+ZL split,stars,f107v.9,3,5,3,qokain qokedy qokaiin
+ZL split,stars,f107v.14,3,5,3,qokar qokal qokal
+ZL split,stars,f107v.29,3,5,3,qokeey qokchedy qotyshey
+ZL split,stars,f107v.47,4,6,3,qokey qokey qokeey
+ZL split,stars,f108r.6,2,5,4,qo qokeey qokeey qokeedy
+ZL split,stars,f108r.24,4,6,3,qotedy qoked qotedy
+ZL split,stars,f108r.31,2,5,4,qokedy qokeedy qokoy qoiiedy
+ZL split,stars,f108r.31,7,9,3,qokedy qokedy qokal
+ZL split,stars,f108r.42,1,3,3,qokeey qokeedy qokeey
+ZL split,stars,f108r.48,8,10,3,qokedy qokeedy qokeedy
+ZL split,stars,f108r.49,2,4,3,qokeedy qokeedy qokeo
+ZL split,stars,f108v.4,2,4,3,qokeed qoteedy qoteedy
+ZL split,stars,f108v.6,5,7,3,qokeedy qokeey qokar
+ZL split,stars,f108v.13,2,4,3,qokeey qokeedy qokeey
+ZL split,stars,f108v.40,2,7,6,qokeedy qokeedy qokeedy qotey qokeey qokeey
+ZL split,stars,f108v.42,7,9,3,qokey qokeedy qoteedy
+ZL split,stars,f108v.45,5,7,3,qokeedy qokeedy qokey
+ZL split,stars,f111r.29,9,12,4,qokeedy qokedy qoteedy qod
+ZL split,stars,f111r.30,0,2,3,qockhedy qokeechy qotchey
+ZL split,stars,f111v.2,7,9,3,qokedy qopchedy qokedam
+ZL split,stars,f111v.5,6,8,3,qokeey qokeedy qokeol
+ZL split,stars,f111v.9,8,10,3,qokeey qokey qokain
+ZL split,stars,f112r.16,3,5,3,qokeey qokeeey qokedain
+ZL split,stars,f112r.19,8,10,3,qokey qokeey qoky
+ZL split,stars,f112v.18,4,7,4,qokeedy qokeeey qokeeody qotam
+ZL split,stars,f114r.40,1,3,3,qotey qoedaiin qokchedy
+ZL split,stars,f114r.42,4,6,3,qotar qotchey qotaiin
+ZL split,stars,f114v.8,6,8,3,qoeedy qotey qotaiin
+ZL split,stars,f114v.14,3,5,3,qopchedy qopchedy qokchedy
+ZL split,stars,f114v.30,2,5,4,qooeey qolcheey qoteey qotaiin
+ZL split,stars,f114v.36,5,7,3,qopchol qopaiin qotar
+ZL split,stars,f115r.2,2,4,3,qokeeo qoky qokeeor
+ZL split,stars,f115r.5,4,7,4,qodain qoteedy qokedy qokeed
+ZL split,stars,f115r.6,2,4,3,qotchdy qokedy qokar
+ZL split,stars,f115r.9,1,3,3,qoteeedy qokeedy qoteo
+ZL split,stars,f115r.12,1,3,3,qokeedaiin qokechdy qodaiin
+ZL split,stars,f115r.13,1,3,3,qoolkeedy qokchedy qotchd
+ZL split,stars,f115r.32,3,5,3,qokeey qokeedy qoaiin
+ZL split,stars,f115r.42,5,7,3,qorshy qokain qokain
+ZL split,stars,f115r.43,3,5,3,qotchedy qokchedy qokchedy
+ZL split,stars,f115v.3,1,3,3,qokchedy qokshedy qotchey
+ZL split,stars,f115v.6,3,5,3,qokchdain qotain qokor
+ZL split,stars,f115v.22,5,7,3,qokeedy qokeedy qotedy
+ZL split,stars,f115v.26,7,9,3,qokeeeos qolkeedy qokar
+ZL split,stars,f115v.44,2,4,3,qokey qokchey qokchey
+ZL split,stars,f116r.7,3,5,3,qo qokain qoteey
+ZL split,stars,f116r.8,3,5,3,qokeey qokain qotody
+ZL split,stars,f116r.35,1,3,3,qokeey qokain qokeey
+ZL joined,herbal,f3r.13,0,4,4,qokeey qotshey qokody qokshey
+ZL joined,herbal,f5r.6,3,5,3,qoeeey qoykeeey qoeor
+ZL joined,herbal,f10v.6,3,5,3,qoty qotoiin qokol
+ZL joined,herbal,f18v.4,0,2,3,qotchy qokay qokchy
+ZL joined,herbal,f20r.9,2,4,3,qotchey qokchey qocphy
+ZL joined,herbal,f25v.6,0,4,3,qokchorochy qotchy qotoral
+ZL joined,herbal,f26v.5,2,5,4,qoteedy qokody qotedy qotedy
+ZL joined,herbal,f30r.4,0,2,3,qokechy qoko qop
+ZL joined,herbal,f41r.10,5,7,3,qokeedy qokedy qokeg
+ZL joined,herbal,f43r.12,2,6,4,qokolshedy qotedy qokeedy qokody
+ZL joined,herbal,f44r.9,3,6,4,qoky qotchy qokchy qokyd
+ZL joined,herbal,f45r.2,2,4,3,qoky qokol qokaiin
+ZL joined,stars,f58v.4,6,8,3,qokal qokaiin qokaly
+ZL joined,stars,f58v.10,4,6,3,qotalom qokals qokaiin
+ZL joined,stars,f58v.32,1,3,3,qoty qokar qokey
+ZL joined,text,f66r.54,0,3,4,qokeeody qokeody qokeody qokar
+ZL joined,text,f66r.57,3,5,3,qokeody qokshy qopaiin
+ZL joined,text,f66r.60,3,6,3,qokchedy qopchy qotychedaiir
+ZL joined,astronomical,f68r2.4,3,5,3,qoeeckhy qockheol qokeol
+ZL joined,biological,f75r.13,3,6,4,qokedy qokedy qokedy qokain
+ZL joined,biological,f75r.19,0,3,3,qokshedy qolshey qoky
+ZL joined,biological,f75r.37,3,5,3,qokedy qokeedy qokechdy
+ZL joined,biological,f75r.38,0,4,5,qokeedy qokeedy qokedy qokedy qokeedy
+ZL joined,biological,f75r.42,1,4,4,qokedy qokeedy qoteey qoteedy
+ZL joined,biological,f75v.14,2,4,3,qokedy qokedy qokaly
+ZL joined,biological,f75v.45,6,8,3,qokeed qokeey qokeey
+ZL joined,biological,f75v.47,6,8,3,qokedy qokeedy qotar
+ZL joined,text,f76r.3,1,3,3,qokeey qokey qokeed
+ZL joined,text,f76r.6,1,3,3,qokeedy qopchedy qokeeo
+ZL joined,text,f76r.16,7,9,3,qokeedy qotey qotain
+ZL joined,text,f76r.19,1,3,3,qolchey qokeey qokeey
+ZL joined,text,f76r.20,4,6,3,qokey qolchey qotain
+ZL joined,text,f76r.26,2,4,3,qokey qolchedy qolain
+ZL joined,text,f76r.52,1,3,3,qokedy qokeedy qokedy
+ZL joined,biological,f76v.18,1,4,4,qockhedy qodeey qolkeedy qokedy
+ZL joined,biological,f76v.23,1,3,3,qokeedy qotchy qokol
+ZL joined,biological,f77r.10,3,5,3,qotaiin qotedy qokol
+ZL joined,biological,f77r.17,0,2,3,qoteedy qoteedy qokedy
+ZL joined,biological,f77r.19,3,6,4,qokeedy qokeedy qokar qokeey
+ZL joined,biological,f77r.20,2,4,3,qokeedy qoteey qokain
+ZL joined,biological,f77r.21,2,4,3,qokeedy qokedy qokeey
+ZL joined,biological,f77r.26,0,2,3,qoteedy qokeedy qokaiin
+ZL joined,biological,f77r.29,2,4,3,qokeedy qokeedy qotal
+ZL joined,biological,f77r.31,2,5,4,qokeey qotedy qotedy qotary
+ZL joined,biological,f77r.34,3,5,3,qolchedy qokaiin qokaiin
+ZL joined,biological,f77r.41,2,4,3,qolchey qotedy qotal
+ZL joined,biological,f77r.42,0,4,5,qokeedy qotedy qokeedy qokeedy qokeey
+ZL joined,biological,f77r.43,4,6,3,qotaiin qoteedy qotedy
+ZL joined,biological,f77v.6,6,9,4,qopshedy qotedy qotedy qokedy
+ZL joined,biological,f77v.8,2,4,3,qokeedy qodykey qokedy
+ZL joined,biological,f77v.17,1,4,3,qolshedy qokchedy qokeey
+ZL joined,biological,f77v.32,1,3,3,qolshedy qokalchedy qokaiin
+ZL joined,biological,f78r.34,1,3,3,qokeedy qopchedy qokaly
+ZL joined,biological,f78v.13,2,4,3,qokedy qokey qol
+ZL joined,biological,f79r.9,5,8,4,qolchey qoty qokal qokam
+ZL joined,biological,f79r.24,0,3,4,qokshedy qolkeey qolkeedy qokedy
+ZL joined,biological,f79r.25,1,4,3,qotshy qolshey qokar
+ZL joined,biological,f79r.29,1,3,3,qochey qody qokal
+ZL joined,biological,f79v.2,0,2,3,qoteedy qokchey qoty
+ZL joined,biological,f79v.4,0,2,3,qokeedy qokeedy qotain
+ZL joined,biological,f79v.5,0,2,3,qolkeedy qokedy qotal
+ZL joined,biological,f79v.7,0,5,5,qokshey qokeedy qolkedy qokeedy qokain
+ZL joined,biological,f79v.9,3,5,3,qokeedy qokechey qol
+ZL joined,biological,f79v.12,2,6,5,qokedy qoteedy qokedy qoltedy qotedy
+ZL joined,biological,f79v.19,2,6,4,qolarshey qokedy qokedy qokedy
+ZL joined,biological,f80r.13,6,8,3,qokaiin qokar qokain
+ZL joined,biological,f80r.14,4,6,3,qokain qotchy qotal
+ZL joined,biological,f80r.22,3,5,3,qokalkeol qoky qokal
+ZL joined,biological,f80r.35,9,11,3,qoty qokain qokady
+ZL joined,biological,f80v.1,2,4,3,qokeedy qotedy qotolfchedy
+ZL joined,biological,f80v.4,0,2,3,qokedy qokar qokain
+ZL joined,biological,f80v.8,5,8,3,qokchdy qokchdy qotydy
+ZL joined,biological,f80v.23,3,5,3,qopshedy qoteedy qotol
+ZL joined,biological,f80v.24,1,4,4,qokeey qokey qoty qotol
+ZL joined,biological,f81r.9,0,2,3,qoteesy qotedy qokeedy
+ZL joined,biological,f82r.11,1,3,3,qokedy qopol qotedor
+ZL joined,biological,f82r.29,7,9,3,qotedy qoty qoty
+ZL joined,biological,f82v.7,7,10,4,qotal qoty qokal qokedy
+ZL joined,biological,f82v.8,4,6,3,qokey qokedy qokol
+ZL joined,biological,f83r.7,7,9,3,qokedy qoteedy qoteedy
+ZL joined,biological,f83r.20,1,3,3,qoteedy qokeey qokedy
+ZL joined,biological,f83r.25,0,3,4,qokeedy qolchey qokeey qokedy
+ZL joined,biological,f83v.4,4,6,3,qotedy qokeedy qokedar
+ZL joined,biological,f83v.14,1,5,4,qolshedy qolchedy qolchdy qol
+ZL joined,biological,f83v.19,0,3,4,qolchedy qolteedy qokeedy qokal
+ZL joined,biological,f84r.15,3,5,3,qokedy qokeedy qokedy
+ZL joined,biological,f84r.17,5,7,3,qotedy qokeedy qokeey
+ZL joined,biological,f84r.19,3,5,3,qolkeey qotedy qokain
+ZL joined,biological,f84r.22,5,7,3,qokedy qokeedy qokeedy
+ZL joined,biological,f84v.30,3,5,3,qokedy qokey qokeoly
+ZL joined,text,f86v6.30,5,8,4,qopar qopchedy qopydaiin qopary
+ZL joined,pharmaceutical,f88r.19,3,5,3,qoekol qoekol qockhol
+ZL joined,pharmaceutical,f89r1.6,0,3,3,qoarshar qopcholy qokod
+ZL joined,herbal,f90r1.8,5,7,3,qokeey qodar qokeed
+ZL joined,herbal,f93v.2,1,3,3,qotody qotchol qocthody
+ZL joined,herbal,f95r1.6,5,8,3,qotchdylshedy qoky qofain
+ZL joined,pharmaceutical,f100r.14,2,5,4,qoteey qokeody qoteold qokeol
+ZL joined,pharmaceutical,f102v1.20,2,4,3,qokeey qoeeol qokeody
+ZL joined,stars,f103r.37,1,5,5,qokeey qokeodair qokshy qokeedy qokchdy
+ZL joined,stars,f103r.48,2,4,3,qotolaiin qokeey qokeey
+ZL joined,stars,f103r.52,2,5,3,qolkeedy qokeey qoty
+ZL joined,stars,f103v.5,6,8,3,qopchdy qotedy qokaiin
+ZL joined,stars,f104r.20,1,3,3,qocthey qokchdy qokaiin
+ZL joined,stars,f104r.36,3,5,3,qotaly qotsheod qotechy
+ZL joined,stars,f104v.11,4,7,4,qokchd qotol qokol qokol
+ZL joined,stars,f104v.13,2,4,3,qoeechdy qokeol qotaiin
+ZL joined,stars,f104v.15,2,5,4,qokeochy qokchy qotcheo qotcheo
+ZL joined,stars,f104v.20,3,7,5,qokeey qochey qotcheedy qotchedy qokol
+ZL joined,stars,f104v.22,1,4,4,qokchedy qotchy qokchedy qokchd
+ZL joined,stars,f104v.23,1,4,4,qokchey qochey qodeey qodaiin
+ZL joined,stars,f105r.6,3,5,3,qopchedy qody qoteody
+ZL joined,stars,f105r.7,5,7,3,qodaiiin qokeed qokeey
+ZL joined,stars,f105r.21,2,4,3,qoeey qokedy qokedal
+ZL joined,stars,f105r.28,3,5,3,qoteedy qoeey qokeedy
+ZL joined,stars,f105v.32,5,7,3,qoeedeody qokaiin qotedair
+ZL joined,stars,f106r.8,6,8,3,qotor qoteedo qoteedy
+ZL joined,stars,f106r.18,7,9,3,qopchy qotolchy qoty
+ZL joined,stars,f106v.15,4,6,3,qokchdy qotshdy qokchdy
+ZL joined,stars,f106v.38,3,6,4,qokeey qokeedal qotchkeey qol
+ZL joined,stars,f107r.45,2,4,3,qockhy qokeedy qokokil
+ZL joined,stars,f107v.9,3,5,3,qokain qokedy qokaiin
+ZL joined,stars,f107v.14,3,5,3,qokar qokal qokal
+ZL joined,stars,f107v.29,3,5,3,qokeey qokchedy qotyshey
+ZL joined,stars,f107v.47,4,6,3,qokey qokey qokeey
+ZL joined,stars,f108r.6,2,5,4,qo qokeey qokeey qokeedy
+ZL joined,stars,f108r.24,4,6,3,qotedy qoked qotedy
+ZL joined,stars,f108r.31,2,5,4,qokedy qokeedy qokoy qoiiedy
+ZL joined,stars,f108r.31,7,9,3,qokedy qokedy qokal
+ZL joined,stars,f108r.42,1,3,3,qokeey qokeedy qokeey
+ZL joined,stars,f108r.48,8,10,3,qokedy qokeedy qokeedy
+ZL joined,stars,f108r.49,2,4,3,qokeedy qokeedy qokeo
+ZL joined,stars,f108v.4,2,4,3,qokeed qoteedy qoteedy
+ZL joined,stars,f108v.6,5,7,3,qokeedy qokeey qokar
+ZL joined,stars,f108v.13,2,4,3,qokeey qokeedy qokeey
+ZL joined,stars,f108v.40,2,7,6,qokeedy qokeedy qokeedy qotey qokeey qokeey
+ZL joined,stars,f108v.45,5,7,3,qokeedy qokeedy qokey
+ZL joined,stars,f111r.22,7,11,3,qoain qochedy qokeor
+ZL joined,stars,f111r.29,9,12,4,qokeedy qokedy qoteedy qod
+ZL joined,stars,f111r.30,0,2,3,qockhedy qokeechy qotchey
+ZL joined,stars,f111v.2,7,10,3,qokedy qopchedy qokedamchy
+ZL joined,stars,f111v.5,6,8,3,qokeey qokeedy qokeol
+ZL joined,stars,f111v.9,8,10,3,qokeey qokey qokain
+ZL joined,stars,f112r.16,3,5,3,qokeey qokeeey qokedain
+ZL joined,stars,f112r.19,8,11,3,qokey qokeey qokyam
+ZL joined,stars,f112v.18,4,7,4,qokeedy qokeeey qokeeody qotam
+ZL joined,stars,f114r.40,1,3,3,qotey qoedaiin qokchedy
+ZL joined,stars,f114r.42,4,6,3,qotar qotchey qotaiin
+ZL joined,stars,f114v.8,6,8,3,qoeedy qotey qotaiin
+ZL joined,stars,f114v.14,3,5,3,qopchedy qopchedy qokchedy
+ZL joined,stars,f114v.30,2,5,4,qooeey qolcheey qoteey qotaiin
+ZL joined,stars,f114v.36,5,7,3,qopchol qopaiin qotar
+ZL joined,stars,f115r.2,2,4,3,qokeeo qoky qokeeor
+ZL joined,stars,f115r.5,4,7,4,qodain qoteedy qokedy qokeed
+ZL joined,stars,f115r.6,2,4,3,qotchdy qokedy qokar
+ZL joined,stars,f115r.9,1,3,3,qoteeedy qokeedy qoteo
+ZL joined,stars,f115r.12,1,3,3,qokeedaiin qokechdy qodaiin
+ZL joined,stars,f115r.13,1,3,3,qoolkeedy qokchedy qotchd
+ZL joined,stars,f115r.32,3,5,3,qokeey qokeedy qoaiin
+ZL joined,stars,f115r.42,5,7,3,qorshy qokain qokain
+ZL joined,stars,f115r.43,3,5,3,qotchedy qokchedy qokchedy
+ZL joined,stars,f115v.3,1,3,3,qokchedy qokshedy qotchey
+ZL joined,stars,f115v.6,3,5,3,qokchdain qotain qokor
+ZL joined,stars,f115v.22,5,7,3,qokeedy qokeedy qotedy
+ZL joined,stars,f115v.26,7,10,3,qokeeeos qolkeedy qokarar
+ZL joined,stars,f115v.44,2,4,3,qokey qokchey qokchey
+ZL joined,stars,f116r.7,3,5,3,qo qokain qoteey
+ZL joined,stars,f116r.8,3,5,3,qokeey qokain qotody
+ZL joined,stars,f116r.35,1,3,3,qokeey qokain qokeey
