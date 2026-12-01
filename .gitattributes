@@ -1,0 +1,6 @@
+* text=auto
+*.pdf binary
+*.png binary
+*.jpg binary
+transcriptions/*.txt -text
+inputs/latin/sections.jsonl -text
