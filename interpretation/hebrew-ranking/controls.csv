@@ -1,0 +1,13 @@
+text,glyph_units,words,hebrew_rank,hebrew_distance,latin_rank,italian_rank,nearest,second,third
+Naibbe cipher of Pliny's Latin (Greshko 2025),EVA characters,34764,2,0.0428,88,239,mly_arab,Hebrew,Arabic
+Naibbe cipher of Pliny's Latin (Greshko 2025),benched groups joined,34764,1,0.0327,159,264,Hebrew,mly_arab,Arabic
+Naibbe cipher of Pliny's Latin (Greshko 2025),benches and i-strokes joined,34764,1,0.0333,200,265,Hebrew,mly_arab,Arabic
+"self-citation generator, run 1 (Timm and Schinner's method)",EVA characters,37502,9,0.0662,20,157,011,cjk,cof
+"self-citation generator, run 1 (Timm and Schinner's method)",benched groups joined,37502,1,0.0363,119,203,Hebrew,mly_arab,cjk
+"self-citation generator, run 1 (Timm and Schinner's method)",benches and i-strokes joined,37502,1,0.0293,151,219,Hebrew,Arabic,mly_arab
+"self-citation generator, run 2",EVA characters,37502,2,0.0603,38,196,mly_arab,Hebrew,cjk
+"self-citation generator, run 2",benched groups joined,37502,4,0.0602,152,213,lot,cbr,010
+"self-citation generator, run 2",benches and i-strokes joined,37502,6,0.0629,202,238,dip,btb,010
+"self-citation generator, run 3",EVA characters,37502,4,0.0553,39,184,mly_arab,011,cjk
+"self-citation generator, run 3",benched groups joined,37502,1,0.0410,153,214,Hebrew,mly_arab,lot
+"self-citation generator, run 3",benches and i-strokes joined,37502,1,0.0313,178,227,Hebrew,Arabic,mly_arab

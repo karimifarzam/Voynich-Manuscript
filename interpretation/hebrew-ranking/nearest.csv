@@ -1,0 +1,781 @@
+edition,glyph_units,text,doubtful_spaces,method,place,language,code,distance
+ZL,EVA characters,whole text,split,word patterns,1,mly_arab,mly_arab,0.0299
+ZL,EVA characters,whole text,split,word patterns,2,Hebrew,heb,0.0340
+ZL,EVA characters,whole text,split,word patterns,3,011,011,0.0549
+ZL,EVA characters,whole text,split,word patterns,4,Arabic,arb,0.0583
+ZL,EVA characters,whole text,split,word patterns,5,cjk,cjk,0.0658
+ZL,EVA characters,whole text,split,word patterns,6,tgk,tgk,0.0677
+ZL,EVA characters,whole text,split,word patterns,7,lus,lus,0.0688
+ZL,EVA characters,whole text,split,word patterns,8,aii,aii,0.0691
+ZL,EVA characters,whole text,split,word patterns,9,bfa,bfa,0.0699
+ZL,EVA characters,whole text,split,word patterns,10,Persian,pes_1,0.0727
+ZL,EVA characters,whole text,split,symbol frequencies,1,mcf,mcf,0.0028
+ZL,EVA characters,whole text,split,symbol frequencies,2,mic,mic,0.0046
+ZL,EVA characters,whole text,split,symbol frequencies,3,pon,pon,0.0047
+ZL,EVA characters,whole text,split,symbol frequencies,4,010,010,0.0057
+ZL,EVA characters,whole text,split,symbol frequencies,5,tet,tet,0.0064
+ZL,EVA characters,whole text,split,symbol frequencies,6,eus,eus,0.0064
+ZL,EVA characters,whole text,split,symbol frequencies,7,pov,pov,0.0067
+ZL,EVA characters,whole text,split,symbol frequencies,8,nhn,nhn,0.0069
+ZL,EVA characters,whole text,split,symbol frequencies,9,ndo,ndo,0.0075
+ZL,EVA characters,whole text,split,symbol frequencies,10,nyn,nyn,0.0075
+ZL,EVA characters,Currier A,split,word patterns,1,Hebrew,heb,0.0383
+ZL,EVA characters,Currier A,split,word patterns,2,mly_arab,mly_arab,0.0399
+ZL,EVA characters,Currier A,split,word patterns,3,bfa,bfa,0.0638
+ZL,EVA characters,Currier A,split,word patterns,4,lus,lus,0.0642
+ZL,EVA characters,Currier A,split,word patterns,5,Persian,pes_1,0.0674
+ZL,EVA characters,Currier A,split,word patterns,6,Arabic,arb,0.0677
+ZL,EVA characters,Currier A,split,word patterns,7,011,011,0.0717
+ZL,EVA characters,Currier A,split,word patterns,8,pes_2,pes_2,0.0730
+ZL,EVA characters,Currier A,split,word patterns,9,cof,cof,0.0758
+ZL,EVA characters,Currier A,split,word patterns,10,ctd,ctd,0.0761
+ZL,EVA characters,Currier A,split,symbol frequencies,1,010,010,0.0022
+ZL,EVA characters,Currier A,split,symbol frequencies,2,mcf,mcf,0.0028
+ZL,EVA characters,Currier A,split,symbol frequencies,3,pon,pon,0.0036
+ZL,EVA characters,Currier A,split,symbol frequencies,4,eus,eus,0.0036
+ZL,EVA characters,Currier A,split,symbol frequencies,5,tet,tet,0.0037
+ZL,EVA characters,Currier A,split,symbol frequencies,6,mic,mic,0.0039
+ZL,EVA characters,Currier A,split,symbol frequencies,7,lin,lin,0.0041
+ZL,EVA characters,Currier A,split,symbol frequencies,8,pov,pov,0.0045
+ZL,EVA characters,Currier A,split,symbol frequencies,9,chk,chk,0.0045
+ZL,EVA characters,Currier A,split,symbol frequencies,10,nhn,nhn,0.0047
+ZL,EVA characters,Currier B,split,word patterns,1,mly_arab,mly_arab,0.0306
+ZL,EVA characters,Currier B,split,word patterns,2,Hebrew,heb,0.0367
+ZL,EVA characters,Currier B,split,word patterns,3,011,011,0.0534
+ZL,EVA characters,Currier B,split,word patterns,4,Arabic,arb,0.0585
+ZL,EVA characters,Currier B,split,word patterns,5,aii,aii,0.0649
+ZL,EVA characters,Currier B,split,word patterns,6,cjk,cjk,0.0660
+ZL,EVA characters,Currier B,split,word patterns,7,tgk,tgk,0.0672
+ZL,EVA characters,Currier B,split,word patterns,8,guj,guj,0.0754
+ZL,EVA characters,Currier B,split,word patterns,9,lus,lus,0.0776
+ZL,EVA characters,Currier B,split,word patterns,10,cof,cof,0.0782
+ZL,EVA characters,Currier B,split,symbol frequencies,1,mcf,mcf,0.0026
+ZL,EVA characters,Currier B,split,symbol frequencies,2,mic,mic,0.0048
+ZL,EVA characters,Currier B,split,symbol frequencies,3,pon,pon,0.0050
+ZL,EVA characters,Currier B,split,symbol frequencies,4,eus,eus,0.0067
+ZL,EVA characters,Currier B,split,symbol frequencies,5,nhn,nhn,0.0069
+ZL,EVA characters,Currier B,split,symbol frequencies,6,010,010,0.0072
+ZL,EVA characters,Currier B,split,symbol frequencies,7,tet,tet,0.0073
+ZL,EVA characters,Currier B,split,symbol frequencies,8,lin,lin,0.0077
+ZL,EVA characters,Currier B,split,symbol frequencies,9,pov,pov,0.0079
+ZL,EVA characters,Currier B,split,symbol frequencies,10,ndo,ndo,0.0081
+ZL,EVA characters,herbal,split,word patterns,1,Hebrew,heb,0.0334
+ZL,EVA characters,herbal,split,word patterns,2,mly_arab,mly_arab,0.0353
+ZL,EVA characters,herbal,split,word patterns,3,lus,lus,0.0598
+ZL,EVA characters,herbal,split,word patterns,4,Arabic,arb,0.0619
+ZL,EVA characters,herbal,split,word patterns,5,bfa,bfa,0.0630
+ZL,EVA characters,herbal,split,word patterns,6,Persian,pes_1,0.0644
+ZL,EVA characters,herbal,split,word patterns,7,011,011,0.0691
+ZL,EVA characters,herbal,split,word patterns,8,pes_2,pes_2,0.0700
+ZL,EVA characters,herbal,split,word patterns,9,ctd,ctd,0.0747
+ZL,EVA characters,herbal,split,word patterns,10,bis,bis,0.0751
+ZL,EVA characters,herbal,split,symbol frequencies,1,mcf,mcf,0.0034
+ZL,EVA characters,herbal,split,symbol frequencies,2,mic,mic,0.0034
+ZL,EVA characters,herbal,split,symbol frequencies,3,eus,eus,0.0040
+ZL,EVA characters,herbal,split,symbol frequencies,4,010,010,0.0041
+ZL,EVA characters,herbal,split,symbol frequencies,5,pon,pon,0.0045
+ZL,EVA characters,herbal,split,symbol frequencies,6,pov,pov,0.0045
+ZL,EVA characters,herbal,split,symbol frequencies,7,tet,tet,0.0048
+ZL,EVA characters,herbal,split,symbol frequencies,8,lin,lin,0.0049
+ZL,EVA characters,herbal,split,symbol frequencies,9,nhn,nhn,0.0051
+ZL,EVA characters,herbal,split,symbol frequencies,10,ndo,ndo,0.0052
+ZL,EVA characters,bathing,split,word patterns,1,mly_arab,mly_arab,0.0352
+ZL,EVA characters,bathing,split,word patterns,2,Hebrew,heb,0.0359
+ZL,EVA characters,bathing,split,word patterns,3,aii,aii,0.0582
+ZL,EVA characters,bathing,split,word patterns,4,Arabic,arb,0.0594
+ZL,EVA characters,bathing,split,word patterns,5,011,011,0.0680
+ZL,EVA characters,bathing,split,word patterns,6,guj,guj,0.0777
+ZL,EVA characters,bathing,split,word patterns,7,pis,pis,0.0789
+ZL,EVA characters,bathing,split,word patterns,8,lus,lus,0.0791
+ZL,EVA characters,bathing,split,word patterns,9,Persian,pes_1,0.0802
+ZL,EVA characters,bathing,split,word patterns,10,tgk,tgk,0.0818
+ZL,EVA characters,bathing,split,symbol frequencies,1,mic,mic,0.0021
+ZL,EVA characters,bathing,split,symbol frequencies,2,mcf,mcf,0.0035
+ZL,EVA characters,bathing,split,symbol frequencies,3,nhn,nhn,0.0059
+ZL,EVA characters,bathing,split,symbol frequencies,4,lin,lin,0.0065
+ZL,EVA characters,bathing,split,symbol frequencies,5,010,010,0.0066
+ZL,EVA characters,bathing,split,symbol frequencies,6,pon,pon,0.0066
+ZL,EVA characters,bathing,split,symbol frequencies,7,cbt,cbt,0.0079
+ZL,EVA characters,bathing,split,symbol frequencies,8,eus,eus,0.0083
+ZL,EVA characters,bathing,split,symbol frequencies,9,kal,kal,0.0086
+ZL,EVA characters,bathing,split,symbol frequencies,10,tet,tet,0.0086
+ZL,EVA characters,starred paragraphs,split,word patterns,1,mly_arab,mly_arab,0.0369
+ZL,EVA characters,starred paragraphs,split,word patterns,2,Hebrew,heb,0.0466
+ZL,EVA characters,starred paragraphs,split,word patterns,3,011,011,0.0525
+ZL,EVA characters,starred paragraphs,split,word patterns,4,tgk,tgk,0.0677
+ZL,EVA characters,starred paragraphs,split,word patterns,5,cjk,cjk,0.0678
+ZL,EVA characters,starred paragraphs,split,word patterns,6,Arabic,arb,0.0680
+ZL,EVA characters,starred paragraphs,split,word patterns,7,cof,cof,0.0755
+ZL,EVA characters,starred paragraphs,split,word patterns,8,aii,aii,0.0769
+ZL,EVA characters,starred paragraphs,split,word patterns,9,snn,snn,0.0787
+ZL,EVA characters,starred paragraphs,split,word patterns,10,guj,guj,0.0811
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,1,mcf,mcf,0.0021
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,2,pon,pon,0.0043
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,3,mic,mic,0.0046
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,4,eus,eus,0.0056
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,5,nhn,nhn,0.0057
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,6,lin,lin,0.0061
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,7,010,010,0.0063
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,8,tet,tet,0.0065
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,9,pov,pov,0.0069
+ZL,EVA characters,starred paragraphs,split,symbol frequencies,10,ndo,ndo,0.0072
+ZL,benched groups joined,whole text,split,word patterns,1,Hebrew,heb,0.0295
+ZL,benched groups joined,whole text,split,word patterns,2,mly_arab,mly_arab,0.0423
+ZL,benched groups joined,whole text,split,word patterns,3,Persian,pes_1,0.0483
+ZL,benched groups joined,whole text,split,word patterns,4,pes_2,pes_2,0.0507
+ZL,benched groups joined,whole text,split,word patterns,5,bfa,bfa,0.0575
+ZL,benched groups joined,whole text,split,word patterns,6,Arabic,arb,0.0582
+ZL,benched groups joined,whole text,split,word patterns,7,lus,lus,0.0604
+ZL,benched groups joined,whole text,split,word patterns,8,btb,btb,0.0686
+ZL,benched groups joined,whole text,split,word patterns,9,010,010,0.0687
+ZL,benched groups joined,whole text,split,word patterns,10,yap,yap,0.0694
+ZL,benched groups joined,whole text,split,symbol frequencies,1,tpi,tpi,0.0015
+ZL,benched groups joined,whole text,split,symbol frequencies,2,mxi,mxi,0.0016
+ZL,benched groups joined,whole text,split,symbol frequencies,3,pov,pov,0.0017
+ZL,benched groups joined,whole text,split,symbol frequencies,4,tet,tet,0.0028
+ZL,benched groups joined,whole text,split,symbol frequencies,5,ina,ina,0.0034
+ZL,benched groups joined,whole text,split,symbol frequencies,6,eus,eus,0.0035
+ZL,benched groups joined,whole text,split,symbol frequencies,7,ndo,ndo,0.0038
+ZL,benched groups joined,whole text,split,symbol frequencies,8,mzi,mzi,0.0039
+ZL,benched groups joined,whole text,split,symbol frequencies,9,nyn,nyn,0.0039
+ZL,benched groups joined,whole text,split,symbol frequencies,10,mam,mam,0.0040
+ZL,benched groups joined,Currier A,split,word patterns,1,btb,btb,0.0402
+ZL,benched groups joined,Currier A,split,word patterns,2,pes_2,pes_2,0.0523
+ZL,benched groups joined,Currier A,split,word patterns,3,Persian,pes_1,0.0548
+ZL,benched groups joined,Currier A,split,word patterns,4,Hebrew,heb,0.0563
+ZL,benched groups joined,Currier A,split,word patterns,5,dip,dip,0.0584
+ZL,benched groups joined,Currier A,split,word patterns,6,flm,flm,0.0593
+ZL,benched groups joined,Currier A,split,word patterns,7,shk,shk,0.0611
+ZL,benched groups joined,Currier A,split,word patterns,8,bfa,bfa,0.0629
+ZL,benched groups joined,Currier A,split,word patterns,9,ibo,ibo,0.0657
+ZL,benched groups joined,Currier A,split,word patterns,10,010,010,0.0670
+ZL,benched groups joined,Currier A,split,symbol frequencies,1,tet,tet,0.0024
+ZL,benched groups joined,Currier A,split,symbol frequencies,2,pov,pov,0.0028
+ZL,benched groups joined,Currier A,split,symbol frequencies,3,ina,ina,0.0030
+ZL,benched groups joined,Currier A,split,symbol frequencies,4,yad,yad,0.0030
+ZL,benched groups joined,Currier A,split,symbol frequencies,5,vmw,vmw,0.0030
+ZL,benched groups joined,Currier A,split,symbol frequencies,6,toi,toi,0.0032
+ZL,benched groups joined,Currier A,split,symbol frequencies,7,mxi,mxi,0.0033
+ZL,benched groups joined,Currier A,split,symbol frequencies,8,nym,nym,0.0035
+ZL,benched groups joined,Currier A,split,symbol frequencies,9,loz,loz,0.0037
+ZL,benched groups joined,Currier A,split,symbol frequencies,10,kqn,kqn,0.0038
+ZL,benched groups joined,Currier B,split,word patterns,1,Hebrew,heb,0.0262
+ZL,benched groups joined,Currier B,split,word patterns,2,mly_arab,mly_arab,0.0346
+ZL,benched groups joined,Currier B,split,word patterns,3,Persian,pes_1,0.0541
+ZL,benched groups joined,Currier B,split,word patterns,4,Arabic,arb,0.0541
+ZL,benched groups joined,Currier B,split,word patterns,5,pes_2,pes_2,0.0586
+ZL,benched groups joined,Currier B,split,word patterns,6,bfa,bfa,0.0643
+ZL,benched groups joined,Currier B,split,word patterns,7,lus,lus,0.0674
+ZL,benched groups joined,Currier B,split,word patterns,8,aii,aii,0.0700
+ZL,benched groups joined,Currier B,split,word patterns,9,pis,pis,0.0700
+ZL,benched groups joined,Currier B,split,word patterns,10,cjk,cjk,0.0725
+ZL,benched groups joined,Currier B,split,symbol frequencies,1,tpi,tpi,0.0023
+ZL,benched groups joined,Currier B,split,symbol frequencies,2,mxi,mxi,0.0029
+ZL,benched groups joined,Currier B,split,symbol frequencies,3,pov,pov,0.0030
+ZL,benched groups joined,Currier B,split,symbol frequencies,4,guu,guu,0.0043
+ZL,benched groups joined,Currier B,split,symbol frequencies,5,eus,eus,0.0043
+ZL,benched groups joined,Currier B,split,symbol frequencies,6,ndo,ndo,0.0044
+ZL,benched groups joined,Currier B,split,symbol frequencies,7,tet,tet,0.0045
+ZL,benched groups joined,Currier B,split,symbol frequencies,8,mzi,mzi,0.0045
+ZL,benched groups joined,Currier B,split,symbol frequencies,9,nhn,nhn,0.0046
+ZL,benched groups joined,Currier B,split,symbol frequencies,10,lin,lin,0.0048
+ZL,benched groups joined,herbal,split,word patterns,1,btb,btb,0.0406
+ZL,benched groups joined,herbal,split,word patterns,2,pes_2,pes_2,0.0452
+ZL,benched groups joined,herbal,split,word patterns,3,Hebrew,heb,0.0462
+ZL,benched groups joined,herbal,split,word patterns,4,Persian,pes_1,0.0466
+ZL,benched groups joined,herbal,split,word patterns,5,dip,dip,0.0545
+ZL,benched groups joined,herbal,split,word patterns,6,flm,flm,0.0561
+ZL,benched groups joined,herbal,split,word patterns,7,shk,shk,0.0582
+ZL,benched groups joined,herbal,split,word patterns,8,bfa,bfa,0.0582
+ZL,benched groups joined,herbal,split,word patterns,9,010,010,0.0617
+ZL,benched groups joined,herbal,split,word patterns,10,lus,lus,0.0635
+ZL,benched groups joined,herbal,split,symbol frequencies,1,mxi,mxi,0.0019
+ZL,benched groups joined,herbal,split,symbol frequencies,2,pov,pov,0.0023
+ZL,benched groups joined,herbal,split,symbol frequencies,3,tet,tet,0.0024
+ZL,benched groups joined,herbal,split,symbol frequencies,4,ina,ina,0.0028
+ZL,benched groups joined,herbal,split,symbol frequencies,5,tpi,tpi,0.0030
+ZL,benched groups joined,herbal,split,symbol frequencies,6,toi,toi,0.0031
+ZL,benched groups joined,herbal,split,symbol frequencies,7,vmw,vmw,0.0033
+ZL,benched groups joined,herbal,split,symbol frequencies,8,nyn,nyn,0.0035
+ZL,benched groups joined,herbal,split,symbol frequencies,9,ndo,ndo,0.0037
+ZL,benched groups joined,herbal,split,symbol frequencies,10,eus,eus,0.0038
+ZL,benched groups joined,bathing,split,word patterns,1,Hebrew,heb,0.0289
+ZL,benched groups joined,bathing,split,word patterns,2,mly_arab,mly_arab,0.0429
+ZL,benched groups joined,bathing,split,word patterns,3,Persian,pes_1,0.0572
+ZL,benched groups joined,bathing,split,word patterns,4,Arabic,arb,0.0620
+ZL,benched groups joined,bathing,split,word patterns,5,pis,pis,0.0622
+ZL,benched groups joined,bathing,split,word patterns,6,pes_2,pes_2,0.0627
+ZL,benched groups joined,bathing,split,word patterns,7,aii,aii,0.0706
+ZL,benched groups joined,bathing,split,word patterns,8,010,010,0.0726
+ZL,benched groups joined,bathing,split,word patterns,9,lus,lus,0.0737
+ZL,benched groups joined,bathing,split,word patterns,10,tpi,tpi,0.0790
+ZL,benched groups joined,bathing,split,symbol frequencies,1,pov,pov,0.0035
+ZL,benched groups joined,bathing,split,symbol frequencies,2,guu,guu,0.0038
+ZL,benched groups joined,bathing,split,symbol frequencies,3,tpi,tpi,0.0039
+ZL,benched groups joined,bathing,split,symbol frequencies,4,ppl,ppl,0.0042
+ZL,benched groups joined,bathing,split,symbol frequencies,5,lin,lin,0.0046
+ZL,benched groups joined,bathing,split,symbol frequencies,6,009,009,0.0047
+ZL,benched groups joined,bathing,split,symbol frequencies,7,mic,mic,0.0049
+ZL,benched groups joined,bathing,split,symbol frequencies,8,tet,tet,0.0049
+ZL,benched groups joined,bathing,split,symbol frequencies,9,eus,eus,0.0050
+ZL,benched groups joined,bathing,split,symbol frequencies,10,nhn,nhn,0.0050
+ZL,benched groups joined,starred paragraphs,split,word patterns,1,Hebrew,heb,0.0319
+ZL,benched groups joined,starred paragraphs,split,word patterns,2,mly_arab,mly_arab,0.0350
+ZL,benched groups joined,starred paragraphs,split,word patterns,3,Arabic,arb,0.0579
+ZL,benched groups joined,starred paragraphs,split,word patterns,4,Persian,pes_1,0.0625
+ZL,benched groups joined,starred paragraphs,split,word patterns,5,bfa,bfa,0.0665
+ZL,benched groups joined,starred paragraphs,split,word patterns,6,pes_2,pes_2,0.0672
+ZL,benched groups joined,starred paragraphs,split,word patterns,7,cjk,cjk,0.0676
+ZL,benched groups joined,starred paragraphs,split,word patterns,8,011,011,0.0689
+ZL,benched groups joined,starred paragraphs,split,word patterns,9,lus,lus,0.0727
+ZL,benched groups joined,starred paragraphs,split,word patterns,10,yap,yap,0.0752
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,1,pov,pov,0.0028
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,2,tpi,tpi,0.0031
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,3,mxi,mxi,0.0031
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,4,nhn,nhn,0.0032
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,5,lin,lin,0.0038
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,6,eus,eus,0.0040
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,7,ndo,ndo,0.0045
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,8,tet,tet,0.0046
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,9,mic,mic,0.0051
+ZL,benched groups joined,starred paragraphs,split,symbol frequencies,10,mzi,mzi,0.0052
+ZL,benches and i-strokes joined,whole text,split,word patterns,1,Hebrew,heb,0.0324
+ZL,benches and i-strokes joined,whole text,split,word patterns,2,Persian,pes_1,0.0428
+ZL,benches and i-strokes joined,whole text,split,word patterns,3,pes_2,pes_2,0.0434
+ZL,benches and i-strokes joined,whole text,split,word patterns,4,skr,skr,0.0491
+ZL,benches and i-strokes joined,whole text,split,word patterns,5,mly_arab,mly_arab,0.0507
+ZL,benches and i-strokes joined,whole text,split,word patterns,6,btb,btb,0.0514
+ZL,benches and i-strokes joined,whole text,split,word patterns,7,010,010,0.0522
+ZL,benches and i-strokes joined,whole text,split,word patterns,8,dip,dip,0.0543
+ZL,benches and i-strokes joined,whole text,split,word patterns,9,flm,flm,0.0551
+ZL,benches and i-strokes joined,whole text,split,word patterns,10,lus,lus,0.0557
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,1,mzi,mzi,0.0031
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,2,mxi,mxi,0.0036
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,3,009,009,0.0045
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,4,Ladino,lad,0.0052
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,5,Italian,ita,0.0055
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,6,pov,pov,0.0056
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,7,tpi,tpi,0.0058
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,8,011,011,0.0058
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,9,tsz,tsz,0.0058
+ZL,benches and i-strokes joined,whole text,split,symbol frequencies,10,src,src,0.0060
+ZL,benches and i-strokes joined,Currier A,split,word patterns,1,btb,btb,0.0298
+ZL,benches and i-strokes joined,Currier A,split,word patterns,2,dip,dip,0.0401
+ZL,benches and i-strokes joined,Currier A,split,word patterns,3,flm,flm,0.0422
+ZL,benches and i-strokes joined,Currier A,split,word patterns,4,010,010,0.0508
+ZL,benches and i-strokes joined,Currier A,split,word patterns,5,lns,lns,0.0520
+ZL,benches and i-strokes joined,Currier A,split,word patterns,6,skr,skr,0.0528
+ZL,benches and i-strokes joined,Currier A,split,word patterns,7,pcm,pcm,0.0548
+ZL,benches and i-strokes joined,Currier A,split,word patterns,8,pes_2,pes_2,0.0557
+ZL,benches and i-strokes joined,Currier A,split,word patterns,9,shk,shk,0.0582
+ZL,benches and i-strokes joined,Currier A,split,word patterns,10,Persian,pes_1,0.0594
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,1,mxi,mxi,0.0046
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,2,yad,yad,0.0051
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,3,pbb,pbb,0.0054
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,4,cbu,cbu,0.0058
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,5,kwi,kwi,0.0059
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,6,agr,agr,0.0060
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,7,qvh,qvh,0.0062
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,8,ina,ina,0.0062
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,9,vmw,vmw,0.0065
+ZL,benches and i-strokes joined,Currier A,split,symbol frequencies,10,qvm,qvm,0.0067
+ZL,benches and i-strokes joined,Currier B,split,word patterns,1,Hebrew,heb,0.0250
+ZL,benches and i-strokes joined,Currier B,split,word patterns,2,mly_arab,mly_arab,0.0423
+ZL,benches and i-strokes joined,Currier B,split,word patterns,3,Persian,pes_1,0.0437
+ZL,benches and i-strokes joined,Currier B,split,word patterns,4,pes_2,pes_2,0.0460
+ZL,benches and i-strokes joined,Currier B,split,word patterns,5,Arabic,arb,0.0532
+ZL,benches and i-strokes joined,Currier B,split,word patterns,6,skr,skr,0.0548
+ZL,benches and i-strokes joined,Currier B,split,word patterns,7,bis,bis,0.0577
+ZL,benches and i-strokes joined,Currier B,split,word patterns,8,lus,lus,0.0613
+ZL,benches and i-strokes joined,Currier B,split,word patterns,9,010,010,0.0616
+ZL,benches and i-strokes joined,Currier B,split,word patterns,10,pis,pis,0.0618
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,1,mzi,mzi,0.0031
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,2,009,009,0.0038
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,3,mxi,mxi,0.0042
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,4,guu,guu,0.0053
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,5,amc,amc,0.0055
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,6,Ladino,lad,0.0055
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,7,sot,sot,0.0056
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,8,tpi,tpi,0.0058
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,9,pov,pov,0.0059
+ZL,benches and i-strokes joined,Currier B,split,symbol frequencies,10,acu_1,acu_1,0.0059
+ZL,benches and i-strokes joined,herbal,split,word patterns,1,btb,btb,0.0331
+ZL,benches and i-strokes joined,herbal,split,word patterns,2,dip,dip,0.0383
+ZL,benches and i-strokes joined,herbal,split,word patterns,3,flm,flm,0.0411
+ZL,benches and i-strokes joined,herbal,split,word patterns,4,skr,skr,0.0437
+ZL,benches and i-strokes joined,herbal,split,word patterns,5,pcm,pcm,0.0467
+ZL,benches and i-strokes joined,herbal,split,word patterns,6,lns,lns,0.0480
+ZL,benches and i-strokes joined,herbal,split,word patterns,7,010,010,0.0496
+ZL,benches and i-strokes joined,herbal,split,word patterns,8,pes_2,pes_2,0.0510
+ZL,benches and i-strokes joined,herbal,split,word patterns,9,Urdu,urd,0.0537
+ZL,benches and i-strokes joined,herbal,split,word patterns,10,Persian,pes_1,0.0538
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,1,mxi,mxi,0.0037
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,2,011,011,0.0053
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,3,mzi,mzi,0.0053
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,4,src,src,0.0055
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,5,pbb,pbb,0.0058
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,6,tsz,tsz,0.0058
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,7,Ladino,lad,0.0058
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,8,Italian,ita,0.0060
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,9,ina,ina,0.0060
+ZL,benches and i-strokes joined,herbal,split,symbol frequencies,10,Occitan (Languedocien),lnc,0.0062
+ZL,benches and i-strokes joined,bathing,split,word patterns,1,Hebrew,heb,0.0317
+ZL,benches and i-strokes joined,bathing,split,word patterns,2,mly_arab,mly_arab,0.0457
+ZL,benches and i-strokes joined,bathing,split,word patterns,3,Persian,pes_1,0.0501
+ZL,benches and i-strokes joined,bathing,split,word patterns,4,pes_2,pes_2,0.0547
+ZL,benches and i-strokes joined,bathing,split,word patterns,5,010,010,0.0591
+ZL,benches and i-strokes joined,bathing,split,word patterns,6,Tigrinya,tir,0.0616
+ZL,benches and i-strokes joined,bathing,split,word patterns,7,bis,bis,0.0627
+ZL,benches and i-strokes joined,bathing,split,word patterns,8,Arabic,arb,0.0628
+ZL,benches and i-strokes joined,bathing,split,word patterns,9,skr,skr,0.0628
+ZL,benches and i-strokes joined,bathing,split,word patterns,10,pis,pis,0.0632
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,1,mzi,mzi,0.0041
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,2,009,009,0.0045
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,3,acu_1,acu_1,0.0047
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,4,cni,cni,0.0052
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,5,guu,guu,0.0053
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,6,mxi,mxi,0.0054
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,7,ctd,ctd,0.0059
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,8,not,not,0.0062
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,9,amc,amc,0.0062
+ZL,benches and i-strokes joined,bathing,split,symbol frequencies,10,acu,acu,0.0063
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,1,Hebrew,heb,0.0238
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,2,mly_arab,mly_arab,0.0395
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,3,Persian,pes_1,0.0445
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,4,pes_2,pes_2,0.0465
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,5,Arabic,arb,0.0502
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,6,bfa,bfa,0.0590
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,7,lus,lus,0.0614
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,8,bis,bis,0.0617
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,9,skr,skr,0.0628
+ZL,benches and i-strokes joined,starred paragraphs,split,word patterns,10,pis,pis,0.0665
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,1,mzi,mzi,0.0038
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,2,009,009,0.0039
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,3,mxi,mxi,0.0045
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,4,not,not,0.0051
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,5,pov,pov,0.0054
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,6,ctd,ctd,0.0056
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,7,acu_1,acu_1,0.0059
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,8,Italian,ita,0.0061
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,9,amc,amc,0.0061
+ZL,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,10,Ladino,lad,0.0063
+IT,EVA characters,whole text,split,word patterns,1,mly_arab,mly_arab,0.0290
+IT,EVA characters,whole text,split,word patterns,2,Hebrew,heb,0.0338
+IT,EVA characters,whole text,split,word patterns,3,011,011,0.0514
+IT,EVA characters,whole text,split,word patterns,4,Arabic,arb,0.0532
+IT,EVA characters,whole text,split,word patterns,5,cjk,cjk,0.0618
+IT,EVA characters,whole text,split,word patterns,6,aii,aii,0.0641
+IT,EVA characters,whole text,split,word patterns,7,cof,cof,0.0706
+IT,EVA characters,whole text,split,word patterns,8,tgk,tgk,0.0708
+IT,EVA characters,whole text,split,word patterns,9,snn,snn,0.0746
+IT,EVA characters,whole text,split,word patterns,10,ace,ace,0.0760
+IT,EVA characters,whole text,split,symbol frequencies,1,mcf,mcf,0.0028
+IT,EVA characters,whole text,split,symbol frequencies,2,mic,mic,0.0044
+IT,EVA characters,whole text,split,symbol frequencies,3,pon,pon,0.0044
+IT,EVA characters,whole text,split,symbol frequencies,4,010,010,0.0059
+IT,EVA characters,whole text,split,symbol frequencies,5,eus,eus,0.0064
+IT,EVA characters,whole text,split,symbol frequencies,6,tet,tet,0.0066
+IT,EVA characters,whole text,split,symbol frequencies,7,nhn,nhn,0.0066
+IT,EVA characters,whole text,split,symbol frequencies,8,pov,pov,0.0070
+IT,EVA characters,whole text,split,symbol frequencies,9,lin,lin,0.0074
+IT,EVA characters,whole text,split,symbol frequencies,10,ndo,ndo,0.0076
+IT,EVA characters,Currier A,split,word patterns,1,mly_arab,mly_arab,0.0373
+IT,EVA characters,Currier A,split,word patterns,2,Hebrew,heb,0.0382
+IT,EVA characters,Currier A,split,word patterns,3,Arabic,arb,0.0644
+IT,EVA characters,Currier A,split,word patterns,4,011,011,0.0649
+IT,EVA characters,Currier A,split,word patterns,5,lus,lus,0.0722
+IT,EVA characters,Currier A,split,word patterns,6,cof,cof,0.0726
+IT,EVA characters,Currier A,split,word patterns,7,bfa,bfa,0.0730
+IT,EVA characters,Currier A,split,word patterns,8,cjk,cjk,0.0733
+IT,EVA characters,Currier A,split,word patterns,9,Persian,pes_1,0.0777
+IT,EVA characters,Currier A,split,word patterns,10,sey,sey,0.0787
+IT,EVA characters,Currier A,split,symbol frequencies,1,010,010,0.0027
+IT,EVA characters,Currier A,split,symbol frequencies,2,mcf,mcf,0.0033
+IT,EVA characters,Currier A,split,symbol frequencies,3,pon,pon,0.0033
+IT,EVA characters,Currier A,split,symbol frequencies,4,mic,mic,0.0037
+IT,EVA characters,Currier A,split,symbol frequencies,5,lin,lin,0.0040
+IT,EVA characters,Currier A,split,symbol frequencies,6,eus,eus,0.0041
+IT,EVA characters,Currier A,split,symbol frequencies,7,chk,chk,0.0045
+IT,EVA characters,Currier A,split,symbol frequencies,8,nhn,nhn,0.0046
+IT,EVA characters,Currier A,split,symbol frequencies,9,tet,tet,0.0047
+IT,EVA characters,Currier A,split,symbol frequencies,10,cot,cot,0.0050
+IT,EVA characters,Currier B,split,word patterns,1,mly_arab,mly_arab,0.0307
+IT,EVA characters,Currier B,split,word patterns,2,Hebrew,heb,0.0365
+IT,EVA characters,Currier B,split,word patterns,3,011,011,0.0511
+IT,EVA characters,Currier B,split,word patterns,4,Arabic,arb,0.0522
+IT,EVA characters,Currier B,split,word patterns,5,aii,aii,0.0587
+IT,EVA characters,Currier B,split,word patterns,6,cjk,cjk,0.0621
+IT,EVA characters,Currier B,split,word patterns,7,tgk,tgk,0.0722
+IT,EVA characters,Currier B,split,word patterns,8,snn,snn,0.0764
+IT,EVA characters,Currier B,split,word patterns,9,cof,cof,0.0765
+IT,EVA characters,Currier B,split,word patterns,10,guj,guj,0.0795
+IT,EVA characters,Currier B,split,symbol frequencies,1,mcf,mcf,0.0028
+IT,EVA characters,Currier B,split,symbol frequencies,2,mic,mic,0.0049
+IT,EVA characters,Currier B,split,symbol frequencies,3,pon,pon,0.0050
+IT,EVA characters,Currier B,split,symbol frequencies,4,eus,eus,0.0068
+IT,EVA characters,Currier B,split,symbol frequencies,5,nhn,nhn,0.0069
+IT,EVA characters,Currier B,split,symbol frequencies,6,010,010,0.0075
+IT,EVA characters,Currier B,split,symbol frequencies,7,tet,tet,0.0076
+IT,EVA characters,Currier B,split,symbol frequencies,8,lin,lin,0.0077
+IT,EVA characters,Currier B,split,symbol frequencies,9,pov,pov,0.0082
+IT,EVA characters,Currier B,split,symbol frequencies,10,ndo,ndo,0.0082
+IT,EVA characters,herbal,split,word patterns,1,Hebrew,heb,0.0332
+IT,EVA characters,herbal,split,word patterns,2,mly_arab,mly_arab,0.0332
+IT,EVA characters,herbal,split,word patterns,3,Arabic,arb,0.0582
+IT,EVA characters,herbal,split,word patterns,4,011,011,0.0629
+IT,EVA characters,herbal,split,word patterns,5,lus,lus,0.0671
+IT,EVA characters,herbal,split,word patterns,6,bfa,bfa,0.0699
+IT,EVA characters,herbal,split,word patterns,7,cjk,cjk,0.0714
+IT,EVA characters,herbal,split,word patterns,8,Persian,pes_1,0.0729
+IT,EVA characters,herbal,split,word patterns,9,cof,cof,0.0742
+IT,EVA characters,herbal,split,word patterns,10,aii,aii,0.0761
+IT,EVA characters,herbal,split,symbol frequencies,1,mic,mic,0.0033
+IT,EVA characters,herbal,split,symbol frequencies,2,mcf,mcf,0.0037
+IT,EVA characters,herbal,split,symbol frequencies,3,pon,pon,0.0042
+IT,EVA characters,herbal,split,symbol frequencies,4,eus,eus,0.0043
+IT,EVA characters,herbal,split,symbol frequencies,5,010,010,0.0045
+IT,EVA characters,herbal,split,symbol frequencies,6,lin,lin,0.0047
+IT,EVA characters,herbal,split,symbol frequencies,7,nhn,nhn,0.0049
+IT,EVA characters,herbal,split,symbol frequencies,8,pov,pov,0.0051
+IT,EVA characters,herbal,split,symbol frequencies,9,tet,tet,0.0054
+IT,EVA characters,herbal,split,symbol frequencies,10,ndo,ndo,0.0055
+IT,EVA characters,bathing,split,word patterns,1,Hebrew,heb,0.0334
+IT,EVA characters,bathing,split,word patterns,2,mly_arab,mly_arab,0.0353
+IT,EVA characters,bathing,split,word patterns,3,Arabic,arb,0.0515
+IT,EVA characters,bathing,split,word patterns,4,aii,aii,0.0516
+IT,EVA characters,bathing,split,word patterns,5,011,011,0.0693
+IT,EVA characters,bathing,split,word patterns,6,pis,pis,0.0810
+IT,EVA characters,bathing,split,word patterns,7,cjk,cjk,0.0813
+IT,EVA characters,bathing,split,word patterns,8,guj,guj,0.0846
+IT,EVA characters,bathing,split,word patterns,9,tgk,tgk,0.0899
+IT,EVA characters,bathing,split,word patterns,10,Persian,pes_1,0.0909
+IT,EVA characters,bathing,split,symbol frequencies,1,mic,mic,0.0022
+IT,EVA characters,bathing,split,symbol frequencies,2,mcf,mcf,0.0037
+IT,EVA characters,bathing,split,symbol frequencies,3,nhn,nhn,0.0059
+IT,EVA characters,bathing,split,symbol frequencies,4,lin,lin,0.0065
+IT,EVA characters,bathing,split,symbol frequencies,5,pon,pon,0.0065
+IT,EVA characters,bathing,split,symbol frequencies,6,010,010,0.0069
+IT,EVA characters,bathing,split,symbol frequencies,7,cbt,cbt,0.0082
+IT,EVA characters,bathing,split,symbol frequencies,8,kal,kal,0.0085
+IT,EVA characters,bathing,split,symbol frequencies,9,eus,eus,0.0086
+IT,EVA characters,bathing,split,symbol frequencies,10,chk,chk,0.0091
+IT,EVA characters,starred paragraphs,split,word patterns,1,mly_arab,mly_arab,0.0378
+IT,EVA characters,starred paragraphs,split,word patterns,2,Hebrew,heb,0.0479
+IT,EVA characters,starred paragraphs,split,word patterns,3,011,011,0.0496
+IT,EVA characters,starred paragraphs,split,word patterns,4,Arabic,arb,0.0624
+IT,EVA characters,starred paragraphs,split,word patterns,5,cjk,cjk,0.0631
+IT,EVA characters,starred paragraphs,split,word patterns,6,aii,aii,0.0710
+IT,EVA characters,starred paragraphs,split,word patterns,7,snn,snn,0.0713
+IT,EVA characters,starred paragraphs,split,word patterns,8,cof,cof,0.0726
+IT,EVA characters,starred paragraphs,split,word patterns,9,tgk,tgk,0.0726
+IT,EVA characters,starred paragraphs,split,word patterns,10,ace,ace,0.0763
+IT,EVA characters,starred paragraphs,split,symbol frequencies,1,mcf,mcf,0.0021
+IT,EVA characters,starred paragraphs,split,symbol frequencies,2,pon,pon,0.0043
+IT,EVA characters,starred paragraphs,split,symbol frequencies,3,mic,mic,0.0048
+IT,EVA characters,starred paragraphs,split,symbol frequencies,4,eus,eus,0.0055
+IT,EVA characters,starred paragraphs,split,symbol frequencies,5,nhn,nhn,0.0059
+IT,EVA characters,starred paragraphs,split,symbol frequencies,6,lin,lin,0.0061
+IT,EVA characters,starred paragraphs,split,symbol frequencies,7,010,010,0.0065
+IT,EVA characters,starred paragraphs,split,symbol frequencies,8,tet,tet,0.0066
+IT,EVA characters,starred paragraphs,split,symbol frequencies,9,pov,pov,0.0072
+IT,EVA characters,starred paragraphs,split,symbol frequencies,10,ndo,ndo,0.0072
+IT,benched groups joined,whole text,split,word patterns,1,Hebrew,heb,0.0275
+IT,benched groups joined,whole text,split,word patterns,2,mly_arab,mly_arab,0.0407
+IT,benched groups joined,whole text,split,word patterns,3,Arabic,arb,0.0516
+IT,benched groups joined,whole text,split,word patterns,4,Persian,pes_1,0.0586
+IT,benched groups joined,whole text,split,word patterns,5,pes_2,pes_2,0.0608
+IT,benched groups joined,whole text,split,word patterns,6,bfa,bfa,0.0665
+IT,benched groups joined,whole text,split,word patterns,7,aii,aii,0.0680
+IT,benched groups joined,whole text,split,word patterns,8,010,010,0.0682
+IT,benched groups joined,whole text,split,word patterns,9,lus,lus,0.0707
+IT,benched groups joined,whole text,split,word patterns,10,cjk,cjk,0.0707
+IT,benched groups joined,whole text,split,symbol frequencies,1,mxi,mxi,0.0013
+IT,benched groups joined,whole text,split,symbol frequencies,2,tpi,tpi,0.0017
+IT,benched groups joined,whole text,split,symbol frequencies,3,pov,pov,0.0020
+IT,benched groups joined,whole text,split,symbol frequencies,4,tet,tet,0.0030
+IT,benched groups joined,whole text,split,symbol frequencies,5,mzi,mzi,0.0031
+IT,benched groups joined,whole text,split,symbol frequencies,6,ina,ina,0.0037
+IT,benched groups joined,whole text,split,symbol frequencies,7,nyn,nyn,0.0038
+IT,benched groups joined,whole text,split,symbol frequencies,8,ndo,ndo,0.0039
+IT,benched groups joined,whole text,split,symbol frequencies,9,src,src,0.0041
+IT,benched groups joined,whole text,split,symbol frequencies,10,mam,mam,0.0041
+IT,benched groups joined,Currier A,split,word patterns,1,btb,btb,0.0423
+IT,benched groups joined,Currier A,split,word patterns,2,Hebrew,heb,0.0522
+IT,benched groups joined,Currier A,split,word patterns,3,pes_2,pes_2,0.0586
+IT,benched groups joined,Currier A,split,word patterns,4,flm,flm,0.0589
+IT,benched groups joined,Currier A,split,word patterns,5,dip,dip,0.0607
+IT,benched groups joined,Currier A,split,word patterns,6,Persian,pes_1,0.0608
+IT,benched groups joined,Currier A,split,word patterns,7,010,010,0.0641
+IT,benched groups joined,Currier A,split,word patterns,8,shk,shk,0.0651
+IT,benched groups joined,Currier A,split,word patterns,9,bfa,bfa,0.0676
+IT,benched groups joined,Currier A,split,word patterns,10,ibo,ibo,0.0722
+IT,benched groups joined,Currier A,split,symbol frequencies,1,vmw,vmw,0.0028
+IT,benched groups joined,Currier A,split,symbol frequencies,2,tet,tet,0.0031
+IT,benched groups joined,Currier A,split,symbol frequencies,3,toi,toi,0.0034
+IT,benched groups joined,Currier A,split,symbol frequencies,4,yad,yad,0.0034
+IT,benched groups joined,Currier A,split,symbol frequencies,5,pov,pov,0.0036
+IT,benched groups joined,Currier A,split,symbol frequencies,6,mxi,mxi,0.0036
+IT,benched groups joined,Currier A,split,symbol frequencies,7,pbb,pbb,0.0036
+IT,benched groups joined,Currier A,split,symbol frequencies,8,ina,ina,0.0038
+IT,benched groups joined,Currier A,split,symbol frequencies,9,kqn,kqn,0.0038
+IT,benched groups joined,Currier A,split,symbol frequencies,10,nym,nym,0.0038
+IT,benched groups joined,Currier B,split,word patterns,1,Hebrew,heb,0.0252
+IT,benched groups joined,Currier B,split,word patterns,2,mly_arab,mly_arab,0.0348
+IT,benched groups joined,Currier B,split,word patterns,3,Arabic,arb,0.0477
+IT,benched groups joined,Currier B,split,word patterns,4,aii,aii,0.0619
+IT,benched groups joined,Currier B,split,word patterns,5,Persian,pes_1,0.0677
+IT,benched groups joined,Currier B,split,word patterns,6,cjk,cjk,0.0693
+IT,benched groups joined,Currier B,split,word patterns,7,pes_2,pes_2,0.0718
+IT,benched groups joined,Currier B,split,word patterns,8,011,011,0.0720
+IT,benched groups joined,Currier B,split,word patterns,9,pis,pis,0.0729
+IT,benched groups joined,Currier B,split,word patterns,10,bfa,bfa,0.0769
+IT,benched groups joined,Currier B,split,symbol frequencies,1,tpi,tpi,0.0022
+IT,benched groups joined,Currier B,split,symbol frequencies,2,mxi,mxi,0.0023
+IT,benched groups joined,Currier B,split,symbol frequencies,3,pov,pov,0.0030
+IT,benched groups joined,Currier B,split,symbol frequencies,4,mzi,mzi,0.0035
+IT,benched groups joined,Currier B,split,symbol frequencies,5,ndo,ndo,0.0042
+IT,benched groups joined,Currier B,split,symbol frequencies,6,guu,guu,0.0044
+IT,benched groups joined,Currier B,split,symbol frequencies,7,tet,tet,0.0044
+IT,benched groups joined,Currier B,split,symbol frequencies,8,eus,eus,0.0046
+IT,benched groups joined,Currier B,split,symbol frequencies,9,mam,mam,0.0052
+IT,benched groups joined,Currier B,split,symbol frequencies,10,009,009,0.0053
+IT,benched groups joined,herbal,split,word patterns,1,Hebrew,heb,0.0414
+IT,benched groups joined,herbal,split,word patterns,2,btb,btb,0.0428
+IT,benched groups joined,herbal,split,word patterns,3,pes_2,pes_2,0.0507
+IT,benched groups joined,herbal,split,word patterns,4,Persian,pes_1,0.0518
+IT,benched groups joined,herbal,split,word patterns,5,flm,flm,0.0554
+IT,benched groups joined,herbal,split,word patterns,6,dip,dip,0.0557
+IT,benched groups joined,herbal,split,word patterns,7,010,010,0.0599
+IT,benched groups joined,herbal,split,word patterns,8,bfa,bfa,0.0613
+IT,benched groups joined,herbal,split,word patterns,9,shk,shk,0.0614
+IT,benched groups joined,herbal,split,word patterns,10,skr,skr,0.0659
+IT,benched groups joined,herbal,split,symbol frequencies,1,mxi,mxi,0.0021
+IT,benched groups joined,herbal,split,symbol frequencies,2,pov,pov,0.0031
+IT,benched groups joined,herbal,split,symbol frequencies,3,vmw,vmw,0.0031
+IT,benched groups joined,herbal,split,symbol frequencies,4,tet,tet,0.0033
+IT,benched groups joined,herbal,split,symbol frequencies,5,toi,toi,0.0035
+IT,benched groups joined,herbal,split,symbol frequencies,6,src,src,0.0036
+IT,benched groups joined,herbal,split,symbol frequencies,7,ina,ina,0.0036
+IT,benched groups joined,herbal,split,symbol frequencies,8,tpi,tpi,0.0037
+IT,benched groups joined,herbal,split,symbol frequencies,9,nyn,nyn,0.0038
+IT,benched groups joined,herbal,split,symbol frequencies,10,pbb,pbb,0.0039
+IT,benched groups joined,bathing,split,word patterns,1,Hebrew,heb,0.0296
+IT,benched groups joined,bathing,split,word patterns,2,mly_arab,mly_arab,0.0475
+IT,benched groups joined,bathing,split,word patterns,3,Arabic,arb,0.0573
+IT,benched groups joined,bathing,split,word patterns,4,aii,aii,0.0651
+IT,benched groups joined,bathing,split,word patterns,5,pis,pis,0.0655
+IT,benched groups joined,bathing,split,word patterns,6,Persian,pes_1,0.0695
+IT,benched groups joined,bathing,split,word patterns,7,010,010,0.0718
+IT,benched groups joined,bathing,split,word patterns,8,pes_2,pes_2,0.0747
+IT,benched groups joined,bathing,split,word patterns,9,pan,pan,0.0821
+IT,benched groups joined,bathing,split,word patterns,10,Tigrinya,tir,0.0824
+IT,benched groups joined,bathing,split,symbol frequencies,1,pov,pov,0.0034
+IT,benched groups joined,bathing,split,symbol frequencies,2,tpi,tpi,0.0037
+IT,benched groups joined,bathing,split,symbol frequencies,3,guu,guu,0.0040
+IT,benched groups joined,bathing,split,symbol frequencies,4,mzi,mzi,0.0040
+IT,benched groups joined,bathing,split,symbol frequencies,5,009,009,0.0043
+IT,benched groups joined,bathing,split,symbol frequencies,6,ppl,ppl,0.0045
+IT,benched groups joined,bathing,split,symbol frequencies,7,mxi,mxi,0.0047
+IT,benched groups joined,bathing,split,symbol frequencies,8,tet,tet,0.0049
+IT,benched groups joined,bathing,split,symbol frequencies,9,lin,lin,0.0053
+IT,benched groups joined,bathing,split,symbol frequencies,10,eus,eus,0.0055
+IT,benched groups joined,starred paragraphs,split,word patterns,1,Hebrew,heb,0.0317
+IT,benched groups joined,starred paragraphs,split,word patterns,2,mly_arab,mly_arab,0.0349
+IT,benched groups joined,starred paragraphs,split,word patterns,3,Arabic,arb,0.0514
+IT,benched groups joined,starred paragraphs,split,word patterns,4,cjk,cjk,0.0637
+IT,benched groups joined,starred paragraphs,split,word patterns,5,011,011,0.0664
+IT,benched groups joined,starred paragraphs,split,word patterns,6,aii,aii,0.0672
+IT,benched groups joined,starred paragraphs,split,word patterns,7,lot,lot,0.0742
+IT,benched groups joined,starred paragraphs,split,word patterns,8,cof,cof,0.0763
+IT,benched groups joined,starred paragraphs,split,word patterns,9,ace,ace,0.0774
+IT,benched groups joined,starred paragraphs,split,word patterns,10,Persian,pes_1,0.0790
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,1,mxi,mxi,0.0025
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,2,tpi,tpi,0.0029
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,3,pov,pov,0.0029
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,4,nhn,nhn,0.0038
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,5,eus,eus,0.0043
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,6,ndo,ndo,0.0043
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,7,mzi,mzi,0.0044
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,8,lin,lin,0.0044
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,9,tet,tet,0.0046
+IT,benched groups joined,starred paragraphs,split,symbol frequencies,10,nyn,nyn,0.0053
+IT,benches and i-strokes joined,whole text,split,word patterns,1,Hebrew,heb,0.0308
+IT,benches and i-strokes joined,whole text,split,word patterns,2,mly_arab,mly_arab,0.0486
+IT,benches and i-strokes joined,whole text,split,word patterns,3,skr,skr,0.0490
+IT,benches and i-strokes joined,whole text,split,word patterns,4,010,010,0.0507
+IT,benches and i-strokes joined,whole text,split,word patterns,5,Persian,pes_1,0.0534
+IT,benches and i-strokes joined,whole text,split,word patterns,6,pes_2,pes_2,0.0536
+IT,benches and i-strokes joined,whole text,split,word patterns,7,Arabic,arb,0.0549
+IT,benches and i-strokes joined,whole text,split,word patterns,8,btb,btb,0.0556
+IT,benches and i-strokes joined,whole text,split,word patterns,9,dip,dip,0.0575
+IT,benches and i-strokes joined,whole text,split,word patterns,10,flm,flm,0.0576
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,1,mzi,mzi,0.0038
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,2,mxi,mxi,0.0045
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,3,009,009,0.0055
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,4,011,011,0.0057
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,5,Ladino,lad,0.0060
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,6,Occitan (Languedocien),lnc,0.0062
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,7,Italian,ita,0.0062
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,8,Catalan,cat,0.0065
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,9,tsz,tsz,0.0065
+IT,benches and i-strokes joined,whole text,split,symbol frequencies,10,pov,pov,0.0066
+IT,benches and i-strokes joined,Currier A,split,word patterns,1,btb,btb,0.0304
+IT,benches and i-strokes joined,Currier A,split,word patterns,2,flm,flm,0.0406
+IT,benches and i-strokes joined,Currier A,split,word patterns,3,dip,dip,0.0408
+IT,benches and i-strokes joined,Currier A,split,word patterns,4,010,010,0.0466
+IT,benches and i-strokes joined,Currier A,split,word patterns,5,skr,skr,0.0515
+IT,benches and i-strokes joined,Currier A,split,word patterns,6,pcm,pcm,0.0585
+IT,benches and i-strokes joined,Currier A,split,word patterns,7,pnb,pnb,0.0600
+IT,benches and i-strokes joined,Currier A,split,word patterns,8,pes_2,pes_2,0.0610
+IT,benches and i-strokes joined,Currier A,split,word patterns,9,shk,shk,0.0611
+IT,benches and i-strokes joined,Currier A,split,word patterns,10,Urdu,urd,0.0612
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,1,mxi,mxi,0.0058
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,2,kwi,kwi,0.0061
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,3,pbb,pbb,0.0063
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,4,yad,yad,0.0063
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,5,qvh,qvh,0.0066
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,6,cbu,cbu,0.0067
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,7,qvm,qvm,0.0070
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,8,agr,agr,0.0071
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,9,vmw,vmw,0.0073
+IT,benches and i-strokes joined,Currier A,split,symbol frequencies,10,Catalan,cat,0.0076
+IT,benches and i-strokes joined,Currier B,split,word patterns,1,Hebrew,heb,0.0244
+IT,benches and i-strokes joined,Currier B,split,word patterns,2,mly_arab,mly_arab,0.0421
+IT,benches and i-strokes joined,Currier B,split,word patterns,3,Arabic,arb,0.0474
+IT,benches and i-strokes joined,Currier B,split,word patterns,4,skr,skr,0.0548
+IT,benches and i-strokes joined,Currier B,split,word patterns,5,Persian,pes_1,0.0574
+IT,benches and i-strokes joined,Currier B,split,word patterns,6,pes_2,pes_2,0.0592
+IT,benches and i-strokes joined,Currier B,split,word patterns,7,010,010,0.0613
+IT,benches and i-strokes joined,Currier B,split,word patterns,8,pis,pis,0.0641
+IT,benches and i-strokes joined,Currier B,split,word patterns,9,aii,aii,0.0655
+IT,benches and i-strokes joined,Currier B,split,word patterns,10,pnb,pnb,0.0658
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,1,mzi,mzi,0.0036
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,2,009,009,0.0046
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,3,mxi,mxi,0.0050
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,4,guu,guu,0.0061
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,5,Ladino,lad,0.0062
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,6,amc,amc,0.0063
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,7,Italian,ita,0.0065
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,8,sot,sot,0.0065
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,9,tpi,tpi,0.0068
+IT,benches and i-strokes joined,Currier B,split,symbol frequencies,10,011,011,0.0068
+IT,benches and i-strokes joined,herbal,split,word patterns,1,btb,btb,0.0339
+IT,benches and i-strokes joined,herbal,split,word patterns,2,dip,dip,0.0385
+IT,benches and i-strokes joined,herbal,split,word patterns,3,flm,flm,0.0395
+IT,benches and i-strokes joined,herbal,split,word patterns,4,skr,skr,0.0429
+IT,benches and i-strokes joined,herbal,split,word patterns,5,010,010,0.0470
+IT,benches and i-strokes joined,herbal,split,word patterns,6,pcm,pcm,0.0492
+IT,benches and i-strokes joined,herbal,split,word patterns,7,pnb,pnb,0.0522
+IT,benches and i-strokes joined,herbal,split,word patterns,8,Urdu,urd,0.0534
+IT,benches and i-strokes joined,herbal,split,word patterns,9,Hebrew,heb,0.0546
+IT,benches and i-strokes joined,herbal,split,word patterns,10,pes_2,pes_2,0.0556
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,1,mxi,mxi,0.0048
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,2,011,011,0.0055
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,3,Occitan (Languedocien),lnc,0.0057
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,4,Catalan,cat,0.0058
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,5,src,src,0.0063
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,6,mzi,mzi,0.0064
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,7,glg,glg,0.0065
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,8,pbb,pbb,0.0066
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,9,Ladino,lad,0.0069
+IT,benches and i-strokes joined,herbal,split,symbol frequencies,10,Italian,ita,0.0069
+IT,benches and i-strokes joined,bathing,split,word patterns,1,Hebrew,heb,0.0337
+IT,benches and i-strokes joined,bathing,split,word patterns,2,mly_arab,mly_arab,0.0514
+IT,benches and i-strokes joined,bathing,split,word patterns,3,Tigrinya,tir,0.0565
+IT,benches and i-strokes joined,bathing,split,word patterns,4,010,010,0.0591
+IT,benches and i-strokes joined,bathing,split,word patterns,5,Arabic,arb,0.0598
+IT,benches and i-strokes joined,bathing,split,word patterns,6,skr,skr,0.0613
+IT,benches and i-strokes joined,bathing,split,word patterns,7,Persian,pes_1,0.0644
+IT,benches and i-strokes joined,bathing,split,word patterns,8,pis,pis,0.0676
+IT,benches and i-strokes joined,bathing,split,word patterns,9,pan,pan,0.0679
+IT,benches and i-strokes joined,bathing,split,word patterns,10,pes_2,pes_2,0.0687
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,1,mzi,mzi,0.0039
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,2,009,009,0.0049
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,3,acu_1,acu_1,0.0056
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,4,guu,guu,0.0057
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,5,mxi,mxi,0.0058
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,6,cni,cni,0.0061
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,7,not,not,0.0066
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,8,cbr,cbr,0.0067
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,9,amc,amc,0.0067
+IT,benches and i-strokes joined,bathing,split,symbol frequencies,10,ctd,ctd,0.0068
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,1,Hebrew,heb,0.0233
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,2,mly_arab,mly_arab,0.0384
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,3,Arabic,arb,0.0438
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,4,Persian,pes_1,0.0598
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,5,pes_2,pes_2,0.0616
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,6,aii,aii,0.0639
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,7,skr,skr,0.0643
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,8,010,010,0.0683
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,9,pis,pis,0.0698
+IT,benches and i-strokes joined,starred paragraphs,split,word patterns,10,Urdu,urd,0.0740
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,1,mzi,mzi,0.0044
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,2,009,009,0.0046
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,3,mxi,mxi,0.0053
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,4,not,not,0.0058
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,5,011,011,0.0065
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,6,pov,pov,0.0066
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,7,Italian,ita,0.0066
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,8,ctd,ctd,0.0068
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,9,acu_1,acu_1,0.0070
+IT,benches and i-strokes joined,starred paragraphs,split,symbol frequencies,10,amc,amc,0.0070
+ZL,EVA characters,whole text,joined,word patterns,1,mly_arab,mly_arab,0.0360
+ZL,EVA characters,whole text,joined,word patterns,2,011,011,0.0451
+ZL,EVA characters,whole text,joined,word patterns,3,Hebrew,heb,0.0495
+ZL,EVA characters,whole text,joined,word patterns,4,snn,snn,0.0603
+ZL,EVA characters,whole text,joined,word patterns,5,cjk,cjk,0.0614
+ZL,EVA characters,whole text,joined,word patterns,6,Arabic,arb,0.0681
+ZL,EVA characters,whole text,joined,word patterns,7,cof,cof,0.0687
+ZL,EVA characters,whole text,joined,word patterns,8,tgk,tgk,0.0691
+ZL,EVA characters,whole text,joined,word patterns,9,njo,njo,0.0708
+ZL,EVA characters,whole text,joined,word patterns,10,ace,ace,0.0727
+ZL,EVA characters,whole text,joined,symbol frequencies,1,mcf,mcf,0.0028
+ZL,EVA characters,whole text,joined,symbol frequencies,2,mic,mic,0.0046
+ZL,EVA characters,whole text,joined,symbol frequencies,3,pon,pon,0.0047
+ZL,EVA characters,whole text,joined,symbol frequencies,4,010,010,0.0057
+ZL,EVA characters,whole text,joined,symbol frequencies,5,tet,tet,0.0064
+ZL,EVA characters,whole text,joined,symbol frequencies,6,eus,eus,0.0064
+ZL,EVA characters,whole text,joined,symbol frequencies,7,pov,pov,0.0067
+ZL,EVA characters,whole text,joined,symbol frequencies,8,nhn,nhn,0.0069
+ZL,EVA characters,whole text,joined,symbol frequencies,9,ndo,ndo,0.0075
+ZL,EVA characters,whole text,joined,symbol frequencies,10,nyn,nyn,0.0075
+ZL,benched groups joined,whole text,joined,word patterns,1,Hebrew,heb,0.0312
+ZL,benched groups joined,whole text,joined,word patterns,2,mly_arab,mly_arab,0.0346
+ZL,benched groups joined,whole text,joined,word patterns,3,Arabic,arb,0.0536
+ZL,benched groups joined,whole text,joined,word patterns,4,cjk,cjk,0.0574
+ZL,benched groups joined,whole text,joined,word patterns,5,011,011,0.0586
+ZL,benched groups joined,whole text,joined,word patterns,6,lot,lot,0.0656
+ZL,benched groups joined,whole text,joined,word patterns,7,cof,cof,0.0656
+ZL,benched groups joined,whole text,joined,word patterns,8,ace,ace,0.0678
+ZL,benched groups joined,whole text,joined,word patterns,9,cbr,cbr,0.0679
+ZL,benched groups joined,whole text,joined,word patterns,10,lus,lus,0.0699
+ZL,benched groups joined,whole text,joined,symbol frequencies,1,tpi,tpi,0.0015
+ZL,benched groups joined,whole text,joined,symbol frequencies,2,mxi,mxi,0.0016
+ZL,benched groups joined,whole text,joined,symbol frequencies,3,pov,pov,0.0017
+ZL,benched groups joined,whole text,joined,symbol frequencies,4,tet,tet,0.0028
+ZL,benched groups joined,whole text,joined,symbol frequencies,5,ina,ina,0.0034
+ZL,benched groups joined,whole text,joined,symbol frequencies,6,eus,eus,0.0035
+ZL,benched groups joined,whole text,joined,symbol frequencies,7,ndo,ndo,0.0038
+ZL,benched groups joined,whole text,joined,symbol frequencies,8,mzi,mzi,0.0039
+ZL,benched groups joined,whole text,joined,symbol frequencies,9,nyn,nyn,0.0039
+ZL,benched groups joined,whole text,joined,symbol frequencies,10,mam,mam,0.0040
+ZL,benches and i-strokes joined,whole text,joined,word patterns,1,Hebrew,heb,0.0284
+ZL,benches and i-strokes joined,whole text,joined,word patterns,2,mly_arab,mly_arab,0.0350
+ZL,benches and i-strokes joined,whole text,joined,word patterns,3,Arabic,arb,0.0509
+ZL,benches and i-strokes joined,whole text,joined,word patterns,4,010,010,0.0574
+ZL,benches and i-strokes joined,whole text,joined,word patterns,5,lus,lus,0.0606
+ZL,benches and i-strokes joined,whole text,joined,word patterns,6,Persian,pes_1,0.0616
+ZL,benches and i-strokes joined,whole text,joined,word patterns,7,pes_2,pes_2,0.0643
+ZL,benches and i-strokes joined,whole text,joined,word patterns,8,pis,pis,0.0674
+ZL,benches and i-strokes joined,whole text,joined,word patterns,9,skr,skr,0.0686
+ZL,benches and i-strokes joined,whole text,joined,word patterns,10,cjk,cjk,0.0703
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,1,mzi,mzi,0.0031
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,2,mxi,mxi,0.0036
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,3,009,009,0.0045
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,4,Ladino,lad,0.0052
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,5,Italian,ita,0.0055
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,6,pov,pov,0.0056
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,7,tpi,tpi,0.0058
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,8,011,011,0.0058
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,9,tsz,tsz,0.0058
+ZL,benches and i-strokes joined,whole text,joined,symbol frequencies,10,src,src,0.0060

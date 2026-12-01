@@ -270,3 +270,11 @@ ranking-entries,controls.csv
 ranking-entries,coverage.csv
 ranking-entries,leaves.csv
 ranking-entries,windows.csv
+celestial-lists,planted-check.csv
+celestial-lists,results.csv
+hebrew-ranking,controls.csv
+hebrew-ranking,identification-check.csv
+hebrew-ranking,nearest.csv
+hebrew-ranking,ranking.csv
+hebrew-ranking,resample.csv
+hebrew-ranking,vowelless-control.csv

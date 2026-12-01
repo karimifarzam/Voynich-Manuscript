@@ -1,0 +1,19 @@
+edition,glyph_units,text,candidates,vowelless_candidates,hebrew_rank,vowelless_ahead_of_hebrew,nearest,nearest_distance,hebrew_distance,latin_without_vowels_rank,italian_without_vowels_rank,top_five
+ZL,EVA characters,whole text,677,308,2,0,mly_arab,0.0299,0.0340,331,460,mly_arab; Hebrew; ayr without vowels; 011; qvh without vowels
+ZL,EVA characters,Currier B,677,308,2,0,mly_arab,0.0306,0.0367,355,468,mly_arab; Hebrew; 011; Arabic; ayr without vowels
+ZL,EVA characters,bathing,677,308,2,0,mly_arab,0.0352,0.0359,339,465,mly_arab; Hebrew; aii; Arabic; sna without vowels
+ZL,benched groups joined,whole text,677,308,1,0,Hebrew,0.0295,0.0295,212,388,Hebrew; lue without vowels; lun without vowels; sna without vowels; mly_arab
+ZL,benched groups joined,Currier B,677,308,1,0,Hebrew,0.0262,0.0262,232,423,Hebrew; mly_arab; lue without vowels; sna without vowels; ssw without vowels
+ZL,benched groups joined,bathing,677,308,1,0,Hebrew,0.0289,0.0289,225,419,Hebrew; mly_arab; sna without vowels; lue without vowels; Persian
+ZL,benches and i-strokes joined,whole text,677,308,2,1,lun without vowels,0.0317,0.0324,195,378,lun without vowels; Hebrew; sna without vowels; lue without vowels; Persian
+ZL,benches and i-strokes joined,Currier B,677,308,1,0,Hebrew,0.0250,0.0250,218,408,Hebrew; sna without vowels; mly_arab; Persian; lue without vowels
+ZL,benches and i-strokes joined,bathing,677,308,1,0,Hebrew,0.0317,0.0317,226,420,Hebrew; mly_arab; Persian; sna without vowels; lun without vowels
+IT,EVA characters,whole text,677,308,2,0,mly_arab,0.0290,0.0338,363,476,mly_arab; Hebrew; 011; Arabic; ayr without vowels
+IT,EVA characters,Currier B,677,308,2,0,mly_arab,0.0307,0.0365,378,487,mly_arab; Hebrew; 011; Arabic; aii
+IT,EVA characters,bathing,677,308,1,0,Hebrew,0.0334,0.0334,358,481,Hebrew; mly_arab; Arabic; aii; 011
+IT,benched groups joined,whole text,677,308,1,0,Hebrew,0.0275,0.0275,242,414,Hebrew; lue without vowels; ssw without vowels; mly_arab; lun without vowels
+IT,benched groups joined,Currier B,677,308,1,0,Hebrew,0.0252,0.0252,289,443,Hebrew; mly_arab; ssw without vowels; lue without vowels; Arabic
+IT,benched groups joined,bathing,677,308,1,0,Hebrew,0.0296,0.0296,242,426,Hebrew; mly_arab; Arabic; lue without vowels; aii
+IT,benches and i-strokes joined,whole text,677,308,1,0,Hebrew,0.0308,0.0308,215,398,Hebrew; lun without vowels; lue without vowels; sna without vowels; mly_arab
+IT,benches and i-strokes joined,Currier B,677,308,1,0,Hebrew,0.0244,0.0244,245,438,Hebrew; mly_arab; lue without vowels; Arabic; sna without vowels
+IT,benches and i-strokes joined,bathing,677,308,1,0,Hebrew,0.0337,0.0337,241,425,Hebrew; mly_arab; Tigrinya; lun without vowels; 010
