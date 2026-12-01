@@ -1,6 +1,11 @@
-# The Voynich Manuscript · An imagined mystical reading
+# The Voynich Manuscript · Imagined mystical readings
 
-[Read or download the illustrated PDF](voynich-imagined-mystical-reading.pdf) · [Find a folio or scan in the page index](page-index.csv)
+Choose either illustrated PDF. Both follow the same surviving manuscript, so the same page number opens the same folio in either edition.
+
+| Edition | What you’ll find | Download and browse |
+|---|---|---|
+| **An imagined mystical reading** | A folio-by-folio reconstruction of a possible handbook. The prose explores what a plant, an arrangement of vessels or a circle of figures might teach its reader. | [First edition PDF](voynich-imagined-mystical-reading.pdf) · [Folio index](page-index.csv) |
+| **The Garden and the Stars · Astra** | A mystic’s notebook for a companion. Connected drawings become scenes, plant profiles and zodiac stations stand alone, and marked sections can become a list, a saying or a longer account. | [Astra edition PDF](astra/voynich-astra.pdf) · [Reading guide](astra/README.md) · [Folio index](astra/page-index.csv) |
 
 **What might this book say if it were written in Hebrew or Aramaic by people working in a Kabbalistic tradition?** The English passages are original conjectures written under that premise. Each responds to the image, the placement of the writing or nearby folios. The Voynich script remains undeciphered. Names and actions supplied in the imagined text belong to this edition.
 
@@ -17,7 +22,7 @@ Each panel includes a short note describing what is visible. The passages for wr
 | Concentric diagrams and zodiac wheels | The zodiac gives a recognizable sequence of animals and people. *Sefer ha-Razim* supplies a historical example of organizing ritual knowledge by celestial region, while Kabbalistic texts describe the ordering and passage of divine influence. [Celestial regions and divisions](../interpretation/sefer-ha-razim/README.md) · [Kabbalistic diagrams](../interpretation/jewish-mysticism/README.md) |
 | Short entries marked by stars | The stars in the margin distinguish groups of writing. The English treats some groups as brief prayers, observations or household instructions, corresponding to the imagined handbook’s earlier themes. [Page structure](../interpretation/reader/sections/stars.md) |
 
-## Rebuild the PDF
+## Rebuild the first edition
 
 Install the [publication dependencies](../publication/requirements.txt) and the DejaVu Sans and Serif fonts, then run from the repository root.
 

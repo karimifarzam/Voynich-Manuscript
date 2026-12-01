@@ -12,7 +12,7 @@ Start with the [six claims about a Jewish mystical reading](README.md). Use this
 | [Research](research/) | [Hypothesis and four evidence reviews](research/hypothesis/), [five source reviews](research/knowledge-base/), [experimental protocols](research/protocols/) and [historical image sources](research/visual-sources/). Image credits are grouped by [baths](research/visual-sources/baths/), [cosmos](research/visual-sources/cosmos/), [herbals](research/visual-sources/herbal/), [script](research/visual-sources/script/) and [zodiac](research/visual-sources/zodiac/). |
 | [Scripts](scripts/) | Run the numerical studies and check the documentation. [Environment, commands and expected tables](research/REPRODUCING.md) |
 | [Publication](publication/) | Download a finished report or find its build source. [Report artwork](publication/art/) |
-| [Imagined mystical edition](mystical-reading/) | Side-by-side PDF, folio index and [editable English passages](mystical-reading/entries/) under the Hebrew or Aramaic Kabbalistic premise. |
+| [Imagined mystical editions](mystical-reading/) | Two side-by-side PDFs with folio indexes and editable passages. Choose the [first edition](mystical-reading/README.md) or [Astra’s illustrated notebook](mystical-reading/astra/README.md). |
 | [Visual guide](visual-guide/) | Illustrated web introduction, with [photographs used in the guide](visual-guide/img/). |
 
 ## Find the writing or image on a particular page
