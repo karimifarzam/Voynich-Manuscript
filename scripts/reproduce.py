@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'purpose-local': ('interpretation/purpose/test/local.py', 'output-only'),
     'hannig-prefix': ('interpretation/hannig/test/check.py', 'output-only'),
     'herbal-headings': ('interpretation/skinner-claim/headings/check.py', 'output-only'),
     'kabbalah-acrostic': ('interpretation/jewish-mysticism/acrostic/check.py', 'output-only'),

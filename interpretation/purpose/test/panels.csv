@@ -1,0 +1,63 @@
+design,edition,panel,leaf,section,quire,hand,currier,stratum_panels,distinct_captions,eligible_prose_words,rarefied_tokens,local_caption_types_observed,local_prose_occurrences
+different leaves,IT,f67r2,67,astronomical,I,4,,2,13,33,28,0,0
+different leaves,IT,f68r1,68,astronomical,I,4,,2,23,28,28,1,1
+different leaves,IT,f75v,75,biological,M,2,B,7,27,312,258,6,18
+different leaves,IT,f77r,77,biological,M,2,B,7,9,315,258,1,1
+different leaves,IT,f78r,78,biological,M,2,B,7,4,287,258,0,0
+different leaves,IT,f80r,80,biological,M,2,B,7,7,431,258,2,4
+different leaves,IT,f82v,82,biological,M,2,B,7,11,298,258,5,8
+different leaves,IT,f83v,83,biological,M,2,B,7,4,258,258,2,5
+different leaves,IT,f84r,84,biological,M,2,B,7,8,346,258,3,14
+different leaves,IT,f88r,88,pharmaceutical,O,1,A,2,13,134,134,1,1
+different leaves,IT,f89r2,89,pharmaceutical,O,1,A,2,13,220,134,2,2
+different leaves,IT,f99r,99,pharmaceutical,S,1,A,4,24,162,92,2,2
+different leaves,IT,f100r,100,pharmaceutical,S,1,A,4,13,92,92,0,0
+different leaves,IT,f101v,101,pharmaceutical,S,1,A,4,10,167,92,0,0
+different leaves,IT,f102v2,102,pharmaceutical,S,1,A,4,12,159,92,1,3
+different leaves,ZL,f67r2,67,astronomical,I,4,,2,13,36,28,0,0
+different leaves,ZL,f68r1,68,astronomical,I,4,,2,23,28,28,1,1
+different leaves,ZL,f75v,75,biological,M,2,B,7,27,311,253,8,22
+different leaves,ZL,f77r,77,biological,M,2,B,7,9,314,253,1,1
+different leaves,ZL,f78r,78,biological,M,2,B,7,4,279,253,0,0
+different leaves,ZL,f80r,80,biological,M,2,B,7,7,427,253,2,4
+different leaves,ZL,f82v,82,biological,M,2,B,7,11,303,253,4,7
+different leaves,ZL,f83v,83,biological,M,2,B,7,4,253,253,2,5
+different leaves,ZL,f84r,84,biological,M,2,B,7,8,348,253,3,13
+different leaves,ZL,f88r,88,pharmaceutical,O,1,A,2,13,130,130,1,1
+different leaves,ZL,f89r2,89,pharmaceutical,O,1,A,2,13,208,130,2,2
+different leaves,ZL,f99r,99,pharmaceutical,S,1,A,4,24,155,84,2,2
+different leaves,ZL,f100r,100,pharmaceutical,S,1,A,4,13,84,84,0,0
+different leaves,ZL,f101v,101,pharmaceutical,S,1,A,4,10,168,84,0,0
+different leaves,ZL,f102v2,102,pharmaceutical,S,1,A,4,12,159,84,1,3
+"same leaf, recto and verso",IT,f77r,77,biological,M,2,B,2,9,315,315,1,1
+"same leaf, recto and verso",IT,f77v,77,biological,M,2,B,2,3,325,315,0,0
+"same leaf, recto and verso",IT,f82r,82,biological,M,2,B,2,6,270,270,1,2
+"same leaf, recto and verso",IT,f82v,82,biological,M,2,B,2,11,298,270,5,8
+"same leaf, recto and verso",IT,f83r,83,biological,M,2,B,2,3,309,258,0,0
+"same leaf, recto and verso",IT,f83v,83,biological,M,2,B,2,4,258,258,2,5
+"same leaf, recto and verso",IT,f88r,88,pharmaceutical,O,1,A,2,13,134,132,1,1
+"same leaf, recto and verso",IT,f88v,88,pharmaceutical,O,1,A,2,9,132,132,0,0
+"same leaf, recto and verso",IT,f89r2,89,pharmaceutical,O,1,A,2,13,220,153,2,2
+"same leaf, recto and verso",IT,f89v2,89,pharmaceutical,O,1,A,2,7,153,153,1,1
+"same leaf, recto and verso",IT,f99r,99,pharmaceutical,S,1,A,2,24,162,147,2,2
+"same leaf, recto and verso",IT,f99v,99,pharmaceutical,S,1,A,2,18,147,147,1,1
+"same leaf, recto and verso",IT,f100r,100,pharmaceutical,S,1,A,2,13,92,76,0,0
+"same leaf, recto and verso",IT,f100v,100,pharmaceutical,S,1,A,2,10,76,76,0,0
+"same leaf, recto and verso",IT,f102r2,102,pharmaceutical,S,1,A,2,2,129,129,0,0
+"same leaf, recto and verso",IT,f102v2,102,pharmaceutical,S,1,A,2,12,159,129,1,3
+"same leaf, recto and verso",ZL,f77r,77,biological,M,2,B,2,9,314,313,1,1
+"same leaf, recto and verso",ZL,f77v,77,biological,M,2,B,2,3,313,313,0,0
+"same leaf, recto and verso",ZL,f82r,82,biological,M,2,B,2,6,267,267,1,2
+"same leaf, recto and verso",ZL,f82v,82,biological,M,2,B,2,11,303,267,4,7
+"same leaf, recto and verso",ZL,f83r,83,biological,M,2,B,2,3,304,253,0,0
+"same leaf, recto and verso",ZL,f83v,83,biological,M,2,B,2,4,253,253,2,5
+"same leaf, recto and verso",ZL,f88r,88,pharmaceutical,O,1,A,2,13,130,125,1,1
+"same leaf, recto and verso",ZL,f88v,88,pharmaceutical,O,1,A,2,9,125,125,0,0
+"same leaf, recto and verso",ZL,f89r2,89,pharmaceutical,O,1,A,2,13,208,161,2,2
+"same leaf, recto and verso",ZL,f89v2,89,pharmaceutical,O,1,A,2,7,161,161,1,1
+"same leaf, recto and verso",ZL,f99r,99,pharmaceutical,S,1,A,2,24,155,143,2,2
+"same leaf, recto and verso",ZL,f99v,99,pharmaceutical,S,1,A,2,18,143,143,2,2
+"same leaf, recto and verso",ZL,f100r,100,pharmaceutical,S,1,A,2,13,84,77,0,0
+"same leaf, recto and verso",ZL,f100v,100,pharmaceutical,S,1,A,2,10,77,77,0,0
+"same leaf, recto and verso",ZL,f102r2,102,pharmaceutical,S,1,A,2,2,132,132,0,0
+"same leaf, recto and verso",ZL,f102v2,102,pharmaceutical,S,1,A,2,12,159,132,1,3

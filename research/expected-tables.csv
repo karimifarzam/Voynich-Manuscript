@@ -231,3 +231,9 @@ hannig-prefix,hebrew-codes.csv
 hannig-prefix,hebrew-summary.csv
 hannig-prefix,voynich-summary.csv
 hannig-prefix,worked-examples.csv
+purpose-local,eligible.csv
+purpose-local,fixture.csv
+purpose-local,hits.csv
+purpose-local,matrix.csv
+purpose-local,panels.csv
+purpose-local,summary.csv

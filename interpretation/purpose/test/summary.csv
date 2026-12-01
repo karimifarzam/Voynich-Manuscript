@@ -1,0 +1,5 @@
+design,edition,strata,panels,distinct_physical_leaves,panel_caption_types,local_types_found,local_prose_occurrences,observed_pct,other_panels_only_pct,permutation_mean_pct,difference_pp,null_low_pct,null_high_pct,assignments,assignments_at_least_observed,upper_p
+different leaves,IT,4,15,15,191,26,59,14.26735,10.32684,11.24569,3.02166,8.12718,14.6701,483840,19718,0.0407531
+different leaves,ZL,4,15,15,191,27,61,13.9292,10.46602,11.31603,2.61317,8.37759,14.46494,483840,24927,0.0515191
+"same leaf, recto and verso",IT,8,16,8,157,17,26,10.90919,6.03838,8.47378,2.4354,4.84444,12.10312,256,36,0.140625
+"same leaf, recto and verso",ZL,8,16,8,157,17,26,10.78078,5.27865,8.02971,2.75107,4.59242,11.46701,256,24,0.09375
