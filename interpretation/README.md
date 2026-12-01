@@ -2,6 +2,8 @@
 
 **My best reading is an illustrated reference book for comparing plants and materials, finding positions in cycles, tracing relationships involving bodies and liquids, and locating passages for consultation.** I suspect an interest in medieval natural knowledge and health connects much of it. I would place more weight on the four actions than on the profession of the reader. Different gatherings may have begun as distinct works. A reader could use a plant plate, a wheel and an index of short entries in different ways even if all three belonged to the same collection. [Read the illustrated atlas](reader-atlas.pdf) · [See all 28 imagined missing sides](reconstructions/missing-leaves.pdf)
 
+The [ranked review of competing explanations](ranking/README.md) compares what the volume might have communicated with independent evidence about the writing. It includes [five dated genre comparisons and two supplementary controls](ranking/comparators/README.md) and [six historically attested reasons writing may look concealed](ranking/concealment.md).
+
 The [comparison of three proposed purposes](purpose/README.md) weighs a Flood tradition, women’s purification and concealed magic against a contemporary health handbook. It includes an exact [test of caption recurrence in local prose](purpose/test/README.md).
 
 ## What does it ask a reader to do?

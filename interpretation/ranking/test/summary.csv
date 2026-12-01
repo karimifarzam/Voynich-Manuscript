@@ -1,0 +1,5 @@
+edition,scope,panels,physical_leaves,blocks,within_windows,across_windows,within_pct,across_pct,within_minus_across_pp,positive_leaves,leaf_bootstrap_low_pp,leaf_bootstrap_high_pp,shift_low_pp,shift_mean_pp,shift_high_pp,shifts,shift_at_least_observed,shift_upper_p
+IT,quire 20,23,12,27,471,469,0.646555,0.689773,-0.043219,6,-0.212505,0.12023,-0.173697,0.001771,0.176192,4999,3414,0.683
+IT,other quires,56,39,57,754,217,0.797184,0.943982,-0.146798,15,-0.472191,0.144332,-0.454026,0.000891,0.381196,4999,3772,0.7546
+ZL,quire 20,23,12,25,445,463,0.637869,0.678573,-0.040704,5,-0.212734,0.130164,-0.183193,0.000866,0.187908,4999,3304,0.661
+ZL,other quires,54,36,55,660,209,0.812491,0.874779,-0.062287,16,-0.391439,0.262745,-0.484947,-0.001974,0.380547,4999,3170,0.6342

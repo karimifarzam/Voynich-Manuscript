@@ -1,0 +1,5 @@
+scope,rotation,joins,gathering_edges,internal_joins,changed_at_edge,unchanged_at_edge,changed_inside,unchanged_inside,null_mean_overlap,offsets,offsets_at_least_observed,upper_fraction
+all eligible,whole sequence,90,11,79,2,9,5,74,0.8556,90,25,0.277778
+all eligible,separate halves,90,11,79,2,9,5,74,0.8130,1925,284,0.147532
+both faces illustrated,whole sequence,88,11,77,2,9,3,74,0.6250,88,12,0.136364
+both faces illustrated,separate halves,88,11,77,2,9,3,74,0.6121,1815,228,0.125620
