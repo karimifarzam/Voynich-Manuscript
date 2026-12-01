@@ -113,3 +113,17 @@ remain in ZL and six in IT. Both agree on f36v.5 and f84r.34. The apparent
 sequence on f38r.4 spans a drawing break and is excluded. This is a positional
 constraint under explicit transcription rules. Neither a sound value nor a
 cipher operation follows from it.
+
+Notes added December 1, 2026
+Counts. The total of 39,026 candidate tokens treats every doubtful space as a
+break. With doubtful spaces ignored the same file has 36,278 words.
+Classifier. The herbal against pharmaceutical result within Currier A and
+hand 1 may reflect a documented difference in spelling habit (the pair eo is
+about five times commoner in the pharmaceutical pages) and does not by itself
+show topical vocabulary.
+Labels. Labels almost never begin with q, so the verbatim fragment-label
+lookup was repeated with an initial q ignored: 16 of 164 found against 15.25
+expected (p = 0.42). See boundaries/labels-without-q.csv.
+Gallows. The absence of ch after a benched gallows is already implied by
+published word templates, in which benches precede benched gallows.
+research/AUDIT.md and research/KNOWLEDGE-BASE.md give sources.
