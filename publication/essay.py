@@ -204,7 +204,7 @@ td:last-child { text-align: right; padding-right: 0; white-space: nowrap; }
 <div class="eyebrow">Essay</div>
 <h1>@@TITLE@@</h1>
 <p class="dek">@@DEK@@</p>
-<p class="by">1 December 2026 · About 15 minutes</p>
+<p class="by">1 December 2026 · About @@MINUTES@@ minutes</p>
 </header>
 <article class="col">
 @@HERO@@
@@ -223,8 +223,10 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     title, dek, hero, body, notes = convert(SOURCE.read_text(encoding='utf-8'))
+    # Reading time at about 230 words a minute, counted on the text without its notes.
+    words = len(re.findall(r'[A-Za-z0-9’-]+', re.sub(r'<sup>.*?</sup>|<[^>]+>', ' ', body)))
     page = (PAGE.replace('@@TITLE@@', inline(title)).replace('@@DEK@@', inline(dek)).replace('@@HERO@@', hero)
-            .replace('@@BODY@@', body).replace('@@NOTES@@', notes))
+            .replace('@@BODY@@', body).replace('@@NOTES@@', notes).replace('@@MINUTES@@', str(round(words / 230))))
     target = OUT / 'a-book-for-the-bride.html'
     target.write_text(page, encoding='utf-8')
     print(f'{target.relative_to(ROOT)}: {len(page) // 1024} KB, {len(list((OUT / "img").iterdir()))} images')
