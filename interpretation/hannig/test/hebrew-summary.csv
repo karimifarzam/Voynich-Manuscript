@@ -1,0 +1,5 @@
+source,rule,segments,words,marked,percent,adjacent_pairs,marked_adjacent_pairs,longest_run
+Leviticus,tagged 3ms imperfect,149,2167,87,4.015,2018,0,1
+Leviticus,plus 3ms wayyiqtol or jussive,149,2167,91,4.199,2018,0,1
+Maimonides,written yod at token start,173,1490,96,6.443,1317,2,2
+Maimonides,written yod including possible proclitics,173,1490,259,17.383,1317,27,3

@@ -1,0 +1,103 @@
+mode,section,register,recorded_slots,clean_words,prefix_qo,prefix_percent,noninitial_qo_occurrences,percent_of_qo_initial,prose_adjacent_pairs,prose_adjacent_qo_pairs,longest_prose_chain
+IT split,all sections,P0/P1,33845,33771,5121,15.164,31,99.398,29006,927,6
+IT split,all sections,all loci,37918,37759,5252,13.909,32,99.394,29006,927,6
+IT split,all sections,labels,1045,1023,9,0.88,0,100.0,0,0,0
+IT split,all sections,other,3028,2965,122,4.115,1,99.187,0,0,0
+IT split,astronomical,P0/P1,177,177,16,9.04,0,100.0,153,2,3
+IT split,astronomical,all loci,846,837,32,3.823,0,100.0,153,2,3
+IT split,astronomical,labels,141,139,1,0.719,0,100.0,0,0,0
+IT split,astronomical,other,528,521,15,2.879,0,100.0,0,0,0
+IT split,biological,P0/P1,6169,6166,1515,24.57,12,99.214,5400,316,5
+IT split,biological,all loci,6359,6356,1523,23.962,12,99.218,5400,316,5
+IT split,biological,labels,129,129,3,2.326,0,100.0,0,0,0
+IT split,biological,other,61,61,5,8.197,0,100.0,0,0,0
+IT split,cosmological,P0/P1,280,280,23,8.214,1,95.833,241,3,2
+IT split,cosmological,all loci,1700,1673,107,6.396,1,99.074,241,3,2
+IT split,cosmological,labels,62,62,0,0.0,0,,0,0,0
+IT split,cosmological,other,1358,1331,84,6.311,0,100.0,0,0,0
+IT split,herbal,P0/P1,11295,11274,1039,9.216,7,99.331,9013,120,4
+IT split,herbal,all loci,11392,11365,1042,9.168,7,99.333,9013,120,4
+IT split,herbal,labels,30,24,0,0.0,0,,0,0,0
+IT split,herbal,other,67,67,3,4.478,0,100.0,0,0,0
+IT split,pharmaceutical,P0/P1,2303,2275,281,12.352,2,99.293,1988,27,4
+IT split,pharmaceutical,all loci,2567,2529,281,11.111,2,99.293,1988,27,4
+IT split,pharmaceutical,labels,255,247,0,0.0,0,,0,0,0
+IT split,pharmaceutical,other,9,7,0,0.0,0,,0,0,0
+IT split,stars,P0/P1,11394,11385,1927,16.926,9,99.535,10219,403,6
+IT split,stars,all loci,11414,11405,1927,16.896,9,99.535,10219,403,6
+IT split,stars,other,20,20,0,0.0,0,,0,0,0
+IT split,text,P0/P1,2227,2214,320,14.453,0,100.0,1992,56,4
+IT split,text,all loci,2310,2295,325,14.161,0,100.0,1992,56,4
+IT split,text,labels,61,59,4,6.78,0,100.0,0,0,0
+IT split,text,other,22,22,1,4.545,0,100.0,0,0,0
+IT split,zodiac,all loci,1330,1299,15,1.155,1,93.75,0,0,0
+IT split,zodiac,labels,367,363,1,0.275,0,100.0,0,0,0
+IT split,zodiac,other,963,936,14,1.496,1,93.333,0,0,0
+ZL split,all sections,P0/P1,34373,33276,5026,15.104,26,99.485,27959,905,6
+ZL split,all sections,all loci,39026,37608,5161,13.723,29,99.441,27959,905,6
+ZL split,all sections,labels,1199,1087,9,0.828,0,100.0,0,0,0
+ZL split,all sections,other,3454,3245,126,3.883,3,97.674,0,0,0
+ZL split,astronomical,P0/P1,186,182,16,8.791,0,100.0,155,2,3
+ZL split,astronomical,all loci,883,840,32,3.81,0,100.0,155,2,3
+ZL split,astronomical,labels,150,143,1,0.699,0,100.0,0,0,0
+ZL split,astronomical,other,547,515,15,2.913,0,100.0,0,0,0
+ZL split,biological,P0/P1,6196,6078,1503,24.729,12,99.208,5232,319,5
+ZL split,biological,all loci,6387,6259,1510,24.125,12,99.212,5232,319,5
+ZL split,biological,labels,127,119,3,2.521,0,100.0,0,0,0
+ZL split,biological,other,64,62,4,6.452,0,100.0,0,0,0
+ZL split,cosmological,P0/P1,285,274,23,8.394,1,95.833,227,3,2
+ZL split,cosmological,all loci,2255,2093,113,5.399,4,96.581,227,3,2
+ZL split,cosmological,labels,220,185,1,0.541,0,100.0,0,0,0
+ZL split,cosmological,other,1750,1634,89,5.447,3,96.739,0,0,0
+ZL split,herbal,P0/P1,11481,10961,996,9.087,3,99.7,8472,111,4
+ZL split,herbal,all loci,11588,11057,999,9.035,3,99.701,8472,111,4
+ZL split,herbal,labels,37,30,0,0.0,0,,0,0,0
+ZL split,herbal,other,70,66,3,4.545,0,100.0,0,0,0
+ZL split,pharmaceutical,P0/P1,2329,2231,274,12.281,1,99.636,1922,26,4
+ZL split,pharmaceutical,all loci,2589,2469,274,11.098,1,99.636,1922,26,4
+ZL split,pharmaceutical,labels,250,229,0,0.0,0,,0,0,0
+ZL split,pharmaceutical,other,10,9,0,0.0,0,,0,0,0
+ZL split,stars,P0/P1,11622,11329,1900,16.771,9,99.529,9981,390,6
+ZL split,stars,all loci,11646,11353,1900,16.736,9,99.529,9981,390,6
+ZL split,stars,other,24,24,0,0.0,0,,0,0,0
+ZL split,text,P0/P1,2274,2221,314,14.138,0,100.0,1970,54,4
+ZL split,text,all loci,2362,2304,318,13.802,0,100.0,1970,54,4
+ZL split,text,labels,65,60,3,5.0,0,100.0,0,0,0
+ZL split,text,other,23,23,1,4.348,0,100.0,0,0,0
+ZL split,zodiac,all loci,1316,1233,15,1.217,0,100.0,0,0,0
+ZL split,zodiac,labels,350,321,1,0.312,0,100.0,0,0,0
+ZL split,zodiac,other,966,912,14,1.535,0,100.0,0,0,0
+ZL joined,all sections,P0/P1,31951,30859,4968,16.099,78,98.454,25577,936,6
+ZL joined,all sections,all loci,36278,34867,5100,14.627,84,98.38,25577,936,6
+ZL joined,all sections,labels,1149,1037,9,0.868,0,100.0,0,0,0
+ZL joined,all sections,other,3178,2971,123,4.14,6,95.349,0,0,0
+ZL joined,astronomical,P0/P1,180,176,16,9.091,0,100.0,149,2,3
+ZL joined,astronomical,all loci,851,809,32,3.956,0,100.0,149,2,3
+ZL joined,astronomical,labels,144,137,1,0.73,0,100.0,0,0,0
+ZL joined,astronomical,other,527,496,15,3.024,0,100.0,0,0,0
+ZL joined,biological,P0/P1,5770,5652,1483,26.238,31,97.952,4809,332,5
+ZL joined,biological,all loci,5953,5825,1490,25.579,31,97.962,4809,332,5
+ZL joined,biological,labels,123,115,3,2.609,0,100.0,0,0,0
+ZL joined,biological,other,60,58,4,6.897,0,100.0,0,0,0
+ZL joined,cosmological,P0/P1,265,254,23,9.055,1,95.833,207,3,2
+ZL joined,cosmological,all loci,2086,1924,111,5.769,6,94.872,207,3,2
+ZL joined,cosmological,labels,204,169,1,0.592,0,100.0,0,0,0
+ZL joined,cosmological,other,1617,1501,87,5.796,5,94.565,0,0,0
+ZL joined,herbal,P0/P1,10713,10195,990,9.711,7,99.298,7725,118,4
+ZL joined,herbal,all loci,10814,10285,993,9.655,7,99.3,7725,118,4
+ZL joined,herbal,labels,36,29,0,0.0,0,,0,0,0
+ZL joined,herbal,other,65,61,3,4.918,0,100.0,0,0,0
+ZL joined,pharmaceutical,P0/P1,2154,2059,274,13.307,1,99.636,1753,28,4
+ZL joined,pharmaceutical,all loci,2405,2288,274,11.976,1,99.636,1753,28,4
+ZL joined,pharmaceutical,labels,243,222,0,0.0,0,,0,0,0
+ZL joined,pharmaceutical,other,8,7,0,0.0,0,,0,0,0
+ZL joined,stars,P0/P1,10764,10471,1877,17.926,31,98.375,9132,398,6
+ZL joined,stars,all loci,10784,10491,1877,17.892,31,98.375,9132,398,6
+ZL joined,stars,other,20,20,0,0.0,0,,0,0,0
+ZL joined,text,P0/P1,2105,2052,305,14.864,7,97.756,1802,55,4
+ZL joined,text,all loci,2189,2131,309,14.5,7,97.785,1802,55,4
+ZL joined,text,labels,63,58,3,5.172,0,100.0,0,0,0
+ZL joined,text,other,21,21,1,4.762,0,100.0,0,0,0
+ZL joined,zodiac,all loci,1196,1114,14,1.257,1,93.333,0,0,0
+ZL joined,zodiac,labels,336,307,1,0.326,0,100.0,0,0,0
+ZL joined,zodiac,other,860,807,13,1.611,1,92.857,0,0,0
