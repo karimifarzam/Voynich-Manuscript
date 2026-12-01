@@ -1,6 +1,6 @@
-# A Book for the Bride
+# The Voynich Manuscript
 
-*Why I think the Voynich Manuscript is a Jewish mystical handbook, and what would prove me wrong.*
+*Why I believe the Voynich Manuscript is a Jewish mystical guidebook*
 
 ![Bathers wearing bands and crowns around a green pool, Voynich folio 82r](../visual-sources/hypothesis/enclosure.jpg)
 
