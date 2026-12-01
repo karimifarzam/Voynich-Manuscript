@@ -1,0 +1,218 @@
+edition,training_rank,word_a,word_b,training_ab,training_ba,training_panels,predicted,held_ab,held_ba,held_sites,pair_credit,position_credit,first_held_locus,first_held_slot,first_held_sequence
+IT,1,aiin,or,1,24,18,ba,4,19,23,19.0,19.0,f20v.4,1,or aiin
+IT,2,al,ar,5,16,13,ba,1,1,2,1.0,1.0,f39r.7,7,ar al
+IT,3,chedy,qokeey,15,2,8,ab,4,2,6,4.0,2.0,f76r.19,3,qokeey chedy
+IT,4,qokeedy,qokeey,7,9,8,ba,2,0,2,0.0,0.0,f77r.42,3,qokeedy qokeey
+IT,5,aiin,ar,2,13,12,ba,1,3,4,3.0,3.0,f33v.1,7,ar aiin
+IT,6,aiin,s,1,13,12,ba,0,13,13,13.0,0.0,f3r.20,4,s aiin
+IT,7,qokain,shey,2,10,5,ba,3,6,9,6.0,6.0,f75r.22,1,shey qokain
+IT,8,chedy,qokaiin,7,4,10,ab,5,5,10,5.0,5.0,f76v.32,3,chedy qokaiin
+IT,9,aiin,otar,6,5,9,ab,1,0,1,1.0,1.0,f76v.6,6,aiin otar
+IT,10,qokedy,qokeedy,6,4,7,ab,5,5,10,5.0,5.0,f75r.38,1,qokeedy qokedy
+IT,11,chol,daiin,8,1,8,ab,11,3,14,11.0,11.0,f3r.3,2,chol daiin
+IT,12,ar,otar,2,7,6,ba,0,1,1,1.0,0.0,f34v.8,1,otar ar
+IT,13,aiin,ol,3,6,8,ba,4,4,8,4.0,4.0,f40v.6,1,aiin ol
+IT,14,chey,qokeey,6,3,8,ab,1,0,1,1.0,1.0,f76r.25,1,chey qokeey
+IT,15,okeey,qokeey,4,5,6,ba,2,3,5,3.0,3.0,f76r.16,3,qokeey okeey
+IT,16,aiin,chey,7,1,7,ab,1,0,1,1.0,0.0,f80v.39,1,aiin chey
+IT,17,chedy,qokedy,5,3,6,ab,8,6,14,8.0,6.0,f34v.9,5,chedy qokedy
+IT,18,okeey,qokeedy,4,4,6,tie,0,0,0,0,0,,,
+IT,19,aiiin,or,0,7,5,ba,0,1,1,1.0,1.0,f40v.15,2,or aiiin
+IT,20,chey,qokeedy,5,2,5,ab,2,0,2,2.0,2.0,f76v.3,4,chey qokeedy
+IT,21,otaiin,otal,5,2,4,ab,1,0,1,1.0,1.0,f50r.7,3,otaiin otal
+IT,22,qokal,shedy,2,5,5,ba,7,4,11,4.0,4.0,f77r.25,2,shedy qokal
+IT,23,chedy,chol,3,4,5,ba,0,0,0,0,0,,,
+IT,24,chedy,daiin,4,3,6,ab,3,1,4,3.0,1.0,f34v.4,7,chedy daiin
+IT,25,chedy,qokain,3,4,4,ba,15,5,20,5.0,5.0,f75r.33,3,chedy qokain
+IT,26,otedy,qokedy,4,3,6,ab,2,3,5,2.0,3.0,f75r.44,3,qokedy otedy
+IT,27,qokeedy,shedy,4,3,5,ab,1,12,13,1.0,1.0,f76r.17,6,shedy qokeedy
+IT,28,aiin,lor,0,6,6,ba,0,0,0,0,0,,,
+IT,29,aiin,r,0,6,6,ba,0,3,3,3.0,3.0,f76v.38,9,r aiin
+IT,30,ar,okar,0,6,6,ba,1,2,3,2.0,2.0,f40v.16,3,ar okar
+IT,31,ar,otain,0,6,5,ba,0,0,0,0,0,,,
+IT,32,chey,qol,6,0,5,ab,2,2,4,2.0,2.0,f75v.12,2,qol chey
+IT,33,aiin,dar,1,5,6,ba,0,0,0,0,0,,,
+IT,34,chey,okain,1,5,4,ba,0,1,1,1.0,0.0,f84r.15,7,okain chey
+IT,35,daiin,dal,5,1,5,ab,5,1,6,5.0,5.0,f5v.5,4,daiin dal
+IT,36,okeedy,qokeedy,5,1,5,ab,1,2,3,1.0,2.0,f76v.8,4,qokeedy okeedy
+IT,37,chey,okaiin,4,2,6,ab,1,0,1,1.0,1.0,f89v2.20,2,chey okaiin
+IT,38,qokaiin,shedy,2,4,5,ba,5,12,17,12.0,12.0,f39r.8,1,shedy qokaiin
+IT,39,chol,chor,3,3,5,tie,1,5,6,3.0,5.0,f2v.6,1,chol chor
+IT,40,aiiin,ar,0,5,5,ba,0,1,1,1.0,1.0,f34r.13,8,ar aiiin
+IT,41,aiin,al,5,0,4,ab,1,1,2,1.0,1.0,f54r.12,3,aiin al
+IT,42,aiin,okal,5,0,5,ab,3,0,3,3.0,3.0,f33r.5,6,aiin okal
+IT,43,aiin,okeey,5,0,3,ab,0,0,0,0,0,,,
+IT,44,al,chedy,5,0,5,ab,0,0,0,0,0,,,
+IT,45,chedy,qotaiin,5,0,4,ab,0,1,1,0.0,1.0,f77r.16,1,qotaiin chedy
+IT,46,chy,kchy,5,0,5,ab,0,0,0,0,0,,,
+IT,47,okaiin,otaiin,5,0,5,ab,0,0,0,0,0,,,
+IT,48,okal,qokaiin,0,5,4,ba,0,0,0,0,0,,,
+IT,49,qokeey,shedy,0,5,4,ba,2,6,8,6.0,2.0,f76r.8,4,qokeey shedy
+IT,50,qotal,shedy,5,0,3,ab,2,1,3,2.0,1.0,f76r.42,7,qotal shedy
+IT,51,aiin,okaiin,4,1,4,ab,4,0,4,4.0,0.0,f39v.5,6,aiin okaiin
+IT,52,chedy,okain,1,4,4,ba,1,3,4,3.0,3.0,f75v.49,2,okain chedy
+IT,53,chedy,otal,1,4,5,ba,0,2,2,2.0,0.0,f80r.41,1,otal chedy
+IT,54,chedy,qotain,4,1,4,ab,2,5,7,2.0,2.0,f76v.32,2,qotain chedy
+IT,55,chey,kain,4,1,4,ab,1,0,1,1.0,1.0,f95r1.4,3,chey kain
+IT,56,kaiin,ol,1,4,4,ba,0,2,2,2.0,0.0,f80v.28,6,ol kaiin
+IT,57,otedy,qokeedy,4,1,5,ab,0,1,1,0.0,1.0,f78r.10,2,qokeedy otedy
+IT,58,oteedy,qokeedy,4,1,4,ab,1,3,4,1.0,3.0,f75r.41,1,qokeedy oteedy
+IT,59,ar,ol,2,3,5,ba,2,0,2,0.0,0.0,f23r.5,6,ar ol
+IT,60,ar,or,2,3,5,ba,4,2,6,2.0,2.0,f40r.5,8,ar or
+IT,61,chckhy,daiin,3,2,4,ab,2,2,4,2.0,2.0,f19r.4,1,daiin chckhy
+IT,62,chedy,dar,2,3,5,ba,1,1,2,1.0,1.0,f76r.9,11,chedy dar
+IT,63,chedy,qokar,3,2,5,ab,7,1,8,7.0,1.0,f34v.5,6,chedy qokar
+IT,64,chedy,qokeedy,3,2,5,ab,5,4,9,5.0,4.0,f75r.29,9,qokeedy chedy
+IT,65,chey,chol,2,3,4,ba,0,3,3,3.0,0.0,f8r.15,2,chol chey
+IT,66,chey,daiin,3,2,4,ab,2,6,8,2.0,2.0,f2r.13,2,chey daiin
+IT,67,chey,ol,3,2,4,ab,2,4,6,2.0,2.0,f75v.12,3,chey ol
+IT,68,chey,qokaiin,2,3,4,ba,4,2,6,2.0,4.0,f76r.26,6,chey qokaiin
+IT,69,chey,qokain,2,3,2,ba,5,3,8,3.0,5.0,f76v.38,5,qokain chey
+IT,70,daiin,qokeey,2,3,5,ba,2,7,9,7.0,7.0,f38v.4,1,daiin qokeey
+IT,71,okain,qokain,3,2,3,ab,0,2,2,0.0,0.0,f80r.19,8,qokain okain
+IT,72,qokain,shedy,2,3,5,ba,6,8,14,8.0,8.0,f75r.32,2,shedy qokain
+IT,73,qokain,sheey,2,3,3,ba,1,4,5,4.0,4.0,f75v.40,10,sheey qokain
+IT,74,aiin,cheey,4,0,3,ab,0,0,0,0,0,,,
+IT,75,aiin,eees,0,4,4,ba,0,0,0,0,0,,,
+IT,76,aiin,otaiin,4,0,3,ab,1,0,1,1.0,1.0,f33r.5,2,aiin otaiin
+IT,77,air,or,0,4,4,ba,1,1,2,1.0,1.0,f39v.1,3,or air
+IT,78,al,sar,0,4,4,ba,0,0,0,0,0,,,
+IT,79,ar,char,0,4,3,ba,0,0,0,0,0,,,
+IT,80,chedy,okeedy,4,0,4,ab,0,1,1,0.0,1.0,f76v.34,1,okeedy chedy
+IT,81,chedy,ol,0,4,4,ba,3,16,19,16.0,16.0,f40r.5,4,ol chedy
+IT,82,chedy,or,0,4,4,ba,0,1,1,1.0,1.0,f76r.54,1,or chedy
+IT,83,chol,qokaiin,0,4,4,ba,0,0,0,0,0,,,
+IT,84,cthy,daiin,0,4,4,ba,3,0,3,0.0,0.0,f7v.2,1,cthy daiin
+IT,85,qokedy,qokeey,0,4,3,ba,1,4,5,4.0,4.0,f76v.11,4,qokeey qokedy
+IT,86,aiin,cheol,3,1,3,ab,1,0,1,1.0,0.0,f101r.5,5,aiin cheol
+IT,87,aiin,ches,1,3,4,ba,0,3,3,3.0,3.0,f39r.12,7,ches aiin
+IT,88,aiin,oteey,3,1,3,ab,1,0,1,1.0,1.0,f82r.26,5,aiin oteey
+IT,89,ain,ar,1,3,3,ba,0,3,3,3.0,0.0,f39v.9,3,ar ain
+IT,90,air,ar,1,3,4,ba,0,0,0,0,0,,,
+IT,91,al,dar,1,3,4,ba,0,0,0,0,0,,,
+IT,92,ar,qokaiin,1,3,4,ba,0,0,0,0,0,,,
+IT,93,ar,s,1,3,4,ba,0,4,4,4.0,0.0,f18v.6,5,s ar
+IT,94,chedy,lchedy,1,3,4,ba,4,2,6,2.0,2.0,f76r.20,2,chedy lchedy
+IT,95,chedy,okedy,1,3,3,ba,3,1,4,1.0,1.0,f76v.5,6,okedy chedy
+IT,96,chedy,okeey,3,1,4,ab,0,0,0,0,0,,,
+IT,97,chedy,shedy,1,3,4,ba,2,5,7,5.0,5.0,f76v.2,5,shedy chedy
+IT,98,cheey,ol,1,3,4,ba,1,6,7,6.0,1.0,f7v.3,7,cheey ol
+IT,99,cheody,okaiin,1,3,3,ba,1,0,1,0.0,0.0,f94r.2,1,cheody okaiin
+IT,100,chody,daiin,3,1,4,ab,0,0,0,0,0,,,
+IT,101,chol,ol,3,1,4,ab,2,1,3,2.0,2.0,f17v.18,2,ol chol
+IT,102,daiin,shol,1,3,4,ba,0,3,3,3.0,3.0,f5v.4,4,shol daiin
+IT,103,okaiin,okal,3,1,4,ab,0,0,0,0,0,,,
+IT,104,okaiin,ol,1,3,4,ba,2,2,4,2.0,2.0,f79r.32,3,okaiin ol
+IT,105,ol,qokal,1,3,4,ba,0,2,2,2.0,0.0,f80v.22,1,qokal ol
+IT,106,otal,qokaiin,1,3,3,ba,0,1,1,1.0,1.0,f76r.50,6,qokaiin otal
+IT,107,qokain,shckhy,3,1,2,ab,1,1,2,1.0,1.0,f81v.17,5,qokain shckhy
+IT,108,qokeey,qokey,1,3,4,ba,2,1,3,1.0,1.0,f76r.3,1,qokeey qokey
+IT,109,qokey,shey,1,3,2,ba,0,5,5,5.0,5.0,f68v2.4,5,shey qokey
+IT,110,ar,okain,2,2,4,tie,0,2,2,1.0,2.0,f33r.7,6,okain ar
+IT,111,chckhy,lchedy,2,2,4,tie,0,1,1,0.5,0.0,f76r.25,3,lchedy chckhy
+IT,112,chdy,okar,2,2,2,tie,0,1,1,0.5,1.0,f33v.6,3,okar chdy
+IT,113,chdy,okedy,2,2,4,tie,0,0,0,0,0,,,
+IT,114,chedy,otar,2,2,3,tie,1,3,4,2.0,1.0,f76r.35,7,otar chedy
+IT,115,cheey,or,2,2,4,tie,1,3,4,2.0,1.0,f39r.3,8,or cheey
+IT,116,cheey,qol,2,2,3,tie,2,2,4,2.0,2.0,f75v.41,10,qol cheey
+IT,117,chey,lkaiin,2,2,4,tie,0,0,0,0,0,,,
+IT,118,chey,qokar,2,2,4,tie,1,1,2,1.0,1.0,f75v.39,8,chey qokar
+IT,119,chy,s,2,2,2,tie,2,1,3,1.5,2.0,f18v.6,4,chy s
+IT,120,daiin,dain,2,2,4,tie,2,0,2,1.0,2.0,f49v.24,2,daiin dain
+IT,121,daiin,qotchy,2,2,4,tie,0,0,0,0,0,,,
+IT,122,daiin,y,2,2,4,tie,0,0,0,0,0,,,
+IT,123,lchedy,qokeey,2,2,2,tie,0,1,1,0.5,1.0,f76r.25,2,qokeey lchedy
+IT,124,okedy,qokedy,2,2,3,tie,4,1,5,2.5,4.0,f75r.44,2,okedy qokedy
+IT,125,ol,r,2,2,4,tie,1,4,5,2.5,1.0,f23r.7,7,r ol
+IT,126,otaiin,shedy,2,2,2,tie,1,0,1,0.5,0.0,f83v.5,6,otaiin shedy
+IT,127,otain,shedy,2,2,3,tie,3,0,3,1.5,0.0,f80r.20,6,otain shedy
+IT,128,otal,qokal,2,2,4,tie,0,1,1,0.5,1.0,f83v.30,2,qokal otal
+IT,129,oteey,qokeedy,2,2,4,tie,0,0,0,0,0,,,
+IT,130,qokaiin,shey,2,2,3,tie,2,5,7,3.5,5.0,f39r.13,2,shey qokaiin
+IT,131,qokeedy,qokey,2,2,3,tie,1,0,1,0.5,0.0,f75r.36,2,qokeedy qokey
+IT,132,qoky,shedy,2,2,4,tie,1,4,5,2.5,4.0,f76v.40,1,shedy qoky
+ZL,1,qokeedy,qokeey,7,9,8,ba,1,0,1,0.0,0.0,f84r.17,6,qokeedy qokeey
+ZL,2,chedy,qokeey,13,2,8,ab,4,2,6,4.0,2.0,f76r.19,3,qokeey chedy
+ZL,3,qokedy,qokeedy,6,4,7,ab,7,5,12,7.0,5.0,f75r.37,3,qokedy qokeedy
+ZL,4,aiin,or,0,9,7,ba,2,13,15,13.0,13.0,f20v.4,1,or aiin
+ZL,5,al,ar,3,6,9,ba,0,2,2,2.0,2.0,f39r.7,7,ar al
+ZL,6,aiin,s,1,7,8,ba,0,11,11,11.0,0.0,f3r.20,4,s aiin
+ZL,7,ar,otar,2,6,6,ba,0,1,1,1.0,0.0,f34v.8,1,otar ar
+ZL,8,chey,qokeey,6,2,7,ab,1,0,1,1.0,1.0,f76r.25,1,chey qokeey
+ZL,9,chedy,qokaiin,5,3,7,ab,4,4,8,4.0,4.0,f55v.8,1,chedy qokaiin
+ZL,10,chedy,daiin,4,4,7,tie,3,0,3,1.5,0.0,f34v.4,7,chedy daiin
+ZL,11,chey,okain,1,6,5,ba,0,1,1,1.0,0.0,f84r.15,7,okain chey
+ZL,12,qokain,shey,1,6,2,ba,4,5,9,5.0,5.0,f75v.41,2,qokain shey
+ZL,13,chedy,qokedy,5,2,5,ab,8,6,14,8.0,6.0,f34v.9,5,chedy qokedy
+ZL,14,qokal,shedy,2,5,5,ba,7,2,9,2.0,2.0,f77v.10,4,shedy qokal
+ZL,15,chedy,qokain,3,4,4,ba,13,6,19,6.0,6.0,f75r.33,5,chedy qokain
+ZL,16,okeey,qokeedy,3,4,5,ba,0,0,0,0,0,,,
+ZL,17,okeey,qokeey,3,4,6,ba,2,1,3,1.0,1.0,f76r.16,3,qokeey okeey
+ZL,18,qokeedy,shedy,4,3,5,ab,1,10,11,1.0,1.0,f76r.17,6,shedy qokeedy
+ZL,19,aiin,ar,0,6,5,ba,0,2,2,2.0,0.0,f39r.11,1,ar aiin
+ZL,20,chol,daiin,6,0,5,ab,10,4,14,10.0,10.0,f3r.3,2,chol daiin
+ZL,21,aiin,otar,5,1,5,ab,0,0,0,0,0,,,
+ZL,22,okeedy,qokeedy,5,1,5,ab,1,2,3,1.0,2.0,f76v.8,4,qokeedy okeedy
+ZL,23,chedy,qokeedy,4,2,6,ab,5,3,8,5.0,3.0,f75r.29,9,qokeedy chedy
+ZL,24,chey,qokeedy,4,2,4,ab,1,0,1,1.0,1.0,f76v.3,4,chey qokeedy
+ZL,25,otaiin,otal,4,2,4,ab,1,0,1,1.0,1.0,f50r.7,3,otaiin otal
+ZL,26,chedy,qokar,3,3,6,tie,7,0,7,3.5,0.0,f34v.5,7,chedy qokar
+ZL,27,otedy,qokedy,3,3,5,tie,2,3,5,2.5,3.0,f75r.44,3,qokedy otedy
+ZL,28,qokaiin,shedy,3,3,5,tie,5,10,15,7.5,10.0,f39r.8,1,shedy qokaiin
+ZL,29,aiiin,or,0,5,3,ba,0,1,1,1.0,1.0,f40v.15,2,or aiiin
+ZL,30,aiin,okeey,5,0,3,ab,0,0,0,0,0,,,
+ZL,31,chedy,qotaiin,5,0,4,ab,0,1,1,0.0,0.0,f77r.16,1,qotaiin chedy
+ZL,32,chey,qol,5,0,4,ab,1,1,2,1.0,1.0,f75v.12,2,qol chey
+ZL,33,okaiin,otaiin,5,0,5,ab,0,0,0,0,0,,,
+ZL,34,okal,qokaiin,0,5,4,ba,0,0,0,0,0,,,
+ZL,35,qotal,shedy,5,0,3,ab,0,1,1,0.0,1.0,f82v.24,4,shedy qotal
+ZL,36,ar,ol,4,1,5,ab,2,0,2,2.0,0.0,f23r.5,6,ar ol
+ZL,37,chedy,otal,1,4,5,ba,0,1,1,1.0,0.0,f80r.41,1,otal chedy
+ZL,38,chedy,qotain,4,1,4,ab,2,4,6,2.0,2.0,f76v.32,2,qotain chedy
+ZL,39,otedy,qokeedy,4,1,5,ab,0,1,1,0.0,1.0,f78r.10,2,qokeedy otedy
+ZL,40,chedy,chol,3,2,4,ab,0,0,0,0,0,,,
+ZL,41,chey,qokaiin,2,3,4,ba,2,2,4,2.0,2.0,f76r.26,6,chey qokaiin
+ZL,42,daiin,shol,2,3,4,ba,0,1,1,1.0,1.0,f93r.21,1,shol daiin
+ZL,43,okain,qokain,3,2,3,ab,0,2,2,0.0,0.0,f80r.19,8,qokain okain
+ZL,44,otaiin,shedy,3,2,2,ab,1,0,1,1.0,0.0,f83v.5,6,otaiin shedy
+ZL,45,aiiin,ar,0,4,4,ba,0,1,1,1.0,1.0,f34r.13,8,ar aiiin
+ZL,46,aiin,eees,0,4,4,ba,0,0,0,0,0,,,
+ZL,47,aiin,lor,0,4,4,ba,0,0,0,0,0,,,
+ZL,48,aiin,r,0,4,4,ba,0,3,3,3.0,0.0,f76v.38,10,r aiin
+ZL,49,al,chedy,4,0,4,ab,0,0,0,0,0,,,
+ZL,50,ar,okar,0,4,4,ba,1,2,3,2.0,2.0,f40v.16,3,ar okar
+ZL,51,ar,otain,0,4,4,ba,0,0,0,0,0,,,
+ZL,52,chedy,l,0,4,2,ba,0,1,1,1.0,1.0,f83r.42,3,l chedy
+ZL,53,chedy,okeedy,4,0,4,ab,0,1,1,0.0,1.0,f76v.34,1,okeedy chedy
+ZL,54,chol,chy,4,0,4,ab,1,0,1,1.0,0.0,f4r.3,1,chol chy
+ZL,55,otaiin,qokaiin,0,4,2,ba,0,0,0,0,0,,,
+ZL,56,qokeey,shedy,0,4,3,ba,2,6,8,6.0,2.0,f76r.8,4,qokeey shedy
+ZL,57,aiin,cheol,3,1,3,ab,2,0,2,2.0,0.0,f101r.5,5,aiin cheol
+ZL,58,aiin,ches,1,3,4,ba,0,2,2,2.0,0.0,f39r.12,8,ches aiin
+ZL,59,ain,ar,1,3,3,ba,0,2,2,2.0,0.0,f39v.9,3,ar ain
+ZL,60,al,dar,1,3,4,ba,0,0,0,0,0,,,
+ZL,61,chedy,okaiin,1,3,4,ba,0,2,2,2.0,2.0,f77r.35,1,okaiin chedy
+ZL,62,chedy,okain,1,3,3,ba,1,2,3,2.0,2.0,f75v.49,2,okain chedy
+ZL,63,chedy,okedy,1,3,3,ba,3,0,3,0.0,0.0,f84v.13,1,chedy okedy
+ZL,64,chedy,okeey,3,1,4,ab,0,0,0,0,0,,,
+ZL,65,cheody,okaiin,1,3,3,ba,1,0,1,0.0,0.0,f94r.2,1,cheody okaiin
+ZL,66,chey,daiin,3,1,3,ab,2,5,7,2.0,2.0,f2r.13,2,chey daiin
+ZL,67,chey,okaiin,3,1,4,ab,1,0,1,1.0,1.0,f89v2.20,2,chey okaiin
+ZL,68,chody,daiin,3,1,4,ab,0,1,1,0.0,1.0,f89r2.7,7,daiin chody
+ZL,69,daiin,qokeey,1,3,4,ba,1,7,8,7.0,7.0,f77v.17,4,qokeey daiin
+ZL,70,okaiin,ol,1,3,4,ba,0,1,1,1.0,0.0,f79v.23,2,ol okaiin
+ZL,71,okar,otar,3,1,4,ab,2,0,2,2.0,2.0,f75r.34,5,okar otar
+ZL,72,oteedy,qokeedy,3,1,3,ab,1,3,4,1.0,3.0,f75r.41,1,qokeedy oteedy
+ZL,73,qokeey,qokey,1,3,4,ba,2,1,3,1.0,1.0,f76r.3,1,qokeey qokey
+ZL,74,ar,or,2,2,4,tie,1,3,4,2.0,3.0,f40r.6,1,or ar
+ZL,75,chdy,okar,2,2,2,tie,0,1,1,0.5,1.0,f33v.6,3,okar chdy
+ZL,76,chey,lkaiin,2,2,4,tie,0,0,0,0,0,,,
+ZL,77,chey,qokain,2,2,2,tie,5,3,8,4.0,5.0,f76v.38,6,qokain chey
+ZL,78,chey,qokar,2,2,4,tie,1,1,2,1.0,1.0,f75v.39,8,chey qokar
+ZL,79,chol,chor,2,2,3,tie,1,5,6,3.0,5.0,f2v.6,1,chol chor
+ZL,80,daiin,dain,2,2,4,tie,2,0,2,1.0,2.0,f49v.24,2,daiin dain
+ZL,81,okedy,qokedy,2,2,3,tie,2,1,3,1.5,1.0,f75r.44,2,okedy qokedy
+ZL,82,oteey,qokeedy,2,2,4,tie,0,0,0,0,0,,,
+ZL,83,qokaiin,shey,2,2,2,tie,1,4,5,2.5,4.0,f39r.13,2,shey qokaiin
+ZL,84,qokain,sheey,2,2,3,tie,1,1,2,1.0,1.0,f77r.20,4,qokain sheey
+ZL,85,qoky,shedy,2,2,4,tie,1,3,4,2.0,3.0,f81v.23,4,shedy qoky

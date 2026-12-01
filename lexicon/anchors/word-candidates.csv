@@ -1,0 +1,21 @@
+edition,condition,ruler,word,training_support,training_other,supporting_loci
+ZL3b-n.txt,observed,Jupiter,orchey,1,0,f72v3.3
+ZL3b-n.txt,observed,Mars,otalsar,1,0,f71r.8
+ZL3b-n.txt,observed,Mercury,oeeodaiin,1,1,f72v2.3
+ZL3b-n.txt,observed,Saturn,oteoly,1,0,f72v1.4
+ZL3b-n.txt,observed,Venus,okydy,1,0,f72v1.24
+ZL3b-n.txt,planted,Jupiter,aaaa,31,0,f70v1.4 f70v1.5 f70v1.6 f70v1.7 f71v.17 f72r1.3 f72r1.5 f72r1.6 f72r1.8 f72r3.22 f72r3.23 f72r3.25 f72r3.27 f72r3.28 f72r3.29 f72v3.2 f72v3.3 f72v3.4 f72v3.5 f72v3.6 f72v3.7 f72v2.19 f72v2.22 f72v2.23 f72v1.16 f72v1.17 f72v1.18 f72v1.19 f72v1.20 f72v1.21 f72v1.23
+ZL3b-n.txt,planted,Mars,ddddd,24,0,f71r.7 f71r.8 f71r.9 f71r.11 f72r1.15 f72r1.17 f72r3.2 f72r3.3 f72r3.4 f72r3.5 f72v3.27 f72v3.28 f72v3.29 f72v3.30 f72v3.31 f72v2.24 f72v2.25 f72v2.26 f72v2.27 f72v2.28 f72v2.29 f72v2.30 f72v1.31 f72v1.32
+ZL3b-n.txt,planted,Mercury,kkkk,24,0,f71r.3 f71r.4 f71r.5 f71r.6 f71v.14 f71v.15 f72r3.16 f72r3.18 f72v3.21 f72v3.22 f72v3.24 f72v3.25 f72v3.26 f72v2.2 f72v2.3 f72v2.4 f72v2.6 f72v2.8 f72v1.8 f72v1.9 f72v1.10 f72v1.11 f72v1.13 f72v1.14
+ZL3b-n.txt,planted,Saturn,ooooo,21,0,f71r.13 f71r.14 f71r.15 f71r.16 f71r.17 f72r1.13 f72r1.14 f72r3.31 f72r3.32 f72r3.33 f72v3.15 f72v3.16 f72v3.17 f72v3.18 f72v3.19 f72v2.32 f72v1.2 f72v1.3 f72v1.4 f72v1.5 f72v1.6
+ZL3b-n.txt,planted,Venus,yyyy,32,0,f70v1.8 f70v1.9 f70v1.10 f70v1.13 f70v1.14 f71v.3 f71v.4 f71v.5 f71v.6 f71v.7 f71v.8 f72r3.10 f72r3.11 f72r3.13 f72r3.15 f72v3.9 f72v3.11 f72v2.10 f72v2.11 f72v2.12 f72v2.13 f72v2.14 f72v2.15 f72v2.16 f72v2.17 f72v1.24 f72v1.25 f72v1.26 f72v1.27 f72v1.28 f72v1.29 f72v1.30
+IT2a-n.txt,observed,Jupiter,osaiisal,1,0,f72r3.29
+IT2a-n.txt,observed,Mars,otalsar,1,0,f71r.8
+IT2a-n.txt,observed,Mercury,airolm,1,0,f72v2.5
+IT2a-n.txt,observed,Saturn,octho,1,0,f72r3.31
+IT2a-n.txt,observed,Venus,otolaiin,1,0,f70v1.14
+IT2a-n.txt,planted,Jupiter,aaaa,32,0,f70v1.4 f70v1.5 f70v1.6 f70v1.7 f71v.17 f72r1.2 f72r1.3 f72r1.5 f72r1.8 f72r3.22 f72r3.23 f72r3.25 f72r3.27 f72r3.28 f72r3.29 f72v3.2 f72v3.3 f72v3.4 f72v3.5 f72v3.6 f72v3.7 f72v2.19 f72v2.21 f72v2.22 f72v2.23 f72v1.16 f72v1.17 f72v1.18 f72v1.19 f72v1.20 f72v1.21 f72v1.23
+IT2a-n.txt,planted,Mars,ddddd,21,0,f71r.7 f71r.8 f71r.9 f71r.11 f72r1.15 f72r1.17 f72r3.2 f72r3.3 f72r3.6 f72v3.27 f72v3.29 f72v3.30 f72v3.31 f72v2.24 f72v2.25 f72v2.26 f72v2.27 f72v2.29 f72v2.30 f72v1.31 f72v1.32
+IT2a-n.txt,planted,Mercury,kkkk,28,0,f71r.3 f71r.4 f71r.5 f71r.6 f71v.13 f71v.14 f71v.15 f72r3.16 f72r3.18 f72v3.21 f72v3.22 f72v3.23 f72v3.24 f72v3.25 f72v2.2 f72v2.4 f72v2.5 f72v2.6 f72v2.7 f72v2.8 f72v1.8 f72v1.9 f72v1.10 f72v1.11 f72v1.12 f72v1.13 f72v1.14 f72v1.15
+IT2a-n.txt,planted,Saturn,ooooo,19,0,f71r.14 f71r.15 f71r.16 f72r1.13 f72r1.14 f72r3.31 f72r3.32 f72r3.33 f72v3.15 f72v3.16 f72v3.17 f72v3.18 f72v2.31 f72v1.2 f72v1.3 f72v1.4 f72v1.5 f72v1.6 f72v1.7
+IT2a-n.txt,planted,Venus,yyyy,34,0,f70v1.8 f70v1.9 f70v1.10 f70v1.13 f70v1.14 f71v.3 f71v.4 f71v.5 f71v.6 f71v.7 f71v.8 f72r3.10 f72r3.11 f72r3.13 f72v3.9 f72v3.10 f72v3.11 f72v2.9 f72v2.10 f72v2.11 f72v2.12 f72v2.13 f72v2.14 f72v2.15 f72v2.16 f72v2.17 f72v2.18 f72v1.24 f72v1.25 f72v1.26 f72v1.27 f72v1.28 f72v1.29 f72v1.30

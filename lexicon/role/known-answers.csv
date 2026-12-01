@@ -1,0 +1,25 @@
+corpus,rule,probe,count,rank,pool
+Alberti even,ordered context,et,218,1,40
+Alberti even,ordered context,in,195,1,40
+Alberti even,ordered context,non,65,1,40
+Alberti even,ordered context,ad,76,4,40
+Alberti even,ordered context,de,44,1,40
+Alberti even,ordered context,est,77,6,40
+Alberti even,frequency only,et,218,2,40
+Alberti even,frequency only,in,195,1,40
+Alberti even,frequency only,non,65,2,40
+Alberti even,frequency only,ad,76,4,40
+Alberti even,frequency only,de,44,3,40
+Alberti even,frequency only,est,77,1,40
+De balneis,ordered context,et,55,6,40
+De balneis,ordered context,in,36,23,40
+De balneis,ordered context,non,18,21,40
+De balneis,ordered context,ad,20,14,40
+De balneis,ordered context,de,15,17,40
+De balneis,ordered context,est,31,28,40
+De balneis,frequency only,et,55,1,40
+De balneis,frequency only,in,36,2,40
+De balneis,frequency only,non,18,5.5,40
+De balneis,frequency only,ad,20,2.5,40
+De balneis,frequency only,de,15,8,40
+De balneis,frequency only,est,31,1,40
