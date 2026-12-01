@@ -2,6 +2,8 @@
 
 At 31 matched sites on 20 leaves, wider editorial gaps generally correspond to wider ink gaps measured by Koen Gheuens. The tie-aware Spearman correlation was **0.616**, with a 95% interval of **0.284–0.843** after resampling whole leaves. But an individual box gap can seriously misrepresent a visible separation. In 17 cases the boxes *touched*. Their ink gaps spanned **11.15–20.72 scan pixels**. This is a test of one particular recurring glyph junction. [Crosswalk](crosswalk.csv) · [Correlations and intervals](rank-comparisons.csv) · [Measurements by group](ink-ranges.csv)
 
+[Read the video images against the original folios and the votes](video-walkthrough.md) · [Plot of all 47 measured gaps](vote-widths.png)
+
 ## What came from the independent study
 
 In October and November 2026, 1,697 people completed a usable run of Gheuens’s survey, choosing “one word” or “two words” for marked locations. Of 63 distinct clips, 47 showed the EVA pattern conventionally written or·aiin, with a glyph r on the left of the possible division and a on the right. Gheuens measured the distance from the last ink of the r to the first ink of the a. His source estimates that one gap-width threshold predicts 76.3% of decisions among participants who completed all 65 presentations, while participants repeat their own response 86.7% of the time on repeated clips across usable runs. These numbers describe decisions by modern readers. The creator posted the aggregate data on 28 November and discussed the findings on 29 November. [Primary data and methods](https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/results) · [Author’s discussion](https://www.voynich.ninja/thread-6354.html)

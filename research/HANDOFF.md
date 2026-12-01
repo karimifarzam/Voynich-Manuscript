@@ -1,5 +1,7 @@
 # Research handoff
 
+**Spacing study, source check.** The [frame-by-frame walkthrough](../boundaries/reader-spaces/video-walkthrough.md) identifies the manuscript pages in Gheuens’s video, plots all 47 measured survey clips against the votes, and traces his comparison of 296 r–a and 175 r–q junctions to a separate sample. The author’s published analysis replayed from the original response files.
+
 **Current work continues `0a7f8f6`.** All three directions in the prior handoff have been tested. The [visual field guide](../visual-guide.pdf) and [results and next experiments](VISUAL-GUIDE.md#the-next-handoff) cover disputed stroke endpoints, shared-shape spacing, a failed prediction for dain, and dated historical comparisons.
 
 **Previous continuation from `25bbf0c`.** The [new results](SPACING.md) include a two-reader examination of fresh scan lines, externally hand-measured spacing, the same-line width test, the wide-gap model control, productive spellings, the shuffled-message experiment and a held-out caption check. [Illustrated report](../spacing-study.pdf)
