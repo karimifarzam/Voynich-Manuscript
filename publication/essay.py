@@ -61,7 +61,7 @@ def picture(alt, source):
         im.thumbnail((1500, 1500), Image.Resampling.LANCZOS)
         im.save(OUT / 'img' / name, quality=84, optimize=True)
         width, height = im.size
-    shape = 'wide' if width / height > 1.6 else 'tall' if width / height < .9 else 'mid'
+    shape = 'plate' if name.endswith('-plate.jpg') else 'wide' if width / height > 1.6 else 'tall' if width / height < .9 else 'mid'
     return (f'<figure class="{shape}"><img src="img/{name}" alt="{html.escape(alt)}" width="{width}" '
             f'height="{height}"><figcaption>{html.escape(alt)}</figcaption></figure>')
 
@@ -76,6 +76,7 @@ def table(lines):
 
 
 def convert(text):
+    total = len(re.findall(r'^## \d\. ', text, re.M))
     body, notes = text.split('## Sources', 1)
     blocks = [b.strip() for b in re.split(r'\n\s*\n', body) if b.strip()]
     title = blocks.pop(0).lstrip('# ').strip()
@@ -95,7 +96,7 @@ def convert(text):
             number = re.match(r'(\d)\. (.+)', heading)
             slug = re.sub(r'[^a-z0-9]+', '-', heading.lower()).strip('-')
             if number:
-                parts.append(f'<h2 id="{slug}"><span class="no">Evidence {number[1]} of 5</span>{inline(number[2])}</h2>')
+                parts.append(f'<h2 id="{slug}"><span class="no">Evidence {number[1]} of {total}</span>{inline(number[2])}</h2>')
             else:
                 parts.append(f'<h2 id="{slug}">{inline(heading)}</h2>')
         elif block.startswith('>'):
@@ -172,6 +173,7 @@ figure img { display: block; width: 100%; height: auto; max-width: 100%; border-
 .col > figure.wide { max-width: 60rem; width: calc(100% + min(19rem, max(0px, 100vw - 44rem))); margin-left: 50%; transform: translateX(-50%); }
 figure.mid { max-width: 34rem; }
 figure.tall { max-width: 26rem; }
+figure.plate img { border-radius: 16px; box-shadow: 0 0 0 1px var(--rule); background: #fff; }
 figcaption { font-family: var(--ui); font-size: .8125rem; line-height: 1.45; color: var(--muted); margin-top: .7rem; }
 blockquote { margin-top: 1.8rem !important; margin-bottom: 1.8rem !important; padding-left: 1.4rem; border-left: 0; }
 blockquote p { font-style: italic; font-size: 1.22em; line-height: 1.42; color: var(--fg); margin: 0; }

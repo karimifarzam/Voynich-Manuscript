@@ -1,6 +1,6 @@
 # The Jewish mystical handbook hypothesis
 
-**[Read the essay: The Voynich Manuscript](essay.md)** · [See the argument as slides, pages 22–33](../../visual-guide.pdf) · [Research report with the evidence for and against](../../reports/Voynich%20Jewish%20mystical%20handbook%20evidence.md) · [Report on new tests and further support](../../reports/Voynich%20Jewish%20handbook%20new%20evidence.md)
+**[Read the essay: The Voynich Manuscript](essay.md)** · [See the argument as slides, pages 22–35](../../visual-guide.pdf) · [Research report with the evidence for and against](../../reports/Voynich%20Jewish%20mystical%20handbook%20evidence.md) · [Report on new tests and further support](../../reports/Voynich%20Jewish%20handbook%20new%20evidence.md)
 
 The hypothesis attributes a language, an audience and a purpose to the book. Its makers are proposed to have written Hebrew for restricted readers and to have taught relationships among the heavens, plants and ritual purification. Evidence for any one part need not settle the others. The [six-claim summary](../../README.md#six-claims-and-what-supports-them) gives the current judgments.
 
