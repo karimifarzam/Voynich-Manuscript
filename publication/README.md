@@ -23,3 +23,7 @@ The build writes to `build/reports/` and uses the tracked facsimile, artwork, re
 | Page order and appended plates | [build.py](build.py) |
 
 Several report paragraphs quote numerical results as prose. When changing an experiment, update the relevant passage and rerun both the numerical replay and PDF build. PDF metadata can vary between builds. The original text and page links provide a stronger comparison than the entire PDF’s byte hash after re-typesetting. [Source credits](../research/SOURCES.md)
+
+## Web guide
+
+`python publication/web_guide.py` writes [visual-guide/index.html](../visual-guide/index.html) and its images. The page text and styles are in [web_guide.html](web_guide.html). The charts read `boundaries/junction-by-boundary.csv`, `junction-by-distance.csv`, `q-share-by-context.csv` and `q-held-out.csv`; figures quoted from the later studies are written in the page with a link to their source. The weights beside the three explanations are a stated judgement and live in the `LENS` object of the script.
