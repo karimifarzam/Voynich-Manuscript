@@ -19,7 +19,7 @@ This folder reimplements that method from the published description. It uses the
 | Currier A | 1st · 2nd | 4th · 2nd | 13th · 11th |
 | Herbal section | 1st · 1st | 3rd · 1st | 13th · 9th |
 
-Each cell gives the Zandbergen–Landini result, then Takahashi's. Where Hebrew is second, Malay written in Arabic script is first. Arabic and Persian usually follow. These scripts leave most vowels unwritten.
+Each cell gives the Zandbergen–Landini result, then Takahashi's. These runs split words at doubtful spaces. With the doubtful spaces of the Zandbergen–Landini text joined, Hebrew is third for the whole text with single characters and still first with joined groups. Where Hebrew is second, Malay written in Arabic script is first. Arabic and Persian usually follow. These scripts leave most vowels unwritten.
 
 - **The result is stable.** In 200 random draws of 1,500 words from the whole text, Hebrew was first every time with benched groups joined, and never lower than second with single characters. [Draws](resample.csv)
 - **Medieval Hebrew does as well as modern Hebrew.** Part 3 of the *Kuzari* in Judah ibn Tibbon's translation of 1167 would take first place under either joined reading. Genesis without its vowel points would rank between 2nd and 45th across these texts with joined groups, and far lower with single characters.
