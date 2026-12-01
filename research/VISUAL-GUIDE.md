@@ -1,26 +1,35 @@
-# The Voynich Manuscript: a visual field guide
+# The Voynich Manuscript: a visual guide
 
 [Open the illustrated PDF](../visual-guide.pdf) · [Full-resolution historical plates and source notes](visual-sources/README.md) · [Scan and folio register](../scan-register.csv)
 
-This guide brings the investigations up to and including the follow-up to revision `0a7f8f6` together in one place. All dates in the historical plates refer to the individual witness, rather than the date a text was first composed. “EVA” names symbols in a modern transcription. An EVA label supplies neither a sound nor a meaning. IT and ZL are two readings of the same surviving object. A measured gap can be a distance between printed word rectangles, blank columns in a scan, or two reader-marked stroke endpoints. The guide names the measurement each time.
+The guide is a general introduction to Beinecke MS 408. Its first three chapters explain the object, its contents and its script. The last two explain the attempts to read the text and the measurements this notebook has added. Every manuscript image is cropped from the tracked facsimile, and every chart reads its numbers from a table in this repository. The facts come from the [knowledge base](KNOWLEDGE-BASE.md), which gives a source for each claim. “EVA” names written shapes in a modern transcription. It supplies neither a sound nor a meaning. IT and ZL are two readings of the same surviving object.
 
 ## Follow the pages
 
-| Pages | What to look for |
-|---|---|
-| 1–2 | A herbal page introduces the object, followed by six types of illustrated layout. Some of the 209 supplied scans show multiple panels. The section names describe images. |
-| 3 | Material dating, separate from custody: the pooled measurements of four parchment leaves yield 1404–1438 (95.4%). The Prague record is much later. Marci’s letter preserves the disputed story about Rudolf II and Roger Bacon. A specific author, language and workshop remain unknown. |
-| 4 | A clickable map connects the scan register, transcription, tests of proposed readings, withheld quires, return to the ink and comparison with dated art. |
-| 5 | Read the original ink on f33r.2 alongside four IT word groups. The first three measured gaps are 12, 8 and 21 native pixels. Match the first word’s final EVA y to the next word’s initial q. |
-| 6 | Within-page shuffling erased a measurable word-edge pattern in a modern imitation, but its exact 608-byte message still decoded. Another test predicted possible new spellings such as qoly. A simple label dictionary failed at otaldy. |
-| 7 | Photographs and group medians show where a new test recovered small ink gaps lost when readers had to agree on a division into words. |
-| 8 | The new shape test checks whether a pair of signs predicts spacing better than the separate signs. A second test tries to predict a specific paragraph-opening word. Both preserve failed examples. |
-| 9–11 | Compare the violet, the Italian bath, and calendar figures with actual folios. Each plate points out a mismatch that limits the inference. |
-| 12 | A double loop is a numeral in one original manuscript, and a related form is a cipher alternative in another. The printed depiction of the cipher form dates to 1902; a linked photograph shows the 1401 hand. |
-| 13 | Inspect the stars and divided centre on f68v3. A schematic identifies the three zones; the link opens the BnF’s photograph of Français 565, f23r. Its opening folio, 1r, actually depicts a writer beside an armillary sphere. |
-| 14 | A progress ledger, a linked plate index and the next collection rule. |
+| Pages | Chapter | What to look for |
+|---|---|---|
+| 1–2 | Cover and contents | Folio 33v; five chapter cards that link to their pages. |
+| 3 | The book | Six figures: the radiocarbon range of the calfskin (1404–1438), page size, 102 surviving leaves, about 38,000 words, about 8,000 word forms, and no demonstrated translation. |
+| 4 | The book | All 209 facsimile images in a single strip, coloured by section, above the seven kinds of page. The section names are modern conveniences. |
+| 5 | The book | The documented trail from the Tepenec inscription (1608–1622) to Yale (1969), with the two undocumented gaps, and the status of the Rudolf II and Roger Bacon stories. |
+| 6–12 | Inside the book | One page each for the herbal, the astronomical circles, the zodiac wheels, the bathing pages, the Rosettes foldout, the pharmaceutical jars and the starred paragraphs, with three details and key counts. |
+| 13 | The writing | The opening lines of f33r with four EVA words marked on the ink. |
+| 14 | The writing | The ten commonest words, the parts of `qokeedy`, and next-character predictability against 311 language samples. |
+| 15 | The writing | Section, Currier language and Davis hand for every codex scan, aligned; the one-hand counter-argument. |
+| 16 | Attempts at reading | Nine published decipherments with their published objections, and four kinds of explanation. |
+| 17 | Attempts at reading | Four of this notebook’s tests of tempting readings, each of which failed. |
+| 18–19 | Attempts at reading | Dated parallels: a Paduan violet, an Italian bath, a Bologna Gemini and one double-loop sign with three jobs. |
+| 20 | Between the words | Within-line and across-line association between word edges in both editions and in a modern imitation with a known message. |
+| 21 | Between the words | Gheuens’s hand-measured `r–a` gaps, and the new matched-glyph comparison of disputed and agreed spaces. |
+| 22 | Between the words | Open questions and where to go next. |
 
-## What changed in this round
+## New in this edition
+
+**Disputed spaces are narrower than agreed spaces between the same two glyphs.** The six-line stroke study left one confound open: its disputed cuts had no agreed space with the same flanking signs on the same line. A whole-manuscript census now pairs every disagreement over a division with agreed spaces that share both flanking EVA units. It counted the eligible cases before any width was read. Of 1,623 disputes on lines with identical glyph strings, 250 have such a control on the same line and 1,046 on the same page. On the editorial word rectangles, the 772 measurable disputes on 144 pages are 4.74 grid pixels narrower than their same-page exact-pair controls (page-bootstrap interval 4.44–5.03). That is 82.4% (78.7–85.9%) of the shape-blind contrast. The result holds in both halves of a fixed leaf split and in hands 1, 2 and 3. Holding the pair fixed in Gheuens’s ink measurements gives the same ordering: agreed joins 6.92 px, disputes 16.15 px and agreed spaces 19.82 px. The rectangles are an editorial reading, and the analysis does not show where the scribe meant a word to end. [Design](protocols/matched-pairs.md) · [Results, coverage and limits](../boundaries/matched-pairs/README.md)
+
+**The guide was rebuilt as an introduction to the manuscript.** The earlier fourteen-page field guide followed the investigation. This edition starts with the object and its contents, adds the section map, the timeline, the word statistics and the scribal-hand strips, and condenses the research into its last two chapters. The historical plates of the previous edition remain in [visual-sources](visual-sources/README.md).
+
+## Results from the previous round
 
 **We can measure many disputed positions.** On six single lines from six leaves spanning four attributed hands, the editions agreed on the glyph sequence. We registered 59 sites, excluded a drawing interruption, and showed 58 masked crops to two separate AI visual readers. They shared a nominated location on each crop; neither was asked “one word or two?” Both supplied usable endpoints at 49 sites. Of 14 disputes, 12 could be measured. Their median was 0.259 of the local line pitch, against 0.549 for 31 agreed ordinary gaps and 0.118 for six intraword controls. Five of the measured disputed sites were at most a quarter pitch. Every measured dispute was narrower than its nearest agreed ordinary space on the same line, but no control shared both edge shapes. Readers could not jointly resolve nine crops. The ordinary and disputed width ranges overlap. One of these sites was independently measured in Gheuens’s human survey. [Methods and original RGB crops](../boundaries/stroke-endpoints/README.md) · [Per-site data](../boundaries/stroke-endpoints/endpoints.csv)
 
@@ -32,7 +41,7 @@ This guide brings the investigations up to and including the follow-up to revisi
 
 ## The next handoff
 
-1. **Measure intervals with the same glyphs on both sides.** Before inspecting widths, inventory candidate disputed and agreed cuts across more leaves, then match the exact flanking pair within scribe and comparable line position. Record how many candidates allow a match. Retain touch, uncertain and unlocatable outcomes. Use independent full-line localization and, where possible, a human reader. The present study supplies all six line IDs, all 58 crops and the two marked endpoint files.
+1. **Measure the frozen matched queue on the ink.** The census and queue are done: 1,046 disputes have an exact-pair agreed control on the same page, split into 496 pilot and 550 validation sets by leaf. Give the pilot half to blind readers who mark stroke endpoints, then score the validation half unchanged. Retain touch, uncertain and unlocatable outcomes. The 517 disputes that IT writes as one word have no rectangle gap and need the ink most. [Queue](../boundaries/matched-pairs/queue.csv) · [Six-line endpoint protocol](protocols/stroke-endpoints.md)
 2. **Test a writing rule with opportunities for it to fail.** Keep word choice, training material and prediction fixed, but verify that the future test population contains both paragraph and continuation starts with the matched initial glyph on the same panels before scoring. The dain study shows what happens when those opportunities are absent.
 3. **Weigh a motif against other period examples.** Assemble a comparison set chosen by region, date and genre before classifying motif features. A date and a shared motif establish plausibility. To support direct transmission, test a rarer combination on additional folios and look for an independent historical link.
 
@@ -42,6 +51,8 @@ From the project root, install the dependencies listed in the reproduction guide
 python scripts/reproduce.py stroke-endpoints
 python scripts/reproduce.py shape-transfer
 python scripts/reproduce.py placement-transfer
+python boundaries/matched-pairs/census.py
+python boundaries/matched-pairs/widths.py
 python publication/visual_guide.py
 ```
  [Reproduction guide](REPRODUCING.md) · [Previous studies](STUDY-HISTORY.md) · [Current handoff](HANDOFF.md)
