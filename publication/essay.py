@@ -151,11 +151,13 @@ body { background: var(--bg); color: var(--fg); font-family: var(--text); font-s
 a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
 .eyebrow { font-family: var(--ui); font-size: .8125rem; font-weight: 600; color: var(--accent); letter-spacing: .01em; }
-h1 { font-family: var(--display); font-weight: 600; font-size: clamp(2.75rem, 8vw, 5rem); line-height: 1; letter-spacing: -.035em;
-  text-wrap: balance; margin-top: .7rem !important; }
-.dek { font-family: var(--ui); font-size: clamp(1.15rem, 2.6vw, 1.45rem); line-height: 1.4; color: var(--muted); letter-spacing: -.012em;
-  text-wrap: balance; margin-top: 1.4rem !important; }
-.by { font-family: var(--ui); font-size: .8125rem; color: var(--muted); margin-top: 1.6rem !important; }
+.head { max-width: 60rem; margin-inline: auto; }
+.head > * { margin: 0; }
+h1 { font-family: var(--display); font-weight: 600; font-size: clamp(2.5rem, 7.4vw, 5.25rem); line-height: 1.02; letter-spacing: -.035em;
+  text-wrap: balance; margin-top: .6rem !important; }
+.dek { font-family: var(--ui); font-size: clamp(1.15rem, 2.4vw, 1.5rem); line-height: 1.4; color: var(--muted); letter-spacing: -.012em;
+  text-wrap: pretty; margin-top: 1.1rem !important; }
+.by { font-family: var(--ui); font-size: .8125rem; color: var(--muted); margin-top: 1.2rem !important; }
 h2 { font-family: var(--display); font-weight: 600; font-size: clamp(1.7rem, 4.4vw, 2.3rem); line-height: 1.12; letter-spacing: -.025em;
   text-wrap: balance; margin-top: 3.2rem !important; scroll-margin-top: 1.5rem; }
 h2 .no { display: block; font-family: var(--ui); font-size: .8125rem; font-weight: 600; letter-spacing: .01em; color: var(--accent);
@@ -196,11 +198,13 @@ td:last-child { text-align: right; padding-right: 0; white-space: nowrap; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 </style>
 <main class="wrap">
-<article class="col">
+<header class="head">
 <div class="eyebrow">Essay</div>
 <h1>@@TITLE@@</h1>
 <p class="dek">@@DEK@@</p>
 <p class="by">1 December 2026 · About 15 minutes</p>
+</header>
+<article class="col">
 @@HERO@@
 @@BODY@@
 </article>
