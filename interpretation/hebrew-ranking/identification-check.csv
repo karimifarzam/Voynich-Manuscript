@@ -1,0 +1,11 @@
+method,test,cases,named_first,in_top_five,hebrew_place
+word patterns,first half of each sample against all second halves,369,351,367,1
+word patterns,"Genesis, consonants only against the 20th-century samples",1,0,0,15
+word patterns,"Genesis, consonants only, final letter forms merged",1,0,0,14
+word patterns,"Kuzari part 3, Ibn Tibbon's Hebrew (1167) against the 20th-century samples",1,1,1,1
+word patterns,"Kuzari part 3, Ibn Tibbon's Hebrew (1167), final letter forms merged",1,1,1,1
+symbol frequencies,first half of each sample against all second halves,369,328,363,1
+symbol frequencies,"Genesis, consonants only against the 20th-century samples",1,0,0,18
+symbol frequencies,"Genesis, consonants only, final letter forms merged",1,0,0,240
+symbol frequencies,"Kuzari part 3, Ibn Tibbon's Hebrew (1167) against the 20th-century samples",1,0,0,18
+symbol frequencies,"Kuzari part 3, Ibn Tibbon's Hebrew (1167), final letter forms merged",1,0,0,211

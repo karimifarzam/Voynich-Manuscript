@@ -1,0 +1,25 @@
+edition,glyph_units,text,sample_words,draws,hebrew_first,hebrew_in_top_five,median_hebrew_rank,worst_hebrew_rank
+ZL,EVA characters,whole text,1500,200,47,200,2,2
+ZL,EVA characters,Currier A,1500,200,159,200,1,2
+ZL,EVA characters,Currier B,1500,200,20,200,2,2
+ZL,EVA characters,bathing,1500,200,97,200,2,2
+ZL,benched groups joined,whole text,1500,200,200,200,1,1
+ZL,benched groups joined,Currier A,1500,200,0,111,5,9
+ZL,benched groups joined,Currier B,1500,200,199,200,1,2
+ZL,benched groups joined,bathing,1500,200,200,200,1,1
+ZL,benches and i-strokes joined,whole text,1500,200,194,200,1,3
+ZL,benches and i-strokes joined,Currier A,1500,200,0,0,13,19
+ZL,benches and i-strokes joined,Currier B,1500,200,200,200,1,1
+ZL,benches and i-strokes joined,bathing,1500,200,200,200,1,1
+IT,EVA characters,whole text,1500,200,52,200,2,2
+IT,EVA characters,Currier A,1500,200,115,200,1,2
+IT,EVA characters,Currier B,1500,200,26,200,2,2
+IT,EVA characters,bathing,1500,200,147,200,1,2
+IT,benched groups joined,whole text,1500,200,200,200,1,1
+IT,benched groups joined,Currier A,1500,200,7,195,2,7
+IT,benched groups joined,Currier B,1500,200,199,200,1,2
+IT,benched groups joined,bathing,1500,200,200,200,1,1
+IT,benches and i-strokes joined,whole text,1500,200,200,200,1,1
+IT,benches and i-strokes joined,Currier A,1500,200,0,0,12,16
+IT,benches and i-strokes joined,Currier B,1500,200,200,200,1,1
+IT,benches and i-strokes joined,bathing,1500,200,200,200,1,1
