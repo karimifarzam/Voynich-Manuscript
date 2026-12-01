@@ -1,6 +1,6 @@
 # Find similar written forms
 
-Open the [offline word explorer](explorer/word-explorer.html) for exact word, panel and occurrence lookup, or use the command below for full sparse-vector retrieval. Both read from the [released concordance](index-data/). For the browser version, download the HTML file and open the saved copy in a modern browser. Its search data are embedded in the file. No service, language model or internet connection is needed to search. The external folio links open scans online.
+Open the [offline word explorer](explorer/word-explorer.html) for exact word, panel and occurrence lookup, or use the command below for full sparse-vector retrieval. Both read from the [released concordance](index-data/). For the browser version, download the [zipped HTML file](https://github.com/karimifarzam/Voynich-Manuscript/raw/refs/heads/main/lexicon/explorer/word-explorer.zip) and open the saved copy in a modern browser. Its search data are embedded in the file. No service, language model or internet connection is needed to search. The external folio links open scans online.
 
 ```sh
 python -B lexicon/query.py qokedy --edition ZL

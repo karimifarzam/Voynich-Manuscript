@@ -2,7 +2,7 @@
 
 Which written forms recur, what comes before and after them, and can those patterns identify a meaning? The atlas indexes each surviving transcribed position in two editions, attaches its original line and scan, and lets you compare different sources of resemblance. The historical tests below show how far those links have taken us.
 
-**[Download the offline word explorer](https://github.com/karimifarzam/Voynich-Manuscript/raw/refs/heads/main/lexicon/explorer/word-explorer.html)** and open the saved HTML file in a browser. Enter `daiin`, `qokedy` or any EVA spelling. Select an edition to see the count, glyph order, every folio panel, words on either side and all original positions. Open a Yale link to examine the manuscript. The explorer searches locally. The [vector query](VECTORS.md) adds exact cosine similarity, named feature weights and JSON export. [Concordance and SQL](INDEX.md) · [Research plan and historical precedents](METHODS.md)
+**[Download the offline word explorer](https://github.com/karimifarzam/Voynich-Manuscript/raw/refs/heads/main/lexicon/explorer/word-explorer.zip)** and open the HTML file inside the ZIP in a browser. Enter `daiin`, `qokedy` or any EVA spelling. Select an edition to see the count, glyph order, every folio panel, words on either side and all original positions. Open a Yale link to examine the manuscript. The explorer searches locally. The [vector query](VECTORS.md) adds exact cosine similarity, named feature weights and JSON export. [Concordance and SQL](INDEX.md) · [Research plan and historical precedents](METHODS.md)
 
 ## How many forms repeat?
 
