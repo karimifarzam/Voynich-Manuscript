@@ -145,7 +145,7 @@ def story(layout, page, s):
                 out += [mark, Paragraph(marked(text, unit), s["apart"])]
             else:
                 out.append(Paragraph(f'<font name="Mono" size="6.6" color="#5b6272">{spelling(unit)}</font>'
-                                     f'&nbsp;&nbsp;{marked(text, unit)}', s["row"]))
+                                     f'&nbsp;&nbsp;{escape(text)}', s["row"]))
         out.append(Spacer(1, 4))
     if page.get("why"):
         out.append(Paragraph("What shaped this reading: " + escape(page["why"]), s["why"]))
@@ -220,8 +220,9 @@ def scan_sheets(pdf, layout, page, image, sheet):
         _, used = shows.wrap(w, 80)
         shows.drawOn(pdf, MARGIN, TOP - h - 8 - used)
         right = MARGIN + 430 + 24
-        frames = columns(right, W - MARGIN - right, 1, TOP, BOTTOM)
-        frames += columns(MARGIN, 430, 2, TOP - h - used - 22, BOTTOM)
+        # as on a newspaper page: the two columns under the picture come first, then the full column beside it
+        frames = columns(MARGIN, 430, 2, TOP - h - used - 22, BOTTOM)
+        frames += columns(right, W - MARGIN - right, 1, TOP, BOTTOM)
     else:
         box_w = 452 if words <= 260 else 360 if words <= 520 else 300
         w, h = picture(pdf, image, MARGIN, TOP, box_w, 452)
@@ -344,7 +345,7 @@ def main():
     parser.add_argument("--output", type=Path, default=HERE / "mystical-reading.pdf")
     parser.add_argument("--scans", nargs=2, type=int, metavar=("FIRST", "LAST"))
     parser.add_argument("--pages", type=Path, default=PAGES, help="folder of page readings")
-    parser.add_argument("--long-side", type=int, default=1100, help="pixels on the longer side of each embedded image")
+    parser.add_argument("--long-side", type=int, default=1000, help="pixels on the longer side of each embedded image")
     args = parser.parse_args()
     fonts()
     small = WORK / "pdf-img"
@@ -366,7 +367,7 @@ def main():
         if not image.exists():
             with Image.open(source) as full:
                 full.thumbnail((args.long_side, args.long_side), Image.LANCZOS)
-                full.save(image, "JPEG", quality=76, optimize=True)
+                full.save(image, "JPEG", quality=72, optimize=True)
         images[layout["scan"]] = image
     sheet = front(pdf, 1, len(ready), len(layouts), images)
     for layout, page in ready:
