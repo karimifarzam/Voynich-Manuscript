@@ -58,6 +58,7 @@ CHAPTERS = [
     ('writing', 'The writing', 'An unknown script whose words follow a strict pattern.'),
     ('reading', 'Attempts at reading', 'A century of solutions, put to the test.'),
     ('between', 'Between the words', 'New measurements of the spaces in the text.'),
+    ('hypothesis', 'The hypothesis', 'A Jewish mystical handbook? The case and its tests.'),
 ]
 
 
@@ -233,6 +234,292 @@ def stat(value, label, cls=''):
 
 # ---------------------------------------------------------------- the pages
 
+# ---------------------------------------------------------------- the hypothesis chapter
+
+HY, HYD = '#5E5CE6', '#9B99FF'
+CHIPS = {'seen': 'Observed', 'lead': 'Suggestive', 'open': 'Not yet found', 'fail': 'Test failed', 'ctx': 'Context'}
+ZODIAC = [  # sign, Hebrew month, figures on the wheel, days in the month, image, festival
+    ('Pisces', 'Adar', '29', '29', 'pisces', ''), ('Aries', 'Nisan', '30', '30', 'aries', 'Passover'),
+    ('Taurus', 'Iyar', '30', '29', 'taurus', ''), ('Gemini', 'Sivan', '30', '30', 'gemini', 'Shavuot'),
+    ('Cancer', 'Tammuz', '30', '29', 'cancer', ''), ('Leo', 'Av', '30', '30', 'leo', ''),
+    ('Virgo', 'Elul', '30', '29', 'virgo', ''), ('Libra', 'Tishri', '30', '30', 'libra', 'Sukkot'),
+    ('Scorpio', 'Marheshvan', '30', '29–30', 'scorpio', ''), ('Sagittarius', 'Kislev', '30', '29–30', 'sagittarius', ''),
+    ('Capricorn', 'Tevet', '', '', None, ''), ('Aquarius', 'Shevat', '', '', None, '')]
+
+
+def chip(kind, text=None):
+    return f'<span class="chip {kind}">{E(text or CHIPS[kind])}</span>'
+
+
+def stands(text):
+    return f'<div class="stands"><b>Where it stands</b><span>{text}</span></div>'
+
+
+def hypothesis(g, pics, rows, counts_by):
+    """The hypothesis chapter: the proposal, five lines of evidence, the story, the plants, the tests."""
+    out = []
+    H = VS / 'hypothesis'
+
+    def im(name, box=None, side=1500):
+        return pics.file(H / f'{name}.jpg', box, f'hy-{name}' + ('' if box is None else '-c'), side)
+
+    def ev(n, title, lede):
+        return head(f'The hypothesis · Evidence {n} of 5', title, lede, HY)
+
+    # Opener ----------------------------------------------------------------
+    out.append(g.add('hypothesis', 'hypothesis', 'A book for the Bride', f'''
+      <div class="hy-hero"><img src="{im('enclosure')}" alt=""><div class="main-cap">Folio 82r. Bathers wearing bands and crowns</div></div>
+      <div class="hy-open">
+        <div><div class="eyebrow" style="color:{HYD}">The hypothesis</div><h2>A book for<br>the Bride</h2></div>
+        <div><p class="lede">The proposal: the Voynich Manuscript is a Jewish mystical handbook. Its text is concealed Hebrew. Its plants, stars and bathers teach the purification and adornment of the Shekhinah, the divine presence that Kabbalah pictures as a bride.</p>
+        <p class="hy-note">This chapter argues the case. Each page marks what is observed, what is only suggestive and what has not been found.</p></div>
+      </div>''', 'dark landscape'))
+
+    # One reading for the whole book ----------------------------------------
+    reading = [('herbal', 'Plants and their powers. In rabbinic lore each herb answers to a star above it.'),
+               ('astronomical', 'Sun, moon and stars: the powers that govern growth below.'),
+               ('zodiac', 'The year. Twelve signs for the twelve Hebrew months and their festivals.'),
+               ('biological', 'Purification. A bride and her maidens immerse at a spring.'),
+               ('cosmological', 'A map of the divine powers, with a thirteen-rayed rose.'),
+               ('pharmaceutical', 'Roots, leaves and fragrances, prepared and named.'),
+               ('stars', 'Instructions, set out paragraph by paragraph.')]
+    cards = ''
+    for kind, text in reading:
+        name, color = SECTIONS[kind]
+        cards += f'''<div class="rd-card"><div class="rd-img" style="background-image:url('img/map-{kind}.jpg')"></div>
+          <div class="sec-name"><i style="background:{color}"></i>{E(name)}</div><p>{E(text)}</p></div>'''
+    out.append(g.add('reading', 'hypothesis', 'One reading for the whole book', f'''
+      {head('The hypothesis', 'One reading for the whole book', 'Medieval Jewish sources describe a chain of influence: from the heavens, into plants and water, to the body. In Kabbalah the presence at the end of that chain is feminine. The proposal reads the manuscript’s sections as that chain.', HY)}
+      <div class="rd-grid">{cards}</div>
+      <div class="rd-foot">{chip('lead', 'A reading, not a translation')}<span>No word of the text has been read. The mapping rests on the pictures and on dated Jewish texts that join the same subjects.</span></div>
+      {links(('The hypothesis and its four evidence reviews', REPO + 'research/hypothesis/README.md'), ('Plants, stars and women in the sources', REPO + 'interpretation/sukkot/README.md'))}'''))
+
+    # Five lines of evidence ------------------------------------------------
+    census = {(r['edition'], r['doubtful_spaces'], r['subset']): r for r in read_csv('corpus/label-census.csv')}
+    al, lab, herb = (census['ZL', 'split', k] for k in ('all', 'labels', 'herbal_paragraphs'))
+    once_all = int(al['singletons_in_subset']) / int(al['distinct_types'])
+    once_lab = int(lab['singletons_in_subset']) / int(lab['distinct_types'])
+    once_lab_any = int(lab['global_singletons_in_subset']) / int(lab['distinct_types'])
+    five = [('1st of 380', 'Hebrew underneath', 'A language-identification algorithm ranked Hebrew first among 380 languages.', 'lead', 'One method of three', 'ev-hebrew'),
+            ('1409–34', 'A reason to hide', 'Jewish books were examined, banned and seized while the parchment was being made. Kabbalah also guarded its own secrets.', 'ctx', 'Context, not proof', 'ev-hide'),
+            (f'{once_all:.0%}', 'Words used once', f'Two-thirds of the distinct words occur exactly once. So do {once_lab:.0%} of label spellings.', 'seen', 'Measured', 'ev-labels'),
+            ('10 of 12', 'A zodiac calendar', 'Ten signs survive and two fall on a lost leaf. Libra’s thirty figures match the thirty days of Tishri.', 'lead', 'Partly matches', 'ev-zodiac'),
+            ('13', 'Mystical symbols', 'A roundel has thirteen blue rays, the number of petals on the rose that opens the Zohar.', 'lead', 'One number matches', 'ev-symbols')]
+    cards = ''.join(f'''<a class="five-card" href="#{key}"><div class="five-n">{i + 1}</div><div class="five-v">{E(v)}</div>
+        <div class="five-t">{E(t)}</div><p>{E(d)}</p>{chip(kind, label)}</a>''' for i, (v, t, d, kind, label, key) in enumerate(five))
+    out.append(g.add('five', 'hypothesis', 'Five lines of evidence', f'''
+      {head('The hypothesis', 'Five lines of evidence', 'None settles the question alone. The case is that five independent observations point the same way.', HY)}
+      <div class="five">{cards}</div>
+      <a class="five-story" href="#story"><b>And one story that would tie them together</b><span>The Zohar’s bride and her attendants at a fragrant spring</span></a>'''))
+
+    # 1 Hebrew --------------------------------------------------------------
+    def dx(v):
+        return 14 + v / .06 * 380
+    dist = svg(520, 132, ''.join([
+        '<line x1="14" y1="62" x2="394" y2="62" stroke="#d2d2d7" stroke-width="2"/>',
+        ''.join(f'<line x1="{dx(v):.0f}" y1="56" x2="{dx(v):.0f}" y2="68" stroke="#d2d2d7" stroke-width="2"/>'
+                f'<text x="{dx(v):.0f}" y="88" text-anchor="middle" class="tick">{v:.2f}</text>' for v in (0, .02, .04, .06)),
+        f'<circle cx="{dx(.020):.0f}" cy="62" r="10" fill="{HY}" stroke="#fff" stroke-width="3"/>',
+        f'<text x="{dx(.020):.0f}" y="36" text-anchor="middle" class="lab" fill="{HY}">Hebrew 0.020</text>',
+        f'<circle cx="{dx(.048):.0f}" cy="62" r="8" fill="#8e8e93" stroke="#fff" stroke-width="3"/>',
+        f'<text x="{dx(.048):.0f}" y="36" text-anchor="middle" class="lab">Malay 0.048</text>',
+        '<text x="408" y="66" class="tick">378 further away</text>',
+        '<text x="14" y="118" class="tick">Distance between word-pattern profiles. Smaller is closer.</text>']))
+    letters = ''.join(f'<span class="pt-l{" r" if c in "se" else ""}">{c}</span>' for c in 'seems')
+    out.append(g.add('ev-hebrew', 'hypothesis', 'Hebrew underneath', f'''
+      {ev(1, 'Hebrew underneath', 'In 2016 two computer scientists at the University of Alberta compared the Voynich text with samples of 380 languages. On their measure of how letters repeat inside words, Hebrew came first.')}
+      <div class="two hy-two">
+        <div>
+          <div class="hy-big" style="color:{HY}">1st of 380</div>
+          <div class="sub">Hauer and Kondrak, 2016: 43 pages and 17,597 words of the manuscript</div>
+          {dist}
+        </div>
+        <div>
+          <div class="pt"><div class="pt-word">{letters}</div><div class="pt-arrow">→</div><div class="pt-out">2 · 2 · 1</div></div>
+          <p class="small pt-note">The measure counts how often each letter repeats inside a word. The pattern survives any substitution of symbols and any shuffling of letters within the word.</p>
+          <h4 class="mt">Why Hebrew is a natural candidate</h4>
+          <p>Hebrew is written largely without vowels, so its words are short. The authors proposed that the scribe also rearranged the letters inside each word. Kabbalists had long permuted the letters of sacred words: Abraham Abulafia built a method on it in the 1280s.</p>
+        </div>
+      </div>
+      {stands('Hebrew led one of the paper’s three measures. Letter frequencies favoured Mazatec, and the authors wrote that none of their decipherments was “syntactically correct or semantically consistent”. Hebrew scholars rejected the sample sentence. Still needed: one continuous Hebrew passage from a leaf that played no part in building the key.')}
+      {links(('Hauer and Kondrak, 2016', 'https://aclanthology.org/Q16-1006/'), ('Results, critiques and reading tests', REPO + 'research/hypothesis/hebrew-and-labels.md'))}'''))
+
+    # 2 Concealment ---------------------------------------------------------
+    events = [('1409', 'A pope sends an inquisitor against “Christians and Jews who are sorcerers”, from Avignon to Savoy.'),
+              ('1415', 'A papal bull bans owning or reading the Talmud.'),
+              ('1417–30', 'Savoy: Hebrew books are examined three times.'),
+              ('1420–21', 'Vienna: executions and expulsion. Hebrew books are seized.'),
+              ('1434', 'Castile: a “Book of Raziel”, owned by a Christian noble, is burned.')]
+    cards = ''.join(f'<div class="pe"><div class="pe-d">{E(d)}</div><p>{E(t)}</p></div>' for d, t in events)
+    out.append(g.add('ev-hide', 'hypothesis', 'A reason to hide', f'''
+      {ev(2, 'A reason to hide', 'A Jewish mystical book of the early fifteenth century had two reasons to be unreadable: a tradition that guarded its teaching, and authorities that hunted Jewish books.')}
+      <div class="pe-wrap"><div class="pe-band"><span>All within the years the parchment was made, 1404–1438</span></div><div class="pe-row">{cards}</div></div>
+      <div class="cols3 hy-cols">
+        <div><h4>Secrecy from within</h4><p>The Mishnah forbids expounding the work of creation before two students, or the divine chariot before one. Kabbalah kept the habit: teaching passed from master to pupil.</p></div>
+        <div><h4>Hebrew was no hiding place</h4><p>In Savoy the examiners were converted Jewish physicians who could read every word. A chronicler describes a book kept “at the bottom of wells” until the danger passed.</p></div>
+        <div><h4>The means existed</h4><p>Jewish scribes used letter ciphers and “angelic” alphabets. An eleventh-century petition from Cairo is written in a private alphabet that has been deciphered.</p></div>
+      </div>
+      {stands('This is motive and means, not a link. The bans named the Talmud, blasphemy and sorcery, never Kabbalah. Known Jewish ciphers cover a name or a page, not a whole book. And nothing ties the manuscript to a Jewish maker: its documented history begins two centuries later, in Prague.')}
+      {links(('Dated records and cipher examples', REPO + 'research/hypothesis/concealment.md'), ('Research notes and sources', REPO + 'research/hypothesis/essay.md#sources'))}'''))
+
+    # 3 Labels --------------------------------------------------------------
+    bars = [('Label spellings that never repeat as a label', once_lab, HY),
+            ('All distinct words that occur exactly once', once_all, HY),
+            ('Label spellings found nowhere else in the book', once_lab_any, '#8e8e93'),
+            ('Words on a plant page found on no other page', int(herb['tokens_on_one_panel_globally']) / int(herb['clean_tokens']), '#8e8e93')]
+    chart = ''
+    for i, (label, v, color) in enumerate(bars):
+        y = i * 62
+        chart += (f'<text x="0" y="{y + 14}" class="lab">{E(label)}</text>'
+                  f'<rect x="0" y="{y + 24}" width="420" height="16" rx="8" fill="#f5f5f7"/>'
+                  f'<rect x="0" y="{y + 24}" width="{420 * v:.0f}" height="16" rx="8" fill="{color}"/>'
+                  f'<text x="436" y="{y + 38}" class="lab">{v:.0%}</text>')
+    out.append(g.add('ev-labels', 'hypothesis', 'Words used once', f'''
+      {ev(3, 'Words used once', 'Codebreakers need repetition. Much of the Voynich vocabulary appears a single time, and the labels beside plants, stars and figures are the rarest words of all.')}
+      <div class="two hy-two">
+        {figure(pics.scan(176, (.38, .0, .98, .3), 'hy-labels', 1000), 'Folio 99v. Each root carries a short label. Most such labels are never written again.', 'hy-fig')}
+        <div>
+          {svg(500, 248, chart)}
+          <p class="small">Zandbergen–Landini transcription: {int(al['distinct_types']):,} distinct words, {int(lab['distinct_types'])} distinct label spellings.</p>
+        </div>
+      </div>
+      {stands(f'The rarity is measured, and it is what a book of names would produce. But labels hold only {int(lab["clean_tokens"]) / int(al["clean_tokens"]):.0%} of the words, so they cannot explain the unread paragraphs. And a word written once cannot confirm any proposed plant name.')}
+      {links(('The label census, both transcriptions', REPO + 'research/hypothesis/hebrew-and-labels.md'), ('Counts', REPO + 'corpus/label-census.csv'))}'''))
+
+    # 4 Zodiac --------------------------------------------------------------
+    tiles = ''
+    for sign, month, figs, days, img, fest in ZODIAC:
+        if img:
+            pic = f'<div class="zo-img" style="background-image:url(\'{im(img, None, 360)}\')"></div>'
+            cls = 'match' if figs == days else 'vary' if '–' in days else 'miss'
+            nums = f'<div class="zo-n {cls}">{figs} · {days}</div>'
+        else:
+            pic = '<div class="zo-img lost"><span>lost</span></div>'
+            nums = '<div class="zo-n vary">leaf 74</div>'
+        tag = f'<div class="zo-f">{E(fest)}</div>' if fest else '<div class="zo-f"></div>'
+        tiles += f'<div class="zo">{pic}<b>{E(sign)}</b><span>{E(month)}</span>{nums}{tag}</div>'
+    out.append(g.add('ev-zodiac', 'hypothesis', 'A zodiac calendar', f'''
+      {ev(4, 'A zodiac calendar', 'Jewish tradition pairs each sign with a Hebrew month. Read that way, the wheels become a ritual year, with a figure for each day.')}
+      <div class="zo-row">{tiles}</div>
+      <div class="zo-key"><span class="key"><i style="background:#1E8E3E"></i>figures on the wheel · days in the month: equal</span><span class="key"><i style="background:#C26A00"></i>one apart</span><span class="key"><i style="background:#8e8e93"></i>month length varies</span></div>
+      <div class="cols3 hy-cols zo-notes">
+        <div><h4>Twelve signs, ten surviving</h4><p>The series runs in order from Pisces to Sagittarius. Capricorn and Aquarius would complete it, on the missing leaf 74.</p></div>
+        <div><h4>Days, not only degrees</h4><p>Pisces has 29 figures, not 30: the length of Adar. Libra’s 30 match Tishri, the month of Sukkot. Five of eight fixed months agree.</p></div>
+        <div><h4>Stars and women’s health</h4><p>A medieval Hebrew medical codex binds a zodiac with drawings of the child in the womb. The stars timed care of the body.</p></div>
+      </div>
+      {stands('The order of the signs is secure. But the emblems follow a Christian calendar model from the German-speaking lands, and none of the marks of Jewish zodiac art appears. A Jewish maker could have borrowed that model, as Ashkenazi prayer-book painters did. Three months miss by a day; thirty degrees per sign is the rival reading.')}
+      {links(('Zodiac order, counts and the Hebrew calendar test', REPO + 'research/hypothesis/stars-and-symbols.md'))}'''))
+
+    # 5 Symbols -------------------------------------------------------------
+    rays = {r['roundel']: r['blue_sectors'] for r in read_csv('interpretation/jewish-mysticism/rose/rays.csv')}
+    nodes = {r['zone']: r for r in read_csv('interpretation/jewish-mysticism/diagrams/medallions.csv')}
+    tree = ''
+    def nx(v): return 10 + (int(v) - 2400) / 8900 * 120  # noqa: E704
+    def ny(v): return 8 + (int(v) - 2800) / 12900 * 150  # noqa: E704
+    for r in read_csv('interpretation/jewish-mysticism/diagrams/channels.csv'):
+        a, b = nodes[r['node_a']], nodes[r['node_b']]
+        tree += (f'<line x1="{nx(a["image_x"]):.0f}" y1="{ny(a["image_y"]):.0f}" x2="{nx(b["image_x"]):.0f}" '
+                 f'y2="{ny(b["image_y"]):.0f}" stroke="#c7c7cc" stroke-width="1.5"/>')
+    for zone, n in nodes.items():
+        centre = n['name'] == 'Tiferet'
+        tree += (f'<circle cx="{nx(n["image_x"]):.0f}" cy="{ny(n["image_y"]):.0f}" r="{9 if centre else 7}" '
+                 f'fill="{HY if centre else "#fff"}" stroke="{HY}" stroke-width="2"/>')
+    out.append(g.add('ev-symbols', 'hypothesis', 'Mystical symbols', f'''
+      {ev(5, 'Mystical symbols', 'The Zohar opens with a rose. Its thirteen petals stand for the thirteen qualities of compassion that surround the Assembly of Israel, a name for the Shekhinah.')}
+      <div class="sy">
+        <div class="sy-rose"><img src="{im('rose-13')}" alt=""><div class="sy-n">{rays['R4']}</div><div class="sy-cap">Thirteen blue rays. Rosettes foldout, upper middle</div></div>
+        <div class="sy-side">
+          <blockquote>“Just as a rose has thirteen petals, so Assembly of Israel has thirteen qualities of compassion surrounding Her on every side.”<cite>Zohar 1:1a, translated by Daniel Matt</cite></blockquote>
+          <div class="sy-three">
+            <div><div class="sy-mini" style="background-image:url('{im('sun', None, 500)}')"></div><b>Sun and moon</b><span>Both have faces. In the Zohar the moon is the Shekhinah, lit by the sun.</span></div>
+            <div><div class="sy-mini tree">{svg(140, 166, tree)}</div><b>A centre and eight</b><span>Like the Rosettes, a Kabbalistic tree of c. 1390 sets eight powers round one.</span></div>
+            <div><div class="sy-mini" style="background-image:url('{im('hub', (.38, .5, 1, 1), 600)}')"></div><b>Six into one</b><span>On f83r six streams join a single vessel, as in the Bahir.</span></div>
+          </div>
+        </div>
+      </div>
+      {stands(f'Only the number matches the rose: the Zohar’s red and white and its five leaves are absent, and a nearby roundel has {spell(rays["R6"])} rays. The rose passage opens the printed Zohar of 1558; its place in earlier copies is not known. A search for the 72 divine names in the captions did no better than shuffled orders.')}
+      {links(('The rose and the thirteen rays', REPO + 'interpretation/jewish-mysticism/rose/README.md'), ('Symbols, sources and tests', REPO + 'research/hypothesis/stars-and-symbols.md'))}'''))
+
+    # The story, as the Zohar tells it --------------------------------------
+    scenes = [('The vigil', 'On the night the Bride is joined to her Husband, Rabbi Shimon and his companions stay awake and study.', 'Zohar 1:8a'),
+              ('The adornments', 'Their study is her dress: “these are her adornments and her finery.” She and her maidens stand over them.', 'Zohar 1:8a'),
+              ('The spring', 'The groom’s mother prepares a house of immersion, a place of welling waters ringed with scents and spices. The Bride enters with her maidens.', 'Zohar 3:98b'),
+              ('The canopy', 'She is dressed, adorned and crowned. Those who kept the vigil are called members of the canopy, and are crowned with her.', 'Zohar 3:98b · 1:8a')]
+    sc = ''.join(f'<div class="scn"><div class="scn-n">{i + 1}</div><div><h4>{E(t)}</h4><p>{E(d)}</p><span>{E(r)}</span></div></div>'
+                 for i, (t, d, r) in enumerate(scenes))
+    out.append(g.add('story', 'hypothesis', 'The Bride and her attendants', f'''
+      <div class="sec-layout"><div class="sec-main"><img src="{im('pools')}" alt=""><div class="main-cap">Folio 78r</div></div>
+      <div class="sec-text">
+        <div class="eyebrow" style="color:{HYD}">The hypothesis · The story</div>
+        <h2>The Bride and her attendants</h2>
+        <p class="lede">The Zohar tells of the Shekhinah made ready for her wedding at Shavuot. For seven weeks she is purified, as a bride counts seven clean days.</p>
+        <div class="scns">{sc}</div>
+        <div class="themes">
+          <div><h4>People take part</h4><p>Study and good deeds adorn the divine presence and prepare her for union.</p></div>
+          <div><h4>Renewal</h4><p>Living water and fragrance revive a dry land, as wisdom revives the soul.</p></div>
+        </div>
+        <div class="scn-foot">{chip('seen', 'Composed in Castile, c. 1280s')}{chip('seen', 'A copy of the spring passage, c. 1400')}{chip('lead', 'The vigil as custom: first recorded 1530s')}</div>
+        {links(('The passages and their manuscripts', REPO + 'interpretation/feminine/transmission.md'), ('Texts and dates', REPO + 'interpretation/bridal-ornaments/zohar.md'))}
+      </div></div>''', 'dark portrait narrow'))
+
+    # The story on the page -------------------------------------------------
+    shared = Counter(r['group_in_shared_water'] for r in read_csv('interpretation/feminine/pools/observations.csv'))
+    beats = [(im('pools', (0, 0, 1, .36), 800), 'A place of welling waters', 'Pipes feed two linked pools.', 'seen', 'Folio 78r'),
+             (im('pool-upper'), 'The bride and her maidens', 'Women share the water, page after page.', 'seen', f'{shared["yes"]} of {sum(shared.values())} bathing pages'),
+             (im('crowned'), 'Crowned', 'One bather wears a crown, beside a pouring pipe.', 'lead', 'Folio 80r'),
+             (im('reach'), 'An attendant’s hand', 'A figure reaches toward another’s head.', 'open', 'Folio 80r. No handover of a crown seen')]
+    tiles = ''.join(f'''<div class="beat"><div class="beat-img" style="background-image:url('{src}')"></div>
+        <h4>{E(t)}</h4><p>{E(d)}</p>{chip(kind, label)}</div>''' for src, t, d, kind, label in beats)
+    out.append(g.add('story-page', 'hypothesis', 'The story on the page', f'''
+      <div class="eyebrow" style="color:{HYD}">The hypothesis · The story</div>
+      <h2>The story on the page</h2>
+      <p class="lede">The bathing section shows what the passage describes: flowing water, a company of women, a crown. It does not yet show the sequence.</p>
+      <div class="beats">{tiles}</div>
+      <div class="story-foot">Still missing: one woman who can be followed from the water to the crown. In the Zohar the maidens stand for scholars, and the scene is one sentence of a parable.</div>
+      {links(('All nineteen bathing pages, gesture by gesture', REPO + 'interpretation/feminine/pools/README.md'), ('Bridal, ritual and medical readings compared', REPO + 'research/hypothesis/ritual-and-purpose.md'))}''', 'dark'))
+
+    # The plants ------------------------------------------------------------
+    herbal = {r['measure']: r['count'] for r in read_csv('interpretation/sukkot/herbal/summary.csv')}
+    species = [('Hadas', 'Myrtle', 'Three leaves from each node.', 'Hesed, Gevurah, Tiferet', im('f30r', (.0, .1, 1, .82), 700), 'Blades in threes, f30r', 'lead'),
+               ('Aravah', 'Willow', 'A long, smooth-edged leaf on a red stem.', 'Netzah and Hod', im('f17r', (.0, .2, 1, .92), 700), 'Narrow blades, f17r', 'lead'),
+               ('Lulav', 'Palm frond', 'A closed, upright shoot of the date palm.', 'Yesod', None, f'None among {herbal["Herbal panels screened"]} plant pages', 'open'),
+               ('Etrog', 'Citron', 'The fruit held apart from the bundle.', 'Malkhut, the Shekhinah', im('hub', (.3, .42, 1, 1), 700), 'Six streams into one vessel, f83r', 'lead')]
+    cards = ''
+    for heb, eng, rule, power, src, lead, kind in species:
+        pic = f'<div class="sp-img" style="background-image:url(\'{src}\')"></div>' if src else '<div class="sp-img none"><span>No candidate</span></div>'
+        cards += (f'<div class="sp">{pic}<div class="sp-h">{E(heb)}</div><div class="sp-e">{E(eng)}</div><p>{E(rule)}</p>'
+                  f'<div class="sp-s">{E(power)}</div>{chip(kind, lead)}</div>')
+    out.append(g.add('species', 'hypothesis', 'The plants of the festival', f'''
+      {head('The hypothesis · The plants', 'The plants of the festival', 'The best guess for the herbal: real or imagined forms of ritual plants, above all the Four Species of Sukkot. The Zohar gives each a divine power and speaks of “the Powers which are in charge of these plants”.', HY)}
+      <div class="sp-row">{cards}</div>
+      {stands('Leads, not identifications. No botanist has proposed citron, palm or myrtle for any Voynich plant, and f30r has been read as bogbean. Jewish art shows the four as a cut bundle with a fruit, and no page shows that. A search of the labels for the four Hebrew names found at most two under any one key.')}
+      {links(('All 129 herbal pages screened', REPO + 'interpretation/sukkot/herbal/README.md'), ('The four names tested', REPO + 'interpretation/sukkot/names/README.md'), ('Kabbalistic sources', REPO + 'interpretation/sukkot/sources.md'))}'''))
+
+    # The tests -------------------------------------------------------------
+    score = [('The zodiac is an ordered cycle of the signs', 'seen', None),
+             ('Most labels are words used once', 'seen', 'Measured'),
+             ('A roundel has thirteen rays', 'seen', None),
+             ('Groups of women share water', 'seen', None),
+             ('Hebrew fits the letter patterns', 'lead', None),
+             ('A bride is crowned after bathing', 'open', None),
+             ('The plants are the Four Species', 'open', None),
+             ('Hebrew names appear in the labels', 'fail', None)]
+    rows_html = ''.join(f'<div class="sc-row"><span>{E(t)}</span>{chip(kind, label)}</div>' for t, kind, label in score)
+    tests = [('Read a leaf nobody trained on', 'Fix the key first. Then produce one continuous Hebrew passage from an unused page, and have Hebrew readers judge it.'),
+             ('Follow one woman', 'Find the same bather washed, then dressed, then crowned. Two readers should mark her independently.'),
+             ('Name a second plant', 'A key that names one plant must name another, on a page chosen in advance.')]
+    tests_html = ''.join(f'<div class="ts"><div class="ts-n">{i + 1}</div><div><h4>{E(a)}</h4><p>{E(b)}</p></div></div>' for i, (a, b) in enumerate(tests))
+    out.append(g.add('tests', 'hypothesis', 'What would settle it', f'''
+      {head('The hypothesis', 'What would settle it', 'A good hypothesis says how it could fail. Here is the score so far, and the three results that would change it.', HY)}
+      <div class="two hy-two">
+        <div><h4 class="ch">The score so far</h4><div class="sc">{rows_html}</div></div>
+        <div><h4 class="ch">Three tests</h4>{tests_html}
+          <div class="rival"><b>The main rival</b><span>A practical handbook of plants, bathing and the stars explains the same pictures without a hidden language. A Jewish medical setting could be both at once.</span></div></div>
+      </div>
+      {links(('What would change each judgment', REPO + 'research/HANDOFF.md'), ('Competing explanations, ranked', REPO + 'interpretation/ranking/README.md'), ('The essay', REPO + 'research/hypothesis/essay.md'))}'''))
+    return out
+
+
 def build():
     pics = Pictures()
     rows = register()
@@ -253,27 +540,10 @@ def build():
       </div>
       <div class="cover-foot">Research notebook edition · 1 December 2026<span class="dot">·</span>Cover: folio 33v</div>''', 'dark'))
 
-    # 2 Contents ------------------------------------------------------------
-    thumbs = {
-        'book': pics.file(ROOT / 'publication/art/unfolded.jpg', (.0, .02, .5, .98), 'toc-book', 700),
-        'inside': pics.scan(20, (.38, .12, .98, .62), 'toc-inside', 700),
-        'writing': pics.scan(65, (.06, .04, .47, .22), 'toc-writing', 900),
-        'reading': pics.file(VS / 'zodiac/voynich-gemini.jpg', None, 'toc-reading', 700),
-        'between': pics.scan(187, (.0, .17, .4, .34), 'toc-between', 900),
-    }
-    starts = {'book': 'glance', 'inside': 'herbal', 'writing': 'line', 'reading': 'claims', 'between': 'edges'}
-    pages_of = {'book': '3–5', 'inside': '6–12', 'writing': '13–15', 'reading': '16–19', 'between': '20–22'}
-    cards = ''.join(f'''
-      <a class="toc-card" href="#{starts[k]}">
-        <div class="toc-img" style="background-image:url('{thumbs[k]}')"></div>
-        <div class="toc-n">{i + 1:02d}</div>
-        <div class="toc-t">{E(t)}</div>
-        <div class="toc-d">{E(d)}</div>
-        <div class="toc-p">Pages {pages_of[k]}</div>
-      </a>''' for i, (k, t, d) in enumerate(CHAPTERS))
+    # 2 Contents (filled in once every page has its number) -----------------
     out.append(g.add('contents', '', 'Contents', f'''
-      {head('Contents', 'Inside this guide', 'Five chapters move from the object itself to the questions still open. Every picture is a page of the manuscript unless its caption says otherwise.')}
-      <div class="toc">{cards}</div>'''))
+      {head('Contents', 'Inside this guide', 'Five chapters move from the object itself to the questions still open. A sixth sets out the hypothesis this notebook is testing. Every picture is a page of the manuscript unless its caption says otherwise.')}
+      <div class="toc">@@TOC@@</div>'''))
 
     # 3 At a glance ---------------------------------------------------------
     out.append(g.add('glance', 'book', 'At a glance', f'''
@@ -716,7 +986,10 @@ def build():
       </div>
       {links(('The matched-letter analysis', REPO + 'boundaries/matched-pairs/README.md'), ('Same-page ink comparison', REPO + 'lexicon/spacing/README.md'), ('Stroke measurements', REPO + 'boundaries/stroke-endpoints/README.md'), ('Gheuens’s survey data', 'https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/results'))}'''))
 
-    # 22 What is still open -------------------------------------------------
+    # The hypothesis chapter ------------------------------------------------
+    out += hypothesis(g, pics, rows, counts_by)
+
+    # Closing: what is still open -------------------------------------------
     open_q = [('What is the text?', 'A language, a cipher or a procedure that produces no message. There is still no reading.'),
               ('Where was it made?', 'Italian and German clues point different ways; one specialist calls it Alpine.'),
               ('One scribe or five?', 'Davis and Timm read the same handwriting differently.'),
@@ -731,11 +1004,33 @@ def build():
                ('Spacing study', 'Ink, readers and word order', REPO + 'spacing-study.pdf'),
                ('Research handoff', 'The next experiments', REPO + 'research/VISUAL-GUIDE.md')]
     ex = ''.join(f'<a class="ex" href="{u}"><b>{E(a)}</b><span>{E(b)}</span></a>' for a, b, u in explore)
-    out.append(g.add('open', 'between', 'What is still open', f'''
-      {head('Between the words', 'What is still open', 'Six centuries on, the basic questions remain. These are the ones the evidence could still settle.')}
+    out.append(g.add('open', '', 'What is still open', f'''
+      {head('Open questions', 'What is still open', 'Six centuries on, the basic questions remain. These are the ones the evidence could still settle.')}
       <div class="open-grid"><div class="oqs">{oq}</div><div class="explore"><h4>Explore further</h4>{ex}</div></div>
-      <div class="colophon">Manuscript images: Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University, from the Internet Archive facsimile; the unfolded zodiac sheet is Yale image 1006203. Comparison images are credited beside them. Set in Inter and JetBrains Mono. An AI-assisted research notebook; every figure traces to a table in the repository.</div>'''))
+      <div class="colophon">Manuscript images: Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University, from the Internet Archive facsimile; the unfolded zodiac sheet and the details in the hypothesis chapter are Yale’s own photographs. Comparison images are credited beside them. Set in Inter and JetBrains Mono. An AI-assisted research notebook; every figure traces to a table in the repository.</div>'''))
 
+    thumbs = {
+        'book': pics.file(ROOT / 'publication/art/unfolded.jpg', (.0, .02, .5, .98), 'toc-book', 700),
+        'inside': pics.scan(20, (.38, .12, .98, .62), 'toc-inside', 700),
+        'writing': pics.scan(65, (.06, .04, .47, .22), 'toc-writing', 900),
+        'reading': pics.file(VS / 'zodiac/voynich-gemini.jpg', None, 'toc-reading', 700),
+        'between': pics.scan(187, (.0, .17, .4, .34), 'toc-between', 900),
+        'hypothesis': pics.file(VS / 'hypothesis/crowned.jpg', (.08, .0, .78, 1), 'toc-hypothesis', 700),
+    }
+    span = {}
+    for n, (key, chapter, _) in enumerate(g.pages, 1):
+        if chapter:
+            first = span.setdefault(chapter, [n, n, key])
+            first[1] = n
+    cards = ''.join(f'''
+      <a class="toc-card" href="#{span[k][2]}">
+        <div class="toc-img" style="background-image:url('{thumbs[k]}')"></div>
+        <div class="toc-n">{i + 1:02d}</div>
+        <div class="toc-t">{E(t)}</div>
+        <div class="toc-d">{E(d)}</div>
+        <div class="toc-p">Pages {span[k][0]}–{span[k][1]}</div>
+      </a>''' for i, (k, t, d) in enumerate(CHAPTERS))
+    out[1] = out[1].replace('@@TOC@@', cards)
     pics.close()
     return g, out
 
@@ -797,13 +1092,13 @@ svg .evatick{font-family:Mono;font-size:15px;fill:#1d1d1f}
 .cover-foot .dot{margin:0 8px}
 
 /* contents */
-.toc{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:46px}
+.toc{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:40px}
 .toc-card{display:block;color:#1d1d1f;background:#f5f5f7;border-radius:18px;overflow:hidden;height:432px;position:relative}
-.toc-img{height:210px;background-size:cover;background-position:center}
-.toc-n{font-family:Display;font-weight:600;font-size:15px;color:#0071e3;padding:20px 22px 0}
-.toc-t{font-family:Display;font-weight:600;font-size:24px;letter-spacing:-.02em;line-height:1.12;padding:6px 22px 0;min-height:60px}
-.toc-d{font-size:14.5px;line-height:1.45;color:#6e6e73;padding:10px 22px 0}
-.toc-p{position:absolute;left:22px;bottom:18px;font-size:12.5px;color:#86868b}
+.toc-img{height:190px;background-size:cover;background-position:center}
+.toc-n{font-family:Display;font-weight:600;font-size:15px;color:#0071e3;padding:18px 18px 0}
+.toc-t{font-family:Display;font-weight:600;font-size:21px;letter-spacing:-.02em;line-height:1.14;padding:6px 18px 0;min-height:54px}
+.toc-d{font-size:13.5px;line-height:1.45;color:#6e6e73;padding:8px 18px 0}
+.toc-p{position:absolute;left:18px;bottom:16px;font-size:12.5px;color:#86868b}
 
 /* at a glance */
 .split{display:flex;gap:56px;height:680px}
@@ -949,6 +1244,122 @@ table.claims{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.
 .ex b{display:block;font-weight:600;font-size:14.5px;color:#0066cc}
 .ex span{font-size:12.5px;color:#6e6e73}
 .colophon{position:absolute;left:72px;right:72px;bottom:60px;font-size:11.5px;line-height:1.5;color:#86868b;border-top:1px solid #e8e8ed;padding-top:14px}
+
+/* hypothesis chapter */
+.chip{display:inline-block;font-size:11.5px;font-weight:600;line-height:1;padding:6px 10px;border-radius:20px;letter-spacing:0;white-space:nowrap}
+.chip.seen{color:#1E7B36;background:#E4F5E9}
+.chip.lead{color:#A85B00;background:#FDF1DD}
+.chip.open{color:#5F6368;background:#EEEEF0}
+.chip.fail{color:#C0362C;background:#FCE9E7}
+.chip.ctx{color:#3A3A9C;background:#EAEAFB}
+.dark .chip.seen{color:#6BE08F;background:rgba(52,199,89,.16)}
+.dark .chip.lead{color:#FFC466;background:rgba(255,159,10,.16)}
+.dark .chip.open{color:#C7C7CC;background:rgba(255,255,255,.12)}
+.stands{position:absolute;left:72px;right:72px;bottom:98px;display:flex;gap:18px;align-items:baseline;border-top:1px solid #e8e8ed;padding-top:14px}
+.stands b{font-size:12px;font-weight:600;color:#5E5CE6;white-space:nowrap;letter-spacing:.01em}
+.stands span{font-size:13.5px;line-height:1.5;color:#424245}
+.hy-two{margin-top:30px;gap:64px}
+.hy-big{font-family:Display;font-weight:600;font-size:76px;letter-spacing:-.04em;line-height:1;margin-bottom:10px}
+.hy-two h4.mt{margin-top:22px}
+.pt{display:flex;align-items:center;gap:16px}
+.pt-word{display:flex;gap:6px}
+.pt-l{font-family:Mono;font-size:24px;width:42px;height:50px;border-radius:10px;background:#f5f5f7;display:flex;align-items:center;justify-content:center}
+.pt-l.r{background:#EAEAFB;color:#3A3A9C}
+.pt-arrow{font-size:22px;color:#86868b}
+.pt-out{font-family:Display;font-weight:600;font-size:30px;letter-spacing:-.01em}
+.pt-note{margin-top:12px}
+.pe-wrap{margin-top:30px}
+.pe-band{height:30px;border-radius:10px 10px 0 0;background:#EAEAFB;display:flex;align-items:center;padding:0 16px}
+.pe-band span{font-size:12.5px;font-weight:600;color:#3A3A9C}
+.pe-row{display:grid;grid-template-columns:repeat(5,1fr)}
+.pe{padding:16px 18px 18px 16px;border-top:2px solid #5E5CE6;background:linear-gradient(#F6F6FE,#fff)}
+.pe-d{font-family:Display;font-weight:600;font-size:28px;letter-spacing:-.02em;white-space:nowrap}
+.pe p{font-size:13.5px;line-height:1.45;margin-top:6px;color:#424245}
+.hy-hero{height:420px;margin:-60px -72px 0;position:relative;overflow:hidden}
+.hy-hero img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.hy-open{display:grid;grid-template-columns:440px 1fr;gap:56px;margin-top:44px}
+.hy-open h2{font-size:64px;color:#f5f5f7;line-height:1.02}
+.hy-open .lede{margin-top:6px;font-size:21px;color:#d2d2d7}
+.hy-note{margin-top:18px;font-size:14.5px;color:#86868b}
+.rd-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:34px}
+.rd-img{height:150px;border-radius:12px;background-size:cover;background-position:center}
+.rd-card p{font-size:13px;line-height:1.45;color:#424245;margin-top:6px}
+.rd-foot{display:flex;gap:14px;align-items:center;margin-top:30px;font-size:13.5px;color:#6e6e73}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
+.five-card{display:block;background:#f5f5f7;border-radius:18px;padding:20px 20px 22px;height:318px;color:#1d1d1f;position:relative}
+.five-n{font-size:13px;font-weight:600;color:#5E5CE6}
+.five-v{font-family:Display;font-weight:600;font-size:40px;letter-spacing:-.03em;line-height:1.05;margin-top:10px;white-space:nowrap}
+.five-t{font-weight:600;font-size:16px;margin-top:10px;letter-spacing:-.01em}
+.five-card p{font-size:13.5px;line-height:1.5;color:#6e6e73;margin-top:6px}
+.five-card .chip{position:absolute;left:20px;bottom:20px}
+.five-story{display:flex;justify-content:space-between;align-items:center;margin-top:18px;background:#5E5CE6;color:#fff;border-radius:18px;padding:20px 26px}
+.five-story b{font-weight:600;font-size:17px;letter-spacing:-.01em}
+.five-story span{font-size:15px;opacity:.92}
+.five-story span::after{content:'\00a0›'}
+.hy-cols{margin-top:26px}
+.hy-cols p{font-size:14.5px}
+.hy-fig img{height:270px}
+.zo-row{display:grid;grid-template-columns:repeat(12,1fr);gap:8px;margin-top:28px}
+.zo{text-align:center}
+.zo-img{width:80px;height:80px;border-radius:50%;margin:0 auto 10px;background-size:cover;background-position:center}
+.zo-img.lost{border:1.5px dashed #c7c7cc;display:flex;align-items:center;justify-content:center}
+.zo-img.lost span{font-size:11.5px;color:#86868b}
+.zo b{display:block;font-size:12.5px;font-weight:600;letter-spacing:-.01em}
+.zo span{display:block;font-size:12px;color:#6e6e73}
+.zo-n{font-size:12px;font-weight:600;margin-top:4px;font-feature-settings:'tnum'}
+.zo-n.match{color:#1E8E3E}.zo-n.miss{color:#C26A00}.zo-n.vary{color:#8e8e93}
+.zo-f{font-size:11px;font-weight:600;color:#5E5CE6;height:16px;margin-top:2px}
+.zo-key{margin-top:10px;text-align:center}
+.zo-notes{margin-top:16px}
+.sy{display:grid;grid-template-columns:360px 1fr;gap:48px;margin-top:26px}
+.sy-rose{position:relative}
+.sy-rose img{width:360px;height:348px;object-fit:cover;border-radius:16px;display:block}
+.sy-n{position:absolute;left:16px;top:10px;font-family:Display;font-weight:600;font-size:64px;letter-spacing:-.04em;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.sy-cap{font-size:12.5px;color:#86868b;margin-top:8px}
+blockquote{font-family:Display;font-weight:600;font-size:23px;line-height:1.3;letter-spacing:-.018em;color:#1d1d1f}
+blockquote cite{display:block;font-family:Inter;font-style:normal;font-weight:400;font-size:13px;color:#86868b;letter-spacing:0;margin-top:10px}
+.sy-three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.sy-mini{height:128px;border-radius:12px;background-size:cover;background-position:center;background-color:#f5f5f7}
+.sy-mini.tree{display:flex;align-items:center;justify-content:center}
+.sy-mini.tree svg{height:118px;width:auto}
+.sy-three b{display:block;font-size:14px;font-weight:600;margin-top:10px}
+.sy-three span{display:block;font-size:12.5px;line-height:1.45;color:#6e6e73;margin-top:2px}
+.dark .lede{max-width:900px}
+.beats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.beat-img{height:240px;border-radius:14px;background-size:cover;background-position:center}
+.beat h4{color:#f5f5f7;margin-top:16px}
+.narrow .sec-main{width:400px}
+.narrow footer{left:456px}
+.scns{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;column-gap:36px;border-top:1px solid #2c2c2e}
+.scn{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #2c2c2e}
+.scn-n{flex:none;width:26px;height:26px;border-radius:50%;background:#5E5CE6;color:#fff;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.scn h4{color:#f5f5f7;margin-bottom:2px}
+.scn p{font-size:14px;line-height:1.45;color:#c7c7cc}
+.scn span{font-size:12px;color:#86868b}
+.themes{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;margin-top:22px}
+.themes h4{color:#9B99FF;font-size:14px}
+.themes p{font-size:14px;color:#c7c7cc}
+.scn-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.beat p{font-size:13.5px;margin-bottom:12px}
+.story-foot{position:absolute;left:72px;right:72px;bottom:98px;font-size:14px;color:#c7c7cc}
+.sp-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.sp{background:#f5f5f7;border-radius:18px;overflow:hidden;height:348px;padding-bottom:18px}
+.sp-img{height:144px;background-size:cover;background-position:center}
+.sp-img.none{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,#f5f5f7 0 10px,#ececf0 10px 20px)}
+.sp-img.none span{font-size:13px;color:#86868b}
+.sp-h{font-family:Display;font-weight:600;font-size:24px;letter-spacing:-.02em;padding:16px 20px 0}
+.sp-e{font-size:13px;color:#86868b;padding:0 20px}
+.sp p{font-size:13.5px;line-height:1.45;padding:8px 20px 0;color:#424245}
+.sp-s{font-size:12.5px;font-weight:600;color:#5E5CE6;padding:6px 20px 12px}
+.sp .chip{margin-left:20px}
+.sc{margin-top:6px}
+.sc-row{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #e8e8ed;font-size:14.5px}
+.ts{display:flex;gap:14px;margin-top:14px}
+.ts-n{flex:none;width:26px;height:26px;border-radius:50%;background:#5E5CE6;color:#fff;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.ts p{font-size:14px}
+.rival{background:#f5f5f7;border-radius:14px;padding:14px 18px;margin-top:18px}
+.rival b{display:block;font-size:13.5px;font-weight:600}
+.rival span{font-size:13.5px;line-height:1.5;color:#424245}
 '''
 
 
