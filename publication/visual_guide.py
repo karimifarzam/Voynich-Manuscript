@@ -256,7 +256,7 @@ def stands(text):
 
 
 def hypothesis(g, pics, rows, counts_by):
-    """The hypothesis chapter: the proposal, five lines of evidence, the story, the plants, the tests."""
+    """The hypothesis chapter: the proposal, six lines of evidence, the story, the plants, the tests."""
     out = []
     H = VS / 'hypothesis'
 
@@ -264,7 +264,7 @@ def hypothesis(g, pics, rows, counts_by):
         return pics.file(H / f'{name}.jpg', box, f'hy-{name}' + ('' if box is None else '-c'), side)
 
     def ev(n, title, lede):
-        return head(f'The hypothesis · Evidence {n} of 5', title, lede, HY)
+        return head(f'The hypothesis · Evidence {n} of 6', title, lede, HY)
 
     # Opener ----------------------------------------------------------------
     out.append(g.add('hypothesis', 'hypothesis', 'A book for the Bride', f'''
@@ -294,7 +294,7 @@ def hypothesis(g, pics, rows, counts_by):
       <div class="rd-foot">{chip('lead', 'A reading, not a translation')}<span>No word of the text has been read. The mapping rests on the pictures and on dated Jewish texts that join the same subjects.</span></div>
       {links(('The hypothesis and its four evidence reviews', REPO + 'research/hypothesis/README.md'), ('Plants, stars and women in the sources', REPO + 'interpretation/sukkot/README.md'))}'''))
 
-    # Five lines of evidence ------------------------------------------------
+    # Six lines of evidence -------------------------------------------------
     census = {(r['edition'], r['doubtful_spaces'], r['subset']): r for r in read_csv('corpus/label-census.csv')}
     al, lab, herb = (census['ZL', 'split', k] for k in ('all', 'labels', 'herbal_paragraphs'))
     once_all = int(al['singletons_in_subset']) / int(al['distinct_types'])
@@ -304,11 +304,12 @@ def hypothesis(g, pics, rows, counts_by):
             ('1409–34', 'A reason to hide', 'Jewish books were examined, banned and seized while the parchment was being made. Kabbalah also guarded its own secrets.', 'ctx', 'Context, not proof', 'ev-hide'),
             (f'{once_all:.0%}', 'Words used once', f'Two-thirds of the distinct words occur exactly once. So do {once_lab:.0%} of label spellings.', 'seen', 'Measured', 'ev-labels'),
             ('10 of 12', 'A zodiac calendar', 'Ten signs survive and two fall on a lost leaf. Libra’s thirty figures match the thirty days of Tishri.', 'lead', 'Partly matches', 'ev-zodiac'),
-            ('13', 'Mystical symbols', 'A roundel has thirteen blue rays, the number of petals on the rose that opens the Zohar.', 'lead', 'One number matches', 'ev-symbols')]
+            ('13', 'Mystical symbols', 'A roundel has thirteen blue rays, the number of petals on the rose that opens the Zohar.', 'lead', 'One number matches', 'ev-symbols'),
+            ('2 pools', 'A ritual bath', 'Jewish law describes an upper and a lower pool joined by a pipe. Four bathing pages draw exactly that.', 'seen', 'Layout matches', 'ev-pools')]
     cards = ''.join(f'''<a class="five-card" href="#{key}"><div class="five-n">{i + 1}</div><div class="five-v">{E(v)}</div>
         <div class="five-t">{E(t)}</div><p>{E(d)}</p>{chip(kind, label)}</a>''' for i, (v, t, d, kind, label, key) in enumerate(five))
-    out.append(g.add('five', 'hypothesis', 'Five lines of evidence', f'''
-      {head('The hypothesis', 'Five lines of evidence', 'None settles the question alone. The case is that five independent observations point the same way.', HY)}
+    out.append(g.add('five', 'hypothesis', 'Six lines of evidence', f'''
+      {head('The hypothesis', 'Six lines of evidence', 'None settles the question alone. The case is that six independent observations point the same way.', HY)}
       <div class="five">{cards}</div>
       <a class="five-story" href="#story"><b>And one story that would tie them together</b><span>The Zohar’s bride and her attendants at a fragrant spring</span></a>'''))
 
@@ -449,6 +450,42 @@ def hypothesis(g, pics, rows, counts_by):
       {stands(f'Only the number matches the rose: the Zohar’s red and white and its five leaves are absent, and a nearby roundel has {spell(rays["R6"])} rays. The rose passage opens the printed Zohar of 1558; its place in earlier copies is not known. Tests of the 72 divine names and of ordered Jewish name lists against the wheel labels did no better than chance.')}
       {links(('The rose and the thirteen rays', REPO + 'interpretation/jewish-mysticism/rose/README.md'), ('Name lists tested on the wheels', REPO + 'interpretation/celestial-lists/README.md'), ('Symbols, sources and tests', REPO + 'research/hypothesis/stars-and-symbols.md'))}'''))
 
+    # 6 Two pools and a pipe ------------------------------------------------
+    two = read_csv('research/visual-sources/hypothesis/two-pools.csv')
+    with_channel = sum(r['channel_between_pools'] == 'one' for r in two)
+    law = svg(190, 496, ''.join([
+        '<rect x="14" y="54" width="162" height="92" rx="20" fill="#DCEEF9" stroke="#4F9BD0" stroke-width="2"/>',
+        '<path d="M30 84 q10 -7 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#4F9BD0" stroke-width="1.5"/>',
+        '<text x="95" y="116" text-anchor="middle" class="tick" fill="#2F6F9F">rain or spring water</text>',
+        '<path d="M134 146 C134 200 150 220 150 262 C150 300 134 316 134 340" fill="none" stroke="#4F9BD0" stroke-width="9" stroke-linecap="round"/>',
+        '<path d="M134 146 C134 200 150 220 150 262 C150 300 134 316 134 340" fill="none" stroke="#DCEEF9" stroke-width="5" stroke-linecap="round"/>',
+        '<rect x="14" y="340" width="162" height="92" rx="20" fill="#DCEEF9" stroke="#4F9BD0" stroke-width="2"/>',
+        '<path d="M30 370 q10 -7 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#4F9BD0" stroke-width="1.5"/>',
+        '<text x="95" y="398" text-anchor="middle" class="tick" fill="#2F6F9F">valid once the</text>',
+        '<text x="95" y="413" text-anchor="middle" class="tick" fill="#2F6F9F">waters touch</text>']))
+    labels = ''.join(f'<div class="tp-l" style="top:{t}%"><b>{E(a)}</b><span>{E(b)}</span></div>'
+                     for t, a, b in ((20, 'Upper pool', 'seven bathers'), (50, 'One pipe', 'a single channel'), (78, 'Lower pool', 'eight bathers')))
+    thumbs = ''.join(
+        f'<div class="tp-t"><div style="background-image:url(\'{im("tp-" + r["folio"], None, 420)}\')"></div><b>{E(r["folio"])}</b>'
+        f'<span class="{"ok" if r["channel_between_pools"] == "one" else "no"}">{"one channel" if r["channel_between_pools"] == "one" else "unclear"}</span></div>'
+        for r in two)
+    out.append(g.add('ev-pools', 'hypothesis', 'Two pools and a pipe', f'''
+      <div class="tp-wrap">
+        <div class="tp" id="tp-plate">
+          <div class="tp-col"><div class="tp-h">What the page shows</div><div class="tp-photo"><img src="{im('two-pools')}" alt=""><div class="main-cap">Folio 78r</div></div></div>
+          <div class="tp-mid">{labels}</div>
+          <div class="tp-col"><div class="tp-h">What the law describes</div>{law}</div>
+        </div>
+        <div class="tp-text">
+          {ev(6, 'Two pools and a pipe', 'A Jewish ritual bath must be filled by rain or a spring, never by water carried in vessels. The Mishnah lets a second pool be made valid by joining it to the first with “a pipe of earthenware or of lead”, so that the waters touch.')}
+          <h4 class="ch tp-ch">Five pages, one layout</h4>
+          <div class="tp-strip">{thumbs}</div>
+          <p class="tp-q">A Kabbalistic text copied in 1437 says that after a woman’s immersion “the king bestows influence upon her, and all of this alludes to the female” above.</p>
+        </div>
+      </div>
+      {stands(f'{spell(with_channel).capitalize()} of the five two-pool pages show the single channel. But the law concerns the water, with nobody in the pools. Ritual baths built at the time were single pools entered alone, and ordinary bathhouses had adjoining pools too.')}
+      {links(('Mishnah Mikvaot 6:8', 'https://www.sefaria.org/Mishnah_Mikvaot.6.8'), ('The five pages, one by one', REPO + 'research/visual-sources/hypothesis/two-pools.csv'), ('Pools, immersion and the 1437 text', REPO + 'reports/Voynich%20Jewish%20handbook%20new%20evidence.md'))}'''))
+
     # The story, as the Zohar tells it --------------------------------------
     scenes = [('The vigil', 'On the night the Bride is joined to her Husband, Rabbi Shimon and his companions stay awake and study.', 'Zohar 1:8a'),
               ('The adornments', 'Their study is her dress: “these are her adornments and her finery.” She and her maidens stand over them.', 'Zohar 1:8a'),
@@ -473,7 +510,7 @@ def hypothesis(g, pics, rows, counts_by):
 
     # The story on the page -------------------------------------------------
     shared = Counter(r['group_in_shared_water'] for r in read_csv('interpretation/feminine/pools/observations.csv'))
-    beats = [(im('pools', (0, 0, 1, .5), 800), 'Two pools joined by a pipe', 'The Mishnah lets an upper and a lower ritual pool be joined by a pipe.', 'seen', 'Two basins, one connector: five pages'),
+    beats = [(im('pools', (0, 0, 1, .36), 800), 'A place of welling waters', 'Pipes feed two linked pools.', 'seen', 'Folio 78r'),
              (im('pool-upper'), 'The bride and her maidens', 'Women share the water, page after page.', 'seen', f'{shared["yes"]} of {sum(shared.values())} bathing pages'),
              (im('crowned'), 'Crowned', 'One bather wears a crown, beside a pouring pipe.', 'lead', 'Folio 80r'),
              (im('reach'), 'An attendant’s hand', 'A figure reaches toward another’s head.', 'open', 'Folio 80r. No handover of a crown seen')]
@@ -485,37 +522,95 @@ def hypothesis(g, pics, rows, counts_by):
       <p class="lede">The bathing section shows what the passage describes: flowing water, a company of women, a crown. It does not yet show the sequence.</p>
       <div class="beats">{tiles}</div>
       <div class="story-foot">
-        <div><b>From a bath to the Shekhinah</b><span>A Kabbalistic text copied in 1437 says that after a woman’s immersion “the king bestows influence upon her, and all of this alludes to the female” above.</span></div>
-        <div><b>Still missing</b><span>One woman who can be followed from the water to the crown. The pool law concerns water, not bathers, and ritual baths of the time were single pools entered alone. In the Zohar the maidens stand for scholars.</span></div>
+        <div><b>Still missing</b><span>One woman who can be followed from the water to the crown.</span></div>
+        <div><b>Keep in mind</b><span>In the Zohar the maidens stand for scholars, and the scene is one sentence of a parable about study.</span></div>
       </div>
-      {links(('All nineteen bathing pages, gesture by gesture', REPO + 'interpretation/feminine/pools/README.md'), ('Pools, immersion and the 1437 text', REPO + 'reports/Voynich%20Jewish%20handbook%20new%20evidence.md'), ('Bridal, ritual and medical readings compared', REPO + 'research/hypothesis/ritual-and-purpose.md'))}''', 'dark'))
+      {links(('All nineteen bathing pages, gesture by gesture', REPO + 'interpretation/feminine/pools/README.md'), ('Bridal, ritual and medical readings compared', REPO + 'research/hypothesis/ritual-and-purpose.md'))}''', 'dark'))
 
     # The plants ------------------------------------------------------------
     herbal = {r['measure']: r['count'] for r in read_csv('interpretation/sukkot/herbal/summary.csv')}
-    species = [('Hadas', 'Myrtle', 'Three leaves from each node.', 'Hesed, Gevurah, Tiferet', im('f30r', (.0, .1, 1, .82), 700), 'Blades in threes, f30r', 'lead'),
-               ('Aravah', 'Willow', 'A long, smooth-edged leaf on a red stem.', 'Netzah and Hod', im('f17r', (.0, .2, 1, .92), 700), 'Narrow blades, f17r', 'lead'),
-               ('Lulav', 'Palm frond', 'A closed, upright shoot of the date palm.', 'Yesod', None, f'None among {herbal["Herbal panels screened"]} plant pages', 'open'),
-               ('Etrog', 'Citron', 'The fruit held apart from the bundle.', 'Malkhut, the Shekhinah', im('hub', (.3, .42, 1, 1), 700), 'Six streams into one vessel, f83r', 'lead')]
-    cards = ''
-    for heb, eng, rule, power, src, lead, kind in species:
-        pic = f'<div class="sp-img" style="background-image:url(\'{src}\')"></div>' if src else '<div class="sp-img none"><span>No candidate</span></div>'
-        cards += (f'<div class="sp">{pic}<div class="sp-h">{E(heb)}</div><div class="sp-e">{E(eng)}</div><p>{E(rule)}</p>'
-                  f'<div class="sp-s">{E(power)}</div>{chip(kind, lead)}</div>')
-    out.append(g.add('species', 'hypothesis', 'The plants of the festival', f'''
-      {head('The hypothesis · The plants', 'The plants of the festival', 'The best guess for the herbal: real or imagined forms of ritual plants, above all the Four Species of Sukkot. The Zohar gives each a divine power and speaks of “the Powers which are in charge of these plants”.', HY)}
-      <div class="sp-row">{cards}</div>
-      {stands('Leads, not identifications. No botanist has proposed citron, palm or myrtle for any Voynich plant, and f30r has been read as bogbean. Jewish art shows the four as a cut bundle with a fruit, and no page shows that. A search of the labels for the four Hebrew names found at most two under any one key.')}
-      {links(('All 129 herbal pages screened', REPO + 'interpretation/sukkot/herbal/README.md'), ('The four names tested', REPO + 'interpretation/sukkot/names/README.md'), ('Kabbalistic sources', REPO + 'interpretation/sukkot/sources.md'))}'''))
+    parts = ''.join(f'<div class="gd-l" style="top:{t}%"><b>{E(a)}</b><span>{b}</span></div>' for t, a, b in (
+        (11, 'Fruit', '“each branch produces<br>fruit after its kind”'),
+        (43, 'Branches and leaves', 'the other holy names,<br>“drawn from the trunk”'),
+        (74, 'Trunk', 'God’s four-letter name'),
+        (94, 'Root', 'the highest name,<br>the source')))
+    ideas = ''.join(f'<div class="gd-i"><h4>{E(a)}</h4><p>{E(q)}</p><span>{E(src)}</span></div>' for a, q, src in (
+        ('The divine powers are a tree', '“The powers of the Holy One … resemble a tree”, and it bears fruit “by means of the waters”.', 'Bahir §119 · Provence, about 1180'),
+        ('The Shekhinah is the garden', '“We establish greenery and put walls around it, drawing water into it … and bringing forth all kinds of plants.”', 'Ezra of Gerona on Song of Songs 4:12 · Catalonia, before 1245'),
+        ('Every herb has a power above', '“Every kind of herb has its counterpart above.”', 'Zohar II 15b · Castile, 1280s'),
+        ('And the knowledge is hidden', '“The Holy One has purposely hidden this wisdom from men.”', 'Zohar II 80b')))
+    out.append(g.add('garden', 'hypothesis', 'A locked garden', f'''
+      <div class="gd-wrap">
+        <div class="gd" id="gd-plate">
+          <div class="gd-h">Gikatilla’s tree of divine names, about 1290, on a Voynich plant</div>
+          <div class="gd-row">
+            <div class="gd-photo"><img src="{im('garden-f2r')}" alt=""><div class="main-cap">Folio 2r</div></div>
+            <div class="gd-mid">{parts}</div>
+          </div>
+        </div>
+        <div class="gd-text">
+          {head('The hypothesis · The plants', 'A locked garden', 'The Song of Songs calls the bride “a garden locked, a fountain sealed”. Kabbalists read that garden as the Shekhinah, and its plants as the powers that flow into her.', HY)}
+          <div class="gd-ideas">{ideas}</div>
+        </div>
+      </div>
+      {stands(f'This gives a mystical book a reason to hold a garden, and to keep it locked. It names no plant, and any plant can be read this way. The texts count their plantings: one tree, six cedars, ten powers. The manuscript draws {herbal["Herbal panels screened"]}. Kabbalah’s own books carry diagrams, never plant portraits.')}
+      {links(('Mayse, Gardens of the Spirit', 'https://shc.stanford.edu/arcade/publications/dibur/unusual-gardens-towards-poetics-cultivated-earth/gardens-spirit-land-text'), ('Sources on plants in Kabbalah', REPO + 'research_notes/Voynich%20plants%20as%20a%20Kabbalistic%20garden/kabbalah_plants_and_sefirot.md'), ('What kind of plant the theology predicts', REPO + 'interpretation/sukkot/plant-growth.md'))}'''))
+
+    # The ten powers drawn as the usual tree, coloured by the plant each group is given.
+    node = {'Keter': (150, 34), 'Hokhmah': (240, 86), 'Binah': (60, 86), 'Hesed': (240, 186), 'Gevurah': (60, 186),
+            'Tiferet': (150, 236), 'Netzah': (240, 326), 'Hod': (60, 326), 'Yesod': (150, 372), 'Malkhut': (150, 456)}
+    tint = {'Keter': 'w', 'Hokhmah': 'w', 'Binah': 'w', 'Hesed': 'm', 'Gevurah': 'm', 'Tiferet': 'm',
+            'Netzah': 'a', 'Hod': 'a', 'Yesod': 'p', 'Malkhut': 's'}
+    paint = {'w': ('#E3F0FA', '#4F9BD0'), 'm': ('#DDF0E0', '#3E9B58'), 'a': ('#EEF3D6', '#9AAE3C'),
+             'p': ('#F6EBCF', '#C59B2E'), 's': ('#ECEBFF', HY)}
+    paths = ('Keter Hokhmah', 'Keter Binah', 'Hokhmah Binah', 'Hokhmah Hesed', 'Binah Gevurah', 'Hesed Gevurah',
+             'Keter Tiferet', 'Hesed Tiferet', 'Gevurah Tiferet', 'Hesed Netzah', 'Gevurah Hod', 'Netzah Hod',
+             'Tiferet Netzah', 'Tiferet Hod', 'Tiferet Yesod', 'Netzah Yesod', 'Hod Yesod', 'Yesod Malkhut')
+    tree = ''.join(f'<line x1="{node[a][0]}" y1="{node[a][1]}" x2="{node[b][0]}" y2="{node[b][1]}" stroke="#d2d2d7" stroke-width="1.5"/>'
+                   for a, b in (pair.split() for pair in paths))
+    tree += ''.join(f'<circle cx="{x}" cy="{y}" r="27" fill="{paint[tint[name]][0]}" stroke="{paint[tint[name]][1]}" stroke-width="2"/>'
+                    f'<text x="{x}" y="{y + 3.5}" text-anchor="middle" class="sf">{name}</text>' for name, (x, y) in node.items())
+    groups = ''.join(f'<div class="sf-l" style="top:{t}%"><i style="background:{paint[k][1]}"></i><b>{E(a)}</b><span>{E(b)}</span></div>' for t, k, a, b in (
+        (17, 'w', 'The spring', '“flowing forth from Eden”'),
+        (42, 'm', 'Myrtle', 'three branches'),
+        (65, 'a', 'Willow', 'two branches'),
+        (75, 'p', 'Palm frond', 'one'),
+        (92, 's', 'Citron, rose, orchard', 'the Shekhinah: the garden itself')))
+    species = [('Myrtle', 'Three leaves from each node.', im('f30r', (.0, .1, 1, .82), 400), 'Blades in threes, f30r', 'lead'),
+               ('Willow', 'A long, smooth-edged leaf on a red stem.', im('f17r', (.0, .2, 1, .92), 400), 'Narrow blades, f17r', 'lead'),
+               ('Palm frond', 'A closed, upright shoot of the date palm.', None, f'None among {herbal["Herbal panels screened"]} plant pages', 'open'),
+               ('Citron', 'A fruit held apart from the bundle.', None, 'No candidate', 'open'),
+               ('Rose', 'Thirteen petals around the Assembly of Israel.', im('rose-13', None, 400), 'Thirteen rays on a roundel', 'lead'),
+               ('Apple, nut, cedar, hyssop', 'Each given a meaning in the Zohar.', None, 'Not yet looked for', 'ctx')]
+    sought = ''
+    for name, rule, src, lead, kind in species:
+        pic = f'<div class="sk-img" style="background-image:url(\'{src}\')"></div>' if src else '<div class="sk-img none"></div>'
+        sought += f'<div class="sk">{pic}<div><b>{E(name)}</b><span>{E(rule)}</span></div>{chip(kind, lead)}</div>'
+    out.append(g.add('species', 'hypothesis', 'Ten powers and their plants', f'''
+      <div class="gd-wrap">
+        <div class="gd">
+          <div class="gd-h">The ten divine powers, and the plants Kabbalah gives them</div>
+          <div class="gd-row">{svg(300, 496, tree, 'sf-tree')}<div class="gd-mid">{groups}</div></div>
+        </div>
+        <div class="gd-text">
+          {head('The hypothesis · The plants', 'Ten powers and their plants', 'Kabbalah gives about sixteen plants a meaning of their own. Only the Four Species of Sukkot get a full scheme: together they take seven of the ten powers. The rose and the orchard stand for the last, the Shekhinah.', HY)}
+          <h4 class="ch tp-ch">Looked for on the page</h4>
+          <div class="sk-list">{sought}</div>
+        </div>
+      </div>
+      {stands(f'Leads, not identifications. Most of the plants the texts name are trees. The manuscript draws {herbal["Herbal panels screened"]} plants, and they look like herbs. No botanist has proposed citron, palm or myrtle for any of them, and f30r has been read as bogbean. Jewish art shows the four species as a cut bundle with a fruit, and no page does.')}
+      {links(('All 129 herbal pages screened', REPO + 'interpretation/sukkot/herbal/README.md'), ('The four names tested', REPO + 'interpretation/sukkot/names/README.md'), ('Every named plant, with its source', REPO + 'research_notes/Voynich%20plants%20as%20a%20Kabbalistic%20garden/kabbalah_plants_and_sefirot.md'))}'''))
 
     # The tests -------------------------------------------------------------
     score = [('The zodiac is an ordered cycle of the signs', 'seen', None),
              ('Most labels are words used once', 'seen', 'Measured'),
              ('A roundel has thirteen rays', 'seen', None),
              ('Groups of women share water', 'seen', None),
+             ('Two pools are joined by one channel', 'seen', None),
              ('Word shapes rank closest to Hebrew', 'seen', None),
              ('A continuous Hebrew passage', 'open', None),
              ('A bride is crowned after bathing', 'open', None),
-             ('The plants are the Four Species', 'open', None),
+             ('A plant is identified', 'open', None),
              ('Hebrew names appear in the labels', 'fail', None)]
     rows_html = ''.join(f'<div class="sc-row"><span>{E(t)}</span>{chip(kind, label)}</div>' for t, kind, label in score)
     tests = [('Read a leaf nobody trained on', 'Fix the key first. Then produce one continuous Hebrew passage from an unused page, and have Hebrew readers judge it.'),
@@ -1274,6 +1369,61 @@ table.claims{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.
 .hy-two{margin-top:30px;gap:64px}
 .hy-big{font-family:Display;font-weight:600;font-size:76px;letter-spacing:-.04em;line-height:1;margin-bottom:10px}
 .hy-two h4.mt{margin-top:22px}
+.tp-wrap{display:flex;gap:52px}
+.tp{display:flex;flex:none;width:606px;height:520px}
+.tp-col{flex:none}
+.tp-h{font-size:12.5px;font-weight:600;color:#86868b;height:24px}
+.tp-photo{position:relative;width:306px;height:496px}
+.tp-photo img{width:306px;height:496px;object-fit:cover;border-radius:14px;display:block}
+.tp-mid{position:relative;flex:1;margin-top:24px}
+.tp-l{position:absolute;left:0;right:0;transform:translateY(-50%);text-align:center}
+.tp-l::before,.tp-l::after{content:'';position:absolute;top:9px;width:11px;height:1.5px;background:#1d1d1f}
+.tp-l::before{left:2px}.tp-l::after{right:2px}
+.tp-l b{display:block;font-size:13px;font-weight:600}
+.tp-l span{display:block;font-size:11.5px;color:#86868b}
+.tp-text{flex:1;padding-top:0}
+.tp-text h2{font-size:44px}
+.tp-text .lede{font-size:17.5px;margin-top:12px}
+.tp-ch{margin-top:22px;font-size:15px}
+.tp-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:8px}
+.tp-t div{height:128px;border-radius:10px;background-size:cover;background-position:50% 30%}
+.tp-t b{display:block;font-size:12px;font-weight:600;margin-top:6px}
+.tp-t span{display:block;font-size:11.5px}
+.tp-t .ok{color:#1E7B36}.tp-t .no{color:#86868b}
+.tp-q{font-size:15px;line-height:1.5;margin-top:18px;padding-top:16px;border-top:1px solid #e8e8ed;color:#424245}
+.gd-wrap{display:flex;gap:44px}
+.gd{flex:none;width:500px;height:520px}
+.gd-h{font-size:12.5px;font-weight:600;color:#86868b;height:24px}
+.gd-row{display:flex;height:496px}
+.gd-photo{position:relative;flex:none;width:313px;height:496px}
+.gd-photo img{width:313px;height:496px;object-fit:cover;border-radius:14px;display:block}
+.gd-mid{position:relative;flex:1}
+.gd-l{position:absolute;left:0;right:0;transform:translateY(-50%);padding-left:34px}
+.gd-l::before{content:'';position:absolute;left:6px;top:9px;width:20px;height:1.5px;background:#5E5CE6}
+.gd-l b{display:block;font-size:14px;font-weight:600}
+.gd-l span{display:block;font-size:12px;line-height:1.35;color:#6e6e73;margin-top:1px}
+.gd-text{flex:1}
+.gd-text h2{font-size:44px}
+.gd-text .lede{font-size:17px;margin-top:12px}
+.gd-ideas{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px;margin-top:22px}
+.gd-i{border-top:1px solid #e8e8ed;padding-top:12px}
+.gd-i h4{font-size:14.5px;font-weight:600;letter-spacing:-.01em;color:#5E5CE6}
+.gd-i p{font-size:14px;line-height:1.45;color:#1d1d1f;margin-top:5px}
+.gd-i span{display:block;font-size:11.5px;color:#86868b;margin-top:6px}
+.sf-tree{flex:none}
+.sf{font-family:Inter;font-size:9.5px;font-weight:600;fill:#1d1d1f}
+.sf-l{position:absolute;left:0;right:0;transform:translateY(-50%);padding-left:30px}
+.sf-l i{position:absolute;left:10px;top:5px;width:10px;height:10px;border-radius:50%}
+.sf-l b{display:block;font-size:14px;font-weight:600}
+.sf-l span{display:block;font-size:12px;line-height:1.35;color:#6e6e73;margin-top:1px}
+.sk-list{margin-top:6px}
+.sk{display:flex;align-items:center;gap:14px;padding:7px 0;border-top:1px solid #e8e8ed}
+.sk:first-child{border-top:0}
+.sk-img{flex:none;width:44px;height:44px;border-radius:10px;background-size:cover;background-position:center}
+.sk-img.none{background:repeating-linear-gradient(135deg,#f5f5f7 0 6px,#ececf0 6px 12px)}
+.sk>div:nth-child(2){flex:1}
+.sk b{display:block;font-size:14.5px;font-weight:600;letter-spacing:-.01em}
+.sk span:not(.chip){display:block;font-size:12.5px;color:#6e6e73;margin-top:1px}
 .rr{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #e8e8ed;font-size:14px}
 .rr > div{display:flex;gap:6px}
 .rk{display:inline-block;min-width:44px;text-align:center;font-size:12.5px;font-weight:600;padding:5px 0;border-radius:8px;background:#f5f5f7;color:#424245;font-feature-settings:'tnum'}
@@ -1304,14 +1454,14 @@ table.claims{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.
 .rd-img{height:150px;border-radius:12px;background-size:cover;background-position:center}
 .rd-card p{font-size:13px;line-height:1.45;color:#424245;margin-top:6px}
 .rd-foot{display:flex;gap:14px;align-items:center;margin-top:30px;font-size:13.5px;color:#6e6e73}
-.five{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
-.five-card{display:block;background:#f5f5f7;border-radius:18px;padding:20px 20px 22px;height:318px;color:#1d1d1f;position:relative}
-.five-n{font-size:13px;font-weight:600;color:#5E5CE6}
-.five-v{font-family:Display;font-weight:600;font-size:40px;letter-spacing:-.03em;line-height:1.05;margin-top:10px;white-space:nowrap}
-.five-t{font-weight:600;font-size:16px;margin-top:10px;letter-spacing:-.01em}
-.five-card p{font-size:13.5px;line-height:1.5;color:#6e6e73;margin-top:6px}
-.five-card .chip{position:absolute;left:20px;bottom:20px}
-.five-story{display:flex;justify-content:space-between;align-items:center;margin-top:18px;background:#5E5CE6;color:#fff;border-radius:18px;padding:20px 26px}
+.five{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.five-card{display:block;background:#f5f5f7;border-radius:18px;padding:18px 22px 18px;height:186px;color:#1d1d1f;position:relative}
+.five-n{position:absolute;right:20px;top:18px;font-size:13px;font-weight:600;color:#5E5CE6}
+.five-v{font-family:Display;font-weight:600;font-size:36px;letter-spacing:-.03em;line-height:1.05;margin-top:4px;white-space:nowrap}
+.five-t{font-weight:600;font-size:15.5px;margin-top:6px;letter-spacing:-.01em}
+.five-card p{font-size:13px;line-height:1.45;color:#6e6e73;margin-top:4px;max-width:300px}
+.five-card .chip{position:absolute;right:20px;bottom:18px}
+.five-story{display:flex;justify-content:space-between;align-items:center;margin-top:14px;background:#5E5CE6;color:#fff;border-radius:18px;padding:20px 26px}
 .five-story b{font-weight:600;font-size:17px;letter-spacing:-.01em}
 .five-story span{font-size:15px;opacity:.92}
 .five-story span::after{content:'\00a0›'}
@@ -1345,7 +1495,7 @@ blockquote cite{display:block;font-family:Inter;font-style:normal;font-weight:40
 .sy-three span{display:block;font-size:12.5px;line-height:1.45;color:#6e6e73;margin-top:2px}
 .dark .lede{max-width:900px}
 .beats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
-.beat-img{height:200px;border-radius:14px;background-size:cover;background-position:center}
+.beat-img{height:240px;border-radius:14px;background-size:cover;background-position:center}
 .beat h4{color:#f5f5f7;margin-top:16px}
 .narrow .sec-main{width:400px}
 .narrow footer{left:456px}
@@ -1426,6 +1576,13 @@ def render(pages, guide):
             toc.append([2 if chapter else 1, title, i])
         pdf.set_toc(toc)
         pdf.save(BUILD / 'visual-guide.pdf', garbage=3, deflate=True)
+        # Diagram plates reused as figures in the essay: page key, file name, width in CSS pixels.
+        for key, name, width in (('ev-pools', 'two-pools', 606), ('garden', 'garden', 500)):
+            plate = next(i for i, page in enumerate(guide.pages) if page[0] == key)
+            clip = pymupdf.Rect(52 * .75, 50 * .75, (72 + width + 20) * .75, (64 + 520 + 16) * .75)
+            pix = pdf[plate].get_pixmap(matrix=pymupdf.Matrix(3.2, 3.2), clip=clip, alpha=False)
+            Image.frombytes('RGB', (pix.width, pix.height), pix.samples).save(
+                BUILD / f'visual-guide-{name}.jpg', quality=88, optimize=True)
         pix = pdf[3].get_pixmap(matrix=pymupdf.Matrix(4 / 3, 4 / 3), alpha=False)
         Image.frombytes('RGB', (pix.width, pix.height), pix.samples).save(
             BUILD / 'visual-guide-preview.jpg', quality=88, optimize=True)
