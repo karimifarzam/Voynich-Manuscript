@@ -1,6 +1,7 @@
 """Run research analyses in scratch space and check their CSVs against the deposit."""
 import argparse
 import csv
+import gzip
 import hashlib
 import shutil
 import subprocess
@@ -12,6 +13,11 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'exact-spacing': ('lexicon/spacing/analyze.py', 'output-only'),
+    'word-order': ('lexicon/order/compare.py', 'flags'),
+    'lexical-roles': ('lexicon/role/probe.py', 'flags'),
+    'planetary-bounds': ('lexicon/anchors/planetary_bounds.py', 'flags'),
+    'visual-transfer': ('lexicon/transfer/transfer.py', 'output-only'),
     'inventory': ('corpus/analyze.py', 'flags'),
     'gallows': ('corpus/gallows.py', 'flags'),
     'plant-cribs': ('cribs/check_plant_labels.py', 'stdout'),
@@ -103,14 +109,16 @@ def run(name, scratch):
             subprocess.run(command + [TRANSCRIPTIONS], stdout=stream, check=True)
     else:
         subprocess.run(command, check=True)
-    files = sorted(p for p in out.glob('*.csv') if p.name not in fixtures)
+    files = sorted(p for p in out.iterdir()
+                   if p.name.endswith(('.csv', '.csv.gz')) and p.name not in fixtures)
     with (ROOT / 'research/expected-tables.csv').open(newline='') as stream:
         expected = {row['table'] for row in csv.DictReader(stream) if row['analysis'] == name}
     if {p.name for p in files} != expected:
         raise SystemExit(f'Unexpected output set for {name}: {[p.name for p in files]}')
     for p in files:
         # Editors and Windows Git checkouts may use different line endings.
-        with p.open(encoding='utf-8', newline='') as a, (script.parent / p.name).open(encoding='utf-8', newline='') as b:
+        opener = gzip.open if p.name.endswith('.gz') else open
+        with opener(p, 'rt', encoding='utf-8', newline='') as a, opener(script.parent / p.name, 'rt', encoding='utf-8', newline='') as b:
             if list(csv.reader(a)) != list(csv.reader(b)):
                 raise SystemExit(f'Reproduction mismatch: {script.parent.name}/{p.name}')
     print(f'  {len(files)} reference tables matched', flush=True)

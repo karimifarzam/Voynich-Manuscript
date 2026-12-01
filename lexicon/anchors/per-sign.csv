@@ -1,0 +1,9 @@
+edition,condition,sign,slots,readable,distinct_words,fixed_literal,max_literal_any_origin_direction,correct_credit,accuracy,tied_odd_phase_fits,even_n,even_credit
+ZL3b-n.txt,observed,Scorpio,30,28,27,0,0,4.333333333333333,0.15476190476190477,3,14,5.277777777777778
+ZL3b-n.txt,observed,Sagittarius,30,27,25,0,0,2.0,0.07407407407407407,1,12,3.0
+ZL3b-n.txt,planted,Scorpio,30,28,5,28,28,28.0,1.0,1,14,14.0
+ZL3b-n.txt,planted,Sagittarius,30,27,5,27,27,27.0,1.0,1,12,12.0
+IT2a-n.txt,observed,Scorpio,30,29,28,0,0,2.533333333333333,0.08735632183908046,3,14,2.7222222222222223
+IT2a-n.txt,observed,Sagittarius,30,29,26,0,0,5.9,0.20344827586206896,1,14,1.7
+IT2a-n.txt,planted,Scorpio,30,29,5,29,29,29.0,1.0,1,14,14.0
+IT2a-n.txt,planted,Sagittarius,30,29,5,29,29,29.0,1.0,1,14,14.0

@@ -1,0 +1,3 @@
+edition,panels,manuscript_loci,excluded_nonexistent_loci,original_slots,clean_slots,flagged_or_nonstandard_slots,flagged_slots,nonstandard_unflagged_slots,clean_word_types,clean_glyph_types,clean_glyph_instances,locus_initial_slots,clear_separators,doubtful_separators,drawing_or_intrusion_separators,additional_alternative_spellings
+IT,225,5214,1,37918,37759,159,159,0,8026,28,171250,5214,31829,0,875,0
+ZL,227,5385,0,39026,37608,1418,1392,26,7457,31,167896,5385,30129,2748,764,828

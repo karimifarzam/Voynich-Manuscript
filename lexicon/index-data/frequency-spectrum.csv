@@ -1,0 +1,394 @@
+edition,spacing,frequency,spellings,tokens,multi_panel_spellings,first_rank,last_rank,cumulative_tokens
+IT,editorial spaces,863,1,863,1,1,1,863
+IT,editorial spaces,537,1,537,1,2,2,1400
+IT,editorial spaces,501,1,501,1,3,3,1901
+IT,editorial spaces,469,1,469,1,4,4,2370
+IT,editorial spaces,426,1,426,1,5,5,2796
+IT,editorial spaces,396,1,396,1,6,6,3192
+IT,editorial spaces,363,1,363,1,7,7,3555
+IT,editorial spaces,350,1,350,1,8,8,3905
+IT,editorial spaces,344,1,344,1,9,9,4249
+IT,editorial spaces,318,1,318,1,10,10,4567
+IT,editorial spaces,308,1,308,1,11,11,4875
+IT,editorial spaces,305,1,305,1,12,12,5180
+IT,editorial spaces,283,1,283,1,13,13,5463
+IT,editorial spaces,279,1,279,1,14,14,5742
+IT,editorial spaces,272,1,272,1,15,15,6014
+IT,editorial spaces,270,1,270,1,16,16,6284
+IT,editorial spaces,262,1,262,1,17,17,6546
+IT,editorial spaces,260,1,260,1,18,18,6806
+IT,editorial spaces,253,1,253,1,19,19,7059
+IT,editorial spaces,243,1,243,1,20,20,7302
+IT,editorial spaces,219,1,219,1,21,21,7521
+IT,editorial spaces,212,1,212,1,22,22,7733
+IT,editorial spaces,211,1,211,1,23,23,7944
+IT,editorial spaces,191,1,191,1,24,24,8135
+IT,editorial spaces,186,1,186,1,25,25,8321
+IT,editorial spaces,177,1,177,1,26,26,8498
+IT,editorial spaces,174,1,174,1,27,27,8672
+IT,editorial spaces,172,1,172,1,28,28,8844
+IT,editorial spaces,155,2,310,2,29,30,9154
+IT,editorial spaces,154,1,154,1,31,31,9308
+IT,editorial spaces,152,1,152,1,32,32,9460
+IT,editorial spaces,151,2,302,2,33,34,9762
+IT,editorial spaces,150,1,150,1,35,35,9912
+IT,editorial spaces,147,1,147,1,36,36,10059
+IT,editorial spaces,144,3,432,3,37,39,10491
+IT,editorial spaces,143,1,143,1,40,40,10634
+IT,editorial spaces,141,1,141,1,41,41,10775
+IT,editorial spaces,140,2,280,2,42,43,11055
+IT,editorial spaces,138,1,138,1,44,44,11193
+IT,editorial spaces,130,1,130,1,45,45,11323
+IT,editorial spaces,129,1,129,1,46,46,11452
+IT,editorial spaces,119,1,119,1,47,47,11571
+IT,editorial spaces,118,1,118,1,48,48,11689
+IT,editorial spaces,117,1,117,1,49,49,11806
+IT,editorial spaces,115,1,115,1,50,50,11921
+IT,editorial spaces,114,1,114,1,51,51,12035
+IT,editorial spaces,111,1,111,1,52,52,12146
+IT,editorial spaces,107,1,107,1,53,53,12253
+IT,editorial spaces,106,1,106,1,54,54,12359
+IT,editorial spaces,105,1,105,1,55,55,12464
+IT,editorial spaces,104,2,208,2,56,57,12672
+IT,editorial spaces,102,1,102,1,58,58,12774
+IT,editorial spaces,100,2,200,2,59,60,12974
+IT,editorial spaces,98,2,196,2,61,62,13170
+IT,editorial spaces,97,1,97,1,63,63,13267
+IT,editorial spaces,96,1,96,1,64,64,13363
+IT,editorial spaces,94,1,94,1,65,65,13457
+IT,editorial spaces,91,1,91,1,66,66,13548
+IT,editorial spaces,89,2,178,2,67,68,13726
+IT,editorial spaces,88,1,88,1,69,69,13814
+IT,editorial spaces,87,1,87,1,70,70,13901
+IT,editorial spaces,86,1,86,1,71,71,13987
+IT,editorial spaces,84,2,168,2,72,73,14155
+IT,editorial spaces,82,1,82,1,74,74,14237
+IT,editorial spaces,81,1,81,1,75,75,14318
+IT,editorial spaces,79,2,158,2,76,77,14476
+IT,editorial spaces,75,2,150,2,78,79,14626
+IT,editorial spaces,74,2,148,2,80,81,14774
+IT,editorial spaces,73,1,73,1,82,82,14847
+IT,editorial spaces,72,1,72,1,83,83,14919
+IT,editorial spaces,69,1,69,1,84,84,14988
+IT,editorial spaces,68,2,136,2,85,86,15124
+IT,editorial spaces,66,1,66,1,87,87,15190
+IT,editorial spaces,65,3,195,3,88,90,15385
+IT,editorial spaces,64,1,64,1,91,91,15449
+IT,editorial spaces,63,3,189,3,92,94,15638
+IT,editorial spaces,60,3,180,3,95,97,15818
+IT,editorial spaces,59,2,118,2,98,99,15936
+IT,editorial spaces,58,2,116,2,100,101,16052
+IT,editorial spaces,57,3,171,3,102,104,16223
+IT,editorial spaces,56,1,56,1,105,105,16279
+IT,editorial spaces,55,2,110,2,106,107,16389
+IT,editorial spaces,53,1,53,1,108,108,16442
+IT,editorial spaces,52,3,156,3,109,111,16598
+IT,editorial spaces,51,2,102,2,112,113,16700
+IT,editorial spaces,50,4,200,4,114,117,16900
+IT,editorial spaces,49,1,49,1,118,118,16949
+IT,editorial spaces,48,4,192,4,119,122,17141
+IT,editorial spaces,47,4,188,4,123,126,17329
+IT,editorial spaces,46,3,138,3,127,129,17467
+IT,editorial spaces,45,4,180,4,130,133,17647
+IT,editorial spaces,44,4,176,4,134,137,17823
+IT,editorial spaces,43,3,129,3,138,140,17952
+IT,editorial spaces,42,7,294,7,141,147,18246
+IT,editorial spaces,41,3,123,3,148,150,18369
+IT,editorial spaces,40,1,40,1,151,151,18409
+IT,editorial spaces,39,5,195,5,152,156,18604
+IT,editorial spaces,38,3,114,3,157,159,18718
+IT,editorial spaces,37,3,111,3,160,162,18829
+IT,editorial spaces,36,5,180,5,163,167,19009
+IT,editorial spaces,35,3,105,3,168,170,19114
+IT,editorial spaces,34,4,136,4,171,174,19250
+IT,editorial spaces,33,5,165,5,175,179,19415
+IT,editorial spaces,32,5,160,5,180,184,19575
+IT,editorial spaces,31,4,124,4,185,188,19699
+IT,editorial spaces,30,9,270,9,189,197,19969
+IT,editorial spaces,29,9,261,9,198,206,20230
+IT,editorial spaces,28,6,168,6,207,212,20398
+IT,editorial spaces,27,4,108,4,213,216,20506
+IT,editorial spaces,26,10,260,10,217,226,20766
+IT,editorial spaces,25,6,150,6,227,232,20916
+IT,editorial spaces,24,12,288,12,233,244,21204
+IT,editorial spaces,23,11,253,11,245,255,21457
+IT,editorial spaces,22,10,220,10,256,265,21677
+IT,editorial spaces,21,10,210,10,266,275,21887
+IT,editorial spaces,20,15,300,15,276,290,22187
+IT,editorial spaces,19,12,228,12,291,302,22415
+IT,editorial spaces,18,19,342,19,303,321,22757
+IT,editorial spaces,17,11,187,11,322,332,22944
+IT,editorial spaces,16,16,256,16,333,348,23200
+IT,editorial spaces,15,18,270,18,349,366,23470
+IT,editorial spaces,14,21,294,21,367,387,23764
+IT,editorial spaces,13,37,481,37,388,424,24245
+IT,editorial spaces,12,27,324,27,425,451,24569
+IT,editorial spaces,11,42,462,42,452,493,25031
+IT,editorial spaces,10,34,340,34,494,527,25371
+IT,editorial spaces,9,55,495,55,528,582,25866
+IT,editorial spaces,8,69,552,69,583,651,26418
+IT,editorial spaces,7,84,588,83,652,735,27006
+IT,editorial spaces,6,108,648,108,736,843,27654
+IT,editorial spaces,5,145,725,145,844,988,28379
+IT,editorial spaces,4,216,864,216,989,1204,29243
+IT,editorial spaces,3,399,1197,398,1205,1603,30440
+IT,editorial spaces,2,896,1792,870,1604,2499,32232
+IT,editorial spaces,1,5527,5527,0,2500,8026,37759
+ZL,doubtful spaces split,847,1,847,1,1,1,847
+ZL,doubtful spaces split,556,1,556,1,2,2,1403
+ZL,doubtful spaces split,504,1,504,1,3,3,1907
+ZL,doubtful spaces split,502,1,502,1,4,4,2409
+ZL,doubtful spaces split,434,1,434,1,5,5,2843
+ZL,doubtful spaces split,397,1,397,1,6,6,3240
+ZL,doubtful spaces split,393,1,393,1,7,7,3633
+ZL,doubtful spaces split,386,1,386,1,8,8,4019
+ZL,doubtful spaces split,350,1,350,1,9,9,4369
+ZL,doubtful spaces split,341,1,341,1,10,10,4710
+ZL,doubtful spaces split,321,1,321,1,11,11,5031
+ZL,doubtful spaces split,307,1,307,1,12,12,5338
+ZL,doubtful spaces split,306,1,306,1,13,13,5644
+ZL,doubtful spaces split,303,1,303,1,14,14,5947
+ZL,doubtful spaces split,277,1,277,1,15,15,6224
+ZL,doubtful spaces split,275,1,275,1,16,16,6499
+ZL,doubtful spaces split,274,2,548,2,17,18,7047
+ZL,doubtful spaces split,265,1,265,1,19,19,7312
+ZL,doubtful spaces split,261,1,261,1,20,20,7573
+ZL,doubtful spaces split,242,1,242,1,21,21,7815
+ZL,doubtful spaces split,214,1,214,1,22,22,8029
+ZL,doubtful spaces split,212,1,212,1,23,23,8241
+ZL,doubtful spaces split,211,1,211,1,24,24,8452
+ZL,doubtful spaces split,196,1,196,1,25,25,8648
+ZL,doubtful spaces split,193,1,193,1,26,26,8841
+ZL,doubtful spaces split,187,1,187,1,27,27,9028
+ZL,doubtful spaces split,184,1,184,1,28,28,9212
+ZL,doubtful spaces split,181,1,181,1,29,29,9393
+ZL,doubtful spaces split,180,1,180,1,30,30,9573
+ZL,doubtful spaces split,168,1,168,1,31,31,9741
+ZL,doubtful spaces split,165,1,165,1,32,32,9906
+ZL,doubtful spaces split,162,1,162,1,33,33,10068
+ZL,doubtful spaces split,158,1,158,1,34,34,10226
+ZL,doubtful spaces split,156,1,156,1,35,35,10382
+ZL,doubtful spaces split,155,1,155,1,36,36,10537
+ZL,doubtful spaces split,154,1,154,1,37,37,10691
+ZL,doubtful spaces split,149,1,149,1,38,38,10840
+ZL,doubtful spaces split,148,1,148,1,39,39,10988
+ZL,doubtful spaces split,146,1,146,1,40,40,11134
+ZL,doubtful spaces split,144,1,144,1,41,41,11278
+ZL,doubtful spaces split,142,1,142,1,42,42,11420
+ZL,doubtful spaces split,141,1,141,1,43,43,11561
+ZL,doubtful spaces split,140,1,140,1,44,44,11701
+ZL,doubtful spaces split,139,1,139,1,45,45,11840
+ZL,doubtful spaces split,138,1,138,1,46,46,11978
+ZL,doubtful spaces split,136,1,136,1,47,47,12114
+ZL,doubtful spaces split,126,1,126,1,48,48,12240
+ZL,doubtful spaces split,125,1,125,1,49,49,12365
+ZL,doubtful spaces split,119,1,119,1,50,50,12484
+ZL,doubtful spaces split,118,1,118,1,51,51,12602
+ZL,doubtful spaces split,115,1,115,1,52,52,12717
+ZL,doubtful spaces split,112,1,112,1,53,53,12829
+ZL,doubtful spaces split,109,2,218,2,54,55,13047
+ZL,doubtful spaces split,108,2,216,2,56,57,13263
+ZL,doubtful spaces split,107,1,107,1,58,58,13370
+ZL,doubtful spaces split,106,1,106,1,59,59,13476
+ZL,doubtful spaces split,102,1,102,1,60,60,13578
+ZL,doubtful spaces split,100,1,100,1,61,61,13678
+ZL,doubtful spaces split,98,1,98,1,62,62,13776
+ZL,doubtful spaces split,97,1,97,1,63,63,13873
+ZL,doubtful spaces split,96,1,96,1,64,64,13969
+ZL,doubtful spaces split,94,1,94,1,65,65,14063
+ZL,doubtful spaces split,92,2,184,2,66,67,14247
+ZL,doubtful spaces split,90,1,90,1,68,68,14337
+ZL,doubtful spaces split,89,1,89,1,69,69,14426
+ZL,doubtful spaces split,88,1,88,1,70,70,14514
+ZL,doubtful spaces split,86,1,86,1,71,71,14600
+ZL,doubtful spaces split,84,2,168,2,72,73,14768
+ZL,doubtful spaces split,83,1,83,1,74,74,14851
+ZL,doubtful spaces split,82,2,164,2,75,76,15015
+ZL,doubtful spaces split,81,1,81,1,77,77,15096
+ZL,doubtful spaces split,79,4,316,4,78,81,15412
+ZL,doubtful spaces split,77,1,77,1,82,82,15489
+ZL,doubtful spaces split,76,1,76,1,83,83,15565
+ZL,doubtful spaces split,75,1,75,1,84,84,15640
+ZL,doubtful spaces split,67,1,67,1,85,85,15707
+ZL,doubtful spaces split,66,2,132,2,86,87,15839
+ZL,doubtful spaces split,65,1,65,1,88,88,15904
+ZL,doubtful spaces split,64,5,320,5,89,93,16224
+ZL,doubtful spaces split,63,1,63,1,94,94,16287
+ZL,doubtful spaces split,62,1,62,1,95,95,16349
+ZL,doubtful spaces split,61,1,61,1,96,96,16410
+ZL,doubtful spaces split,60,4,240,4,97,100,16650
+ZL,doubtful spaces split,59,3,177,3,101,103,16827
+ZL,doubtful spaces split,57,1,57,1,104,104,16884
+ZL,doubtful spaces split,56,3,168,3,105,107,17052
+ZL,doubtful spaces split,52,2,104,2,108,109,17156
+ZL,doubtful spaces split,51,2,102,2,110,111,17258
+ZL,doubtful spaces split,50,3,150,3,112,114,17408
+ZL,doubtful spaces split,49,5,245,5,115,119,17653
+ZL,doubtful spaces split,48,4,192,4,120,123,17845
+ZL,doubtful spaces split,47,5,235,5,124,128,18080
+ZL,doubtful spaces split,46,3,138,3,129,131,18218
+ZL,doubtful spaces split,45,3,135,3,132,134,18353
+ZL,doubtful spaces split,44,2,88,2,135,136,18441
+ZL,doubtful spaces split,43,2,86,2,137,138,18527
+ZL,doubtful spaces split,42,3,126,3,139,141,18653
+ZL,doubtful spaces split,41,2,82,2,142,143,18735
+ZL,doubtful spaces split,40,5,200,5,144,148,18935
+ZL,doubtful spaces split,39,8,312,8,149,156,19247
+ZL,doubtful spaces split,38,2,76,2,157,158,19323
+ZL,doubtful spaces split,37,5,185,5,159,163,19508
+ZL,doubtful spaces split,36,4,144,4,164,167,19652
+ZL,doubtful spaces split,35,5,175,5,168,172,19827
+ZL,doubtful spaces split,34,5,170,5,173,177,19997
+ZL,doubtful spaces split,33,4,132,4,178,181,20129
+ZL,doubtful spaces split,32,4,128,4,182,185,20257
+ZL,doubtful spaces split,31,9,279,9,186,194,20536
+ZL,doubtful spaces split,30,9,270,9,195,203,20806
+ZL,doubtful spaces split,29,4,116,4,204,207,20922
+ZL,doubtful spaces split,28,2,56,2,208,209,20978
+ZL,doubtful spaces split,27,7,189,7,210,216,21167
+ZL,doubtful spaces split,26,12,312,12,217,228,21479
+ZL,doubtful spaces split,25,6,150,6,229,234,21629
+ZL,doubtful spaces split,24,8,192,8,235,242,21821
+ZL,doubtful spaces split,23,10,230,10,243,252,22051
+ZL,doubtful spaces split,22,10,220,10,253,262,22271
+ZL,doubtful spaces split,21,12,252,12,263,274,22523
+ZL,doubtful spaces split,20,13,260,13,275,287,22783
+ZL,doubtful spaces split,19,15,285,15,288,302,23068
+ZL,doubtful spaces split,18,16,288,16,303,318,23356
+ZL,doubtful spaces split,17,14,238,14,319,332,23594
+ZL,doubtful spaces split,16,19,304,19,333,351,23898
+ZL,doubtful spaces split,15,17,255,17,352,368,24153
+ZL,doubtful spaces split,14,15,210,15,369,383,24363
+ZL,doubtful spaces split,13,26,338,26,384,409,24701
+ZL,doubtful spaces split,12,38,456,38,410,447,25157
+ZL,doubtful spaces split,11,41,451,41,448,488,25608
+ZL,doubtful spaces split,10,47,470,47,489,535,26078
+ZL,doubtful spaces split,9,39,351,39,536,574,26429
+ZL,doubtful spaces split,8,78,624,78,575,652,27053
+ZL,doubtful spaces split,7,74,518,73,653,726,27571
+ZL,doubtful spaces split,6,96,576,96,727,822,28147
+ZL,doubtful spaces split,5,158,790,158,823,980,28937
+ZL,doubtful spaces split,4,201,804,201,981,1181,29741
+ZL,doubtful spaces split,3,371,1113,371,1182,1552,30854
+ZL,doubtful spaces split,2,849,1698,830,1553,2401,32552
+ZL,doubtful spaces split,1,5056,5056,0,2402,7457,37608
+ZL,doubtful spaces joined,787,1,787,1,1,1,787
+ZL,doubtful spaces joined,445,1,445,1,2,2,1232
+ZL,doubtful spaces joined,384,1,384,1,3,3,1616
+ZL,doubtful spaces joined,380,1,380,1,4,4,1996
+ZL,doubtful spaces joined,332,1,332,1,5,5,2328
+ZL,doubtful spaces joined,315,1,315,1,6,6,2643
+ZL,doubtful spaces joined,303,1,303,1,7,7,2946
+ZL,doubtful spaces joined,302,1,302,1,8,8,3248
+ZL,doubtful spaces joined,292,1,292,1,9,9,3540
+ZL,doubtful spaces joined,276,2,552,2,10,11,4092
+ZL,doubtful spaces joined,273,1,273,1,12,12,4365
+ZL,doubtful spaces joined,270,1,270,1,13,13,4635
+ZL,doubtful spaces joined,264,1,264,1,14,14,4899
+ZL,doubtful spaces joined,263,1,263,1,15,15,5162
+ZL,doubtful spaces joined,233,1,233,1,16,16,5395
+ZL,doubtful spaces joined,211,1,211,1,17,17,5606
+ZL,doubtful spaces joined,199,1,199,1,18,18,5805
+ZL,doubtful spaces joined,195,1,195,1,19,19,6000
+ZL,doubtful spaces joined,194,1,194,1,20,20,6194
+ZL,doubtful spaces joined,188,1,188,1,21,21,6382
+ZL,doubtful spaces joined,184,1,184,1,22,22,6566
+ZL,doubtful spaces joined,177,1,177,1,23,23,6743
+ZL,doubtful spaces joined,174,1,174,1,24,24,6917
+ZL,doubtful spaces joined,171,1,171,1,25,25,7088
+ZL,doubtful spaces joined,165,1,165,1,26,26,7253
+ZL,doubtful spaces joined,155,1,155,1,27,27,7408
+ZL,doubtful spaces joined,151,1,151,1,28,28,7559
+ZL,doubtful spaces joined,150,1,150,1,29,29,7709
+ZL,doubtful spaces joined,146,1,146,1,30,30,7855
+ZL,doubtful spaces joined,145,2,290,2,31,32,8145
+ZL,doubtful spaces joined,137,1,137,1,33,33,8282
+ZL,doubtful spaces joined,135,2,270,2,34,35,8552
+ZL,doubtful spaces joined,133,2,266,2,36,37,8818
+ZL,doubtful spaces joined,132,1,132,1,38,38,8950
+ZL,doubtful spaces joined,128,1,128,1,39,39,9078
+ZL,doubtful spaces joined,124,2,248,2,40,41,9326
+ZL,doubtful spaces joined,123,1,123,1,42,42,9449
+ZL,doubtful spaces joined,118,2,236,2,43,44,9685
+ZL,doubtful spaces joined,111,1,111,1,45,45,9796
+ZL,doubtful spaces joined,109,2,218,2,46,47,10014
+ZL,doubtful spaces joined,105,1,105,1,48,48,10119
+ZL,doubtful spaces joined,104,2,208,2,49,50,10327
+ZL,doubtful spaces joined,102,1,102,1,51,51,10429
+ZL,doubtful spaces joined,101,1,101,1,52,52,10530
+ZL,doubtful spaces joined,98,1,98,1,53,53,10628
+ZL,doubtful spaces joined,96,1,96,1,54,54,10724
+ZL,doubtful spaces joined,95,2,190,2,55,56,10914
+ZL,doubtful spaces joined,90,3,270,3,57,59,11184
+ZL,doubtful spaces joined,88,1,88,1,60,60,11272
+ZL,doubtful spaces joined,87,2,174,2,61,62,11446
+ZL,doubtful spaces joined,86,2,172,2,63,64,11618
+ZL,doubtful spaces joined,81,1,81,1,65,65,11699
+ZL,doubtful spaces joined,78,4,312,4,66,69,12011
+ZL,doubtful spaces joined,75,2,150,2,70,71,12161
+ZL,doubtful spaces joined,74,2,148,2,72,73,12309
+ZL,doubtful spaces joined,72,1,72,1,74,74,12381
+ZL,doubtful spaces joined,69,2,138,2,75,76,12519
+ZL,doubtful spaces joined,67,1,67,1,77,77,12586
+ZL,doubtful spaces joined,66,1,66,1,78,78,12652
+ZL,doubtful spaces joined,65,1,65,1,79,79,12717
+ZL,doubtful spaces joined,64,1,64,1,80,80,12781
+ZL,doubtful spaces joined,63,1,63,1,81,81,12844
+ZL,doubtful spaces joined,62,3,186,3,82,84,13030
+ZL,doubtful spaces joined,60,1,60,1,85,85,13090
+ZL,doubtful spaces joined,59,4,236,4,86,89,13326
+ZL,doubtful spaces joined,57,1,57,1,90,90,13383
+ZL,doubtful spaces joined,56,6,336,6,91,96,13719
+ZL,doubtful spaces joined,55,1,55,1,97,97,13774
+ZL,doubtful spaces joined,54,3,162,3,98,100,13936
+ZL,doubtful spaces joined,52,1,52,1,101,101,13988
+ZL,doubtful spaces joined,51,1,51,1,102,102,14039
+ZL,doubtful spaces joined,50,1,50,1,103,103,14089
+ZL,doubtful spaces joined,48,3,144,3,104,106,14233
+ZL,doubtful spaces joined,47,4,188,4,107,110,14421
+ZL,doubtful spaces joined,46,2,92,2,111,112,14513
+ZL,doubtful spaces joined,45,3,135,3,113,115,14648
+ZL,doubtful spaces joined,44,2,88,2,116,117,14736
+ZL,doubtful spaces joined,43,5,215,5,118,122,14951
+ZL,doubtful spaces joined,42,5,210,5,123,127,15161
+ZL,doubtful spaces joined,41,2,82,2,128,129,15243
+ZL,doubtful spaces joined,40,4,160,4,130,133,15403
+ZL,doubtful spaces joined,39,7,273,7,134,140,15676
+ZL,doubtful spaces joined,38,4,152,4,141,144,15828
+ZL,doubtful spaces joined,37,1,37,1,145,145,15865
+ZL,doubtful spaces joined,36,3,108,3,146,148,15973
+ZL,doubtful spaces joined,35,5,175,5,149,153,16148
+ZL,doubtful spaces joined,34,3,102,3,154,156,16250
+ZL,doubtful spaces joined,33,5,165,5,157,161,16415
+ZL,doubtful spaces joined,32,8,256,8,162,169,16671
+ZL,doubtful spaces joined,31,7,217,7,170,176,16888
+ZL,doubtful spaces joined,30,6,180,6,177,182,17068
+ZL,doubtful spaces joined,29,7,203,7,183,189,17271
+ZL,doubtful spaces joined,28,7,196,7,190,196,17467
+ZL,doubtful spaces joined,27,7,189,7,197,203,17656
+ZL,doubtful spaces joined,26,7,182,7,204,210,17838
+ZL,doubtful spaces joined,25,5,125,5,211,215,17963
+ZL,doubtful spaces joined,24,8,192,8,216,223,18155
+ZL,doubtful spaces joined,23,5,115,5,224,228,18270
+ZL,doubtful spaces joined,22,14,308,14,229,242,18578
+ZL,doubtful spaces joined,21,6,126,6,243,248,18704
+ZL,doubtful spaces joined,20,6,120,6,249,254,18824
+ZL,doubtful spaces joined,19,18,342,18,255,272,19166
+ZL,doubtful spaces joined,18,17,306,17,273,289,19472
+ZL,doubtful spaces joined,17,13,221,13,290,302,19693
+ZL,doubtful spaces joined,16,23,368,23,303,325,20061
+ZL,doubtful spaces joined,15,12,180,12,326,337,20241
+ZL,doubtful spaces joined,14,14,196,14,338,351,20437
+ZL,doubtful spaces joined,13,33,429,33,352,384,20866
+ZL,doubtful spaces joined,12,36,432,36,385,420,21298
+ZL,doubtful spaces joined,11,39,429,39,421,459,21727
+ZL,doubtful spaces joined,10,38,380,38,460,497,22107
+ZL,doubtful spaces joined,9,42,378,42,498,539,22485
+ZL,doubtful spaces joined,8,71,568,71,540,610,23053
+ZL,doubtful spaces joined,7,77,539,77,611,687,23592
+ZL,doubtful spaces joined,6,105,630,104,688,792,24222
+ZL,doubtful spaces joined,5,154,770,154,793,946,24992
+ZL,doubtful spaces joined,4,218,872,218,947,1164,25864
+ZL,doubtful spaces joined,3,393,1179,393,1165,1557,27043
+ZL,doubtful spaces joined,2,882,1764,858,1558,2439,28807
+ZL,doubtful spaces joined,1,6060,6060,0,2440,8499,34867

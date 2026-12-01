@@ -11,3 +11,7 @@ boundaries/ink-width/reader-one.csv -text whitespace=trailing-space,cr-at-eol
 boundaries/ink-width/second-blind-ratings.csv -text
 boundaries/stroke-endpoints/reader-one.csv -text whitespace=trailing-space,cr-at-eol
 boundaries/stroke-endpoints/reader-two.csv -text
+lexicon/spacing/reader-one.csv -text whitespace=trailing-space,cr-at-eol
+lexicon/spacing/reader-two.csv -text
+lexicon/spacing/reader-one-extra.csv -text
+lexicon/spacing/reader-two-extra.csv -text

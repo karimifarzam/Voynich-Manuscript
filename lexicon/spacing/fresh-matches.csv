@@ -1,0 +1,6 @@
+d_id,s_id,face,d_zl_edge,d_it_edge,s_zl_edge,s_it_edge,exact,d_clip_px,s_clip_px,d_pitch,s_pitch,difference_clip_px,difference_pitch,difference_human_two_share
+c56,c55,f81v,l>ch,l>ch,l>sh,l>sh,0,14.41,28.48,0.238182,0.491034,,,
+c56,A81,f81v,l>ch,l>ch,l>ch,l>ch,1,14.41,17.76,0.238182,0.331963,-3.35,-0.093781,
+c61,c60,f104r,s>a,s>a,s>a,s>a,1,,26.47,,0.372817,,,-0.2875
+c63,c54,f78v,l>ch,l>ch,l>sh,l>sh,0,16.42,31.83,0.258583,0.594953,,,
+c63,A78,f78v,l>ch,l>ch,l>ch,l>ch,1,16.42,27.81,0.258583,0.534808,-11.39,-0.276225,
