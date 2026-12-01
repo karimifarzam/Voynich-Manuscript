@@ -1,0 +1,7 @@
+edition,editorial_band,even_training_pairs,even_training_panels,even_pairs_in_variable_margin_placebo_cells,raw_training_pair_table_MI,mean_MI_of_finite_shuffled_tables,MI_of_exact_expected_shuffled_table,inner_even_mean_probability_of_fallback_from_width,even_real_excess_bits,even_page_boot_bits_p025,even_page_boot_bits_p975
+ZL,up to 3 px,4841,81,4819,0.398075,0.044621,0.012452,0.060936,0.358209,0.323230,0.384963
+ZL,6–9 px,6102,81,6097,0.131007,0.023445,0.004444,0.023594,0.106568,0.087808,0.124535
+ZL,12–30 px,981,76,950,0.110621,0.066273,0.013891,0.066816,0.044271,0.001606,0.081785
+IT,up to 3 px,6246,80,6246,0.391373,0.037692,0.005644,0.033676,0.354017,0.314760,0.381663
+IT,6–9 px,7474,80,7474,0.120218,0.021973,0.003896,0.019586,0.098467,0.083179,0.116610
+IT,12–30 px,1247,78,1222,0.130885,0.073397,0.016036,0.057048,0.056899,0.018284,0.093229

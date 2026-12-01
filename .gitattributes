@@ -6,3 +6,6 @@ transcriptions/*.txt -text
 inputs/latin/sections.jsonl -text
 inputs/geometry/word-boxes.csv -text
 inputs/voynichizer/*.txt -text
+inputs/reader-spaces/items.csv -text
+boundaries/ink-width/reader-one.csv -text whitespace=trailing-space,cr-at-eol
+boundaries/ink-width/second-blind-ratings.csv -text

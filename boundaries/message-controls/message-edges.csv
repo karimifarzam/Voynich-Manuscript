@@ -1,0 +1,21 @@
+intervention,seed,edition,boundary,pairs,panels,mi_observed,mi_page_shuffle,mi_excess,page_shuffle_p,n_after_y,n_other,q_after_y_pct,q_after_other_pct,difference_pp,bootstrap_low_pp,bootstrap_high_pp
+original,,Voynichizer v21 fixture,all within line,30838,204,0.2025,0.0134,0.1891,0.0050,12002,18836,30.445,5.866,24.578,22.766,26.204
+original,,Voynichizer v21 fixture,line within paragraph,3198,204,0.0531,0.0504,0.0027,0.2150,1184,2014,13.682,14.399,-0.717,-2.754,1.895
+within page,20261201,Voynichizer v21 fixture,all within line,30838,204,0.0131,0.0130,0.0001,0.4550,11958,18880,15.789,14.470,1.318,0.359,2.252
+within page,20261201,Voynichizer v21 fixture,line within paragraph,3198,204,0.0610,0.0635,-0.0025,0.6900,1198,2000,17.279,14.600,2.679,0.013,5.264
+two words across pages,20261201,Voynichizer v21 fixture,all within line,30838,204,0.2024,0.0134,0.1890,0.0050,12001,18837,30.439,5.871,24.568,22.743,26.201
+two words across pages,20261201,Voynichizer v21 fixture,line within paragraph,3198,204,0.0530,0.0504,0.0026,0.2150,1185,2013,13.671,14.406,-0.735,-2.783,1.895
+all words across pages,20261201,Voynichizer v21 fixture,all within line,30838,204,0.0102,0.0107,-0.0005,0.7850,11882,18956,15.023,14.956,0.067,-0.732,0.796
+all words across pages,20261201,Voynichizer v21 fixture,line within paragraph,3198,204,0.0617,0.0597,0.0020,0.3400,1269,1929,14.342,15.967,-1.625,-3.748,0.838
+within page,20261202,Voynichizer v21 fixture,all within line,30838,204,0.0126,0.0133,-0.0007,0.8000,11907,18931,15.907,14.495,1.412,0.476,2.291
+within page,20261202,Voynichizer v21 fixture,line within paragraph,3198,204,0.0595,0.0656,-0.0062,0.9150,1260,1938,16.349,14.035,2.314,-0.030,4.672
+two words across pages,20261202,Voynichizer v21 fixture,all within line,30838,204,0.2025,0.0134,0.1891,0.0050,12002,18836,30.453,5.866,24.587,22.775,26.204
+two words across pages,20261202,Voynichizer v21 fixture,line within paragraph,3198,204,0.0531,0.0504,0.0027,0.2050,1184,2014,13.682,14.350,-0.667,-2.674,1.944
+all words across pages,20261202,Voynichizer v21 fixture,all within line,30838,204,0.0108,0.0106,0.0002,0.3500,11957,18881,15.138,14.862,0.276,-0.506,1.139
+all words across pages,20261202,Voynichizer v21 fixture,line within paragraph,3198,204,0.0590,0.0621,-0.0031,0.8150,1224,1974,15.523,15.248,0.275,-2.082,2.837
+within page,20261203,Voynichizer v21 fixture,all within line,30838,204,0.0135,0.0130,0.0005,0.2700,11960,18878,16.196,14.429,1.766,0.830,2.619
+within page,20261203,Voynichizer v21 fixture,line within paragraph,3198,204,0.0697,0.0695,0.0002,0.4750,1195,2003,14.979,14.728,0.251,-2.329,3.008
+two words across pages,20261203,Voynichizer v21 fixture,all within line,30838,204,0.2025,0.0134,0.1891,0.0050,12002,18836,30.445,5.866,24.578,22.765,26.208
+two words across pages,20261203,Voynichizer v21 fixture,line within paragraph,3198,204,0.0531,0.0504,0.0027,0.2150,1184,2014,13.682,14.399,-0.717,-2.754,1.895
+all words across pages,20261203,Voynichizer v21 fixture,all within line,30838,204,0.0099,0.0104,-0.0005,0.8300,11992,18846,15.060,14.963,0.097,-0.781,0.848
+all words across pages,20261203,Voynichizer v21 fixture,line within paragraph,3198,204,0.0565,0.0632,-0.0067,0.9750,1195,2003,15.900,14.928,0.972,-1.559,3.769

@@ -1,0 +1,104 @@
+folio,locus,right_index,section,hand,quire,phase,it_eligible,strip,reader1_count,reader2_count,reader1_ordinal,reader2_ordinal,center_diff_pitches,native_x,native_body_y,line_pitch_native_px,accepted,reason,gap_native_px,gap_line_heights,gap_line_heights_low,gap_line_heights_high,reader1_estimated_gap_pitches,reader2_estimated_gap_pitches
+f1r,1,1,text,1,1,development,1,B6DCD6,9,9,1,1,0.023,219.394,209.051,34.909,1,,24,0.6875,0.65886,0.6875,0.59137,0.61433
+f1r,1,2,text,1,1,development,1,B6DCD6,9,9,2,2,0.023,297.954,206.672,34.909,1,,13,0.3724,0.3151,0.48698,0.31581,0.36173
+f1r,1,3,text,1,1,development,1,B6DCD6,9,9,3,3,0.023,337.234,205.483,34.909,1,,14,0.40104,0.25781,0.40104,0.3847,0.3847
+f1r,1,4,text,1,1,development,1,B6DCD6,9,9,4,4,0.092,434.632,202.533,34.909,0,extremely faint flanking ink cannot be distinguished from background,,,,,,
+f1r,1,5,text,1,1,development,1,B6DCD6,9,9,5,5,0.067,511.188,202.473,35.974,0,reader flagged artwork or ambiguity,,,,,,
+f1r,1,6,text,1,1,development,1,B6DCD6,9,9,6,6,0.086,588.546,202.473,37.078,0,reader flagged artwork or ambiguity,,,,,,
+f1r,1,7,text,1,1,development,1,B6DCD6,9,9,,,,,,,0,centers have competing matches,,,,,,
+f1r,1,8,text,1,1,development,1,B6DCD6,9,9,,,,,,,0,word ordinal disagrees,,,,,,
+f1r,1,9,text,1,1,development,1,B6DCD6,9,9,,,,,,,0,word ordinal disagrees,,,,,,
+f1r,2,1,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,2,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,3,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,4,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,5,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,6,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,7,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,8,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,9,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f1r,2,10,text,1,1,development,1,175605,9,9,,,,,,,0,neither word count matches IT,,,,,,
+f33r,1,1,herbal,2,5,validation,1,97889B,8,8,1,1,0.031,206.009,156.320,26.182,1,,12,0.45833,0.45833,0.49652,0.14854,0.3664
+f33r,1,2,herbal,2,5,validation,1,97889B,8,8,2,2,0.156,272.012,155.672,26.182,1,,19,0.72569,0.6875,0.72569,0.52201,0.30415
+f33r,1,3,herbal,2,5,validation,1,97889B,8,8,3,3,0.065,371.831,156.369,25.159,1,,18,0.71545,0.71545,0.7552,0.67279,0.51085
+f33r,1,4,herbal,2,5,validation,1,97889B,8,8,4,4,0.034,456.984,157.679,23.848,1,,14,0.58705,,0.62898,0.74395,0.60727
+f33r,1,5,herbal,2,5,validation,1,97889B,8,8,5,5,0.036,544.988,158.836,22.933,1,,19,0.8285,0.43605,0.91571,0.80916,0.84469
+f33r,1,6,herbal,2,5,validation,1,97889B,8,8,6,6,0.065,667.623,158.836,25.247,1,,23,0.911,0.79217,0.911,0.6059,0.70272
+f33r,1,7,herbal,2,5,validation,1,97889B,8,8,7,7,0.124,772.739,157.112,26.182,1,,14,0.53472,0.53472,0.57291,0.3664,0.58426
+f33r,1,8,herbal,2,5,validation,1,97889B,8,8,8,8,0.000,842.817,154.938,26.182,0,reader flagged artwork or ambiguity,,,,,,
+f33r,2,1,herbal,2,5,validation,1,B26166,9,9,1,1,0.031,214.157,182.422,26.139,1,,12,0.45908,0.42083,0.45908,0.4917,0.42935
+f33r,2,2,herbal,2,5,validation,1,B26166,9,9,2,2,0.059,292.791,181.650,27.681,1,,8,0.28901,0.21676,0.28901,0.19937,0.22881
+f33r,2,3,herbal,2,5,validation,1,B26166,9,9,3,3,0.000,362.868,181.527,28.812,1,,21,0.72886,0.69416,0.72886,0.47436,0.61577
+f33r,2,4,herbal,2,5,validation,1,B26166,9,9,4,4,0.054,450.872,181.527,30.167,1,,13,0.43093,0.39779,0.43093,0.26398,0.318
+f33r,2,5,herbal,2,5,validation,1,B26166,9,9,5,5,0.000,557.618,182.007,30.458,0,right flank intersects a descending stroke from the line above,,,,,,
+f33r,2,6,herbal,2,5,validation,1,B26166,9,9,6,6,0.000,624.436,183.268,27.936,1,,10,0.35796,0.35796,0.35796,0.16838,0.22672
+f33r,2,7,herbal,2,5,validation,1,B26166,9,9,7,7,0.064,692.884,184.560,25.352,1,,14,0.55222,0.55222,0.55222,0.47482,0.47482
+f33r,2,8,herbal,2,5,validation,1,B26166,9,9,8,8,0.095,773.147,183.281,25.739,1,,12,0.46622,0.42737,0.46622,0.40436,0.40436
+f33r,2,9,herbal,2,5,validation,1,B26166,9,9,9,9,0.060,831.409,181.474,27.095,1,,13,0.47979,0.44289,0.47979,0.20368,0.29391
+f75r,1,1,biological,2,13,development,1,D120B4,7,5,,,,,,,0,second count more than one away,,,,,,
+f75r,1,2,biological,2,13,development,0,D120B4,7,5,,,,,,,0,IT uncertain or drawing separator,,,,,,
+f75r,1,3,biological,2,13,development,1,D120B4,7,5,,,,,,,0,second count more than one away,,,,,,
+f75r,1,4,biological,2,13,development,1,D120B4,7,5,,,,,,,0,second count more than one away,,,,,,
+f75r,1,5,biological,2,13,development,1,D120B4,7,5,,,,,,,0,second count more than one away,,,,,,
+f75r,1,6,biological,2,13,development,1,D120B4,7,5,,,,,,,0,second count more than one away,,,,,,
+f75r,1,7,biological,2,13,development,1,D120B4,7,5,,,,,,,0,second count more than one away,,,,,,
+f75r,2,1,biological,2,13,development,1,A9E778,7,7,1,1,0.036,192.222,172.800,24.436,1,,11,0.45016,0.45016,0.45016,0.28387,0.31996
+f75r,2,2,biological,2,13,development,1,A9E778,7,7,2,2,0.036,239.843,172.800,24.436,0,reader flagged artwork or ambiguity,,,,,,
+f75r,2,3,biological,2,13,development,0,A9E778,7,7,3,3,0.000,432.528,185.836,22.807,0,IT uncertain or drawing separator,,,,,,
+f75r,2,4,biological,2,13,development,1,A9E778,7,7,4,4,0.041,674.597,200.727,21.300,1,,6,0.28169,0.18779,0.28169,0.61548,0.36707
+f75r,2,5,biological,2,13,development,1,A9E778,7,7,5,5,0.040,775.128,200.727,22.257,1,,11,0.49423,0.49423,0.49423,0.31166,0.47015
+f75r,2,6,biological,2,13,development,1,A9E778,7,7,6,6,0.152,873.455,200.257,23.161,1,,8,0.34541,0.21588,0.34541,0.37565,0.41372
+f75r,2,7,biological,2,13,development,1,A9E778,7,7,7,7,0.037,964.727,199.442,23.976,1,,8,0.33367,0.29196,0.33367,0.28932,0.36288
+f88r,7,1,pharmaceutical,1,15,validation,1,3F0183,8,8,,,,,,,0,neither word count matches IT,,,,,,
+f88r,7,2,pharmaceutical,1,15,validation,1,3F0183,8,8,,,,,,,0,neither word count matches IT,,,,,,
+f88r,7,3,pharmaceutical,1,15,validation,1,3F0183,8,8,,,,,,,0,neither word count matches IT,,,,,,
+f88r,7,4,pharmaceutical,1,15,validation,1,3F0183,8,8,,,,,,,0,neither word count matches IT,,,,,,
+f88r,7,5,pharmaceutical,1,15,validation,1,3F0183,8,8,,,,,,,0,neither word count matches IT,,,,,,
+f88r,7,6,pharmaceutical,1,15,validation,1,3F0183,8,8,,,,,,,0,neither word count matches IT,,,,,,
+f88r,7,7,pharmaceutical,1,15,validation,1,3F0183,8,8,,,,,,,0,neither word count matches IT,,,,,,
+f88r,8,1,pharmaceutical,1,15,validation,1,70C9DB,10,11,1,1,0.126,250.739,390.155,29.213,1,,10,0.34231,0.30808,0.34231,0.24293,0.24293
+f88r,8,2,pharmaceutical,1,15,validation,1,70C9DB,10,11,2,2,0.000,318.090,391.348,28.617,1,,13,0.45428,0.20967,0.52416,0.3766,0.47949
+f88r,8,3,pharmaceutical,1,15,validation,1,70C9DB,10,11,3,3,0.000,365.199,392.183,28.200,0,left flank uncertain against the surrounding parchment,,,,,,
+f88r,8,4,pharmaceutical,1,15,validation,1,70C9DB,10,11,4,4,0.079,426.661,393.806,27.927,0,markers land in blank space beyond the visible terminal,,,,,,
+f88r,8,5,pharmaceutical,1,15,validation,1,70C9DB,10,11,5,5,0.026,509.838,396.726,27.927,0,left marker displaced from the visible terminal,,,,,,
+f88r,8,6,pharmaceutical,1,15,validation,1,70C9DB,10,11,6,6,0.000,579.397,399.169,27.927,1,,13,0.4655,0.4655,0.50131,0.33319,0.49134
+f88r,8,7,pharmaceutical,1,15,validation,1,70C9DB,10,11,7,7,0.027,647.484,402.027,26.768,1,,14,0.52301,0.52301,0.52301,0.6226,0.51261
+f88r,8,8,pharmaceutical,1,15,validation,1,70C9DB,10,11,8,8,0.058,703.058,404.471,25.546,1,,17,0.66547,0.46974,0.66547,0.62357,0.76764
+f88r,8,9,pharmaceutical,1,15,validation,1,70C9DB,10,11,9,10,0.213,784.394,407.582,24.139,1,,13,0.53855,0.53855,0.57997,0.59893,0.35499
+f88r,8,10,pharmaceutical,1,15,validation,1,70C9DB,10,11,10,11,0.094,841.808,409.239,23.587,1,,22,0.93272,0.84792,0.93272,0.3945,0.55053
+f94r,1,1,herbal,3,17,validation,1,F03947,7,8,1,1,0.029,218.148,200.577,25.384,1,,21,0.82729,0.82729,0.82729,0.74363,0.77263
+f94r,1,2,herbal,3,17,validation,1,F03947,7,8,2,2,0.030,299.125,202.150,24.598,1,,19,0.77242,0.77242,0.77242,0.67761,0.64768
+f94r,1,3,herbal,3,17,validation,1,F03947,7,8,3,3,0.028,388.200,202.473,25.872,1,,13,0.50247,0.50247,0.50247,0.53042,0.47352
+f94r,1,4,herbal,3,17,validation,1,F03947,7,8,4,4,0.000,477.643,202.473,27.644,1,,20,0.72348,0.72348,0.72348,0.73609,0.73609
+f94r,1,5,herbal,3,17,validation,1,F03947,7,8,5,5,0.055,593.219,202.473,27.014,1,,11,0.4072,0.37018,0.4072,0.42625,0.399
+f94r,1,6,herbal,3,17,validation,1,F03947,7,8,,,,,,,0,centers have competing matches,,,,,,
+f94r,1,7,herbal,3,17,validation,1,F03947,7,8,6,7,0.057,699.226,201.962,25.926,1,,17,0.65571,0.65571,0.65571,0.78487,0.78487
+f94r,1,8,herbal,3,17,validation,1,F03947,7,8,7,8,0.031,807.072,197.928,23.909,1,,14,0.58555,0.58555,0.62738,0.51239,0.57397
+f94r,2,1,herbal,3,17,validation,1,CFC004,10,10,1,1,0.000,184.653,225.636,24.908,1,,13,0.52192,0.48177,0.56207,0.34407,0.31451
+f94r,2,2,herbal,3,17,validation,1,CFC004,10,10,2,2,0.058,253.115,226.301,25.573,1,,18,0.70387,0.66476,0.70387,0.62298,0.65177
+f94r,2,3,herbal,3,17,validation,1,CFC004,10,10,3,3,0.057,337.037,227.331,25.760,1,,14,0.54348,0.50466,0.54348,0.50415,0.447
+f94r,2,4,herbal,3,17,validation,1,CFC004,10,10,4,4,0.030,393.353,228.447,24.644,1,,15,0.60867,0.60867,0.60867,0.46724,0.55685
+f94r,2,5,herbal,3,17,validation,1,CFC004,10,10,5,5,0.000,461.447,229.796,23.295,1,,27,1.15905,1.15905,1.15905,0.99992,1.03152
+f94r,2,6,herbal,3,17,validation,1,CFC004,10,10,6,6,0.096,536.903,229.995,23.096,1,,16,0.69276,0.69276,0.69276,0.62605,0.53043
+f94r,2,7,herbal,3,17,validation,1,CFC004,10,10,7,7,0.031,581.809,229.590,23.501,1,,15,0.63827,0.63827,0.68082,0.58394,0.58394
+f94r,2,8,herbal,3,17,validation,1,CFC004,10,10,8,8,0.061,649.167,228.983,24.108,1,,16,0.66368,0.66368,0.70516,0.47763,0.47763
+f94r,2,9,herbal,3,17,validation,1,CFC004,10,10,9,9,0.058,727.200,226.319,25.215,1,,15,0.59488,0.59488,0.59488,0.39827,0.39827
+f94r,2,10,herbal,3,17,validation,1,CFC004,10,10,10,10,0.028,786.460,222.994,26.323,1,,13,0.49386,0.49386,0.49386,0.40947,0.5493
+f99r,15,1,pharmaceutical,1,19,validation,1,6D7545,8,8,1,1,0.000,283.784,364.109,31.418,1,,11,0.35012,0.31829,0.35012,0.32001,0.32001
+f99r,15,2,pharmaceutical,1,19,validation,1,6D7545,8,8,2,2,0.000,394.324,369.469,29.079,0,reader flagged artwork or ambiguity,,,,,,
+f99r,15,3,pharmaceutical,1,19,validation,1,6D7545,8,8,3,3,0.093,498.152,377.565,25.582,1,,10,0.3909,0.31272,0.3909,0.20782,0.39301
+f99r,15,4,pharmaceutical,1,19,validation,1,6D7545,8,8,4,4,0.029,575.530,380.721,27.160,1,,25,0.92047,0.92047,0.92047,0.66089,0.66089
+f99r,15,5,pharmaceutical,1,19,validation,1,6D7545,8,8,5,5,0.082,657.645,384.070,28.835,1,,11,0.38148,0.27744,0.62424,0.40344,0.51297
+f99r,15,6,pharmaceutical,1,19,validation,1,6D7545,8,8,6,6,0.054,710.941,386.110,29.491,1,,12,0.4069,0.4069,0.4069,0.42124,0.5551
+f99r,15,7,pharmaceutical,1,19,validation,1,6D7545,8,8,7,7,0.112,789.898,388.465,28.313,1,,16,0.56511,0.52979,0.56511,0.52242,0.5782
+f99r,15,8,pharmaceutical,1,19,validation,1,6D7545,8,8,8,8,0.029,872.408,390.926,27.083,1,,14,0.51693,0.44308,0.51693,0.25461,0.45869
+f99r,16,1,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,2,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,3,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,4,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,5,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,6,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,7,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,8,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,9,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,
+f99r,16,10,pharmaceutical,1,19,validation,1,3F88C5,9,8,,,,,,,0,neither word count matches IT,,,,,,

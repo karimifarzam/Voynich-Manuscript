@@ -59,3 +59,7 @@ Nothing else was deleted. The four folders that test whether a label recurs in n
 ## Follow-up on the classifier and the boundary mechanism
 
 The [eo ablation and quire O check](../corpus/section-spelling.md) now measure the concern in item 4. Zandbergen’s published 24.66% applied to a pooled group that included late herbal material. The [new comparison](MECHANISMS.md) also tests an explicit copying model, a layout-conditioned generator and a separate publicly decodable book. The earlier statements about all published generators must be read in light of the v21 fixture.
+
+## Tests following the writing-mechanism study
+
+The new work checks rectangle gaps against a published human survey and against full-line readings on fresh odd-quire folios. It distinguishes the frequency of a chosen pair from its odds ratio, tests a training-only adjustment to the generator and intervenes on the modern book's word order before decoding. The reader survey crosswalk and same-line comparisons were independently reimplemented to verify the locations and results. [Findings and limits](SPACING.md) · [Decoding interventions](../boundaries/message-controls/README.md)

@@ -79,3 +79,10 @@ The tested models reproduce several word-level statistics. The cited comparisons
 ## Direct comparison added on 1 December
 
 Voynichizer v21 was published on 4 October 2026. Its arrangement step explicitly scores adjacent-word features. A fresh read-back in this investigation recovered the public 608-byte message, and the released fixture has 0.189 bits of page-shuffle-corrected edge dependence within lines and 0.003 across a line break. This is direct evidence that the aggregate edge/line contrast can coexist with a count-based message channel. The fixture supplies no drawing or gap widths. Comparisons of more specific geometry or claims about the historical book require different evidence. [Measured comparison](../../boundaries/published-generator-notes.md) · [Dated upstream version](https://github.com/AndreottiVIII/voynichizzatore/commit/4b1383c4320e7448e98f0d106bce4163374c4d7f)
+
+
+### Direct ink, modern readers and an order intervention, 1 December 2026
+
+Gheuens’s survey released a sourced comparison of ink width and modern word-break judgments. Its 47 manually measured or·aiin cases gave 31 matches to pairs of consecutive editorial boxes. The crosswalk and two complete-line visual readings further qualify the earlier pixel-scale claims. The generator's wide-rectangle failure remains unresolved on ink measurements. [New measurements, matched cases and limits](../SPACING.md) · [Source, release and attribution](../../inputs/reader-spaces/NOTICE.md)
+
+In the modern fixture, three within-page shuffles destroyed the measurable end-to-start pattern and preserved all 608 plaintext bytes. Three whole-book shuffles changed every page's word counts and led the decoder to reject the files. This verifies the result in the specific construction used as a control. [Interventions and independent decoder check](../../boundaries/message-controls/README.md)

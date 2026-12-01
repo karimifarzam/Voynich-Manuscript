@@ -76,3 +76,7 @@ Intermediate Voynich Transliteration File Format,Transcription specification,Ref
 "University of Bristol, statement on the Voynich research",Institutional statement,2019,https://www.bristol.ac.uk/news/2019/may/voynich-manuscript.html
 "Davide Caniatti, Voynichizer v21 public word generator and read-back fixture",Open-source model and comparison text,"4 Oct 2026, commit 4b1383c",https://github.com/AndreottiVIII/voynichizzatore/tree/4b1383c4320e7448e98f0d106bce4163374c4d7f
 "Davide Caniatti, How the Voynichizer works",Author’s methods and self-reported benchmarks,"v21, consulted 1 Dec 2026",https://voynichizer.com/how.html
+"Koen Gheuens, One word or two? Reader study on uncertain spaces",Primary reader data and hand-measured ink gaps,28 November 2026 (pinned release),https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/results
+"Koen Gheuens, Uncertain spaces crowdsourced research",Author's forum report,29 November 2026,https://www.voynich.ninja/thread-6354.html
+"G. Louloudis et al., Text line and word segmentation of handwritten documents",Peer-reviewed methods paper,2009,https://users.iit.demokritos.gr/~bgat/DIA_web/Louloud_1_2009.pdf
+"F. Simistira et al., Enhancing Handwritten Word Segmentation by Employing Local Spatial Features",Peer-reviewed conference paper,2011,https://doi.org/10.1109/ICDAR.2011.264

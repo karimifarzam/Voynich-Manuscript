@@ -1,0 +1,73 @@
+edition,width_source_and_set,phase,band,model,slots,panels,real_end_y,real_start_q,real_yq,fixed_margin_null_mean_yq,fixed_margin_null_yq_p025,fixed_margin_null_yq_p975,generated_mean_end_y,generated_mean_start_q,generated_mean_yq,real_joint_rate,generated_joint_rate,generated_joint_p025,generated_joint_p975,paired_real_minus_mean_rate,paired_page_boot_p025,paired_page_boot_p975,real_excess_bits,real_page_boot_bits_p025,real_page_boot_bits_p975,generated_mean_bits,generated_bits_p025,generated_bits_p975,replicas
+IT,ink,all,all accepted,layout only,54,6,17,7,4,3.003922,1,5,20.312500,9.218750,3.750000,0.074074,0.069444,0.014352,0.133796,0.004630,-0.064738,0.075216,,,,,,,32
+IT,ink,all,all accepted,edge and width,54,6,17,7,4,3.003922,1,5,21.343750,7.906250,5.562500,0.074074,0.103009,0.032870,0.185185,-0.028935,-0.129367,0.044271,,,,,,,32
+IT,ink,all,all accepted,training-calibrated independence,54,6,17,7,4,3.003922,1,5,20.812500,9.000000,4.812500,0.074074,0.089120,0.032870,0.152315,-0.015046,-0.109375,0.053463,,,,,,,32
+IT,ink,all,<=0.25 line heights,layout only,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,all,<=0.25 line heights,edge and width,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,all,<=0.25 line heights,training-calibrated independence,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,all,>0.25 to 0.50 line heights,layout only,23,6,5,3,2,0.971429,0,2,8.781250,3.843750,1.437500,0.086957,0.062500,0.000000,0.193478,0.024457,,,,,,,,,32
+IT,ink,all,>0.25 to 0.50 line heights,edge and width,23,6,5,3,2,0.971429,0,2,9.218750,3.875000,2.906250,0.086957,0.126359,0.000000,0.270652,-0.039402,,,,,,,,,32
+IT,ink,all,>0.25 to 0.50 line heights,training-calibrated independence,23,6,5,3,2,0.971429,0,2,8.750000,3.687500,2.312500,0.086957,0.100543,0.000000,0.227174,-0.013587,,,,,,,,,32
+IT,ink,all,>0.50 line heights,layout only,31,5,12,4,2,2.033333,1,4,11.531250,5.375000,2.312500,0.064516,0.074597,0.000000,0.175806,-0.010081,-0.083594,0.039062,,,,,,,32
+IT,ink,all,>0.50 line heights,edge and width,31,5,12,4,2,2.033333,1,4,12.125000,4.031250,2.656250,0.064516,0.085685,0.025000,0.193548,-0.021169,-0.121042,0.025781,,,,,,,32
+IT,ink,all,>0.50 line heights,training-calibrated independence,31,5,12,4,2,2.033333,1,4,12.062500,5.312500,2.500000,0.064516,0.080645,0.000000,0.168548,-0.016129,-0.112981,0.028125,,,,,,,32
+IT,registered editorial,all,up to 3 px,layout only,21,5,6,3,1,1.000000,0,2,7.968750,3.187500,1.187500,0.047619,0.056548,0.000000,0.153571,-0.008929,,,,,,,,,32
+IT,registered editorial,all,up to 3 px,edge and width,21,5,6,3,1,1.000000,0,2,8.343750,3.093750,2.562500,0.047619,0.122024,0.000000,0.248810,-0.074405,,,,,,,,,32
+IT,registered editorial,all,up to 3 px,training-calibrated independence,21,5,6,3,1,1.000000,0,2,7.937500,2.875000,1.843750,0.047619,0.087798,0.000000,0.190476,-0.040179,,,,,,,,,32
+IT,registered editorial,all,6–9 px,layout only,27,6,8,3,2,1.825397,1,3,10.281250,5.093750,2.125000,0.074074,0.078704,0.000000,0.185185,-0.004630,-0.084559,0.126078,,,,,,,32
+IT,registered editorial,all,6–9 px,edge and width,27,6,8,3,2,1.825397,1,3,11.000000,4.500000,2.812500,0.074074,0.104167,0.000000,0.259259,-0.030093,-0.142361,0.117457,,,,,,,32
+IT,registered editorial,all,6–9 px,training-calibrated independence,27,6,8,3,2,1.825397,1,3,10.531250,5.187500,2.500000,0.074074,0.092593,0.028704,0.193519,-0.018519,-0.122768,0.113218,,,,,,,32
+IT,registered editorial,all,12–30 px,layout only,6,2,3,1,1,0.600000,0,1,2.062500,0.937500,0.437500,0.166667,0.072917,0.000000,0.333333,0.093750,,,,,,,,,32
+IT,registered editorial,all,12–30 px,edge and width,6,2,3,1,1,0.600000,0,1,2.000000,0.312500,0.187500,0.166667,0.031250,0.000000,0.166667,0.135417,,,,,,,,,32
+IT,registered editorial,all,12–30 px,training-calibrated independence,6,2,3,1,1,0.600000,0,1,2.343750,0.937500,0.468750,0.166667,0.078125,0.000000,0.241667,0.088542,,,,,,,,,32
+IT,registered editorial,all,no editorial band,layout only,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,registered editorial,all,no editorial band,edge and width,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,registered editorial,all,no editorial band,training-calibrated independence,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,development,all accepted,layout only,8,2,2,1,0,0.400000,0,1,2.625000,1.343750,0.468750,0.000000,0.058594,0.000000,0.278125,-0.058594,,,,,,,,,32
+IT,ink,development,all accepted,edge and width,8,2,2,1,0,0.400000,0,1,3.062500,1.093750,0.781250,0.000000,0.097656,0.000000,0.375000,-0.097656,,,,,,,,,32
+IT,ink,development,all accepted,training-calibrated independence,8,2,2,1,0,0.400000,0,1,3.218750,1.437500,0.968750,0.000000,0.121094,0.000000,0.278125,-0.121094,,,,,,,,,32
+IT,ink,development,<=0.25 line heights,layout only,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,development,<=0.25 line heights,edge and width,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,development,<=0.25 line heights,training-calibrated independence,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,development,>0.25 to 0.50 line heights,layout only,7,2,2,1,0,0.400000,0,1,2.312500,1.187500,0.406250,0.000000,0.058036,0.000000,0.285714,-0.058036,,,,,,,,,32
+IT,ink,development,>0.25 to 0.50 line heights,edge and width,7,2,2,1,0,0.400000,0,1,2.750000,1.031250,0.718750,0.000000,0.102679,0.000000,0.317857,-0.102679,,,,,,,,,32
+IT,ink,development,>0.25 to 0.50 line heights,training-calibrated independence,7,2,2,1,0,0.400000,0,1,2.906250,1.250000,0.843750,0.000000,0.120536,0.000000,0.317857,-0.120536,,,,,,,,,32
+IT,ink,development,>0.50 line heights,layout only,1,1,0,0,0,0.000000,0,0,0.312500,0.156250,0.062500,0.000000,0.062500,0.000000,1.000000,-0.062500,,,,,,,,,32
+IT,ink,development,>0.50 line heights,edge and width,1,1,0,0,0,0.000000,0,0,0.312500,0.062500,0.062500,0.000000,0.062500,0.000000,1.000000,-0.062500,,,,,,,,,32
+IT,ink,development,>0.50 line heights,training-calibrated independence,1,1,0,0,0,0.000000,0,0,0.312500,0.187500,0.125000,0.000000,0.125000,0.000000,1.000000,-0.125000,,,,,,,,,32
+IT,registered editorial,development,up to 3 px,layout only,4,1,2,1,0,0.500000,0,1,1.375000,0.656250,0.218750,0.000000,0.054688,0.000000,0.250000,-0.054688,,,,,,,,,32
+IT,registered editorial,development,up to 3 px,edge and width,4,1,2,1,0,0.500000,0,1,1.500000,0.437500,0.375000,0.000000,0.093750,0.000000,0.500000,-0.093750,,,,,,,,,32
+IT,registered editorial,development,up to 3 px,training-calibrated independence,4,1,2,1,0,0.500000,0,1,1.593750,0.531250,0.406250,0.000000,0.101562,0.000000,0.500000,-0.101562,,,,,,,,,32
+IT,registered editorial,development,6–9 px,layout only,3,2,0,0,0,0.000000,0,0,0.937500,0.531250,0.187500,0.000000,0.062500,0.000000,0.333333,-0.062500,,,,,,,,,32
+IT,registered editorial,development,6–9 px,edge and width,3,2,0,0,0,0.000000,0,0,1.250000,0.593750,0.343750,0.000000,0.114583,0.000000,0.408333,-0.114583,,,,,,,,,32
+IT,registered editorial,development,6–9 px,training-calibrated independence,3,2,0,0,0,0.000000,0,0,1.312500,0.718750,0.437500,0.000000,0.145833,0.000000,0.666667,-0.145833,,,,,,,,,32
+IT,registered editorial,development,12–30 px,layout only,1,1,0,0,0,0.000000,0,0,0.312500,0.156250,0.062500,0.000000,0.062500,0.000000,1.000000,-0.062500,,,,,,,,,32
+IT,registered editorial,development,12–30 px,edge and width,1,1,0,0,0,0.000000,0,0,0.312500,0.062500,0.062500,0.000000,0.062500,0.000000,1.000000,-0.062500,,,,,,,,,32
+IT,registered editorial,development,12–30 px,training-calibrated independence,1,1,0,0,0,0.000000,0,0,0.312500,0.187500,0.125000,0.000000,0.125000,0.000000,1.000000,-0.125000,,,,,,,,,32
+IT,registered editorial,development,no editorial band,layout only,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,registered editorial,development,no editorial band,edge and width,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,registered editorial,development,no editorial band,training-calibrated independence,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,validation,all accepted,layout only,46,4,15,6,4,2.603922,1,5,17.687500,7.875000,3.281250,0.086957,0.071332,0.000000,0.152174,0.015625,,,,,,,,,32
+IT,ink,validation,all accepted,edge and width,46,4,15,6,4,2.603922,1,5,18.281250,6.812500,4.781250,0.086957,0.103940,0.038587,0.195652,-0.016984,,,,,,,,,32
+IT,ink,validation,all accepted,training-calibrated independence,46,4,15,6,4,2.603922,1,5,17.593750,7.562500,3.843750,0.086957,0.083560,0.016848,0.152174,0.003397,,,,,,,,,32
+IT,ink,validation,<=0.25 line heights,layout only,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,validation,<=0.25 line heights,edge and width,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,validation,<=0.25 line heights,training-calibrated independence,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,ink,validation,>0.25 to 0.50 line heights,layout only,16,4,3,2,2,0.571429,0,2,6.468750,2.656250,1.031250,0.125000,0.064453,0.000000,0.215625,0.060547,,,,,,,,,32
+IT,ink,validation,>0.25 to 0.50 line heights,edge and width,16,4,3,2,2,0.571429,0,2,6.468750,2.843750,2.187500,0.125000,0.136719,0.000000,0.326562,-0.011719,,,,,,,,,32
+IT,ink,validation,>0.25 to 0.50 line heights,training-calibrated independence,16,4,3,2,2,0.571429,0,2,5.843750,2.437500,1.468750,0.125000,0.091797,0.000000,0.250000,0.033203,,,,,,,,,32
+IT,ink,validation,>0.50 line heights,layout only,30,4,12,4,2,2.033333,1,4,11.218750,5.218750,2.250000,0.066667,0.075000,0.000000,0.181667,-0.008333,,,,,,,,,32
+IT,ink,validation,>0.50 line heights,edge and width,30,4,12,4,2,2.033333,1,4,11.812500,3.968750,2.593750,0.066667,0.086458,0.025833,0.200000,-0.019792,,,,,,,,,32
+IT,ink,validation,>0.50 line heights,training-calibrated independence,30,4,12,4,2,2.033333,1,4,11.750000,5.125000,2.375000,0.066667,0.079167,0.000000,0.174167,-0.012500,,,,,,,,,32
+IT,registered editorial,validation,up to 3 px,layout only,17,4,4,2,1,0.500000,0,2,6.593750,2.531250,0.968750,0.058824,0.056985,0.000000,0.189706,0.001838,,,,,,,,,32
+IT,registered editorial,validation,up to 3 px,edge and width,17,4,4,2,1,0.500000,0,2,6.843750,2.656250,2.187500,0.058824,0.128676,0.000000,0.294118,-0.069853,,,,,,,,,32
+IT,registered editorial,validation,up to 3 px,training-calibrated independence,17,4,4,2,1,0.500000,0,2,6.343750,2.343750,1.437500,0.058824,0.084559,0.000000,0.235294,-0.025735,,,,,,,,,32
+IT,registered editorial,validation,6–9 px,layout only,24,4,8,3,2,1.825397,1,3,9.343750,4.562500,1.937500,0.083333,0.080729,0.000000,0.176042,0.002604,,,,,,,,,32
+IT,registered editorial,validation,6–9 px,edge and width,24,4,8,3,2,1.825397,1,3,9.750000,3.906250,2.468750,0.083333,0.102865,0.000000,0.250000,-0.019531,,,,,,,,,32
+IT,registered editorial,validation,6–9 px,training-calibrated independence,24,4,8,3,2,1.825397,1,3,9.218750,4.468750,2.062500,0.083333,0.085938,0.000000,0.217708,-0.002604,,,,,,,,,32
+IT,registered editorial,validation,12–30 px,layout only,5,1,3,1,1,0.600000,0,1,1.750000,0.781250,0.375000,0.200000,0.075000,0.000000,0.400000,0.125000,,,,,,,,,32
+IT,registered editorial,validation,12–30 px,edge and width,5,1,3,1,1,0.600000,0,1,1.687500,0.250000,0.125000,0.200000,0.025000,0.000000,0.200000,0.175000,,,,,,,,,32
+IT,registered editorial,validation,12–30 px,training-calibrated independence,5,1,3,1,1,0.600000,0,1,2.031250,0.750000,0.343750,0.200000,0.068750,0.000000,0.290000,0.131250,,,,,,,,,32
+IT,registered editorial,validation,no editorial band,layout only,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,registered editorial,validation,no editorial band,edge and width,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32
+IT,registered editorial,validation,no editorial band,training-calibrated independence,0,0,0,0,0,,,,0.000000,0.000000,0.000000,,,,,,,,,,,,,,32

@@ -1,0 +1,9 @@
+edition,selection,measure,quires,lines,observed,quire_ci_low,quire_ci_high,positive_quires,null_patterns,two_sided_sign_p
+IT,all eligible,yq difference (percentage points),9,1892,-3.224101,-5.605790,-1.988401,1,512,0.015625
+IT,all eligible,training score difference (bits),9,1892,0.192501,0.110240,0.242941,9,512,0.003906
+IT,"same half, internal",yq difference (percentage points),9,1047,-1.241643,-6.763321,1.715603,1,512,0.648438
+IT,"same half, internal",training score difference (bits),9,1047,0.225827,0.153826,0.265542,9,512,0.003906
+ZL,all eligible,yq difference (percentage points),9,1650,1.090909,-5.659337,5.101519,3,512,0.980469
+ZL,all eligible,training score difference (bits),9,1650,0.174348,0.058518,0.236023,8,512,0.015625
+ZL,"same half, internal",yq difference (percentage points),9,825,1.696970,-6.009615,5.590574,1,512,1.000000
+ZL,"same half, internal",training score difference (bits),9,825,0.192708,0.098740,0.227396,9,512,0.003906

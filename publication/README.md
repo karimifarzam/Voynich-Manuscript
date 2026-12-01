@@ -7,7 +7,7 @@ python -m pip install -r publication/requirements.txt
 python publication/build.py
 ```
 
-The build writes to `build/reports/` and uses the tracked facsimile, artwork, registers and plate sources. It renders the foundation survey (11 pages), the illustrated folio atlas (37), paired readings (12), the decipherment study (7), the boundary study (4) and the writing-mechanism study (4). The atlas covers all 209 supplied images and ends with two larger comparison plates.
+The build writes to `build/reports/` and uses the tracked facsimile, artwork, registers and plate sources. It renders the foundation survey (11 pages), the illustrated folio atlas (37), paired readings (12), the decipherment study (7), the boundary study (4), the writing-mechanism study (4) and the ink-spacing and word-order study (4). The atlas covers all 209 supplied images and ends with two larger comparison plates.
 
 | Edit | Source |
 |---|---|
@@ -15,6 +15,7 @@ The build writes to `build/reports/` and uses the tracked facsimile, artwork, re
 | Atlas entries and numbered scan links | [scan-register.csv](../scan-register.csv) and [atlas.py](atlas.py). Row order follows the facsimile. |
 | Paired readings, cipher comparisons and conclusions | [paired.py](paired.py) |
 | Historical decipherments and follow-up experiments | [decipherment.py](decipherment.py) |
+| Ink spacing, reader judgments, spelling and word order | [spacing.py](spacing.py) uses the independently measured gaps, checked experiments and scan plate. |
 | Writing-mechanism study and model comparisons | [mechanisms.py](mechanisms.py) uses the result tables and the reviewed image pilot. |
 | Boundary study and its charts | [boundaries.py](boundaries.py). Text and charts read their numbers from the tables in [boundaries](../boundaries), so rerun those analyses first. Chart colours follow the edition: blue for Zandbergen–Landini, orange for Takahashi. |
 | An individual annotated plate | The `plate_*.py` sources, named for the foldout, root, captions, pools, plant test and ring, preserve the crop coordinates and captions. The f66r marginal registrations and original overlays are in [decipherment/ring](../decipherment/ring). |

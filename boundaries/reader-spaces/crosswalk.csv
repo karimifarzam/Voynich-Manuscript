@@ -1,0 +1,48 @@
+clip,folio,line,zl_spot,leaf,quire,zl_class,it_reading,it_left_index,ink_px,reader_two_share,box_gap,status
+c01,f10r,4,w5,10,2,space,space,5,19.82,0.8883,3,two consecutive boxes
+c02,f20v,4,w1,20,3,space,space,1,19.59,0.9223,3,two consecutive boxes
+c03,f24v,5,w1:2,24,3,joined,joined,1,10.79,0.1381,,joined in one inventory box
+c04,f31v,5,w2,31,4,uncertain,space,2,8.87,0.3175,-3,two consecutive boxes
+c05,f31v,11,w6:2,31,4,joined,joined,6,6.78,0.325,,joined in one inventory box
+c06,f33r,5,w1,33,5,space,space,1,18.35,0.8957,3,two consecutive boxes
+c07,f33r,7,w3,33,5,space,space,3,28.78,0.9725,3,two consecutive boxes
+c08,f33v,9,w1,33,5,uncertain,space,1,11.15,0.4509,0,two consecutive boxes
+c09,f39v,1,w8,39,5,space,space,8,18.88,0.9161,3,two consecutive boxes
+c10,f39v,3,w6,39,5,uncertain,space,5,17.27,0.7763,0,two consecutive boxes
+c11,f39v,5,w5,39,5,space,space,5,41.01,0.9758,6,two consecutive boxes
+c12,f40r,4,w0,40,5,space,space,0,17.73,0.8369,0,two consecutive boxes
+c13,f40v,10,w3:2,40,5,joined,joined,3,7.05,0.1404,,joined in one inventory box
+c14,f43v,12,w9,43,6,uncertain,space,10,18.5,0.708,0,two consecutive boxes
+c15,f55r,2,w1,55,7,space,space,1,44.89,0.9844,9,two consecutive boxes
+c16,f55r,5,w1,55,7,space,space,1,11.87,0.6839,0,two consecutive boxes
+c17,f55v,9,w5,55,7,uncertain,space,5,16.12,0.6791,0,two consecutive boxes
+c18,f58v,4,w0,58,8,uncertain,space,0,16.17,0.675,0,two consecutive boxes
+c19,f76r,47,w2,76,13,uncertain,joined,2,7.81,0.2909,,joined in one inventory box
+c20,f79r,13,w6,79,13,uncertain,space,6,18.13,0.8151,0,two consecutive boxes
+c21,f88r,27,w6,88,15,space,space,6,18.96,0.8413,3,two consecutive boxes
+c22,f88v,15,w6:2,88,15,joined,joined,7,3.35,0.0542,,joined in one inventory box
+c23,f94r,7,w1:2,94,17,joined,space,1,16.69,0.7472,0,two consecutive boxes
+c24,f99r,17,w6:2,99,19,joined,joined,6,9.17,0.2635,,joined in one inventory box
+c25,f99v,34,w8,99,19,space,space,8,20.72,0.8731,0,two consecutive boxes
+c26,f99v,40,w0,99,19,space,space,0,40.95,0.9749,9,two consecutive boxes
+c27,f101r,5,w4,101,19,space,space,4,20.14,0.8375,,"IT split, lacks consecutive boxes"
+c28,f101r,5,w17,101,19,uncertain,joined,18,16.62,0.4826,,"IT joined, no aligned box"
+c29,f101v,20,w0,101,19,space,space,0,16.17,0.4531,,"IT split, lacks consecutive boxes"
+c30,f101v,21,w6:2,101,19,joined,joined,6,13.38,0.6385,,"IT joined, no aligned box"
+c31,f103r,17,w8,103,20,uncertain,space,8,16.0,0.6354,0,two consecutive boxes
+c32,f103r,32,w7:2,103,20,joined,joined,7,4.53,0.1957,,joined in one inventory box
+c33,f104r,28,w12,104,20,uncertain,space,9,16.62,0.9151,0,two consecutive boxes
+c34,f104r,37,w4:2,104,20,joined,joined,4,10.95,0.1667,,joined in one inventory box
+c35,f104v,38,w6,104,20,uncertain,space,6,13.49,0.7288,0,two consecutive boxes
+c36,f104v,38,w9,104,20,uncertain,space,9,11.15,0.5871,0,two consecutive boxes
+c37,f105v,26,w5,105,20,space,space,5,11.65,0.809,0,two consecutive boxes
+c38,f106v,23,w9,106,20,uncertain,joined,8,8.92,0.2735,,joined in one inventory box
+c39,f107v,26,w0:2,107,20,joined,joined,0,6.26,0.2058,,joined in one inventory box
+c40,f108r,40,w8,108,20,uncertain,space,8,17.21,0.766,3,two consecutive boxes
+c41,f111r,46,w10,111,20,space,space,10,20.14,0.8237,0,two consecutive boxes
+c42,f112r,1,w5,112,20,uncertain,space,6,17.27,0.559,3,two consecutive boxes
+c43,f112r,20,w1,112,20,space,space,1,21.04,0.9478,3,two consecutive boxes
+c44,f112v,2,w8:2,112,20,joined,joined,8,3.45,0.2716,,joined in one inventory box
+c45,f112v,18,w1,112,20,uncertain,space,1,21.29,0.9524,-3,two consecutive boxes
+c46,f113v,42,w5,113,20,uncertain,joined,5,5.74,0.4636,,joined in one inventory box
+c47,f114r,37,w1,114,20,uncertain,space,1,13.38,0.9038,0,two consecutive boxes
