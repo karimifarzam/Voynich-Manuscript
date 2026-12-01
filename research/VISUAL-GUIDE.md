@@ -2,13 +2,13 @@
 
 [Open the illustrated PDF](../visual-guide.pdf) · [Full-resolution historical plates and source notes](visual-sources/README.md) · [Scan and folio register](../scan-register.csv)
 
-The guide is a general introduction to Beinecke MS 408. Its first three chapters explain the object, its contents and its script. The last two explain the attempts to read the text and the measurements this notebook has added. Every manuscript image is cropped from the tracked facsimile, and every chart reads its numbers from a table in this repository. The facts come from the [knowledge base](KNOWLEDGE-BASE.md), which gives a source for each claim. “EVA” names written shapes in a modern transcription. It supplies neither a sound nor a meaning. IT and ZL are two readings of the same surviving object.
+The guide is a general introduction to Beinecke MS 408, followed by the case for the hypothesis this notebook is testing. Its first three chapters explain the object, its contents and its script. The next two explain the attempts to read the text and the measurements this notebook has added. The sixth, from page 22, argues that the manuscript is a Jewish mystical handbook and marks each claim as observed, suggestive, not yet found or failed. Every manuscript image is cropped from the tracked facsimile or from Yale’s photographs, and every chart reads its numbers from a table in this repository. The facts come from the [knowledge base](KNOWLEDGE-BASE.md) and the [four evidence reviews](hypothesis/README.md), which give a source for each claim. “EVA” names written shapes in a modern transcription. It supplies neither a sound nor a meaning. IT and ZL are two readings of the same surviving object. [The same argument as an essay](hypothesis/essay.md)
 
 ## Follow the pages
 
 | Pages | Chapter | What to look for |
 |---|---|---|
-| 1–2 | Cover and contents | Folio 33v; five chapter cards that link to their pages. |
+| 1–2 | Cover and contents | Folio 33v; six chapter cards that link to their pages. |
 | 3 | The book | Six figures: the radiocarbon range of the calfskin (1404–1438), page size, 102 surviving leaves, about 38,000 words, about 8,000 word forms, and no demonstrated translation. |
 | 4 | The book | All 209 facsimile images in a single strip, coloured by section, above the seven kinds of page. The section names are modern conveniences. |
 | 5 | The book | The documented trail from the Tepenec inscription (1608–1622) to Yale (1969), with the two undocumented gaps, and the status of the Rudolf II and Roger Bacon stories. |
@@ -21,9 +21,23 @@ The guide is a general introduction to Beinecke MS 408. Its first three chapters
 | 18–19 | Attempts at reading | Dated parallels: a Paduan violet, an Italian bath, a Bologna Gemini and one double-loop sign with three jobs. |
 | 20 | Between the words | Within-line and across-line association between word edges in both editions and in a modern imitation with a known message. |
 | 21 | Between the words | Gheuens’s hand-measured `r–a` gaps, the new matched-glyph comparison of disputed and agreed spaces, and the same-face ink check. |
-| 22 | Between the words | Open questions and where to go next. |
+| 22–23 | The hypothesis | The proposal in one sentence, and each section of the book read as a link in one chain: stars, plants, water, the body and the Shekhinah. |
+| 24 | The hypothesis | Five lines of evidence on one page, each with its present standing. |
+| 25 | The hypothesis | Hauer and Kondrak’s ranking of Hebrew first among 380 languages on one of three measures, and how that measure works. |
+| 26 | The hypothesis | Five dated actions against Jewish books and magic between 1409 and 1434, all inside the parchment’s date range; restriction of esoteric teaching; known Jewish ciphers. |
+| 27 | The hypothesis | How much of the vocabulary and of the labels occurs once. |
+| 28 | The hypothesis | The ten surviving zodiac emblems with their Hebrew months, the figures on each wheel and the days in each month. |
+| 29 | The hypothesis | The roundel with thirteen blue rays beside the Zohar’s thirteen-petalled rose; sun and moon; the Brescia tree; the six-branched water diagram. |
+| 30–31 | The hypothesis | The Zohar’s story of the Bride, her maidens and the spring, then the same four scenes sought on folios 78r and 80r. |
+| 32 | The hypothesis | The Four Species of Sukkot with their Talmudic marks, their divine powers and the nearest Voynich candidates. |
+| 33 | The hypothesis | The score so far and three tests that would settle the question. |
+| 34 | Closing | Open questions and where to go next. |
 
 ## New in this edition
+
+**A chapter for the hypothesis.** Pages 22 to 33 set out the reading of the manuscript as a concealed-Hebrew Jewish mystical handbook: five lines of evidence, the Zohar’s story of the Bride and her attendants at a spring, and the Four Species. Each page ends with a line on where the claim stands, and the last page lists the tests that could refute it. New source research for the chapter corrected several details. The Zohar passage on the companions’ vigil (I 8a) names neither Shavuot nor twenty-four ornaments. The bath is “a house of immersion, a place of welling waters” with scents and spices around it (III 98b). The rose opens the Zohar only as printed in 1558. Specialists place the zodiac emblems in a Christian calendar tradition of the German-speaking lands. And the western Alps saw repeated inquiries into Hebrew books, and a papal mandate against Jewish sorcery, between 1409 and 1430. [Essay](hypothesis/essay.md) · [Research report](../reports/Voynich%20Jewish%20mystical%20handbook%20evidence.md) · [Research notes by topic](../research_notes/Voynich%20Jewish%20mystical%20handbook%20evidence/) · [Yale details used in the chapter](visual-sources/hypothesis/README.md)
+
+## Earlier in this edition
 
 **Disputed spaces are narrower than agreed spaces between the same two glyphs.** The six-line stroke study left one confound open: its disputed cuts had no agreed space with the same flanking signs on the same line. A whole-manuscript census now pairs every disagreement over a division with agreed spaces that share both flanking EVA units. It counted the eligible cases before any width was read. Of 1,623 disputes on lines with identical glyph strings, 250 have such a control on the same line and 1,046 on the same page. On the editorial word rectangles, the 772 measurable disputes on 144 pages are 4.74 grid pixels narrower than their same-page exact-pair controls (page-bootstrap interval 4.44–5.03). That is 82.4% (78.7–85.9%) of the shape-blind contrast. The result holds in both halves of a fixed leaf split and in hands 1, 2 and 3. Holding the pair fixed in Gheuens’s ink measurements gives the same ordering: agreed joins 6.92 px, disputes 16.15 px and agreed spaces 19.82 px. The rectangles are an editorial reading, and the analysis does not show where the scribe meant a word to end. A companion study measures the same contrast on ink: on the three faces where Gheuens’s widths allow it, the disputed `r–a` gap was narrower than every same-face ordinary control. [Design](protocols/matched-pairs.md) · [Results, coverage and limits](../boundaries/matched-pairs/README.md) · [Same-face ink comparison](../lexicon/spacing/README.md)
 
@@ -54,5 +68,6 @@ python scripts/reproduce.py placement-transfer
 python boundaries/matched-pairs/census.py
 python boundaries/matched-pairs/widths.py
 python publication/visual_guide.py
+python publication/essay.py
 ```
  [Reproduction guide](REPRODUCING.md) · [Previous studies](STUDY-HISTORY.md) · [Current handoff](HANDOFF.md)
