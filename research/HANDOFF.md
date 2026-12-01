@@ -1,5 +1,7 @@
 # Research handoff
 
+**D’Imperio on the bathing women.** The [source comparison](../interpretation/baths-text/dimperio/README.md) transcribes Figure 13 by folio, compares the objects on f83v with the plant on f90r1 and distinguishes Jewish narrative bathing scenes from Kabbalistic diagrams. The [two f78r labels](../interpretation/baths-text/dimperio-check.md) can be checked directly in the concordance.
+
 **Rainer Hannig’s Hebrew proposal, continuing `b3bac20`.** The [source audit](../interpretation/hannig/README.md) distinguishes Hannig’s actual words from the English summary. Start with f43r.8 and f112v.9, where his exact sign sequence for “times” recurs, and f108v.40, where his prefix rule predicts six successive instances of one verb form. The [three-transcription comparison](../interpretation/hannig/opening/README.md) gives the local evidence and a command to rebuild it from Claston’s edition. Run `python scripts/reproduce.py hannig-prefix` for the [Hebrew grammatical comparison](../interpretation/hannig/test/README.md).
 
 **The 2017 Jewish-physician article, continuing `5a48f7c`.** The [audit](../interpretation/skinner-claim/README.md) traces Skinner’s claim to his own words, a historical river-fed immersion pool, contemporary therapeutic bathing imagery, comparative fortifications and documented herbal practice. Run `python scripts/reproduce.py herbal-headings` to replay the [Paris–Voynich comparison](../interpretation/skinner-claim/headings/README.md) and check both result tables.

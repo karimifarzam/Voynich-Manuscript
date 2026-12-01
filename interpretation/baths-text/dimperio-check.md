@@ -1,0 +1,12 @@
+# D’Imperio’s account of the two f78r labels
+
+**The two upper labels share four written signs. What those signs mean remains open.** In *The Voynich Manuscript: An Elegant Enigma*, Mary E. D’Imperio distinguishes her survey of the bathing drawings (§3.3.5, pp. 20–21) from her account of Joseph Martin Feely's attempted decipherment (§5.2, pp. 35–36). Feely interpreted the two hanging clusters at the top of f78r as ovaries, the channels as carrying ova, and the lower pools as sacs. He had worked from reproductions in Newbold and Kent. D’Imperio's figure 25, printed p. 103, reproduces his proposed label readings, adapted from Feely (1943, pp. 11, 34–35). [D’Imperio’s discussion](https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo58694/pdf/GOVPUB-D-PURL-gpo58694.pdf#page=40) · [Figure 25](https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo58694/pdf/GOVPUB-D-PURL-gpo58694.pdf#page=105) · [Yale’s colour photograph of f78r](https://collections.library.yale.edu/catalog/2002046?child_oid=1006214)
+
+| Position on f78r | IT and ZL reading | Feely's letters as printed in fig. 25 | Exact clean occurrences in the complete manuscript, IT / ZL |
+|---|---|---|---:|
+| Upper left, f78r.1 | `okchdldlo` | FEMMININO | 1 / 1 |
+| Upper right, f78r.2 | `okchdy` | FEMMIN | 21 / 26 |
+
+In grouped EVA the shared opening is `o · k · ch · d`. The longer form begins and ends with the same written `o`; Feely's alignment gives the first one **F** and the last one **O**. His key in the same figure permits alternative values and expansions. The Latin letters consequently do not follow uniquely from the similar placement or the similar spelling.
+
+The shorter form occurs on **19 transcription panels in each edition**. Both editions also read `okchdy` as the complete figure label **f83v.34**, as the last word of a radial inscription beside the astronomical diagram **f68r3.5**, and in the herbal prose at **f26v.3**. These are independent places to test any proposed reading. The repeated spelling alone cannot tell whether those uses share an anatomical name, an adjective, or another function. Counts include all clean exact tokens across locus types, splitting doubtful spaces; the two transcriptions describe the same ink. From the repository root, run `python lexicon/query.py okchdy --occurrences all` and substitute `okchdldlo` to check the unique form. [IT transcription](../../transcriptions/IT2a-n.txt) · [ZL transcription](../../transcriptions/ZL3b-n.txt) · [Concordance methods](../../lexicon/INDEX.md)

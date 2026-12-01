@@ -1,5 +1,7 @@
 # Baths, text panels and the use of the marginal stars
 
+[D’Imperio’s count of the figures and a comparison with medieval Jewish imagery](dimperio/README.md) includes paired photographs of the forms on f83v and f90r1.
+
 The [panel register](panels.csv) covers all **51** pages or panels assigned to the bathing imagery (19), text (7) and starred text (25) in the Zandbergen–Landini transcription. Each row identifies a place to look on the actual folio, a visible feature, a use that layout could support, a competing explanation, a linked Yale scan and a folio-level reference. We inspected renderings of the supplied facsimile and checked details against René Zandbergen’s illustrated folio catalogue. Pale ink and uncertain point counts merit checking in the larger Yale images. The [five physical surfaces](physical-matter.csv) run from the front cover and institutional bookplate to the rear flyleaf and binding. They sit outside the 51 manuscript panels. The text panels f86v6 and f86v5 share scan frames with other panels and have their own rows.
 
 ## Which folios can be read together?

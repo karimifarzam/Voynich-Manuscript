@@ -143,7 +143,7 @@ Name correction: the Jesuit-collection study is by **Francesca** Potenza (Univer
 
 - Manly 1931 (*Speculum*) is paywalled; its arguments are given only through Tiltman 1967 and voynich.nu.
 - Primary texts not read: Newbold 1928, Feely 1943, Strong 1945, Brumbaugh 1974–78, Stojko 1978, Levitov 1987, Gibbs's TLS article (exact day unconfirmed), Cheshire's full paper. Hannig's German PDF has since been checked directly against f1r, f2v and other passages. [Primary-source audit and rule tests](../../interpretation/hannig/README.md)
-- D'Imperio's 1978 monograph (NSA PDF) loaded, but its OCR is too corrupt to quote; Tiltman's 1975 remark on Brumbaugh ("he supplies hardly any evidence at all") was seen only in a mailing-list retyping ( http://www.voynich.net/Arch/2002/10/msg00103.html ).
+- The initial survey found D'Imperio’s 1978 monograph difficult to quote from OCR. A [later comparison using the original page images](../../interpretation/baths-text/dimperio/README.md) checks the count in Figure 13, the bathing and botanical interpretations in §3.3.5, and the Kabbalah discussion in §8.7. Tiltman's 1975 remark on Brumbaugh ("he supplies hardly any evidence at all") was seen only in a mailing-list retyping ( http://www.voynich.net/Arch/2002/10/msg00103.html ).
 - Not read in full: Potenza 2022 (abstract plus Zandbergen's digest) and Guzy's long German study, *Herold-Jahrbuch* NF 28 (2023) 65–143, known only from a bibliographic notice ( https://doi.org/10.58079/139i6 ).
 - The Atlantic's article on Gibbs loaded only as a truncated preview.
 - "Ardıç's paper was rejected by *Digital Philology* in 2019": tertiary sources only (Wikipedia, ms408.net).
