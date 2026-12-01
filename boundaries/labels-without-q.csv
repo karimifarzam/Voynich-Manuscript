@@ -1,0 +1,5 @@
+edition,matching,panels,leaves,labels,found_on_own_panel,expected_after_shuffling,arrangements,one_sided_exact_p
+ZL3b,verbatim,15,6,164,13,12.00,4608,0.3750
+ZL3b,initial q ignored,15,6,164,16,15.25,4608,0.4219
+IT2a,verbatim,15,6,171,11,10.75,4608,0.5938
+IT2a,initial q ignored,15,6,171,14,13.25,4608,0.4583

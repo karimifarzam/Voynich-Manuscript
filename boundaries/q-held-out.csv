@@ -1,0 +1,31 @@
+edition,sample,model,tokens,pages,share_with_q,bits_per_token,gain_over_spelling,gain_low,gain_high
+ZL,all eligible tokens,language,9436,202,0.464,1.0084,-0.0862,-0.1000,-0.0715
+ZL,all eligible tokens,spelling,9436,202,0.464,0.9222,0.0000,0.0000,0.0000
+ZL,all eligible tokens,+position,9436,202,0.464,0.9123,0.0099,0.0057,0.0144
+ZL,all eligible tokens,+neighbour,9436,202,0.464,0.8271,0.0951,0.0802,0.1100
+ZL,all eligible tokens,+line above,9436,202,0.464,0.8220,0.1002,0.0862,0.1143
+ZL,left neighbour is not the same or a one-edit spelling,language,8711,202,0.461,1.0081,-0.0793,-0.0930,-0.0650
+ZL,left neighbour is not the same or a one-edit spelling,spelling,8711,202,0.461,0.9288,0.0000,0.0000,0.0000
+ZL,left neighbour is not the same or a one-edit spelling,+position,8711,202,0.461,0.9178,0.0109,0.0064,0.0159
+ZL,left neighbour is not the same or a one-edit spelling,+neighbour,8711,202,0.461,0.8287,0.1001,0.0847,0.1155
+ZL,left neighbour is not the same or a one-edit spelling,+line above,8711,202,0.461,0.8231,0.1057,0.0910,0.1204
+ZL,after a clear space only,language,8346,202,0.465,1.0085,-0.0834,-0.0975,-0.0692
+ZL,after a clear space only,spelling,8346,202,0.465,0.9251,0.0000,0.0000,0.0000
+ZL,after a clear space only,+position,8346,202,0.465,0.9220,0.0031,0.0017,0.0049
+ZL,after a clear space only,+neighbour,8346,202,0.465,0.8307,0.0944,0.0785,0.1101
+ZL,after a clear space only,+line above,8346,202,0.465,0.8307,0.0944,0.0785,0.1101
+IT,all eligible tokens,language,9593,202,0.463,1.0101,-0.0835,-0.0979,-0.0687
+IT,all eligible tokens,spelling,9593,202,0.463,0.9266,0.0000,0.0000,0.0000
+IT,all eligible tokens,+position,9593,202,0.463,0.9176,0.0090,0.0052,0.0133
+IT,all eligible tokens,+neighbour,9593,202,0.463,0.8325,0.0941,0.0790,0.1103
+IT,all eligible tokens,+line above,9593,202,0.463,0.8269,0.0997,0.0851,0.1159
+IT,left neighbour is not the same or a one-edit spelling,language,8858,202,0.462,1.0104,-0.0777,-0.0925,-0.0632
+IT,left neighbour is not the same or a one-edit spelling,spelling,8858,202,0.462,0.9327,0.0000,0.0000,0.0000
+IT,left neighbour is not the same or a one-edit spelling,+position,8858,202,0.462,0.9231,0.0096,0.0055,0.0141
+IT,left neighbour is not the same or a one-edit spelling,+neighbour,8858,202,0.462,0.8339,0.0988,0.0829,0.1137
+IT,left neighbour is not the same or a one-edit spelling,+line above,8858,202,0.462,0.8278,0.1050,0.0899,0.1195
+IT,after a clear space only,language,8673,202,0.458,1.0065,-0.0826,-0.0965,-0.0687
+IT,after a clear space only,spelling,8673,202,0.458,0.9239,0.0000,0.0000,0.0000
+IT,after a clear space only,+position,8673,202,0.458,0.9208,0.0031,0.0019,0.0046
+IT,after a clear space only,+neighbour,8673,202,0.458,0.8267,0.0973,0.0813,0.1132
+IT,after a clear space only,+line above,8673,202,0.458,0.8267,0.0973,0.0813,0.1132
