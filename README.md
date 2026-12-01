@@ -6,6 +6,8 @@
 
 The strongest parallel is the *Zohar*’s account of a bride and her companions bathing at a fragrant spring. The clearest feature inside the Voynich itself is its ordered zodiac. A Hebrew language model scored well in one published comparison. These findings concern different questions. We have yet to identify a continuous Hebrew passage, a uniquely Jewish ritual sequence, or a contemporary record explaining why the book was written this way. A practical handbook of plants, bodily care and celestial timing remains the project’s leading explanation for the whole book. A Jewish medical setting could also fit that use. [Four evidence reviews](research/hypothesis/) · [Competing explanations](interpretation/ranking/README.md) · [Yale photographs](https://collections.library.yale.edu/catalog/2002046)
 
+**Start here.** [The essay, *A Book for the Bride*](research/hypothesis/essay.md) argues the case in plain language with its sources. [The visual guide](visual-guide.pdf) introduces the manuscript in 21 pages and then sets out the hypothesis as slides from page 22. [Research report: evidence for and against](reports/Voynich%20Jewish%20mystical%20handbook%20evidence.md)
+
 ## Six claims and what supports them
 
 | Claim | Evidence and present judgment |
