@@ -1,6 +1,6 @@
 # Knowledge base
 
-A sourced summary of what is known about Beinecke MS 408 as of **1 December 2026**. Five section files hold nearly 600 claims. Each claim there ends with the page that was actually retrieved, a short verbatim quote and a grade: peer-reviewed, proceedings, institutional, preprint, specialist site or news. Each file closes with a list of what could not be verified. Searches and page retrieval used Exa.
+A sourced summary of what is known about Beinecke MS 408 as of **1 December 2026**. Five section files hold nearly 600 claims. The sections cite retrieved sources and distinguish scholarly articles, proceedings, institutional catalogues, preprints, specialist sites and news. Their audit notes identify outstanding questions. Exa supplied the literature searches. The image studies also record the exact manuscript pages inspected.
 
 | Section | Covers |
 |---|---|
@@ -15,7 +15,7 @@ A sourced summary of what is known about Beinecke MS 408 as of **1 December 2026
 - **Date.** Four leaves give a combined radiocarbon range of 1404–1438 at 95.4%. It dates the calfskin. The text and the drawings use the same iron-gall ink, and the quire numbers, the foliation and the f1r alphabet use three other inks. The radiocarbon result was never published in a journal. [01](knowledge-base/01-physical.md)
 - **Object.** 102 of 116 numbered leaves survive, in 18 gatherings. The manuscript is not a palimpsest.
 - **Ownership.** The chain is documented from Jakub Horčický of Tepenec (inscription datable 1608–1622) through Baresch, Marci (letter of 19 August 1665) and Kircher to the Jesuits, Voynich, Kraus (1961, $24,500) and Yale (1969). Nothing documents it before Prague. [02](knowledge-base/02-provenance-claims.md)
-- **Place.** The pictures and the notes in known scripts point to a region spanning northern Italy and the German-speaking Alps. The crossbow-bearing Sagittarius occurs only in German-area manuscripts. The month names are a later Romance hand. [03](knowledge-base/03-iconography-context.md)
+- **Place.** The images have identifiable European precedents. A Lake Constance manuscript of 1425–1428 shows a human crossbow-bearing Sagittarius like f73v. A Bologna missal of about 1389–1400 shows Gemini as a clothed couple like f72r2. The later Romance month names are evidence about a reader. The place where MS 408 was made remains uncertain. [Image comparisons](visual-sources/zodiac/README.md) · [Historical context](knowledge-base/03-iconography-context.md)
 - **Text.** Depending on how doubtful spaces are counted there are 36,000 to 39,000 words and about 8,000 distinct forms. The next character is far more predictable than in any of 311 language samples (1.9 to 2.6 bits). Words follow a rigid template: Stolfi's grammar parses 96.5% of them. Whole words predict their neighbours very little. [04](knowledge-base/04-text-statistics.md)
 - **Two varieties.** Currier's languages A and B differ sharply (`-edy` is 86 times commoner in B) and grade into each other through the book.
 - **Position effects.** Over 80% of paragraphs open with a gallows. Lines begin and end with their own forms. Labels almost never begin with `q`.
@@ -30,7 +30,7 @@ A sourced summary of what is known about Beinecke MS 408 as of **1 December 2026
 
 ## What changed in 2026
 
-Three preprints moved attention from words to the joints between them. The last glyph of a word predicts the first glyph of the next more strongly than in ordinary prose. The effect is absent in every published generator and cipher. It is confined to words written side by side, and stops at line breaks and drawings. This repository replicates those results and adds measurements from page coordinates. [Boundary study](../boundaries/README.md)
+Three preprints moved attention from words to the joints between them. The last glyph of a word predicts the first glyph of the next more strongly than in ordinary prose. In the manuscript editions, the aggregate association weakens sharply at line breaks and draws near the shuffle baseline across drawings. A published modern generator reproduces the broad line-break contrast; in its known-message example within-page shuffling erases the contrast while preserving the message. This repository tests these effects using page coordinates and direct stroke measurements. [Boundary study](../boundaries/README.md)
 
 ## Corrections to this repository's earlier survey
 
@@ -48,7 +48,7 @@ The fact-checks at the end of each section found no fabricated source. They foun
 | Hauer and Kondrak: assumptions about affixes change the result | Affixes are not discussed; Hebrew led one of three methods |
 | Göttingen "Romance philologists" | One signatory; Bristol also withdrew its press release |
 | The "1435 Milan cipher key" | An Este key dated at Milan, filed by Meister under Modena |
-| St. Gallen Cod. Sang. 827, p. 18, with a Latin incipit | Date and region confirmed; the page and incipit could not be verified |
+| St. Gallen Cod. Sang. 827, p. 18, with a Latin incipit | The initial source search confirmed the catalogue date and region. Inspection of p. 18 subsequently confirmed the crossbowman in the fourth medallion and the opening *Sagittarius est signum nonum*, with abbreviations expanded. [Digitized page](https://www.e-codices.ch/en/csg/0827/18) |
 | 37,608 of 39,026 words | True only when every doubtful space is a break; the same file has 36,278 words otherwise |
 | The Quire 20 gallows rule as a new constraint | Already implied by published word templates |
 | The `q` result as this project's discovery | A known effect; see section 05 for its history |

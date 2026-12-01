@@ -63,3 +63,7 @@ The [eo ablation and quire O check](../corpus/section-spelling.md) now measure t
 ## Tests following the writing-mechanism study
 
 The new work checks rectangle gaps against a published human survey and against full-line readings on fresh odd-quire folios. It distinguishes the frequency of a chosen pair from its odds ratio, tests a training-only adjustment to the generator and intervenes on the modern book's word order before decoding. The reader survey crosswalk and same-line comparisons were independently reimplemented to verify the locations and results. [Findings and limits](SPACING.md) · [Decoding interventions](../boundaries/message-controls/README.md)
+
+## Field guide verification
+
+For the latest handoff, two readers scored 58 nominated stroke intervals without being asked whether the marks formed separate words. The independent positional tests also retained their negative and non-informative results. Image leads discovered through Exa were checked against original or institutional reproductions, separately from the date and provenance records. The guide corrects the folio of the Paris miniature and identifies the exact St. Gallen page and its rubric. The two readable manuscripts give the double-loop sign different roles. [Evidence and test results](VISUAL-GUIDE.md) · [Source register](visual-sources/README.md)

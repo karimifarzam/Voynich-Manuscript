@@ -1,6 +1,6 @@
 # 03 — Illustrations, marginalia and cultural context (Beinecke MS 408)
 
-Compiled 2026-12-01. Quotes are verbatim (≤30 words) from page text retrieved that day through Exa search/fetch. Images were not inspected, so visual claims rest on the cited describers. Line-break hyphens in PDF extractions are closed up; original typos are kept.
+Compiled 1 December 2026. The initial survey drew its short quotations and descriptions from pages retrieved through Exa. A subsequent check of digitized folios on the same day added direct observations and identified the specific pages used for the illustrated comparisons. The quotations preserve source spelling, with line-break hyphens closed up.
 Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blog] [news]. `[peer-reviewed*]` = scholarly print publication whose refereeing I could not confirm. Forum posts and videos are graded [specialist blog] and marked "lead" where unvetted.
 
 ## 1. Sections by illustration type
@@ -34,6 +34,8 @@ Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blo
 - The firmest pair is f37v ↔ fragment 203 on f102r1. [specialist blog] https://www.voynich.nu/illustr.html — "undoubtedly represent the same plant"
 - Gheuens & Rapaport (2024): Currier-A and -B herbal pages differ in drawing habits (a pen line where stem meets root on 41 A-folios, no B-folio). [specialist blog] https://herculeaf.wordpress.com/2024/04/17/can-we-sort-plants-in-herbal-a-and-herbal-b-based-on-images-alone/ — "caused by artistic tendencies rather than botanical/conceptual properties of the plants"
 
+For an illustrated comparison of a named violet, the Carrara Herbal (British Library, Egerton MS 2020, f94r) and Voynich f9v differ in leaf outline and placement on the stem. [Herbal comparison](../visual-sources/herbal/README.md)
+
 ## 3. Zodiac
 
 - Ten emblems on twelve pages: Pisces first, Aries and Taurus each split over two pages; Capricorn and Aquarius presumably lost with f74. [specialist blog] https://www.voynich.nu/illustr.html — "both represented in two illustations with 15 nymphs each"
@@ -44,10 +46,9 @@ Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blo
 - Catalan is a minority suggestion only. [specialist blog] https://voynichrevisionist.com/2025/05/28/correspondence-the-voynich-calendar/ — "though Judeo-Catalan and middle English have been suggested too"
 - Specialist caution (D. A. King, quoted by Bax). [specialist blog] https://stephenbax.net/?p=1226 — "we do not know enough about medieval French month-names to associate them with a specific region"
 - A 2026 charter-corpus test (independent project, unrefereed) found no scribal tradition with the whole set; "octembre" occurs north and south-west, "augst" also in south German. [specialist blog] https://voynich.site/en/findings/month-names/ — "The manuscript's set is reproduced by no area."
-- Crossbowman Sagittarius is the best regional marker. [specialist blog] https://www.voynich.nu/q12/index.html — "perhaps the clearest connection of the Voynich MS with German manuscript tradition"
-- Eight other 15th-century examples are known (Poland c.1400; Lake Constance 1425–28; Nuremberg 1429; Konstanz 1463; Swabia/Bavaria 1469–77). [specialist blog] https://stephenbax.net/?p=1656 — "in a time span of about 80 years and in places at most 800 Km apart"
-- The earliest closely dated one is St. Gallen Cod. Sang. 827. [institutional] https://www.e-codices.unifr.ch/en/list/one/csg/0827 — "between 1425 and 1428 in the Lake Constance region, though not at the Abbey of St. Gall"
-- Limit of the motif. [specialist blog] https://stephenbax.net/?p=1755 — "observed only in works from German-speaking areas"
+- **Sagittarius on f73v.** In St. Gallen, Stiftsbibliothek, Cod. Sang. 827, p. 18, the fourth medallion shows a standing human raising a crossbow to the right. The adjacent Latin begins *Sagittarius est signum nonum*, “Sagittarius is the ninth sign,” with abbreviations expanded. The comparable Voynich figure carries the crossbow low toward the left. The catalogue dates the St. Gallen composite to 1425–1428 in the Lake Constance region. The inscription accompanying the drawing names the sign. [Institutional folio](https://www.e-codices.ch/en/csg/0827/18) · [Enlarged detail and inscription](https://media.e-codices.ch/iip/csg/csg-0827/csg-0827_018.jp2/1140,3700,3480,1080/1200,/0/default.jpg) · [Voynich detail](../visual-sources/zodiac/README.md)
+- Ponzi and Worley collected eight comparable crossbow figures, including the Nuremberg handbook dated 1429. The Austrian manuscript database places another reported example, Vienna Cod. 1842, in Prague and Breslau around 1390/1395. Geographic clusters in the surveyed examples provide leads about the circulation of the motif. Its full distribution and the place of production of MS 408 remain uncertain. [Specialist survey](https://stephenbax.net/?p=1656) · [Austrian manuscript database](https://manuscripta.at/hs_detail.php?ID=11069)
+- **Gemini on f72r2.** In a Bologna missal dated about 1389–1400, the May calendar places two standing, clothed figures beside *Sol in geminis*. Both pictures put a shorter green garment at left and a longer bluish garment at right. In the Bologna miniature the figures embrace cheek to cheek. In the Voynich wheel they reach across a gap and touch hands. Worley and Ponzi published this comparison in 2015. [Getty, Ms. 34 (88.MG.71), f3r](https://www.getty.edu/art/collection/object/105T1H) · [Paired images](../visual-sources/zodiac/README.md) · [Earlier comparison](https://stephenbax.net/?p=1682)
 - The four-legged, lizard-like Scorpio is a known northern type, not a Voynich oddity. [specialist blog] https://stephenbax.net/?p=1755 — "(e.g. the lizard-like Scorpio) actually fit into a well documented European tradition"
 - Whole-cycle test (Ponzi: 131 cycles, 20 binary traits): best matches are German, French, Austrian, Swiss, Polish. [specialist blog] https://stephenbax.net/?p=1755 — "very unlikely that the Voynich zodiac medallions derive from an Italian or Spanish work"
 - Emblem match is not cycle match: best fully imaged cycle is Heidelberg Cod. Pal. germ. 298 (Bavaria, 1400–1450; 70%); the crossbow manuscript scores low. [specialist blog] https://stephenbax.net/?p=1755 — "Cod. Sang. 827, Lake Constance, Switzerland, 1425ca [30%]"
@@ -56,8 +57,8 @@ Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blo
 - The Cancer crayfish shares an anatomical error with a Lauber-illustrated Buch der Natur. [specialist blog] https://ciphermysteries.com/2018/11/20/diebold-laubers-workshop-and-the-knotty-problem-of-necklines — "legs incorrectly attached to its tail rather than to its body"
 - The error is not unique to Lauber. [specialist blog] https://voynich.nu/q11/index.html — "can also be observed in a few other 15th century manuscripts"
 - Strength of the Lauber link, per Gheuens: shared stock, not source; Lauber post-dates the Voynich fashions. [specialist blog] https://ciphermysteries.com/2018/11/20/diebold-laubers-workshop-and-the-knotty-problem-of-necklines — "The Haguenau style is similar but still different from the VM."
-- Assessment: solid for "copied from a Central European calendar or Hausbuch family"; weak for any one manuscript or workshop. [specialist blog] https://ciphermysteries.com/2018/09/10/voynich-zodiac-gemini-and-the-workshop-of-diebold-lauber — "of the type entirely typical of late 14th or early 15th century Germany"
-- No exemplar has been found, and one trait (Taurus feeding at a manger) has no parallel at all. [specialist blog] https://stephenbax.net/?p=1755 — "This is the only feature for which no matching image has been found."
+- The pictured parallels support a shared repertoire of calendar imagery. A direct copying relationship or particular workshop would require more specific correspondences. [Workshop comparison](https://ciphermysteries.com/2018/09/10/voynich-zodiac-gemini-and-the-workshop-of-diebold-lauber) · [Verified motifs](../visual-sources/zodiac/README.md)
+- The survey reports no identified exemplar and found no match in its sample for Taurus feeding at a manger. [specialist blog] https://stephenbax.net/?p=1755 — "This is the only feature for which no matching image has been found."
 - Costume dates but does not localise: the archer's baggy sleeves and the women's dagged sleeves are International Gothic. [specialist blog] https://herculeaf.wordpress.com/2018/11/13/the-golden-age-of-baggy-elbowed-tunics/ — "most popular in the first two decades of the 15th century, with a decline in use during the 1420’s"
 - Only the archer's hat has been read regionally (Sniezynska-Stolot 2001). [specialist blog] https://www.voynich.nu/illustr.html — "points to Germany - but they were also worn in Poland"
 - Lead (forum, 28 Nov 2026): the double crayfish may echo the fable "Krebs und Kind" in Boner's Edelstein, copied around Lake Constance. [specialist blog] https://www.voynich.ninja/portal.php — "I think the origin of the double lobster lies in the Edelstein, a German book of animal fables."
@@ -75,6 +76,8 @@ Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blo
 - Salter (CSMBR blog, 24 Nov 2026) offers a recording method — page zones plus controlled vocabulary — applied to 67 herbal and 10 balneological folios. [specialist blog] https://csmbr.fondazionecomel.org/blog/documenting-the-voynich-illustrations/ — "Description is kept separate from interpretation"
 - Her balneological example is f75r, nymphs 7–9. [specialist blog] https://csmbr.fondazionecomel.org/blog/documenting-the-voynich-illustrations/ — "stages of one action: entering, resting in, and leaving the water"
 - Her women's-health reading is explicitly provisional. [specialist blog] https://csmbr.fondazionecomel.org/blog/documenting-the-voynich-illustrations/ — "supported by the description gathered so far but not established by it"
+
+The *Balneum Sulphatara* in Rome, Biblioteca Angelica, MS 1474, f4r, supplies a medieval illustration of a named bath against which to compare the grouped figures and pool rims on Voynich f78r. [Bath comparison](../visual-sources/baths/README.md)
 
 ## 5. Rosettes foldout (f85v + f86r)
 
@@ -97,7 +100,7 @@ Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blo
 
 - General character. [specialist blog] https://www.voynich.nu/descr.html — "there are no recognisable constellations"
 - f68r3 "Pleiades" is a convention, not a proof. [specialist blog] https://www.voynich.nu/q09/index.html — "Alternatively, it could also represent the seven planets."
-- f68v3 (T-O centre, starry band, cloud border) has a precedent found by Velinska. [specialist blog] https://www.voynich.nu/illustr.html — "namely Nicole Oresme, Traité de la sphère, BNF Français 565"
+- For the divided centre, starry band and cloud border on f68v3, Velinska pointed to Paris, BnF, Français 565. The BnF identifies the relevant miniature as f23r. [Institutional image](https://essentiels.bnf.fr/fr/image/9776770d-13e0-48e3-acf4-ab79e4841932-monde-aristote) · [Folio comparison and attribution](../visual-sources/cosmos/README.md)
 - f69r resembles a wind diagram. [specialist blog] https://www.voynich.nu/illustr.html — "a winds diagram in Oxford, St. John's College MS 17, found on fol. 40v"
 - f57v: four half-figures inside four text rings. [specialist blog] https://www.voynich.nu/q08/index.html — "The four times repeating sequence in the second ring from the outside has 4 x 17 characters."
 - The four repeats differ at three positions, hinting at glyph equivalences. [specialist blog] https://ic.unicamp.br/~stolfi/EXPORT/voynich/Notes/034/Note-034.html — "repeated 4 times with slight variations"
@@ -151,6 +154,8 @@ Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blo
 - Trithemius (Polygraphia, 1506) is a later proof of concept for cipher text that looks like an artificial language. [proceedings] https://ceur-ws.org/Vol-3313/paper7.pdf — "still about a 100 years younger than the VMS"
 - Bottom line: the comparanda establish period plausibility (place, date, motive), never a key. [specialist blog] https://manuscriptroadtrip.wordpress.com/2024/09/08/multispectral-imaging-and-the-voynich-manuscript/ — "almost certainly not encrypted using a simple substitution cipher"
 
+An Iberian arithmetic manuscript and a Mantuan cipher key show the same broad double-loop shape used for a numeral and for a cipher alternative assigned to *o*. They illustrate the limits of assigning a value to the similar sign at Voynich f75r by appearance. [Script comparison](../visual-sources/script/README.md)
+
 ## 10. Place and date: consensus and dissent
 
 - Date: radiocarbon, quire numerals, costume and the marginal hand agree on the early 15th century. [specialist blog] https://www.voynich.nu/origin.html — "ranging between 1404 and 1438 with 95% probability"
@@ -167,7 +172,6 @@ Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blo
 - Brewer & Lewis 2024: full text paywalled; abstract, the authors' Conversation summary and Brewer's 2022 CEUR precursor were read.
 - Toresella 1996, Segre Rutz 2000, Touwaide 2015, King 2001, Sniezynska-Stolot 2001: known only through voynich.nu, Neal and Bax.
 - Ellie Velinska's blog is offline (per voynich.nu). Marco Ponzi's viridisgreen and Diane O'Donovan's earlier blogs were not systematically read.
-- St. Gallen Cod. Sang. 827: "p. 18" and the incipit "Sagittarius est signum nonum" not confirmed in any retrieved text.
 - f66r readings "der Mussteil" and "y den mus del": only "der Mussdel/musdel" and "Musmel" were found.
 - "Reliquary-like" or pyxis parallels for the jars: no specialist source located.
 - Gheuens's posts "A network of faulty lobsters" and "Homard à l'Alsacienne": titles confirmed, text not fetched.
@@ -179,7 +183,7 @@ Grades: [peer-reviewed] [institutional] [proceedings] [preprint] [specialist blo
 
 ## Fact-check of existing studies
 
-Checked the survey (voynich-study.pdf as of 30 November 2026) pp. 7–9 and paired-readings.pdf as of 30 November 2026 pp. 5–8. No outright error found. Point 1 needs rewording; points 2, 3, 5, 7, 9 and 10 need a qualifier; the page number and incipit in point 7 are unverified.
+The initial audit covered the 30 November 2026 versions of voynich-study.pdf, pp. 7–9, and paired-readings.pdf, pp. 5–8. It identified wording and attribution issues in points 1–3, 5, 7, 9 and 10. A later inspection of the digitized St. Gallen page resolved the folio reference and opening words in point 7.
 
 1. **"1435 Milan cipher key" (paired-readings p. 6 heading; "Milanese appearance", p. 8) — imprecise.** Dated at Milan, but an Este key for the Marquis's secretary, filed by Meister under Modena. Values "4 = Q, 4o = Qua" confirmed (§9). [peer-reviewed*] https://dokumen.pub/die-anfange-der-modernen-diplomatischen-geheimschrift.html — "Übrigens ist der Schlüssel für den nach Mailand gehenden Abgesandten viel reicher ausgestaltet als die anderen Modeneser."
 2. **"Ricasoli cipher from Florence, dated 1424 … reconstruction, October 1863, made from four cipher letters" — confirmed, with additions.** It is the cipher of Florence's envoy at Urbino; the letters are of early 1425 (Florentine style 1424); the key is partial (Yale Ilardi microfilm, reel 58). The month "October" was not confirmed. [specialist blog] https://ciphers.jic.io/en/florence1429.html — "The abbé Gabbrielli rebuilt the key in 1863 from a few words he glossed on this letter and three others"
@@ -187,7 +191,7 @@ Checked the survey (voynich-study.pdf as of 30 November 2026) pp. 7–9 and pair
 4. **Do not conflate** it with Knowles's separate 1424 Milanese key. [specialist blog] https://cryptiana.web.fc2.com/code/italian.htm — "Four intercepted Milanese letters (1424) of the chancery of Filippo Maria Visconti preserved in the Florence State Archives."
 5. **Sforza Hours f14v — confirmed** (Milan, 1490–1494; PRIM(VS)), but the sign is pan-European and already in the Voynich quire marks (§8), so it has no regional weight. [institutional] https://hmmlschool.org/folio/4/ — "the -us abbreviation on PRIM(VS) is a wholly Gothic phenomenon"
 6. **Fontana, Cod.icon. 242 — confirmed** (Venice c.1420–1430; labyrinth f9v–10r; secret alphabet f1r). Add that the codex is a copy. [institutional] https://codicon.digitale-sammlungen.de/inventiconCod.icon.%20242.html — "Zeitgenössische Kopie nach dem Werk des Johannes de Fontana"
-7. **St. Gallen Cod. Sang. 827 — date and region confirmed (§3); "p. 18" and the Latin incipit unverified.** "Strong regional parallel" holds for the archer only (cycle match 30%, §3). [specialist blog] https://voynichportal.com/2019/07/21/missing-links/ — "nude male Gemini differs from the VMS"
+7. **St. Gallen Cod. Sang. 827.** The original text search confirmed the date and region. Subsequent inspection confirmed the numbered page, p. 18, the crossbowman and the Latin incipit in §3. Ponzi’s whole-cycle comparison gave the manuscript a 30% match on his selected traits. [Digitized page](https://www.e-codices.ch/en/csg/0827/18) · [Cycle comparison](https://stephenbax.net/?p=1755)
 8. **Nuremberg handbook of 1429 — confirmed** (St. Louis, Concordia Seminary; f22r). [institutional] https://kdih.badw.de/datenbank/handschrift/87/1/13 — "Unterhalb von Jupiter im Medaillon befindet sich außerdem ein Schütze"
 9. **Same manuscript, finders' caveats:** it also shows Sagittarius with ordinary bows. [specialist blog] https://stephenbax.net/?p=1656 — "makes this cycle visually very different from the Voynich Zodiac"
 10. **Casanatense MS 459 "for Wenceslas IV" — matches the library's wording** ([institutional] https://casanatense.cultura.gov.it/en/activities/editorials/historia-plantarum-ms-459/ — "at the court of Gian Galeazzo Visconti for Wenceslas IV king of Bohemia and Germany"), **but contested**; text type is Tractatus de herbis. [institutional] https://corvina.hu/en/corvina/virtual-corvinas/codlat459-en/ — "we do not know for certain whether the volume was actually a gift to Wenceslaus"
