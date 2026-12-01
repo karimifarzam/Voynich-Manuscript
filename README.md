@@ -8,6 +8,8 @@ This project tests what can be learned from the layout, pictures and writing of 
 
 **[Was it a Flood book, a purification manual, or a concealed book of magic?](interpretation/purpose/README.md)** Compare all three with a 1443 handbook that explicitly connects the Moon and bathing, two illustrated Hebrew manuscripts, a fourteenth-century ark plan, and an actual hidden seal. A [two-transcription test](interpretation/purpose/test/README.md) checks where picture labels recur in their page’s prose.
 
+**[Do the twenty-four bridal ornaments appear in the Voynich?](interpretation/bridal-ornaments/README.md)** Compare the spring bath and the sacred pitcher with a genuine set of [24 star inscriptions](interpretation/bridal-ornaments/counts/README.md), the suggested Hebrew names and a 24-letter prayer.
+
 **[Could the bathers be the divine bride and her attendants?](interpretation/feminine/README.md)** A *Zohar* passage attested around 1400 describes their group immersion. Compare it with Mandaean figures and rites, [gestures across 19 Voynich faces](interpretation/feminine/pools/README.md) and [ten paired inscriptions on f75v](interpretation/feminine/test/README.md).
 
 **[Why so many bathing women?](interpretation/baths-text/dimperio/README.md)** Check D’Imperio’s 230-figure inventory against three medieval Jewish witnesses and a named therapeutic bath. Compare the paired green forms on f83v with the plant on f90r1.

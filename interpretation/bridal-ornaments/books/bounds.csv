@@ -1,0 +1,337 @@
+edition,signs,wildcard_7_and_30,vocabulary,final_forms,hebrew_order,length_max,local_pattern_max,fixed_o_pattern_upper,fixed_o_homophonic_upper,forced_initial_o,most_any_hebrew_initial,initial_o_upper,no_known_pattern_partner
+ZL,EVA,False,books.halakhot,fold,as_spelled,15,5,3,3,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.halakhot,fold,reversed,15,5,3,3,15,7,16,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.halakhot,distinct,as_spelled,15,5,3,3,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.halakhot,distinct,reversed,15,5,3,3,15,7,16,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.conventional,fold,as_spelled,15,7,4,6,15,4,13,Exodus|Numbers|Joshua|Kings|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.conventional,fold,reversed,15,6,3,5,15,6,15,Exodus|Numbers|Joshua|Kings|Jeremiah|Isaiah|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.conventional,distinct,as_spelled,15,7,4,6,15,4,13,Exodus|Numbers|Joshua|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.conventional,distinct,reversed,15,6,3,5,15,6,15,Exodus|Numbers|Joshua|Jeremiah|Isaiah|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.rabbinic_core,fold,as_spelled,12,6,4,4,15,4,13,Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.rabbinic_core,fold,reversed,12,5,3,4,15,5,14,Exodus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.rabbinic_core,distinct,as_spelled,12,6,4,4,15,4,13,Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.rabbinic_core,distinct,reversed,12,5,3,4,15,5,14,Exodus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.union,fold,as_spelled,19,8,4,6,15,5,14,Numbers|Kings|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.union,fold,reversed,19,6,3,5,15,8,17,Exodus|Numbers|Kings|Jeremiah|Isaiah|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.union,distinct,as_spelled,19,8,4,6,15,5,14,Numbers|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,books.union,distinct,reversed,19,6,3,5,15,8,17,Exodus|Numbers|Jeremiah|Isaiah|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,False,ornaments.inflected,fold,as_spelled,14,5,3,4,15,16,24,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.inflected,fold,reversed,14,4,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.inflected,distinct,as_spelled,14,5,3,4,15,16,24,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.inflected,distinct,reversed,14,4,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.bare,fold,as_spelled,12,5,5,5,15,3,12,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.bare,fold,reversed,12,5,4,4,15,11,20,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.bare,distinct,as_spelled,12,5,5,5,15,3,12,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.bare,distinct,reversed,12,5,4,4,15,11,20,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.union,fold,as_spelled,20,6,6,6,15,16,24,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.union,fold,reversed,20,5,4,4,15,11,20,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.union,distinct,as_spelled,20,6,6,6,15,16,24,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,False,ornaments.union,distinct,reversed,20,5,4,4,15,11,20,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,books.halakhot,fold,as_spelled,16,6,4,4,14,4,14,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.halakhot,fold,reversed,16,6,4,4,14,7,17,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.halakhot,distinct,as_spelled,16,6,4,4,14,4,14,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.halakhot,distinct,reversed,16,6,4,4,14,7,17,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.conventional,fold,as_spelled,16,8,5,7,14,4,14,Exodus|Numbers|Joshua|Kings|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.conventional,fold,reversed,16,7,4,6,14,6,16,Exodus|Numbers|Joshua|Kings|Jeremiah|Isaiah|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.conventional,distinct,as_spelled,16,8,5,7,14,4,14,Exodus|Numbers|Joshua|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.conventional,distinct,reversed,16,7,4,6,14,6,16,Exodus|Numbers|Joshua|Jeremiah|Isaiah|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.rabbinic_core,fold,as_spelled,13,7,5,5,14,4,14,Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.rabbinic_core,fold,reversed,13,6,4,5,14,5,15,Exodus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.rabbinic_core,distinct,as_spelled,13,7,5,5,14,4,14,Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.rabbinic_core,distinct,reversed,13,6,4,5,14,5,15,Exodus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.union,fold,as_spelled,20,9,5,7,14,5,15,Numbers|Kings|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.union,fold,reversed,20,7,4,6,14,8,18,Exodus|Numbers|Kings|Jeremiah|Isaiah|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.union,distinct,as_spelled,20,9,5,7,14,5,15,Numbers|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,books.union,distinct,reversed,20,7,4,6,14,8,18,Exodus|Numbers|Jeremiah|Isaiah|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+ZL,EVA,True,ornaments.inflected,fold,as_spelled,14,6,4,5,14,16,24,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.inflected,fold,reversed,14,5,4,4,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.inflected,distinct,as_spelled,14,6,4,5,14,16,24,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.inflected,distinct,reversed,14,5,4,4,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.bare,fold,as_spelled,13,6,6,6,14,3,13,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.bare,fold,reversed,13,6,5,5,14,11,21,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.bare,distinct,as_spelled,13,6,6,6,14,3,13,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.bare,distinct,reversed,13,6,5,5,14,11,21,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.union,fold,as_spelled,20,7,7,7,14,16,24,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.union,fold,reversed,20,6,5,5,14,11,21,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.union,distinct,as_spelled,20,7,7,7,14,16,24,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,EVA,True,ornaments.union,distinct,reversed,20,6,5,5,14,11,21,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,False,books.halakhot,fold,as_spelled,17,7,4,4,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Kings|Ezekiel|Ruth|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches,False,books.halakhot,fold,reversed,17,7,5,5,15,7,16,Genesis|Exodus|Leviticus|Numbers|Judges|Kings|Ezekiel|The Twelve|Ruth|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches,False,books.halakhot,distinct,as_spelled,17,7,4,4,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Ezekiel|Ruth|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches,False,books.halakhot,distinct,reversed,17,7,5,5,15,7,16,Genesis|Exodus|Leviticus|Numbers|Judges|Ezekiel|The Twelve|Ruth|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches,False,books.conventional,fold,as_spelled,15,7,5,5,15,4,13,Genesis|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Ruth|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches,False,books.conventional,fold,reversed,15,6,4,5,15,6,15,Genesis|Joshua|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Ruth|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches,False,books.conventional,distinct,as_spelled,15,7,5,5,15,4,13,Genesis|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Ruth|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches,False,books.conventional,distinct,reversed,15,6,5,5,15,6,15,Genesis|Joshua|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Ruth|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches,False,books.rabbinic_core,fold,as_spelled,15,8,5,5,15,4,13,Genesis|Deuteronomy|Judges|Kings|Ezekiel|Ruth|Song of Songs|Chronicles
+ZL,benches,False,books.rabbinic_core,fold,reversed,15,7,5,5,15,5,14,Genesis|Exodus|Judges|Kings|Ezekiel|The Twelve|Ruth|Song of Songs|Chronicles
+ZL,benches,False,books.rabbinic_core,distinct,as_spelled,15,8,5,5,15,4,13,Genesis|Deuteronomy|Judges|Ezekiel|Ruth|Song of Songs|Chronicles
+ZL,benches,False,books.rabbinic_core,distinct,reversed,15,7,5,5,15,5,14,Genesis|Exodus|Judges|Ezekiel|The Twelve|Ruth|Song of Songs|Chronicles
+ZL,benches,False,books.union,fold,as_spelled,21,9,6,6,15,5,14,Genesis|Judges|Kings|Ezekiel|Ruth|Song of Songs|Chronicles
+ZL,benches,False,books.union,fold,reversed,21,7,5,5,15,8,17,Genesis|Judges|Kings|Ezekiel|The Twelve|Ruth|Song of Songs|Chronicles
+ZL,benches,False,books.union,distinct,as_spelled,21,9,6,6,15,5,14,Genesis|Judges|Ezekiel|Ruth|Song of Songs|Chronicles
+ZL,benches,False,books.union,distinct,reversed,21,7,5,5,15,8,17,Genesis|Judges|Ezekiel|The Twelve|Ruth|Song of Songs|Chronicles
+ZL,benches,False,ornaments.inflected,fold,as_spelled,14,5,3,3,15,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22
+ZL,benches,False,ornaments.inflected,fold,reversed,14,2,2,2,15,11,20,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,False,ornaments.inflected,distinct,as_spelled,14,5,3,3,15,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22
+ZL,benches,False,ornaments.inflected,distinct,reversed,14,2,2,2,15,11,20,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,False,ornaments.bare,fold,as_spelled,12,4,3,3,15,3,12,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22
+ZL,benches,False,ornaments.bare,fold,reversed,12,3,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,False,ornaments.bare,distinct,as_spelled,12,4,3,3,15,3,12,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22
+ZL,benches,False,ornaments.bare,distinct,reversed,12,3,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,False,ornaments.union,fold,as_spelled,20,6,3,3,15,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21|Isa.3.24-22
+ZL,benches,False,ornaments.union,fold,reversed,20,3,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,False,ornaments.union,distinct,as_spelled,20,6,3,3,15,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21|Isa.3.24-22
+ZL,benches,False,ornaments.union,distinct,reversed,20,3,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,True,books.halakhot,fold,as_spelled,18,8,5,5,14,4,14,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Kings|Ezekiel|Ruth|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches,True,books.halakhot,fold,reversed,18,8,6,6,14,7,17,Genesis|Exodus|Leviticus|Numbers|Judges|Kings|Ezekiel|The Twelve|Ruth|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches,True,books.halakhot,distinct,as_spelled,18,8,5,5,14,4,14,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Ezekiel|Ruth|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches,True,books.halakhot,distinct,reversed,18,8,6,6,14,7,17,Genesis|Exodus|Leviticus|Numbers|Judges|Ezekiel|The Twelve|Ruth|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches,True,books.conventional,fold,as_spelled,16,8,6,6,14,4,14,Genesis|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Ruth|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches,True,books.conventional,fold,reversed,16,7,5,6,14,6,16,Genesis|Joshua|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Ruth|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches,True,books.conventional,distinct,as_spelled,16,8,6,6,14,4,14,Genesis|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Ruth|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches,True,books.conventional,distinct,reversed,16,7,6,6,14,6,16,Genesis|Joshua|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Ruth|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches,True,books.rabbinic_core,fold,as_spelled,16,9,6,6,14,4,14,Genesis|Deuteronomy|Judges|Kings|Ezekiel|Ruth|Song of Songs|Chronicles
+ZL,benches,True,books.rabbinic_core,fold,reversed,16,8,6,6,14,5,15,Genesis|Exodus|Judges|Kings|Ezekiel|The Twelve|Ruth|Song of Songs|Chronicles
+ZL,benches,True,books.rabbinic_core,distinct,as_spelled,16,9,6,6,14,4,14,Genesis|Deuteronomy|Judges|Ezekiel|Ruth|Song of Songs|Chronicles
+ZL,benches,True,books.rabbinic_core,distinct,reversed,16,8,6,6,14,5,15,Genesis|Exodus|Judges|Ezekiel|The Twelve|Ruth|Song of Songs|Chronicles
+ZL,benches,True,books.union,fold,as_spelled,22,10,7,7,14,5,15,Genesis|Judges|Kings|Ezekiel|Ruth|Song of Songs|Chronicles
+ZL,benches,True,books.union,fold,reversed,22,8,6,6,14,8,18,Genesis|Judges|Kings|Ezekiel|The Twelve|Ruth|Song of Songs|Chronicles
+ZL,benches,True,books.union,distinct,as_spelled,22,10,7,7,14,5,15,Genesis|Judges|Ezekiel|Ruth|Song of Songs|Chronicles
+ZL,benches,True,books.union,distinct,reversed,22,8,6,6,14,8,18,Genesis|Judges|Ezekiel|The Twelve|Ruth|Song of Songs|Chronicles
+ZL,benches,True,ornaments.inflected,fold,as_spelled,14,6,4,4,14,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22
+ZL,benches,True,ornaments.inflected,fold,reversed,14,3,3,3,14,11,21,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,True,ornaments.inflected,distinct,as_spelled,14,6,4,4,14,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22
+ZL,benches,True,ornaments.inflected,distinct,reversed,14,3,3,3,14,11,21,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,True,ornaments.bare,fold,as_spelled,13,5,4,4,14,3,13,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22
+ZL,benches,True,ornaments.bare,fold,reversed,13,4,4,4,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,True,ornaments.bare,distinct,as_spelled,13,5,4,4,14,3,13,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22
+ZL,benches,True,ornaments.bare,distinct,reversed,13,4,4,4,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,True,ornaments.union,fold,as_spelled,20,7,4,4,14,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21|Isa.3.24-22
+ZL,benches,True,ornaments.union,fold,reversed,20,4,4,4,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches,True,ornaments.union,distinct,as_spelled,20,7,4,4,14,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21|Isa.3.24-22
+ZL,benches,True,ornaments.union,distinct,reversed,20,4,4,4,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+ZL,benches+runs,False,books.halakhot,fold,as_spelled,18,11,7,7,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Kings|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches+runs,False,books.halakhot,fold,reversed,18,10,6,7,15,7,16,Genesis|Exodus|Leviticus|Numbers|Judges|Kings|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches+runs,False,books.halakhot,distinct,as_spelled,18,11,7,7,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches+runs,False,books.halakhot,distinct,reversed,18,10,6,7,15,7,16,Genesis|Exodus|Leviticus|Numbers|Judges|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches+runs,False,books.conventional,fold,as_spelled,18,11,6,7,15,4,13,Genesis|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches+runs,False,books.conventional,fold,reversed,18,10,6,7,15,6,15,Genesis|Joshua|Judges|Kings|Jeremiah|Ezekiel|Isaiah|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches+runs,False,books.conventional,distinct,as_spelled,18,11,6,7,15,4,13,Genesis|Judges|Ezekiel|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches+runs,False,books.conventional,distinct,reversed,18,10,6,7,15,6,15,Genesis|Joshua|Judges|Jeremiah|Ezekiel|Isaiah|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches+runs,False,books.rabbinic_core,fold,as_spelled,20,12,8,8,15,4,13,Genesis|Deuteronomy|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,False,books.rabbinic_core,fold,reversed,20,10,6,7,15,5,14,Genesis|Exodus|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+ZL,benches+runs,False,books.rabbinic_core,distinct,as_spelled,20,12,8,8,15,4,13,Genesis|Deuteronomy|Judges|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,False,books.rabbinic_core,distinct,reversed,20,10,6,7,15,5,14,Genesis|Exodus|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+ZL,benches+runs,False,books.union,fold,as_spelled,23,14,9,9,15,5,14,Genesis|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,False,books.union,fold,reversed,23,11,6,7,15,8,17,Genesis|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,False,books.union,distinct,as_spelled,23,14,9,9,15,5,14,Genesis|Judges|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,False,books.union,distinct,reversed,23,11,6,7,15,8,17,Genesis|Judges|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,False,ornaments.inflected,fold,as_spelled,12,6,4,4,15,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+ZL,benches+runs,False,ornaments.inflected,fold,reversed,12,3,3,3,15,11,20,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,False,ornaments.inflected,distinct,as_spelled,12,6,4,4,15,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+ZL,benches+runs,False,ornaments.inflected,distinct,reversed,12,3,3,3,15,11,20,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,False,ornaments.bare,fold,as_spelled,16,7,5,5,15,3,12,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+ZL,benches+runs,False,ornaments.bare,fold,reversed,16,6,4,4,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,False,ornaments.bare,distinct,as_spelled,16,7,5,5,15,3,12,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+ZL,benches+runs,False,ornaments.bare,distinct,reversed,16,6,4,4,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,False,ornaments.union,fold,as_spelled,21,9,5,5,15,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+ZL,benches+runs,False,ornaments.union,fold,reversed,21,6,4,4,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,False,ornaments.union,distinct,as_spelled,21,9,5,5,15,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+ZL,benches+runs,False,ornaments.union,distinct,reversed,21,6,4,4,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,True,books.halakhot,fold,as_spelled,19,11,7,8,14,4,14,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Kings|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches+runs,True,books.halakhot,fold,reversed,19,11,7,8,14,7,17,Genesis|Exodus|Leviticus|Numbers|Judges|Kings|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches+runs,True,books.halakhot,distinct,as_spelled,19,11,7,8,14,4,14,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches+runs,True,books.halakhot,distinct,reversed,19,11,7,8,14,7,17,Genesis|Exodus|Leviticus|Numbers|Judges|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+ZL,benches+runs,True,books.conventional,fold,as_spelled,18,12,7,8,14,4,14,Genesis|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches+runs,True,books.conventional,fold,reversed,18,10,7,8,14,6,16,Genesis|Joshua|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches+runs,True,books.conventional,distinct,as_spelled,18,12,7,8,14,4,14,Genesis|Judges|Ezekiel|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches+runs,True,books.conventional,distinct,reversed,18,10,7,8,14,6,16,Genesis|Joshua|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+ZL,benches+runs,True,books.rabbinic_core,fold,as_spelled,20,12,8,9,14,4,14,Genesis|Deuteronomy|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,True,books.rabbinic_core,fold,reversed,20,11,7,8,14,5,15,Genesis|Exodus|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+ZL,benches+runs,True,books.rabbinic_core,distinct,as_spelled,20,12,8,9,14,4,14,Genesis|Deuteronomy|Judges|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,True,books.rabbinic_core,distinct,reversed,20,11,7,8,14,5,15,Genesis|Exodus|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+ZL,benches+runs,True,books.union,fold,as_spelled,23,14,10,10,14,5,15,Genesis|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,True,books.union,fold,reversed,23,11,7,8,14,8,18,Genesis|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+ZL,benches+runs,True,books.union,distinct,as_spelled,23,14,10,10,14,5,15,Genesis|Judges|Ezekiel|Song of Songs|Chronicles
+ZL,benches+runs,True,books.union,distinct,reversed,23,11,7,8,14,8,18,Genesis|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+ZL,benches+runs,True,ornaments.inflected,fold,as_spelled,13,7,5,5,14,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+ZL,benches+runs,True,ornaments.inflected,fold,reversed,13,4,4,4,14,11,21,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,True,ornaments.inflected,distinct,as_spelled,13,7,5,5,14,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+ZL,benches+runs,True,ornaments.inflected,distinct,reversed,13,4,4,4,14,11,21,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,True,ornaments.bare,fold,as_spelled,16,8,6,6,14,3,13,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+ZL,benches+runs,True,ornaments.bare,fold,reversed,16,7,5,5,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,True,ornaments.bare,distinct,as_spelled,16,8,6,6,14,3,13,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+ZL,benches+runs,True,ornaments.bare,distinct,reversed,16,7,5,5,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,True,ornaments.union,fold,as_spelled,21,10,6,6,14,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+ZL,benches+runs,True,ornaments.union,fold,reversed,21,7,5,5,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+ZL,benches+runs,True,ornaments.union,distinct,as_spelled,21,10,6,6,14,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+ZL,benches+runs,True,ornaments.union,distinct,reversed,21,7,5,5,14,11,21,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,EVA,False,books.halakhot,fold,as_spelled,14,4,2,2,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.halakhot,fold,reversed,14,4,2,2,15,7,16,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.halakhot,distinct,as_spelled,14,4,2,2,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.halakhot,distinct,reversed,14,4,2,2,15,7,16,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.conventional,fold,as_spelled,14,6,3,5,15,4,13,Exodus|Numbers|Joshua|Kings|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.conventional,fold,reversed,14,6,3,4,15,6,15,Exodus|Numbers|Joshua|Kings|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.conventional,distinct,as_spelled,14,6,3,5,15,4,13,Exodus|Numbers|Joshua|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.conventional,distinct,reversed,14,6,3,4,15,6,15,Exodus|Numbers|Joshua|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.rabbinic_core,fold,as_spelled,11,5,3,3,15,4,13,Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.rabbinic_core,fold,reversed,11,4,2,3,15,5,14,Exodus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.rabbinic_core,distinct,as_spelled,11,5,3,3,15,4,13,Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.rabbinic_core,distinct,reversed,11,4,2,3,15,5,14,Exodus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.union,fold,as_spelled,18,7,3,5,15,5,14,Numbers|Kings|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.union,fold,reversed,18,6,3,4,15,8,17,Exodus|Numbers|Kings|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.union,distinct,as_spelled,18,7,3,5,15,5,14,Numbers|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,books.union,distinct,reversed,18,6,3,4,15,8,17,Exodus|Numbers|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,False,ornaments.inflected,fold,as_spelled,13,4,2,3,15,16,24,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.inflected,fold,reversed,13,3,2,2,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.inflected,distinct,as_spelled,13,4,2,3,15,16,24,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.inflected,distinct,reversed,13,3,2,2,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.bare,fold,as_spelled,11,4,4,4,15,3,12,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.bare,fold,reversed,11,4,3,3,15,11,20,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.bare,distinct,as_spelled,11,4,4,4,15,3,12,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.bare,distinct,reversed,11,4,3,3,15,11,20,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.union,fold,as_spelled,19,5,5,5,15,16,24,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.union,fold,reversed,19,4,3,3,15,11,20,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.union,distinct,as_spelled,19,5,5,5,15,16,24,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,False,ornaments.union,distinct,reversed,19,4,3,3,15,11,20,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,books.halakhot,fold,as_spelled,16,6,4,4,13,4,15,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.halakhot,fold,reversed,16,6,4,4,13,7,18,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.halakhot,distinct,as_spelled,16,6,4,4,13,4,15,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.halakhot,distinct,reversed,16,6,4,4,13,7,18,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Psalms|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.conventional,fold,as_spelled,16,8,5,7,13,4,15,Exodus|Numbers|Joshua|Kings|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.conventional,fold,reversed,16,8,5,6,13,6,17,Exodus|Numbers|Joshua|Kings|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.conventional,distinct,as_spelled,16,8,5,7,13,4,15,Exodus|Numbers|Joshua|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.conventional,distinct,reversed,16,8,5,6,13,6,17,Exodus|Numbers|Joshua|Ruth|Psalms|Job|Proverbs|Song of Songs|Lamentations|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.rabbinic_core,fold,as_spelled,13,7,5,5,13,4,15,Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.rabbinic_core,fold,reversed,13,6,4,5,13,5,16,Exodus|Numbers|Deuteronomy|Kings|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.rabbinic_core,distinct,as_spelled,13,7,5,5,13,4,15,Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.rabbinic_core,distinct,reversed,13,6,4,5,13,5,16,Exodus|Numbers|Deuteronomy|Jeremiah|Isaiah|The Twelve|Ruth|Job|Proverbs|Ecclesiastes|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.union,fold,as_spelled,20,9,5,7,13,5,16,Numbers|Kings|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.union,fold,reversed,20,8,5,6,13,8,19,Exodus|Numbers|Kings|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.union,distinct,as_spelled,20,9,5,7,13,5,16,Numbers|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,books.union,distinct,reversed,20,8,5,6,13,8,19,Exodus|Numbers|Ruth|Job|Proverbs|Song of Songs|Esther|Ezra-Nehemiah|Chronicles
+IT,EVA,True,ornaments.inflected,fold,as_spelled,14,6,4,5,13,16,24,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.inflected,fold,reversed,14,5,4,4,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.inflected,distinct,as_spelled,14,6,4,5,13,16,24,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.inflected,distinct,reversed,14,5,4,4,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.bare,fold,as_spelled,13,6,6,6,13,3,14,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.bare,fold,reversed,13,6,5,5,13,11,22,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.bare,distinct,as_spelled,13,6,6,6,13,3,14,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.bare,distinct,reversed,13,6,5,5,13,11,22,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.union,fold,as_spelled,20,7,7,7,13,16,24,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.union,fold,reversed,20,6,5,5,13,11,22,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.union,distinct,as_spelled,20,7,7,7,13,16,24,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,EVA,True,ornaments.union,distinct,reversed,20,6,5,5,13,11,22,Isa.3.18-2|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21|Isa.3.24-22|Isa.3.24-24
+IT,benches,False,books.halakhot,fold,as_spelled,16,7,4,4,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Kings|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+IT,benches,False,books.halakhot,fold,reversed,16,7,5,5,15,7,16,Genesis|Exodus|Leviticus|Numbers|Judges|Kings|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+IT,benches,False,books.halakhot,distinct,as_spelled,16,7,4,4,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+IT,benches,False,books.halakhot,distinct,reversed,16,7,5,5,15,7,16,Genesis|Exodus|Leviticus|Numbers|Judges|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+IT,benches,False,books.conventional,fold,as_spelled,14,7,4,5,15,4,13,Genesis|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches,False,books.conventional,fold,reversed,14,6,4,5,15,6,15,Genesis|Joshua|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches,False,books.conventional,distinct,as_spelled,14,7,4,5,15,4,13,Genesis|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches,False,books.conventional,distinct,reversed,14,6,5,5,15,6,15,Genesis|Joshua|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches,False,books.rabbinic_core,fold,as_spelled,15,8,5,5,15,4,13,Genesis|Deuteronomy|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches,False,books.rabbinic_core,fold,reversed,15,7,5,5,15,5,14,Genesis|Exodus|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches,False,books.rabbinic_core,distinct,as_spelled,15,8,5,5,15,4,13,Genesis|Deuteronomy|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches,False,books.rabbinic_core,distinct,reversed,15,7,5,5,15,5,14,Genesis|Exodus|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches,False,books.union,fold,as_spelled,19,9,6,6,15,5,14,Genesis|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches,False,books.union,fold,reversed,19,7,5,5,15,8,17,Genesis|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches,False,books.union,distinct,as_spelled,19,9,6,6,15,5,14,Genesis|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches,False,books.union,distinct,reversed,19,7,5,5,15,8,17,Genesis|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches,False,ornaments.inflected,fold,as_spelled,15,5,3,3,15,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+IT,benches,False,ornaments.inflected,fold,reversed,15,2,2,2,15,11,20,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,False,ornaments.inflected,distinct,as_spelled,15,5,3,3,15,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+IT,benches,False,ornaments.inflected,distinct,reversed,15,2,2,2,15,11,20,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,False,ornaments.bare,fold,as_spelled,12,4,3,3,15,3,12,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+IT,benches,False,ornaments.bare,fold,reversed,12,3,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,False,ornaments.bare,distinct,as_spelled,12,4,3,3,15,3,12,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+IT,benches,False,ornaments.bare,distinct,reversed,12,3,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,False,ornaments.union,fold,as_spelled,20,6,3,3,15,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+IT,benches,False,ornaments.union,fold,reversed,20,3,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,False,ornaments.union,distinct,as_spelled,20,6,3,3,15,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+IT,benches,False,ornaments.union,distinct,reversed,20,3,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,True,books.halakhot,fold,as_spelled,18,9,6,6,13,4,15,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Kings|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+IT,benches,True,books.halakhot,fold,reversed,18,9,7,7,13,7,18,Genesis|Exodus|Leviticus|Numbers|Judges|Kings|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+IT,benches,True,books.halakhot,distinct,as_spelled,18,9,6,6,13,4,15,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+IT,benches,True,books.halakhot,distinct,reversed,18,9,7,7,13,7,18,Genesis|Exodus|Leviticus|Numbers|Judges|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+IT,benches,True,books.conventional,fold,as_spelled,16,9,6,7,13,4,15,Genesis|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches,True,books.conventional,fold,reversed,16,8,6,7,13,6,17,Genesis|Joshua|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches,True,books.conventional,distinct,as_spelled,16,9,6,7,13,4,15,Genesis|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches,True,books.conventional,distinct,reversed,16,8,7,7,13,6,17,Genesis|Joshua|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches,True,books.rabbinic_core,fold,as_spelled,17,10,7,7,13,4,15,Genesis|Deuteronomy|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches,True,books.rabbinic_core,fold,reversed,17,9,7,7,13,5,16,Genesis|Exodus|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches,True,books.rabbinic_core,distinct,as_spelled,17,10,7,7,13,4,15,Genesis|Deuteronomy|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches,True,books.rabbinic_core,distinct,reversed,17,9,7,7,13,5,16,Genesis|Exodus|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches,True,books.union,fold,as_spelled,21,11,8,8,13,5,16,Genesis|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches,True,books.union,fold,reversed,21,9,7,7,13,8,19,Genesis|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches,True,books.union,distinct,as_spelled,21,11,8,8,13,5,16,Genesis|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches,True,books.union,distinct,reversed,21,9,7,7,13,8,19,Genesis|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches,True,ornaments.inflected,fold,as_spelled,15,7,5,5,13,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+IT,benches,True,ornaments.inflected,fold,reversed,15,4,4,4,13,11,22,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,True,ornaments.inflected,distinct,as_spelled,15,7,5,5,13,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+IT,benches,True,ornaments.inflected,distinct,reversed,15,4,4,4,13,11,22,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,True,ornaments.bare,fold,as_spelled,14,6,5,5,13,3,14,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+IT,benches,True,ornaments.bare,fold,reversed,14,5,5,5,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,True,ornaments.bare,distinct,as_spelled,14,6,5,5,13,3,14,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+IT,benches,True,ornaments.bare,distinct,reversed,14,5,5,5,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,True,ornaments.union,fold,as_spelled,21,8,5,5,13,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+IT,benches,True,ornaments.union,fold,reversed,21,5,5,5,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches,True,ornaments.union,distinct,as_spelled,21,8,5,5,13,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+IT,benches,True,ornaments.union,distinct,reversed,21,5,5,5,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,False,books.halakhot,fold,as_spelled,17,9,6,6,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Kings|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+IT,benches+runs,False,books.halakhot,fold,reversed,17,8,5,6,15,7,16,Genesis|Exodus|Leviticus|Numbers|Judges|Kings|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+IT,benches+runs,False,books.halakhot,distinct,as_spelled,17,9,6,6,15,4,13,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+IT,benches+runs,False,books.halakhot,distinct,reversed,17,8,5,6,15,7,16,Genesis|Exodus|Leviticus|Numbers|Judges|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+IT,benches+runs,False,books.conventional,fold,as_spelled,16,8,5,6,15,4,13,Genesis|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches+runs,False,books.conventional,fold,reversed,16,8,5,6,15,6,15,Genesis|Joshua|Judges|Kings|Jeremiah|Ezekiel|Isaiah|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches+runs,False,books.conventional,distinct,as_spelled,16,8,5,6,15,4,13,Genesis|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches+runs,False,books.conventional,distinct,reversed,16,8,5,6,15,6,15,Genesis|Joshua|Judges|Jeremiah|Ezekiel|Isaiah|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches+runs,False,books.rabbinic_core,fold,as_spelled,18,10,7,7,15,4,13,Genesis|Deuteronomy|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,False,books.rabbinic_core,fold,reversed,18,8,5,6,15,5,14,Genesis|Exodus|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches+runs,False,books.rabbinic_core,distinct,as_spelled,18,10,7,7,15,4,13,Genesis|Deuteronomy|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,False,books.rabbinic_core,distinct,reversed,18,8,5,6,15,5,14,Genesis|Exodus|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches+runs,False,books.union,fold,as_spelled,21,11,8,8,15,5,14,Genesis|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,False,books.union,fold,reversed,21,9,5,6,15,8,17,Genesis|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,False,books.union,distinct,as_spelled,21,11,8,8,15,5,14,Genesis|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,False,books.union,distinct,reversed,21,9,5,6,15,8,17,Genesis|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,False,ornaments.inflected,fold,as_spelled,13,5,3,3,15,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+IT,benches+runs,False,ornaments.inflected,fold,reversed,13,2,2,2,15,11,20,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,False,ornaments.inflected,distinct,as_spelled,13,5,3,3,15,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+IT,benches+runs,False,ornaments.inflected,distinct,reversed,13,2,2,2,15,11,20,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,False,ornaments.bare,fold,as_spelled,14,5,4,4,15,3,12,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+IT,benches+runs,False,ornaments.bare,fold,reversed,14,4,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,False,ornaments.bare,distinct,as_spelled,14,5,4,4,15,3,12,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+IT,benches+runs,False,ornaments.bare,distinct,reversed,14,4,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,False,ornaments.union,fold,as_spelled,19,7,4,4,15,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+IT,benches+runs,False,ornaments.union,fold,reversed,19,4,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,False,ornaments.union,distinct,as_spelled,19,7,4,4,15,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+IT,benches+runs,False,ornaments.union,distinct,reversed,19,4,3,3,15,11,20,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,True,books.halakhot,fold,as_spelled,19,11,8,8,13,4,15,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Kings|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+IT,benches+runs,True,books.halakhot,fold,reversed,19,10,7,8,13,7,18,Genesis|Exodus|Leviticus|Numbers|Judges|Kings|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+IT,benches+runs,True,books.halakhot,distinct,as_spelled,19,11,8,8,13,4,15,Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges|Ezekiel|Psalms|Song of Songs|Esther|Chronicles
+IT,benches+runs,True,books.halakhot,distinct,reversed,19,10,7,8,13,7,18,Genesis|Exodus|Leviticus|Numbers|Judges|Ezekiel|The Twelve|Psalms|Song of Songs|Esther|Chronicles
+IT,benches+runs,True,books.conventional,fold,as_spelled,17,10,7,8,13,4,15,Genesis|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches+runs,True,books.conventional,fold,reversed,17,9,7,8,13,6,17,Genesis|Joshua|Judges|Kings|Jeremiah|Ezekiel|Isaiah|The Twelve|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches+runs,True,books.conventional,distinct,as_spelled,17,10,7,8,13,4,15,Genesis|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches+runs,True,books.conventional,distinct,reversed,17,9,7,8,13,6,17,Genesis|Joshua|Judges|Jeremiah|Ezekiel|Isaiah|The Twelve|Psalms|Song of Songs|Ezra-Nehemiah|Chronicles
+IT,benches+runs,True,books.rabbinic_core,fold,as_spelled,20,12,9,9,13,4,15,Genesis|Deuteronomy|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,True,books.rabbinic_core,fold,reversed,20,10,7,8,13,5,16,Genesis|Exodus|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches+runs,True,books.rabbinic_core,distinct,as_spelled,20,12,9,9,13,4,15,Genesis|Deuteronomy|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,True,books.rabbinic_core,distinct,reversed,20,10,7,8,13,5,16,Genesis|Exodus|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches+runs,True,books.union,fold,as_spelled,22,13,10,10,13,5,16,Genesis|Judges|Kings|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,True,books.union,fold,reversed,22,10,7,8,13,8,19,Genesis|Judges|Kings|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches+runs,True,books.union,distinct,as_spelled,22,13,10,10,13,5,16,Genesis|Judges|Ezekiel|Song of Songs|Chronicles
+IT,benches+runs,True,books.union,distinct,reversed,22,10,7,8,13,8,19,Genesis|Judges|Ezekiel|The Twelve|Song of Songs|Chronicles
+IT,benches+runs,True,ornaments.inflected,fold,as_spelled,14,7,5,5,13,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+IT,benches+runs,True,ornaments.inflected,fold,reversed,14,4,4,4,13,11,22,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,True,ornaments.inflected,distinct,as_spelled,14,7,5,5,13,16,24,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-7|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-21
+IT,benches+runs,True,ornaments.inflected,distinct,reversed,14,4,4,4,13,11,22,Isa.3.18-1|Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.19-5|Isa.3.19-6|Isa.3.20-7|Isa.3.20-8|Isa.3.20-9|Isa.3.20-10|Isa.3.20-11|Isa.3.21-12|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,True,ornaments.bare,fold,as_spelled,15,7,6,6,13,3,14,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+IT,benches+runs,True,ornaments.bare,fold,reversed,15,6,5,5,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,True,ornaments.bare,distinct,as_spelled,15,7,6,6,13,3,14,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.23-20|Isa.3.23-21
+IT,benches+runs,True,ornaments.bare,distinct,reversed,15,6,5,5,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,True,ornaments.union,fold,as_spelled,20,9,6,6,13,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+IT,benches+runs,True,ornaments.union,fold,reversed,20,6,5,5,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
+IT,benches+runs,True,ornaments.union,distinct,as_spelled,20,9,6,6,13,16,24,Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.23-21
+IT,benches+runs,True,ornaments.union,distinct,reversed,20,6,5,5,13,11,22,Isa.3.18-2|Isa.3.18-3|Isa.3.19-4|Isa.3.20-10|Isa.3.21-13|Isa.3.22-14|Isa.3.22-15|Isa.3.22-16|Isa.3.22-17|Isa.3.23-18|Isa.3.23-19|Isa.3.23-20|Isa.3.23-21|Isa.3.24-24
