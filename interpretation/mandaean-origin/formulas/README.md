@@ -1,0 +1,33 @@
+# Does Voynich `dain` mark a Mandaic religious formula?
+
+A Mandaean prayer gives a good reason to look for repeated language, but the proposed Voynich word does poorly on a specific prediction. Across 696 complete prose paragraphs in the Zandbergen–Landini reading, exact EVA `dain` occurs 182 times. Only two occurrences begin a paragraph and two end one. In the bathing section, all 38 occurrences fall outside the first and last three positions. This tests a potential textual clue independently of what the bathing figures resemble. [Counts](positions.csv) · [Published proposal, Darren Worley, 2014](https://stephenbax.net/?p=1080)
+
+## What do Mandaean books actually say?
+
+**A separator in the *Ginza*.** Drower’s 1934 paper describes a composite book of prose and verse. On p. 172 she prints the section abbreviation as “S—a” and says a religious formula usually accompanies it. She adds that some sections open by blessing the person for whom the book was written and that person’s family. The body of text she describes here is the *Ginza*. She discusses the *Qulasta*, a collection of prayers, separately on the same page. In her 1937 monograph Drower offers a specific expansion. After the familiar proclamation of Life’s victory, the letters S and a can appear separated by a long line. Because the ending *Amin amin sala* occurs, she suggests the letters may abbreviate *sala*. She presents this as a conjecture. Neither account identifies the separator with the noun *ʿuthra*. [Drower, 1937, p. 27, scanned page](https://archive.org/details/in.ernet.dli.2015.283498/page/n58/mode/1up) · [Drower, 1934, p. 172, scanned page](https://archive.org/details/MandaeanWritings/page/n2/mode/1up) · [Journal record](https://doi.org/10.2307/4241571)
+
+**A word inside a prayer.** *ʿUthra* designates a class of supernatural beings. Charles Häberl interprets the title as “excellency.” Drower’s translation of the *Canonical Prayerbook*, prayer 1, offers a concrete check. The prayer opens by invoking Life and Knowledge-of-Life. It then compares the age of an *ʿuthra* with that of other beings and calls Manda-d-Hiia a valorous *ʿuthra*. The prayer closes with “And Life is victorious.” This is a genuine example of the noun recurring within a prayer and a separate phrase marking its close. [Drower, prayer 1, printed pp. 1–2](https://archive.org/details/in.ernet.dli.2015.530195) · [Häberl, *The Origin and Meaning of Mandaic eutra*](https://doi.org/10.1093/jss/fgw044)
+
+**A second book with recognizable frames.** Häberl and McGrath identify multiple opening and closing formula types in the *Mandaean Book of John*. Their type A and its variants account for 36 frames. In the basic form, the opening invokes the Great Life and sublime light, and the closing says that triumphant Life speaks and that the person who went there triumphs. Some variants close with praise of Life. Such evidence gives a stronger prediction for future comparison than an isolated common word. A candidate sequence should recur with conserved word order at independently identifiable textual divisions. [Critical edition, pp. 6–8](https://api.pageplace.de/preview/DT0400.9783110487862_A33482931/preview-9783110487862_A33482931.pdf#page=14) · [Open Mandaic text and translation](https://digitalcommons.butler.edu/facsch_papers/1065/)
+
+## Voynich experiment
+
+We counted exact tokens, including the single **i** in the proposed `dain`. Takahashi (IT) and Zandbergen–Landini (ZL) transcribed the same manuscript. ZL records uncertain spaces. Counting them both ways checks whether the conclusion depends on that editorial choice. “Whole book” includes all transcribed layouts. The position test uses only continuous, explicitly opened and closed ordinary prose paragraphs. A flagged or illegible token keeps its physical slot and is excluded from the count of readable positions. Hence 696 spans can yield 650 clean starts. [Design](design.md) · [Transcription reader](../../../boundaries/ivtff.py)
+
+| Reading of `dain` | Whole book, hits / clean tokens | Complete prose, hits / clean tokens | At start / clean starts | At end / clean ends | First three / last three, hits |
+|---|---:|---:|---:|---:|---:|
+| IT, doubtful spaces split | 211 / 37,759 | 188 / 32,876 | 3 / 726 | 3 / 726 | 6 / 10 |
+| ZL, doubtful spaces split | 212 / 37,608 | 182 / 30,872 | 2 / 650 | 2 / 666 | 3 / 10 |
+| ZL, doubtful spaces joined | 194 / 34,867 | 167 / 28,623 | 2 / 649 | 1 / 666 | 4 / 11 |
+
+We also compared paragraph endpoints with other line starts or line ends on the same panel. This controls for a scribe's preference for placing a form at a line break. ZL split has two paragraph starts against 7.68 expected and two ends against 4.02 expected. IT similarly has three against 8.34 and three against 4.71. Both readings agree on a final `dain` at f23r.5 and f112v.38, and an initial `dain` at f108r.45 and f111r.6. These examples occur less often than expected in each matched comparison. Across the 19 bathing panels, IT places all 35 examples outside the three-position windows, as does ZL joined for all 35 of its examples. A window of three can miss a word deeper inside a long invocation. [Line-position controls](line-controls.csv) · [Exact locators for inspection](edge-hits.csv)
+
+The similar form **`daiin`** has a different positional profile. It ends 28 paragraphs against 20.72 expected in ZL split (one-sided enrichment probability 0.042), 23 against 17.80 in ZL joined (0.098), and 27 against 20.29 in IT (0.055). These are overlapping sensitivity checks on the same manuscript, with multiple comparisons. None of the 19 bathing panels has a `daiin` at the end of an eligible paragraph in any reading. There is no attested correspondence assigning either EVA spelling a Mandaic sound or meaning here. [All positional results](positions.csv) · [Matched comparisons](line-controls.csv)
+
+The tested explanation for the high frequency of `dain` receives little support. A noun denoting a supernatural being could occur inside prose, as it does in the Mandaic prayer, but that distribution fits countless other meanings. Editorial paragraphs could also divide a work at a finer scale than the component texts of the *Ginza*. To distinguish the lexical hypothesis from a chance resemblance, a proposed sound mapping would need to predict several additional words and their positions on withheld folios.
+
+From the repository root, regenerate the three CSVs with the command below. The reader verifies the two bundled transcription checksums. The same-panel randomization is calculated exactly, so a random seed is unnecessary.
+
+```sh
+python interpretation/mandaean-origin/formulas/check.py --output /tmp/voynich-mandaic-formulas
+```

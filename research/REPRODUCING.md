@@ -18,6 +18,8 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 - For rare labels, run `label-census` for the shares of all words and label spellings in the README. Use `purpose-local` for same-panel reuse of plant, figure and star labels. The [concordance](../lexicon/INDEX.md) gives manuscript-wide occurrences of specific spellings.
 - For zodiac and ritual identifications, `kabbalah-zodiac` compares named signs, `kabbalah-rose` tests the rose correspondence and `feminine-labels` checks proposed names at the pools. Historical arguments about motives for concealment depend on dated documents and provenance. [Historical case](hypothesis/concealment.md)
 
+- For Mandaean comparisons, three registered commands below reproduce seven tables. Run `python interpretation/mandaean-origin/pole/check.py` for the two star readings and the four inner labels on f57v. The [19-face visual record](../interpretation/mandaean-origin/scenes/faces.csv) preserves the judgments for another reader to score.
+
 ## All replay commands
 
 | Command after `python scripts/reproduce.py` | What it checks |
@@ -25,6 +27,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 | `sukkot-connections`, `sukkot-plants`, `sukkot-names` | Compare figure, plant-fragment and zodiac labels in both editions, trace the f83r captions, validate all 129 herbal assessments, and test the historical Hebrew plant names under a common key. [Report and figures](../interpretation/sukkot/README.md) |
 | `label-census` | Count label words, unique spellings and words confined to one herbal panel in both transcriptions. [Definitions and results](hypothesis/hebrew-and-labels.md) |
 | `bridal-plant-phrases` | Search for the two Song of Songs phrases about flowers and water in the bathing gathering and the rest of the prose, across both transcriptions. [Design and results](../interpretation/bridal-plants/phrases/README.md) |
+| `mandaean-zodiac`, `mandaean-formulas`, `mandaean-calendar` | Fix the proposed Taurus key and test nine other signs, check prayer-word positions in both transcriptions, and compare the calendar and its intercalation with all surviving sign totals. [Designs and results](../interpretation/mandaean-origin/README.md) |
 | `bridal-counts`, `bridal-names`, `bridal-prayer` | Count complete picture groups, test Hebrew title and ornament lists on f68r2 and search continuous writing for a six-word prayer. [Source predictions and results](../interpretation/bridal-ornaments/README.md) |
 | `feminine-labels` | Test Leah/Rachel against the paired labels on f75v in both editions and compare their spelling with every reassignment of lower labels. [Numbered image, controls and results](../interpretation/feminine/test/README.md) |
 | `ranking-gatherings`, `ranking-entries` | Check illustration changes at numbered gathering edges and vocabulary recurrence across marked entries. [Ranking, methods and controls](../interpretation/ranking/README.md) |
