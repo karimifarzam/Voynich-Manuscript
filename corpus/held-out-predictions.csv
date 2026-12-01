@@ -1,0 +1,379 @@
+edition,comma_spacing,currier,davis_hand,held_out_unit,quire_code,folio,illustration,prediction,correct
+ZL3b-n.txt,split,A,1,folio,A,1,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,A,2,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,A,3,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,A,4,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,A,5,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,A,6,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,A,7,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,A,8,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,B,9,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,B,10,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,B,11,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,B,13,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,B,14,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,B,15,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,B,16,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,C,17,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,C,18,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,C,19,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,C,20,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,C,21,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,C,22,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,C,23,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,C,24,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,D,25,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,D,27,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,D,28,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,D,29,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,D,30,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,D,32,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,E,35,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,E,36,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,E,37,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,E,38,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,F,42,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,F,44,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,F,45,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,F,47,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,G,49,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,G,51,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,G,52,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,G,53,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,G,54,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,folio,G,56,herbal,herbal,1
+ZL3b-n.txt,split,A,1,folio,O,87,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,folio,O,88,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,A,1,folio,O,89,pharmaceutical,herbal,0
+ZL3b-n.txt,split,A,1,folio,O,90,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,folio,Q,93,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,folio,Q,96,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,folio,S,99,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,A,1,folio,S,100,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,A,1,folio,S,101,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,A,1,folio,S,102,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,A,1,quire,A,1,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,A,2,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,A,3,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,A,4,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,A,5,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,A,6,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,A,7,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,A,8,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,B,9,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,B,10,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,B,11,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,B,13,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,B,14,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,B,15,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,B,16,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,C,17,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,C,18,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,C,19,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,C,20,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,C,21,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,C,22,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,C,23,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,C,24,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,D,25,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,D,27,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,D,28,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,D,29,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,D,30,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,D,32,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,E,35,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,E,36,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,E,37,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,E,38,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,F,42,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,F,44,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,F,45,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,F,47,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,G,49,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,G,51,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,G,52,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,G,53,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,G,54,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,quire,G,56,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,O,87,herbal,herbal,1
+ZL3b-n.txt,split,A,1,quire,O,88,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,A,1,quire,O,89,pharmaceutical,herbal,0
+ZL3b-n.txt,split,A,1,quire,O,90,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,quire,Q,93,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,quire,Q,96,herbal,pharmaceutical,0
+ZL3b-n.txt,split,A,1,quire,S,99,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,A,1,quire,S,100,pharmaceutical,herbal,0
+ZL3b-n.txt,split,A,1,quire,S,101,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,A,1,quire,S,102,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,split,B,2,folio,D,26,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,D,31,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,E,33,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,E,34,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,E,39,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,E,40,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,F,43,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,F,46,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,G,50,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,G,55,herbal,herbal,1
+ZL3b-n.txt,split,B,2,folio,M,75,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,76,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,77,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,78,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,79,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,80,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,81,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,82,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,83,biological,biological,1
+ZL3b-n.txt,split,B,2,folio,M,84,biological,biological,1
+ZL3b-n.txt,join,A,1,folio,A,1,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,A,2,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,A,3,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,A,4,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,A,5,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,A,6,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,A,7,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,A,8,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,B,9,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,B,10,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,B,11,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,B,13,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,B,14,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,B,15,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,B,16,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,C,17,herbal,pharmaceutical,0
+ZL3b-n.txt,join,A,1,folio,C,18,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,C,19,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,C,20,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,C,21,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,C,22,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,C,23,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,C,24,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,D,25,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,D,27,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,D,28,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,D,29,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,D,30,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,D,32,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,E,35,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,E,36,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,E,37,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,E,38,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,F,42,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,F,44,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,F,45,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,F,47,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,G,49,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,G,51,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,G,52,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,G,53,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,G,54,herbal,pharmaceutical,0
+ZL3b-n.txt,join,A,1,folio,G,56,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,O,87,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,O,88,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,A,1,folio,O,89,pharmaceutical,herbal,0
+ZL3b-n.txt,join,A,1,folio,O,90,herbal,pharmaceutical,0
+ZL3b-n.txt,join,A,1,folio,Q,93,herbal,herbal,1
+ZL3b-n.txt,join,A,1,folio,Q,96,herbal,pharmaceutical,0
+ZL3b-n.txt,join,A,1,folio,S,99,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,A,1,folio,S,100,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,A,1,folio,S,101,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,A,1,folio,S,102,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,A,1,quire,A,1,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,A,2,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,A,3,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,A,4,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,A,5,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,A,6,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,A,7,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,A,8,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,B,9,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,B,10,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,B,11,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,B,13,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,B,14,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,B,15,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,B,16,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,C,17,herbal,pharmaceutical,0
+ZL3b-n.txt,join,A,1,quire,C,18,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,C,19,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,C,20,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,C,21,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,C,22,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,C,23,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,C,24,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,D,25,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,D,27,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,D,28,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,D,29,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,D,30,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,D,32,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,E,35,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,E,36,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,E,37,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,E,38,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,F,42,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,F,44,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,F,45,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,F,47,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,G,49,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,G,51,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,G,52,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,G,53,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,G,54,herbal,pharmaceutical,0
+ZL3b-n.txt,join,A,1,quire,G,56,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,O,87,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,O,88,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,A,1,quire,O,89,pharmaceutical,herbal,0
+ZL3b-n.txt,join,A,1,quire,O,90,herbal,pharmaceutical,0
+ZL3b-n.txt,join,A,1,quire,Q,93,herbal,herbal,1
+ZL3b-n.txt,join,A,1,quire,Q,96,herbal,pharmaceutical,0
+ZL3b-n.txt,join,A,1,quire,S,99,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,A,1,quire,S,100,pharmaceutical,herbal,0
+ZL3b-n.txt,join,A,1,quire,S,101,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,A,1,quire,S,102,pharmaceutical,pharmaceutical,1
+ZL3b-n.txt,join,B,2,folio,D,26,herbal,biological,0
+ZL3b-n.txt,join,B,2,folio,D,31,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,E,33,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,E,34,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,E,39,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,E,40,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,F,43,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,F,46,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,G,50,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,G,55,herbal,herbal,1
+ZL3b-n.txt,join,B,2,folio,M,75,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,76,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,77,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,78,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,79,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,80,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,81,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,82,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,83,biological,biological,1
+ZL3b-n.txt,join,B,2,folio,M,84,biological,biological,1
+IT2a-n.txt,as transcribed,A,1,folio,A,1,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,A,2,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,A,3,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,A,4,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,A,5,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,A,6,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,A,7,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,A,8,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,B,9,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,B,10,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,B,11,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,B,13,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,B,14,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,B,15,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,B,16,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,C,17,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,folio,C,18,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,C,19,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,C,20,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,C,21,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,C,22,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,C,23,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,C,24,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,D,25,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,D,27,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,D,28,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,D,29,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,D,30,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,D,32,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,E,35,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,E,36,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,E,37,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,E,38,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,F,42,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,F,44,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,F,45,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,F,47,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,G,49,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,G,51,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,G,52,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,G,53,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,G,54,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,folio,G,56,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,O,87,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,folio,O,88,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,A,1,folio,O,89,pharmaceutical,herbal,0
+IT2a-n.txt,as transcribed,A,1,folio,O,90,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,folio,Q,93,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,folio,Q,96,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,folio,S,99,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,A,1,folio,S,100,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,A,1,folio,S,101,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,A,1,folio,S,102,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,A,1,quire,A,1,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,A,2,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,A,3,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,A,4,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,A,5,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,A,6,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,A,7,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,A,8,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,B,9,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,B,10,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,B,11,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,B,13,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,B,14,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,B,15,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,B,16,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,C,17,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,quire,C,18,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,C,19,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,C,20,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,C,21,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,C,22,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,C,23,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,C,24,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,D,25,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,D,27,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,D,28,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,D,29,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,D,30,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,D,32,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,E,35,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,E,36,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,E,37,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,E,38,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,F,42,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,F,44,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,F,45,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,F,47,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,G,49,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,G,51,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,G,52,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,G,53,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,G,54,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,quire,G,56,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,O,87,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,O,88,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,A,1,quire,O,89,pharmaceutical,herbal,0
+IT2a-n.txt,as transcribed,A,1,quire,O,90,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,quire,Q,93,herbal,herbal,1
+IT2a-n.txt,as transcribed,A,1,quire,Q,96,herbal,pharmaceutical,0
+IT2a-n.txt,as transcribed,A,1,quire,S,99,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,A,1,quire,S,100,pharmaceutical,herbal,0
+IT2a-n.txt,as transcribed,A,1,quire,S,101,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,A,1,quire,S,102,pharmaceutical,pharmaceutical,1
+IT2a-n.txt,as transcribed,B,2,folio,D,26,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,D,31,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,E,33,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,E,34,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,E,39,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,E,40,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,F,43,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,F,46,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,G,50,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,G,55,herbal,herbal,1
+IT2a-n.txt,as transcribed,B,2,folio,M,75,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,76,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,77,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,78,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,79,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,80,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,81,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,82,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,83,biological,biological,1
+IT2a-n.txt,as transcribed,B,2,folio,M,84,biological,biological,1

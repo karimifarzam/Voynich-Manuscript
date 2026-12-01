@@ -1,0 +1,12 @@
+Can the zodiac emblems supply a shared alphabet?
+
+Ten surviving recognizable signs cover twelve diagram panels. The two Aries and two Taurus drawings form the duplicated pairs. Test the standard Latin nominative of each recognizable sign as a single word in its own panel. A historical variant uses Scorpius and Architenens from the mnemonic verse in the c.1478 Venice edition of Sacrobosco, removing the conjunction from Libraque. The modern transcription and translation of that edition are at https://www.ghtc.usp.br/server/pdf/Sacrobosco-1478-trad.pdf .
+
+Permit every clean lowercase original-script token in the panel (case 'all') or only figure labels (Lz). Roman-script month annotations are outside the original-script candidate pool. Split on both full and uncertain spaces. Tokens with alternative readings or rare/illegible signs are excluded. A duplicated sign can occur in either panel in the primary test. An additional test requires the identical form in both. Test one EVA keyboard character per unit, then six common composite sign groups kept together (ckh, cth, cph, cfh, ch, sh). These conventions do not exhaust possible underlying signs.
+
+Count the maximum number of names compatible with one shared one-to-one simple substitution. A name and token must have the same length and exact repeated-unit pattern. Exhaustive search extends both forward and inverse assignments across all ten names, allowing a name to be skipped. Any later conflict invalidates that branch. Individual candidates are examples of repeated-letter constraints, not translations.
+
+Compare 499 random permutations of the names across the panels, retaining everything else in the diagrams. Separately plant every name under a synthetic substitution on its own panel and check recovery of all ten correspondences. The main tables repeat both tests in the two normalized IVTFF transcriptions. Both describe the same physical manuscript. The names experiment tests this particular model. The words could be abbreviated, inflected, multiword, differently segmented, encoded by a different system, or absent. Two-name agreements arise readily under random reassignment.
+
+Reproduce with Python 3.10+ from the extracted package root:
+python decipherment/names/test_names.py --inputs transcriptions --output replay/names

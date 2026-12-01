@@ -1,0 +1,16 @@
+word_locus,word_y_px,nearest_sign_locus,sign_y_px,sign_minus_word_px,next_nearest_sign_locus,next_nearest_gap_px,ZL_word,ZL_sign,IT_word,IT_sign
+1,89,16,89,0,17,16,rary,y,rary,y
+2,121,18,120,-1,19,13,[r:s]als,s,rals,s
+3,156,20,151,-5,21,10,qo[r:n],y,qor,y
+4,197,23,193,-4,22,15,dary,f,dara,f
+5,231,25,228,-3,26,13,ykeol,x,ykcol,x
+6,276,28,277,1,27,16,saly,sh,syly,sh
+7,318,30,320,2,29,16,salf,f,salf,f
+8,360,32,356,-4,31,19,fary,y,fary,y
+9,402,34,396,-6,35,9,qotesy,d,qotesy,d
+10,443,37,445,2,36,15,ykaly,c,ykaly,c
+11,485,39,477,-8,40,10,doly,x,daoly,x
+12,518,42,520,2,41,8,saiin,@195;,raiin,?
+13,555,44,553,-2,45,14,qokal,r,qokal,r
+14,595,47,600,5,46,8,qolsa,x,qolsa,x
+15,633,49,638,5,48,17,raral,d,raral,d

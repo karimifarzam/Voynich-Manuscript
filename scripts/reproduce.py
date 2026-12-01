@@ -1,0 +1,111 @@
+"""Run research analyses in scratch space and check their CSVs against the deposit."""
+import argparse
+import csv
+import hashlib
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+ROOT = Path(__file__).resolve().parents[1]
+TRANSCRIPTIONS = ROOT / 'transcriptions'
+# All ordinary analysis programs accept one of these three interfaces.
+ANALYSES = {
+    'inventory': ('corpus/analyze.py', 'flags'),
+    'gallows': ('corpus/gallows.py', 'flags'),
+    'plant-cribs': ('cribs/check_plant_labels.py', 'stdout'),
+    'entries': ('patterns/entries/entries.py', 'flags'),
+    'labels': ('patterns/labels/compare-labels.py', 'flags'),
+    'phrases': ('patterns/phrases/repeated_passages.py', 'flags'),
+    'plant-pairs': ('patterns/plant/test_plant_prose.py', 'positional'),
+    'plant-repeats': ('patterns/plant/repeated_fragment_captions.py', 'positional'),
+    'pools': ('patterns/pools/compare_pools.py', 'flags'),
+    'signs': ('patterns/signs/compare_signs.py', 'positional'),
+    'latin': ('patterns/transfer/test_transfer.py', 'latin'),
+    'zodiac': ('patterns/zodiac/compare_wheels.py', 'flags'),
+    'calendar': ('decipherment/calendar/positions.py', 'calendar'),
+    'names': ('decipherment/names/test_names.py', 'flags'),
+    'q': ('decipherment/nulls/q-prefix.py', 'flags'),
+    'endings': ('decipherment/paradigms/ending_test.py', 'flags'),
+    'ring': ('decipherment/ring/ring.py', 'flags'),
+    'ring-order': ('decipherment/ring/compare_order.py', 'flags'),
+    'body-column': ('decipherment/ring/f66-rows.py', 'column'),
+    'outer-column': ('decipherment/ring/f66-left.py', 'column'),
+    'objects': ('decipherment/objects/test_object_scores.py', 'objects'),
+}
+FIXTURES = {
+    'body-column': ['f66-rows-register.csv'],
+    'outer-column': ['f66-left-pairs.csv', 'f66-rows-register.csv'],
+    'objects': ['blind-scores.csv', 'crop-key.csv'],
+}
+
+
+def verify_inputs():
+    for line in (ROOT / 'research/input-sha256.txt').read_text().splitlines():
+        expected, name = line.split('  ', 1)
+        with (ROOT / name).open('rb') as stream:
+            digest = hashlib.sha256()
+            for block in iter(lambda: stream.read(1024 * 1024), b''):
+                digest.update(block)
+        if digest.hexdigest() != expected:
+            raise SystemExit(f'Input checksum mismatch: {name}')
+
+
+def run(name, scratch):
+    script_name, interface = ANALYSES[name]
+    script = ROOT / script_name
+    out = scratch / name
+    out.mkdir()
+    fixtures = FIXTURES.get(name, [])
+    for file in fixtures:
+        shutil.copyfile(script.parent / file, out / file)
+    if interface == 'column':
+        shutil.copyfile(script, out / script.name)
+        command = [sys.executable, out / script.name]
+    else:
+        command = [sys.executable, script]
+    if interface in ('flags', 'latin'):
+        command += ['--inputs', TRANSCRIPTIONS, '--output', out]
+    if interface == 'latin':
+        command += ['--latin-snapshot', ROOT / 'inputs/latin/sections.jsonl']
+    if interface == 'calendar':
+        command += ['--output', out]
+    if interface == 'positional':
+        command += [TRANSCRIPTIONS, out]
+    if interface == 'objects':
+        command += [out, TRANSCRIPTIONS]
+    print(f'Running {name}', flush=True)
+    if interface == 'stdout':
+        with (out / 'plant_label_checks.csv').open('wb') as stream:
+            subprocess.run(command + [TRANSCRIPTIONS], stdout=stream, check=True)
+    else:
+        subprocess.run(command, check=True)
+    files = sorted(p for p in out.glob('*.csv') if p.name not in fixtures)
+    with (ROOT / 'research/expected-tables.csv').open(newline='') as stream:
+        expected = {row['table'] for row in csv.DictReader(stream) if row['analysis'] == name}
+    if {p.name for p in files} != expected:
+        raise SystemExit(f'Unexpected output set for {name}: {[p.name for p in files]}')
+    for p in files:
+        # Editors and Windows Git checkouts may use different line endings.
+        with p.open(encoding='utf-8', newline='') as a, (script.parent / p.name).open(encoding='utf-8', newline='') as b:
+            if list(csv.reader(a)) != list(csv.reader(b)):
+                raise SystemExit(f'Reproduction mismatch: {script.parent.name}/{p.name}')
+    print(f'  {len(files)} reference tables matched', flush=True)
+    return len(files)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('selection', nargs='?', default='quick',
+                        choices=['quick', 'all', *ANALYSES])
+    args = parser.parse_args()
+    verify_inputs()
+    names = list(ANALYSES) if args.selection == 'all' else ['gallows', 'ring', 'names'] if args.selection == 'quick' else [args.selection]
+    with TemporaryDirectory(prefix='voynich-replay-') as tmp:
+        count = sum(run(name, Path(tmp)) for name in names)
+    print(f'Verified {count} tables in {len(names)} analyses.')
+
+
+if __name__ == '__main__':
+    main()

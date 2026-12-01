@@ -1,0 +1,5 @@
+edition,training_quires,held_out_quires,endings,training_stems,reserved_test_stems,training_complete_families,held_out_complete_families,training_stems_with_at_least_two_endings,test_stems_with_at_least_two_endings
+ZL3b-n.txt,odd,even,ey / ol / or,1207,895,56,20,103,44
+ZL3b-n.txt,even,odd,dy / ey / ol,1438,789,43,27,118,63
+IT2a-n.txt,odd,even,ey / ol / or,1294,978,62,20,106,51
+IT2a-n.txt,even,odd,dy / ey / ol,1531,836,46,24,122,66

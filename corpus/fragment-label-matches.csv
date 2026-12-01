@@ -1,0 +1,46 @@
+edition,comma_spacing,folio,panel,eligible_fragment_labels,match_count,matching_forms
+ZL3b-n.txt,split,88,f88r,11,1,okol
+ZL3b-n.txt,split,88,f88v,7,0,
+ZL3b-n.txt,split,89,f89r1,6,0,
+ZL3b-n.txt,split,89,f89r2,14,2,opcheor cheody
+ZL3b-n.txt,split,89,f89v2,10,1,sheol
+ZL3b-n.txt,split,89,f89v1,4,0,
+ZL3b-n.txt,split,99,f99r,26,3,okor okeoly dar
+ZL3b-n.txt,split,99,f99v,18,2,oldy doldam
+ZL3b-n.txt,split,100,f100r,14,0,
+ZL3b-n.txt,split,100,f100v,12,0,
+ZL3b-n.txt,split,101,f101v,16,0,
+ZL3b-n.txt,split,102,f102r1,1,0,
+ZL3b-n.txt,split,102,f102r2,2,0,
+ZL3b-n.txt,split,102,f102v2,16,2,cheor os
+ZL3b-n.txt,split,102,f102v1,7,2,okeody okeody
+ZL3b-n.txt,join,88,f88r,12,1,okol
+ZL3b-n.txt,join,88,f88v,7,0,
+ZL3b-n.txt,join,89,f89r1,8,0,
+ZL3b-n.txt,join,89,f89r2,14,2,opcheor cheody
+ZL3b-n.txt,join,89,f89v2,10,1,sheol
+ZL3b-n.txt,join,89,f89v1,5,0,
+ZL3b-n.txt,join,99,f99r,28,3,okor okeoly dar
+ZL3b-n.txt,join,99,f99v,18,1,doldam
+ZL3b-n.txt,join,100,f100r,14,0,
+ZL3b-n.txt,join,100,f100v,12,0,
+ZL3b-n.txt,join,101,f101v,16,0,
+ZL3b-n.txt,join,102,f102r1,1,0,
+ZL3b-n.txt,join,102,f102r2,2,0,
+ZL3b-n.txt,join,102,f102v2,16,1,cheor
+ZL3b-n.txt,join,102,f102v1,7,2,okeody okeody
+IT2a-n.txt,as transcribed,88,f88r,11,1,okol
+IT2a-n.txt,as transcribed,88,f88v,9,0,
+IT2a-n.txt,as transcribed,89,f89r1,8,0,
+IT2a-n.txt,as transcribed,89,f89r2,12,2,opcheor cheody
+IT2a-n.txt,as transcribed,89,f89v2,11,1,sheol
+IT2a-n.txt,as transcribed,89,f89v1,3,0,
+IT2a-n.txt,as transcribed,99,f99r,29,3,okor okeoly dor
+IT2a-n.txt,as transcribed,99,f99v,18,1,oldy
+IT2a-n.txt,as transcribed,100,f100r,16,0,
+IT2a-n.txt,as transcribed,100,f100v,11,0,
+IT2a-n.txt,as transcribed,101,f101v,16,1,otal
+IT2a-n.txt,as transcribed,102,f102r1,1,0,
+IT2a-n.txt,as transcribed,102,f102r2,2,0,
+IT2a-n.txt,as transcribed,102,f102v2,16,1,cheor
+IT2a-n.txt,as transcribed,102,f102v1,8,1,okeody

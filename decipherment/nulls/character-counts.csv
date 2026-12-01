@@ -1,0 +1,342 @@
+edition,match,edge,character,with_q,without_q,percentage_among_q,percentage_among_bare,expected_with_q_under_matched_shuffle
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,d,8,4,1.75,0.93,6.583
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,e,1,1,0.22,0.23,1.0
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,k,0,2,0.0,0.46,1.25
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,l,40,52,8.75,12.04,46.033
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,m,1,1,0.22,0.23,0.833
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,n,30,107,6.56,24.77,66.19
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,o,6,4,1.31,0.93,5.25
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,r,12,71,2.63,16.44,39.117
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,s,4,8,0.88,1.85,6.267
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,t,0,1,0.0,0.23,0.5
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,u,1,0,0.22,0.0,0.5
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,y,354,181,77.46,41.9,283.476
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,a,11,17,2.41,3.94,13.283
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,c,100,85,21.88,19.68,94.705
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,d,23,21,5.03,4.86,23.817
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,e,2,2,0.44,0.46,1.833
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,f,1,1,0.22,0.23,1.0
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,k,6,15,1.31,3.47,9.45
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,l,24,30,5.25,6.94,27.233
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,o,119,108,26.04,25.0,112.524
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,p,1,0,0.22,0.0,0.5
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,q,83,81,18.16,18.75,89.924
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,r,6,6,1.31,1.39,5.783
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,s,72,56,15.75,12.96,66.864
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,t,4,0,0.88,0.0,2.0
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,y,5,10,1.09,2.31,8.083
+ZL3b-n.txt split spaces,longer bases,preceding final character,d,8,4,2.09,1.19,6.583
+ZL3b-n.txt split spaces,longer bases,preceding final character,k,0,2,0.0,0.6,1.25
+ZL3b-n.txt split spaces,longer bases,preceding final character,l,33,37,8.62,11.04,37.467
+ZL3b-n.txt split spaces,longer bases,preceding final character,m,1,1,0.26,0.3,0.833
+ZL3b-n.txt split spaces,longer bases,preceding final character,n,28,82,7.31,24.48,54.707
+ZL3b-n.txt split spaces,longer bases,preceding final character,o,6,3,1.57,0.9,4.75
+ZL3b-n.txt split spaces,longer bases,preceding final character,r,10,49,2.61,14.63,30.333
+ZL3b-n.txt split spaces,longer bases,preceding final character,s,3,5,0.78,1.49,4.167
+ZL3b-n.txt split spaces,longer bases,preceding final character,t,0,1,0.0,0.3,0.5
+ZL3b-n.txt split spaces,longer bases,preceding final character,u,1,0,0.26,0.0,0.5
+ZL3b-n.txt split spaces,longer bases,preceding final character,y,293,151,76.5,45.07,241.91
+ZL3b-n.txt split spaces,longer bases,following initial character,a,8,12,2.09,3.58,9.583
+ZL3b-n.txt split spaces,longer bases,following initial character,c,77,59,20.1,17.61,73.205
+ZL3b-n.txt split spaces,longer bases,following initial character,d,23,17,6.01,5.07,22.067
+ZL3b-n.txt split spaces,longer bases,following initial character,f,1,1,0.26,0.3,1.0
+ZL3b-n.txt split spaces,longer bases,following initial character,k,1,8,0.26,2.39,4.75
+ZL3b-n.txt split spaces,longer bases,following initial character,l,22,24,5.74,7.16,23.383
+ZL3b-n.txt split spaces,longer bases,following initial character,o,108,87,28.2,25.97,99.99
+ZL3b-n.txt split spaces,longer bases,following initial character,p,1,0,0.26,0.0,0.5
+ZL3b-n.txt split spaces,longer bases,following initial character,q,79,79,20.63,23.58,87.39
+ZL3b-n.txt split spaces,longer bases,following initial character,r,3,3,0.78,0.9,2.583
+ZL3b-n.txt split spaces,longer bases,following initial character,s,54,36,14.1,10.75,50.464
+ZL3b-n.txt split spaces,longer bases,following initial character,t,2,0,0.52,0.0,1.0
+ZL3b-n.txt split spaces,longer bases,following initial character,y,4,9,1.04,2.69,7.083
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,d,3,3,2.0,2.19,3.75
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,e,1,1,0.67,0.73,1.0
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,l,13,14,8.67,10.22,14.2
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,m,0,1,0.0,0.73,0.333
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,n,9,34,6.0,24.82,20.417
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,o,0,2,0.0,1.46,1.25
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,r,4,17,2.67,12.41,9.917
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,s,2,4,1.33,2.92,2.85
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,y,118,61,78.67,44.53,96.283
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,a,3,7,2.0,5.11,4.583
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,c,33,33,22.0,24.09,34.317
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,d,6,6,4.0,4.38,7.033
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,f,1,0,0.67,0.0,0.5
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,k,4,4,2.67,2.92,4.25
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,l,7,8,4.67,5.84,8.1
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,o,39,35,26.0,25.55,36.783
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,q,26,25,17.33,18.25,28.867
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,r,1,2,0.67,1.46,1.7
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,s,26,16,17.33,11.68,21.283
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,t,2,0,1.33,0.0,1.0
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,y,2,1,1.33,0.73,1.583
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,d,5,4,1.36,1.14,4.5
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,e,1,1,0.27,0.28,1.167
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,k,0,1,0.0,0.28,0.75
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,l,28,38,7.61,10.83,33.817
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,m,1,1,0.27,0.28,0.833
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,n,23,84,6.25,23.93,51.567
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,o,5,4,1.36,1.14,4.75
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,r,9,65,2.45,18.52,34.1
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,s,2,7,0.54,1.99,4.6
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,t,0,1,0.0,0.28,0.5
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,u,1,0,0.27,0.0,0.5
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,y,293,145,79.62,41.31,230.917
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,a,10,16,2.72,4.56,12.183
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,c,93,67,25.27,19.09,82.783
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,d,18,19,4.89,5.41,19.367
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,e,2,2,0.54,0.57,1.833
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,f,1,1,0.27,0.28,1.0
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,k,5,14,1.36,3.99,8.617
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,l,19,23,5.16,6.55,21.567
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,o,90,87,24.46,24.79,86.617
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,p,1,0,0.27,0.0,0.5
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,q,50,58,13.59,16.52,58.083
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,r,5,5,1.36,1.42,5.033
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,s,66,50,17.93,14.25,61.267
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,t,3,0,0.82,0.0,1.567
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,y,5,9,1.36,2.56,7.583
+ZL3b-n.txt split spaces,same line,preceding final character,d,5,1,2.6,0.49,2.75
+ZL3b-n.txt split spaces,same line,preceding final character,l,17,19,8.85,9.27,17.75
+ZL3b-n.txt split spaces,same line,preceding final character,m,0,2,0.0,0.98,1.0
+ZL3b-n.txt split spaces,same line,preceding final character,n,12,48,6.25,23.41,28.917
+ZL3b-n.txt split spaces,same line,preceding final character,o,3,3,1.56,1.46,2.667
+ZL3b-n.txt split spaces,same line,preceding final character,p,0,1,0.0,0.49,0.5
+ZL3b-n.txt split spaces,same line,preceding final character,r,7,41,3.65,20.0,23.5
+ZL3b-n.txt split spaces,same line,preceding final character,s,1,4,0.52,1.95,2.5
+ZL3b-n.txt split spaces,same line,preceding final character,y,147,86,76.56,41.95,112.417
+ZL3b-n.txt split spaces,same line,following initial character,a,3,7,1.56,3.41,5.0
+ZL3b-n.txt split spaces,same line,following initial character,c,37,30,19.27,14.63,32.417
+ZL3b-n.txt split spaces,same line,following initial character,d,15,8,7.81,3.9,11.083
+ZL3b-n.txt split spaces,same line,following initial character,e,0,1,0.0,0.49,0.5
+ZL3b-n.txt split spaces,same line,following initial character,k,5,7,2.6,3.41,6.333
+ZL3b-n.txt split spaces,same line,following initial character,l,4,10,2.08,4.88,6.867
+ZL3b-n.txt split spaces,same line,following initial character,o,81,48,42.19,23.41,60.6
+ZL3b-n.txt split spaces,same line,following initial character,q,22,64,11.46,31.22,43.033
+ZL3b-n.txt split spaces,same line,following initial character,r,3,1,1.56,0.49,2.167
+ZL3b-n.txt split spaces,same line,following initial character,s,17,24,8.85,11.71,19.667
+ZL3b-n.txt split spaces,same line,following initial character,t,2,0,1.04,0.0,0.833
+ZL3b-n.txt split spaces,same line,following initial character,y,3,5,1.56,2.44,3.5
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,d,5,4,1.15,1.01,4.917
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,h,1,0,0.23,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,k,0,2,0.0,0.51,1.25
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,l,36,51,8.29,12.91,45.433
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,m,0,1,0.0,0.25,0.5
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,n,38,101,8.76,25.57,66.567
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,o,6,4,1.38,1.01,5.183
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,r,14,63,3.23,15.95,38.017
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,s,3,7,0.69,1.77,5.417
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,y,331,162,76.27,41.01,266.217
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,a,8,15,1.84,3.8,10.617
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,c,98,81,22.58,20.51,93.967
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,d,19,18,4.38,4.56,19.933
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,e,1,0,0.23,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,f,1,0,0.23,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,k,6,10,1.38,2.53,8.217
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,l,22,30,5.07,7.59,26.0
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,o,121,108,27.88,27.34,118.817
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,q,81,71,18.66,17.97,81.017
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,r,8,4,1.84,1.01,5.833
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,s,59,47,13.59,11.9,57.85
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,t,4,2,0.92,0.51,3.0
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,y,6,9,1.38,2.28,7.75
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,d,5,4,1.3,1.21,4.917
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,h,1,0,0.26,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,k,0,2,0.0,0.61,1.25
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,l,30,37,7.77,11.21,36.567
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,n,34,82,8.81,24.85,57.883
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,o,6,4,1.55,1.21,5.183
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,r,14,51,3.63,15.45,33.683
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,s,2,5,0.52,1.52,3.917
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,y,294,145,76.17,43.94,242.1
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,a,7,13,1.81,3.94,9.75
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,c,82,64,21.24,19.39,80.133
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,d,19,16,4.92,4.85,19.2
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,f,1,0,0.26,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,k,3,9,0.78,2.73,6.517
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,l,18,24,4.66,7.27,21.067
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,o,112,94,29.02,28.48,109.35
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,q,80,67,20.73,20.3,79.483
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,r,6,2,1.55,0.61,3.833
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,s,50,31,12.95,9.39,46.917
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,t,2,2,0.52,0.61,1.833
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,y,6,8,1.55,2.42,7.417
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,preceding final character,d,2,2,1.43,1.67,2.667
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,preceding final character,l,13,15,9.29,12.5,15.017
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,preceding final character,n,9,32,6.43,26.67,19.583
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,preceding final character,o,0,2,0.0,1.67,1.25
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,preceding final character,r,3,15,2.14,12.5,9.167
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,preceding final character,s,2,1,1.43,0.83,1.5
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,preceding final character,y,111,53,79.29,44.17,90.817
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,a,2,4,1.43,3.33,2.833
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,c,34,29,24.29,24.17,34.283
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,d,8,5,5.71,4.17,7.367
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,f,1,0,0.71,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,k,3,3,2.14,2.5,3.167
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,l,5,8,3.57,6.67,6.833
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,o,39,34,27.86,28.33,39.133
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,q,25,24,17.86,20.0,26.917
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,r,1,0,0.71,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,s,19,11,13.57,9.17,15.8
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,t,2,1,1.43,0.83,1.5
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,y,1,1,0.71,0.83,1.167
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,d,2,4,0.57,1.26,2.917
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,h,1,0,0.28,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,k,0,1,0.0,0.32,0.75
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,l,25,41,7.12,12.93,35.267
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,m,0,1,0.0,0.32,0.5
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,n,30,80,8.55,25.24,52.85
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,o,5,3,1.42,0.95,4.083
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,r,12,56,3.42,17.67,33.75
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,s,2,6,0.57,1.89,4.417
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,y,274,125,78.06,39.43,215.967
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,a,6,13,1.71,4.1,8.867
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,c,85,68,24.22,21.45,80.883
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,d,15,16,4.27,5.05,16.617
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,e,1,0,0.28,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,f,1,0,0.28,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,k,5,9,1.42,2.84,7.283
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,l,18,23,5.13,7.26,21.333
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,o,100,87,28.49,27.44,97.117
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,q,52,47,14.81,14.83,51.7
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,r,7,3,1.99,0.95,5.167
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,s,52,41,14.81,12.93,51.283
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,t,3,1,0.85,0.32,2.0
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,y,6,9,1.71,2.84,7.75
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,d,4,1,2.41,0.56,2.25
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,l,15,18,9.04,10.06,16.5
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,m,0,2,0.0,1.12,1.0
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,n,10,41,6.02,22.91,25.0
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,o,2,3,1.2,1.68,2.167
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,r,6,32,3.61,17.88,18.417
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,s,1,1,0.6,0.56,1.0
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,y,128,81,77.11,45.25,99.667
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,a,3,5,1.81,2.79,4.0
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,c,32,26,19.28,14.53,28.5
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,d,14,9,8.43,5.03,11.333
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,e,0,1,0.0,0.56,0.5
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,k,3,4,1.81,2.23,3.333
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,l,3,10,1.81,5.59,6.0
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,o,74,43,44.58,24.02,54.833
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,q,18,60,10.84,33.52,38.0
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,r,3,1,1.81,0.56,2.167
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,s,13,16,7.83,8.94,14.333
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,t,1,0,0.6,0.0,0.5
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,y,2,4,1.2,2.23,2.5
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,d,9,5,1.83,1.12,8.09
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,h,1,0,0.2,0.0,0.5
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,k,0,3,0.0,0.67,1.6
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,l,46,54,9.37,12.11,51.207
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,m,2,0,0.41,0.0,1.25
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,n,31,115,6.31,25.78,70.467
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,o,5,5,1.02,1.12,5.317
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,r,16,70,3.26,15.7,41.283
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,s,4,10,0.81,2.24,7.267
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,x,0,1,0.0,0.22,0.5
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,y,377,183,76.78,41.03,303.519
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,a,13,16,2.65,3.59,14.767
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,c,109,96,22.2,21.52,109.088
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,d,23,20,4.68,4.48,23.7
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,e,1,1,0.2,0.22,1.0
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,f,1,1,0.2,0.22,1.167
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,k,12,17,2.44,3.81,13.167
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,l,20,31,4.07,6.95,25.617
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,o,129,111,26.27,24.89,122.164
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,p,1,1,0.2,0.22,1.0
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,q,95,78,19.35,17.49,94.098
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,r,8,6,1.63,1.35,6.667
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,s,70,58,14.26,13.0,68.717
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,t,2,1,0.41,0.22,1.5
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,y,7,9,1.43,2.02,8.35
+IT2a-n.txt split spaces,longer bases,preceding final character,d,9,5,2.17,1.42,8.09
+IT2a-n.txt split spaces,longer bases,preceding final character,h,1,0,0.24,0.0,0.5
+IT2a-n.txt split spaces,longer bases,preceding final character,k,0,3,0.0,0.85,1.6
+IT2a-n.txt split spaces,longer bases,preceding final character,l,38,35,9.18,9.94,39.64
+IT2a-n.txt split spaces,longer bases,preceding final character,m,2,0,0.48,0.0,1.25
+IT2a-n.txt split spaces,longer bases,preceding final character,n,29,93,7.0,26.42,60.667
+IT2a-n.txt split spaces,longer bases,preceding final character,o,5,4,1.21,1.14,4.817
+IT2a-n.txt split spaces,longer bases,preceding final character,r,14,47,3.38,13.35,31.417
+IT2a-n.txt split spaces,longer bases,preceding final character,s,3,6,0.72,1.7,4.6
+IT2a-n.txt split spaces,longer bases,preceding final character,x,0,1,0.0,0.28,0.5
+IT2a-n.txt split spaces,longer bases,preceding final character,y,313,158,75.6,44.89,260.919
+IT2a-n.txt split spaces,longer bases,following initial character,a,12,13,2.9,3.69,13.1
+IT2a-n.txt split spaces,longer bases,following initial character,c,86,70,20.77,19.89,86.521
+IT2a-n.txt split spaces,longer bases,following initial character,d,22,15,5.31,4.26,21.3
+IT2a-n.txt split spaces,longer bases,following initial character,f,1,1,0.24,0.28,1.167
+IT2a-n.txt split spaces,longer bases,following initial character,k,4,9,0.97,2.56,6.5
+IT2a-n.txt split spaces,longer bases,following initial character,l,17,26,4.11,7.39,21.85
+IT2a-n.txt split spaces,longer bases,following initial character,o,117,92,28.26,26.14,108.531
+IT2a-n.txt split spaces,longer bases,following initial character,p,1,1,0.24,0.28,1.0
+IT2a-n.txt split spaces,longer bases,following initial character,q,91,76,21.98,21.59,91.598
+IT2a-n.txt split spaces,longer bases,following initial character,r,4,3,0.97,0.85,3.333
+IT2a-n.txt split spaces,longer bases,following initial character,s,52,36,12.56,10.23,50.417
+IT2a-n.txt split spaces,longer bases,following initial character,t,1,1,0.24,0.28,0.833
+IT2a-n.txt split spaces,longer bases,following initial character,y,6,9,1.45,2.56,7.85
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,d,4,3,2.38,2.22,4.607
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,k,0,1,0.0,0.74,0.5
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,l,18,13,10.71,9.63,17.357
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,m,1,0,0.6,0.0,0.75
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,n,9,34,5.36,25.19,21.183
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,o,1,2,0.6,1.48,1.667
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,r,2,21,1.19,15.56,11.667
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,s,2,6,1.19,4.44,4.167
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,y,131,55,77.98,40.74,106.102
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,a,2,5,1.19,3.7,3.667
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,c,43,31,25.6,22.96,41.588
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,d,9,6,5.36,4.44,8.9
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,f,1,0,0.6,0.0,0.5
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,k,7,3,4.17,2.22,5.417
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,l,6,8,3.57,5.93,8.167
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,o,50,34,29.76,25.19,44.714
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,p,0,1,0.0,0.74,0.5
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,q,28,25,16.67,18.52,30.531
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,r,2,1,1.19,0.74,1.5
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,s,18,19,10.71,14.07,20.267
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,t,1,0,0.6,0.0,0.5
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,y,1,2,0.6,1.48,1.75
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,d,4,5,1.01,1.36,4.667
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,h,1,0,0.25,0.0,0.5
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,k,0,2,0.0,0.54,1.1
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,l,35,42,8.86,11.41,40.483
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,m,2,0,0.51,0.0,1.25
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,n,23,95,5.82,25.82,56.05
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,o,4,5,1.01,1.36,4.567
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,r,13,65,3.29,17.66,36.717
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,s,2,9,0.51,2.45,5.433
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,x,0,1,0.0,0.27,0.5
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,y,311,144,78.73,39.13,243.733
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,a,12,15,3.04,4.08,13.567
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,c,97,82,24.56,22.28,95.0
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,d,19,18,4.81,4.89,20.067
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,e,1,1,0.25,0.27,1.0
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,f,1,1,0.25,0.27,1.167
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,k,10,16,2.53,4.35,11.833
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,l,18,25,4.56,6.79,22.367
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,o,99,88,25.06,23.91,92.833
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,p,1,1,0.25,0.27,1.0
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,q,58,53,14.68,14.4,58.217
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,r,7,5,1.77,1.36,5.667
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,s,63,53,15.95,14.4,62.433
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,t,2,1,0.51,0.27,1.5
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,y,7,9,1.77,2.45,8.35
+IT2a-n.txt split spaces,same line,preceding final character,d,6,1,2.78,0.43,3.25
+IT2a-n.txt split spaces,same line,preceding final character,l,17,23,7.87,10.0,19.917
+IT2a-n.txt split spaces,same line,preceding final character,m,1,2,0.46,0.87,1.5
+IT2a-n.txt split spaces,same line,preceding final character,n,11,56,5.09,24.35,32.75
+IT2a-n.txt split spaces,same line,preceding final character,o,3,4,1.39,1.74,3.333
+IT2a-n.txt split spaces,same line,preceding final character,p,0,1,0.0,0.43,0.5
+IT2a-n.txt split spaces,same line,preceding final character,r,9,43,4.17,18.7,25.333
+IT2a-n.txt split spaces,same line,preceding final character,s,1,5,0.46,2.17,2.833
+IT2a-n.txt split spaces,same line,preceding final character,y,168,95,77.78,41.3,126.583
+IT2a-n.txt split spaces,same line,following initial character,a,2,8,0.93,3.48,5.0
+IT2a-n.txt split spaces,same line,following initial character,c,42,32,19.44,13.91,35.417
+IT2a-n.txt split spaces,same line,following initial character,d,15,12,6.94,5.22,13.25
+IT2a-n.txt split spaces,same line,following initial character,e,0,2,0.0,0.87,0.833
+IT2a-n.txt split spaces,same line,following initial character,k,6,7,2.78,3.04,6.667
+IT2a-n.txt split spaces,same line,following initial character,l,8,11,3.7,4.78,9.333
+IT2a-n.txt split spaces,same line,following initial character,o,93,55,43.06,23.91,69.833
+IT2a-n.txt split spaces,same line,following initial character,q,24,70,11.11,30.43,46.833
+IT2a-n.txt split spaces,same line,following initial character,r,4,1,1.85,0.43,2.667
+IT2a-n.txt split spaces,same line,following initial character,s,19,28,8.8,12.17,23.0
+IT2a-n.txt split spaces,same line,following initial character,t,1,0,0.46,0.0,0.5
+IT2a-n.txt split spaces,same line,following initial character,y,2,4,0.93,1.74,2.667

@@ -1,0 +1,19 @@
+edition,locus,word_number,opening_line,previous,target,following
+ZL3b-n.txt split spaces,f75r.38,3,False,qokeedy,qokedy,qokedy
+ZL3b-n.txt split spaces,f75r.44,3,False,sain,okedy,qokedy
+ZL3b-n.txt split spaces,f78r.7,4,False,qokedy,qokedy,dal
+ZL3b-n.txt split spaces,f78r.15,4,False,qokedy,okedy,dal
+ZL3b-n.txt split spaces,f108v.8,6,False,okeedy,okeedy,chedal
+ZL3b-n.txt split spaces,f108v.50,6,False,okeedy,qokeedy,checkhy
+ZL3b-n.txt joined uncertain spaces,f75r.38,3,False,qokeedy,qokedy,qokedy
+ZL3b-n.txt joined uncertain spaces,f75r.44,3,False,sain,okedy,qokedy
+ZL3b-n.txt joined uncertain spaces,f78r.7,4,False,qokedy,qokedy,dal
+ZL3b-n.txt joined uncertain spaces,f78r.15,4,False,qokedy,okedy,dalor
+ZL3b-n.txt joined uncertain spaces,f108v.8,6,False,okeedy,okeedy,chedal
+ZL3b-n.txt joined uncertain spaces,f108v.50,6,False,okeedy,qokeedy,checkhy
+IT2a-n.txt split spaces,f75r.38,3,False,qokeedy,qokedy,qokedy
+IT2a-n.txt split spaces,f75r.44,3,False,sain,okedy,qokedy
+IT2a-n.txt split spaces,f78r.7,4,False,qokedy,qokedy,dal
+IT2a-n.txt split spaces,f78r.15,4,False,qokedy,okedy,dal
+IT2a-n.txt split spaces,f108v.8,6,False,okeedy,okeedy,chedal
+IT2a-n.txt split spaces,f108v.50,6,False,okeedy,qokeedy,checkhy

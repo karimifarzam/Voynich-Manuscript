@@ -1,0 +1,7 @@
+edition,training_quires,held_out_quires,endings,subset,eligible_targets,scored_targets,scored_stems,exchangeable_cells,bits_vs_no_ending,shuffled_mean_bits,excess_bits_vs_shuffle,null_replicates,seed,at_or_above,one_sided_p
+ZL3b-n.txt,even,odd,dy / ey / ol,exclude Q13,350,120,3,14,0.096167,0.040469,0.055698,999,50001,13,0.014
+ZL3b-n.txt,even,odd,dy / ey / ol,only Q13,563,125,11,13,0.038868,0.006923,0.031944,999,50002,2,0.003
+ZL3b-n.txt,even,odd,dy / ey / ol,exclude exact or one-edit following echoes,845,219,12,26,0.050724,0.031617,0.019107,999,50003,31,0.032
+IT2a-n.txt,even,odd,dy / ey / ol,exclude Q13,380,125,4,16,0.089099,0.045367,0.043732,999,50001,32,0.033
+IT2a-n.txt,even,odd,dy / ey / ol,only Q13,576,130,12,14,0.033503,0.00732,0.026183,999,50002,42,0.043
+IT2a-n.txt,even,odd,dy / ey / ol,exclude exact or one-edit following echoes,886,228,13,29,0.044831,0.031346,0.013485,999,50003,122,0.123

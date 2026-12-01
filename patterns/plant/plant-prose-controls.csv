@@ -1,0 +1,5 @@
+edition,test,pairs,observed_mean_cosine,null_mean_cosine,assignments,upper_tail_count,one_sided_p
+ZL3b-n.txt,within_f102_exact,7,0.044624,0.051704,105,92,0.87619
+ZL3b-n.txt,all_nine_matched_herbal_controls,9,0.048792,0.054686,20000,16530,0.826509
+IT2a-n.txt,within_f102_exact,7,0.03555,0.042158,105,104,0.990476
+IT2a-n.txt,all_nine_matched_herbal_controls,9,0.038884,0.045406,20000,17831,0.891555

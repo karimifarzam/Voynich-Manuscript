@@ -1,0 +1,7 @@
+edition,pair_1,pair_2,pairing,mean_joined_label_jaccard,mean_single_token_jaccard,mean_aligned_similarity,mean_rotation_optimized
+ZL3b-n.txt,f70v1 + f71r,f71v + f72r1,matching emblems,0.0,0.0,0.33988,0.37507
+ZL3b-n.txt,f70v1 + f71v,f71r + f72r1,crossed emblems,0.01852,0.02941,0.26229,0.39089
+ZL3b-n.txt,f70v1 + f72r1,f71r + f71v,crossed emblems,0.0,0.0,0.28548,0.37596
+IT2a-n.txt,f70v1 + f71r,f71v + f72r1,matching emblems,0.0,0.0,0.31647,0.36152
+IT2a-n.txt,f70v1 + f71v,f71r + f72r1,crossed emblems,0.0,0.0,0.25216,0.36316
+IT2a-n.txt,f70v1 + f72r1,f71r + f71v,crossed emblems,0.0,0.0,0.27962,0.3503

@@ -1,0 +1,51 @@
+What turned a possible reading into a decipherment?
+
+Testing Linear B on new material
+
+Alice Kober found recurring sets of words with systematically changing endings. A syllabic script can represent the same consonant with different following vowels. Kober used patterns across several stems to place signs in a grid of shared consonants and vowels while leaving their exact sounds open. Emmett Bennett’s sign inventory helped distinguish separate signs from variant shapes. The tablets also offered independent clues to their function through pictures of commodities, numerals, and findspots at particular palaces. [1, 2]
+
+Michael Ventris tried Cretan place names in headings of Knossos tablets. The proposed reading a-mi-ni-so for Amnisos supplied values which, combined with positions already constrained by the grid, helped produce ko-no-so for Knossos. Place names alone could survive a change of language. The wider readings led Ventris to announce on 1 July 1952 that the tablets recorded Greek. John Chadwick contacted him that July, checked the historical linguistics, and collaborated on the 1953 publication. Kober had died in 1950. [1–3]
+
+Archaeologist Carl Blegen then used the proposed syllabary on a Pylos tablet unknown to the decipherers when they established the key. His team had excavated it in 1952 and studied it after winter cleaning. In May 1953 Blegen reported that PY Ta 641 began ti-ri-po-de, Greek tripode, the dual form meaning “two tripods.” A drawing independently showed a three-legged vessel, alongside the numeral 2. The form ti-ri-po also recurred, and other entries distinguished vessels with different numbers of handles. The reading simultaneously predicted the spelling, grammatical number, object class and quantity. A contemporary letter of 20 May transcribes the new find. [1, 4, 5]
+
+Testing Egyptian hieroglyphs across royal names
+
+The Rosetta Stone carries the 196 BCE decree for Ptolemy V in Egyptian hieroglyphs, Egyptian demotic and Greek. The three scripts record two languages. Thomas Young had identified phonetic elements in Ptolemy’s name. Another monument, the Philae obelisk, supplied independently constrained royal names. Its Greek inscription names a Ptolemy and Cleopatra. A candidate sign for p appears first in Ptolemy and fifth in Cleopatra, and the recumbent lion used for l appears fourth in Ptolemy and second in Cleopatra. A proposed reading now faced constraints at different positions in two words. The Philae monument belongs to Ptolemy VIII and his queens Cleopatra II and Cleopatra III. [6–9]
+
+A harder test carried phonetic reading from foreign names into earlier native royal names. The sun disc supplied Ra, recognizable through Coptic, and an ibis represented Thoth. The following signs yielded forms corresponding to Ramesses and Thutmose. Champollion initially assigned m to the sign now read ms. The following s can act as a phonetic complement, repeating part of the previous sign’s sound. This correction shows how separate readings can converge on a viable system before every sign is understood. The Dacier letter unveiled on 27 September 1822 presented the Greco-Roman names. It did not present the Ramesses/Thutmose readings. The broader account appeared in the Précis of 1824. [7, 10]
+
+Implication for the Voynich manuscript
+
+A recognizable archer can establish Sagittarius as the subject of an image. To reproduce the historical successes, a candidate reading must identify which written unit names an independently known thing, derive constraints that transfer to other units, and succeed on material kept aside. A repeating ending in EVA can motivate Kober’s question about a grammatical paradigm. It cannot assign a grammatical function until several different stems exhibit the predicted alternations in independently identified contexts. A dated related manuscript, genuinely parallel text, or contemporary label attached to the same object could make one of those tests possible.
+
+Sources
+
+[1] University of Cambridge, Mycenaean Epigraphy Room, account with Kober’s grid, the place names and a facsimile detail of PY Ta 641.
+https://www.classics.cam.ac.uk/sites/default/files/process.pdf
+
+[2] Anna P. Judson, The Undeciphered Signs of Linear B, chapter 1. Tables 1.1 and 1.2 show the inflectional series and grid.
+https://assets.cambridge.org/97811087/96910/excerpt/9781108796910_excerpt.pdf
+
+[3] Cambridge archive, original Ventris–Chadwick correspondence, including the first letters of July 1952.
+https://www.classics.cam.ac.uk/research/projects/mycep/archive/correspondence
+
+[4] John Chadwick, The Decipherment of Linear B, chapter 6, recounting events and quoting Blegen’s 1953 letter.
+https://www.cambridge.org/core/books/abs/decipherment-of-linear-b/decipherment-and-the-critics/02E5F5DE5204E1DBC5D591D9CD13D1F7
+
+[5] Michael Ventris to Emmett L. Bennett, 20 May 1953. Original letter in the University of Texas archive.
+https://repositories.lib.utexas.edu/items/60963aa1-82ca-4d7b-a810-5ba8fad51619
+
+[6] British Museum, Rosetta Stone, EA24. Object photographs and text description.
+https://www.britishmuseum.org/collection/object/Y_EA24
+
+[7] Jean-François Champollion, Lettre à M. Dacier, original 1822 publication. Bibliothèque nationale de France.
+https://gallica.bnf.fr/ark:/12148/bpt6k1040333p
+
+[8] National Trust, Philae obelisk, NT 1257614. Object record with photographs.
+https://www.nationaltrustcollections.org.uk/object/1257614
+
+[9] Lambros D. Callimahos, The Rosetta Stone and Its Decipherment. Historical lecture with the two cartouches and numbered signs on printed page 7.
+https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/the_rosetta_stone.pdf
+
+[10] British Museum, Eureka! Finding the key to ancient Egypt. Includes both native royal names, the correction to ms, chronology and object photographs.
+https://www.britishmuseum.org/blog/eureka-finding-key-ancient-egypt

@@ -1,0 +1,31 @@
+edition,match,edge,sets,panels,base_forms,q_forms,bare_forms,omnibus,randomizations,one_omnibus_p,bonferroni_two_edges
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,preceding final character,346,64,39,457,432,198.018,9999,0.0001,0.0002
+ZL3b-n.txt split spaces,same base/position/paragraph-opening,following initial character,346,64,39,457,432,18.243,9999,0.1899,0.3798
+ZL3b-n.txt split spaces,longer bases,preceding final character,288,62,35,383,335,137.288,9999,0.0001,0.0002
+ZL3b-n.txt split spaces,longer bases,following initial character,288,62,35,383,335,21.13,9999,0.0639,0.1278
+ZL3b-n.txt split spaces,nonoverlapping triples,preceding final character,108,51,27,150,137,61.31,9999,0.0001,0.0002
+ZL3b-n.txt split spaces,nonoverlapping triples,following initial character,108,51,27,150,137,10.828,9999,0.5389,1
+ZL3b-n.txt split spaces,no repeated neighbor base,preceding final character,293,63,38,368,351,176.899,9999,0.0001,0.0002
+ZL3b-n.txt split spaces,no repeated neighbor base,following initial character,293,63,38,368,351,20.379,9999,0.1043,0.2086
+ZL3b-n.txt split spaces,same line,preceding final character,179,65,35,192,205,110.012,9999,0.0001,0.0002
+ZL3b-n.txt split spaces,same line,following initial character,179,65,35,192,205,60.983,9999,0.0001,0.0002
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,preceding final character,326,69,37,434,395,167.034,9999,0.0001,0.0002
+ZL3b-n.txt joined uncertain spaces,same base/position/paragraph-opening,following initial character,326,69,37,434,395,10.445,9999,0.6666,1
+ZL3b-n.txt joined uncertain spaces,longer bases,preceding final character,285,68,34,386,330,129.752,9999,0.0001,0.0002
+ZL3b-n.txt joined uncertain spaces,longer bases,following initial character,285,68,34,386,330,12.317,9999,0.4195,0.839
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,preceding final character,100,53,25,140,120,59.801,9999,0.0001,0.0002
+ZL3b-n.txt joined uncertain spaces,nonoverlapping triples,following initial character,100,53,25,140,120,6.706,9999,0.9109,1
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,preceding final character,272,66,36,351,317,154.755,9999,0.0001,0.0002
+ZL3b-n.txt joined uncertain spaces,no repeated neighbor base,following initial character,272,66,36,351,317,11.822,9999,0.5475,1
+ZL3b-n.txt joined uncertain spaces,same line,preceding final character,159,64,35,166,179,86.856,9999,0.0001,0.0002
+ZL3b-n.txt joined uncertain spaces,same line,following initial character,159,64,35,166,179,55.141,9999,0.0001,0.0002
+IT2a-n.txt split spaces,same base/position/paragraph-opening,preceding final character,354,68,42,491,446,209.122,9999,0.0001,0.0002
+IT2a-n.txt split spaces,same base/position/paragraph-opening,following initial character,354,68,42,491,446,7.064,9999,0.9338,1
+IT2a-n.txt split spaces,longer bases,preceding final character,298,65,38,414,352,140.967,9999,0.0001,0.0002
+IT2a-n.txt split spaces,longer bases,following initial character,298,65,38,414,352,9.304,9999,0.7594,1
+IT2a-n.txt split spaces,nonoverlapping triples,preceding final character,112,51,29,168,135,80.432,9999,0.0001,0.0002
+IT2a-n.txt split spaces,nonoverlapping triples,following initial character,112,51,29,168,135,12.584,9999,0.4865,0.973
+IT2a-n.txt split spaces,no repeated neighbor base,preceding final character,300,67,41,395,368,195.653,9999,0.0001,0.0002
+IT2a-n.txt split spaces,no repeated neighbor base,following initial character,300,67,41,395,368,6.455,9999,0.9589,1
+IT2a-n.txt split spaces,same line,preceding final character,205,71,41,216,230,128.418,9999,0.0001,0.0002
+IT2a-n.txt split spaces,same line,following initial character,205,71,41,216,230,65.83,9999,0.0001,0.0002

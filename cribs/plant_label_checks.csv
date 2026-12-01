@@ -1,0 +1,19 @@
+source,fragment_number,panel,matching_herbal_page,label_locus,label_EVA,first_herbal_prose_token_EVA,matches_first,match_count_on_herbal_page,match_count_all_prose,other_herbal_pages_containing_label
+ZL3b-n.txt,54,f89v2,f48v,f89v2.6,chokam,pcheodchy,0,0,2,f52r
+ZL3b-n.txt,61,f89v2,f48r,f89v2.28,daseky,pshdaiin,0,0,0,
+ZL3b-n.txt,203,f102r1,f37v,,,tshody,,,,
+ZL3b-n.txt,204,f102r1,f1v,,,kchsy,,,,
+ZL3b-n.txt,205,f102r2,f47v,,,psheot,,,,
+ZL3b-n.txt,206,f102r2,f32v,,,kcheodaiin,,,,
+ZL3b-n.txt,212,f102r2,f18v,f102r2.21,koldarod,told,0,0,0,
+ZL3b-n.txt,213,f102r2,f23r,f102r2.22,odalydary,pydchdom,0,0,0,
+ZL3b-n.txt,240,f102v1,f19r,f102v1.17,loralody,pchor,0,0,0,
+IT2a-n.txt,54,f89v2,f48v,f89v2.6,chokam,pcheodchy,0,0,3,f49v f52r
+IT2a-n.txt,61,f89v2,f48r,f89v2.28,dareky,pshdaiin,0,0,0,
+IT2a-n.txt,203,f102r1,f37v,,,kshody,,,,
+IT2a-n.txt,204,f102r1,f1v,,,kchsy,,,,
+IT2a-n.txt,205,f102r2,f47v,,,psheot,,,,
+IT2a-n.txt,206,f102r2,f32v,,,kcheodaiin,,,,
+IT2a-n.txt,212,f102r2,f18v,f102r2.21,koldarod,told,0,0,0,
+IT2a-n.txt,213,f102r2,f23r,f102r2.22,odalydary,pydchdom,0,0,0,
+IT2a-n.txt,240,f102v1,f19r,f102v1.17,loralody,pchor,0,0,0,

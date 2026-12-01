@@ -1,0 +1,38 @@
+text_or_edition,subset,spacing,prefix,start_count,token_count,percent
+De pictura,full selected Latin body,as edited,qua,482,14763,3.2649
+De pictura,full selected Latin body,as edited,q,1121,14763,7.5933
+De balneis Puteolanis,full selected Latin body,as edited,qua,32,2551,1.2544
+De balneis Puteolanis,full selected Latin body,as edited,q,135,2551,5.292
+De pictura,book I,as edited,qua,208,5114,4.0673
+De pictura,book I,as edited,q,443,5114,8.6625
+De pictura,book II,as edited,qua,197,7012,2.8095
+De pictura,book II,as edited,q,477,7012,6.8026
+De pictura,book III,as edited,qua,77,2637,2.92
+De pictura,book III,as edited,q,201,2637,7.6223
+ZL3b-n.txt,all paragraph loci,doubtful spaces split,qo,5093,33941,15.0055
+ZL3b-n.txt,text only,doubtful spaces split,qo,315,2244,14.0374
+ZL3b-n.txt,herbal,doubtful spaces split,qo,999,11027,9.0596
+ZL3b-n.txt,cosmological,doubtful spaces split,qo,81,666,12.1622
+ZL3b-n.txt,stars,doubtful spaces split,qo,1900,11353,16.7357
+ZL3b-n.txt,astronomical,doubtful spaces split,qo,17,271,6.2731
+ZL3b-n.txt,zodiac,doubtful spaces split,qo,0,0,
+ZL3b-n.txt,biological,doubtful spaces split,qo,1507,6140,24.544
+ZL3b-n.txt,pharmaceutical,doubtful spaces split,qo,274,2240,12.2321
+ZL3b-n.txt,all paragraph loci,doubtful spaces joined,qo,5034,31483,15.9896
+ZL3b-n.txt,text only,doubtful spaces joined,qo,306,2073,14.7612
+ZL3b-n.txt,herbal,doubtful spaces joined,qo,993,10256,9.6821
+ZL3b-n.txt,cosmological,doubtful spaces joined,qo,80,624,12.8205
+ZL3b-n.txt,stars,doubtful spaces joined,qo,1877,10491,17.8915
+ZL3b-n.txt,astronomical,doubtful spaces joined,qo,17,263,6.4639
+ZL3b-n.txt,zodiac,doubtful spaces joined,qo,0,0,
+ZL3b-n.txt,biological,doubtful spaces joined,qo,1487,5710,26.042
+ZL3b-n.txt,pharmaceutical,doubtful spaces joined,qo,274,2066,13.2623
+IT2a-n.txt,all paragraph loci,as transcribed,qo,5189,34411,15.0795
+IT2a-n.txt,text only,as transcribed,qo,321,2236,14.356
+IT2a-n.txt,herbal,as transcribed,qo,1042,11341,9.1879
+IT2a-n.txt,cosmological,as transcribed,qo,81,654,12.3853
+IT2a-n.txt,stars,as transcribed,qo,1927,11405,16.8961
+IT2a-n.txt,astronomical,as transcribed,qo,17,266,6.391
+IT2a-n.txt,zodiac,as transcribed,qo,0,0,
+IT2a-n.txt,biological,as transcribed,qo,1520,6227,24.4098
+IT2a-n.txt,pharmaceutical,as transcribed,qo,281,2282,12.3138

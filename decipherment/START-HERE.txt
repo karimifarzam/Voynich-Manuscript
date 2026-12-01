@@ -1,0 +1,46 @@
+TESTING READINGS OF THE VOYNICH MANUSCRIPT
+November 30, 2026
+
+Start with decipherment-study.pdf. The seven pages give the reasoning,
+historical precedents, original folio comparisons and principal findings.
+Notes under historical/ give longer accounts with links to primary documents.
+
+Each experimental folder contains the data tables as well as its method.
+names/ tests simultaneous Latin names across the zodiac panels.
+calendar/ tests whether label spellings encode recurring ordinal positions.
+nulls/ tests the surroundings of q- and bare forms in comparable positions.
+paradigms/ tests written endings on stems and quires held out of discovery.
+ring/ locates recurring signs, plots the page layout, tests predictions for withheld
+positions within the wheel, and tests direct order across wheel and list.
+objects/ contains anonymous image sheets, the crop key, both AI ratings,
+the row-matched controls and the larger standalone plant comparison plate.
+
+REPRODUCTION
+
+The archive includes the original normalized IVTFF text files ZL3b-n.txt
+(Zandbergen–Landini) and IT2a-n.txt (Takahashi) under transcriptions/.
+See https://www.voynich.nu/transcr.html for attribution, notation and versions.
+The shared reader corpus/analyze.py checks their SHA-256 values and can fetch
+identical versions if needed. Shared modules are included in the required
+relative paths. The two editions must always be analyzed separately.
+
+From the extracted package root use Python 3.10 or later. Install NumPy for
+the q and ring-order analyses. Rendering fresh masked sheets also requires
+Pillow and PyMuPDF. Full shuffles may take several minutes.
+
+mkdir -p replay/names replay/calendar replay/nulls replay/paradigms replay/ring
+python decipherment/names/test_names.py --inputs transcriptions --output replay/names
+python decipherment/calendar/positions.py --output replay/calendar
+python decipherment/nulls/q-prefix.py --inputs transcriptions --output replay/nulls
+python decipherment/paradigms/ending_test.py --inputs transcriptions --output replay/paradigms
+python decipherment/ring/ring.py --inputs transcriptions --output replay/ring
+python decipherment/ring/compare_order.py --inputs transcriptions --output replay/ring
+python decipherment/ring/f66-rows.py
+python decipherment/ring/f66-left.py
+python decipherment/objects/test_object_scores.py decipherment/objects transcriptions
+
+The last three commands regenerate tables alongside the supplied inputs. The
+original 209-image PDF is required only to recrop the botanical drawings.
+Download it from the user's linked archive and follow objects/README.md.
+Exact image coordinates for the marginal-line test are in f66-rows-register.csv.
+The full manuscript scan is held at Yale. https://collections.library.yale.edu/catalog/2002046

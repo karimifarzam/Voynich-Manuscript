@@ -1,0 +1,13 @@
+edition,first,second,longest_contiguous_exact_run,one_example
+ZL3b-n.txt,f49v,f66r,1,f
+ZL3b-n.txt,f49v,f76r,1,o
+ZL3b-n.txt,f49v,f57v,1,f
+ZL3b-n.txt,f66r,f76r,1,o
+ZL3b-n.txt,f66r,f57v,2,c @172;
+ZL3b-n.txt,f76r,f57v,2,o l
+IT2a-n.txt,f49v,f66r,1,f
+IT2a-n.txt,f49v,f76r,1,o
+IT2a-n.txt,f49v,f57v,1,f
+IT2a-n.txt,f66r,f76r,1,o
+IT2a-n.txt,f66r,f57v,2,d r
+IT2a-n.txt,f76r,f57v,2,o l

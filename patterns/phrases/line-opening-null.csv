@@ -1,0 +1,3 @@
+statistic,eligible_agreeing_loci,observed,null_mean,null_min,null_max,permutations,seed,at_or_above,one_sided_monte_carlo_p
+number of qualifying frames,2770,7,7.73,2,15,199,45290,140,0.705
+most leaves for any frame,2770,6,4.39,3,7,199,45290,21,0.11

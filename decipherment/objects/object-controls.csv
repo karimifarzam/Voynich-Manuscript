@@ -1,0 +1,4 @@
+rater,observed,null_mean,upper_tail_count,assignments,one_sided_p
+A,0.75,0.771605,162,243,0.666667
+B,0.694444,0.728395,177,243,0.728395
+combined,0.722222,0.75,163,243,0.670782

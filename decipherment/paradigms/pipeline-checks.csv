@@ -1,0 +1,3 @@
+artificial_target,eligible_targets,scored_targets,scored_stems,exchangeable_cells,bits_vs_no_ending,shuffled_mean_bits,excess_bits_vs_shuffle,null_replicates,seed,at_or_above,one_sided_p
+80% planted ending association,913,245,12,27,0.98088,-0.365606,1.346486,999,11628,0,0.001
+independent uniform draw,913,245,12,27,0.003349,-0.001694,0.005042,999,11629,102,0.103

@@ -1,0 +1,118 @@
+RECURRING ENDINGS ON UNSEEN WORD FORMS
+
+A word table becomes a possible route to decipherment if an ending tells us
+something about the context of a new word. This study first discovers a table
+of graphic alternations and then evaluates that additional prediction. It is
+inspired by comparing paradigms in undeciphered writing. No syllabic values,
+Latin grammatical categories or Kober sign grid are assumed.
+
+Reading a candidate table
+In even-numbered quires, the three most productive co-occurring endings under
+this study's rule were -dy / -ey / -ol in both editions. Below are three graphic
+stems reserved for testing in odd-numbered quires. Each number counts the full
+EVA form on the right of the split in the Zandbergen–Landini test sample.
+
+  reserved stem         form in -dy         form in -ey        form in -ol
+  oke                  okedy     51        okeey     52       okeol     41
+  qote                 qotedy    47        qoteey    13       qoteol     6
+  tch                  tchdy      6        tchey      9       tchol      8
+
+All three endings recur for 27 novel ZL stems in the odd quires (24 in IT).
+In the other direction, the top endings were -ey / -ol / -or in both editions,
+with all three attested on 20 reserved test stems in each. For example, the
+ZL counts are cthey / cthol / cthor = 13 / 16 / 17; qokey / qokol / qokor =
+47 / 28 / 15; okeey / okeol / okeor = 103 / 16 / 5. Completeness alone
+establishes only that the regular graphic alternatives occur.
+
+How the split and discovery work
+- Include ordinary paragraph loci P0 and P1. Keep unambiguous lowercase EVA
+  tokens at least four characters long. Drop uncertain readings, unusual
+  signs and annotation-bearing tokens; interruptions by drawings break local
+  context. A doubtful written space counts as a token break. A target's final
+  two EVA characters are called its "ending"; the remainder is its "stem".
+  These are explicit string operations. They can cut across signs and smaller
+  spelling units and need not identify morphemes.
+- For each of two complementary quire splits, the model sees only odd quires
+  or only even quires. Independently reserve the same ~40% of all possible
+  stem strings for testing using SHA-256(stem)'s first byte >=154. Use no
+  reserved target stem in discovery or training, even if it occurs in training
+  quires. Test only reserved stems in opposite-parity quires. The script checks
+  zero overlap of training/test quires, target stems and target word forms.
+  A novel target stem may resemble a longer known one; neighbours can be
+  familiar, which is necessary for predicting known context categories.
+- In training, rank endings by the number of different stems with which they
+  occur. Among the twelve most productive endings choose the three that occur
+  together on the most different stems; ties break alphabetically. Context
+  is not used to select the trio. Learn usage only from stems with at least two
+  alternatives among the three. The same purely form-based eligibility rule
+  applies in the held-out data. Report complete unseen tables separately.
+- Predict (a) positions at the start, inside or end of their text locus;
+  (b) the preceding token; (c) the following token. For neighbouring words
+  consider only internal targets with an unambiguous neighbour. Each neighbour
+  outcome is one of the eight most common words learned from this training
+  sample, or OTHER. Estimate probabilities from training counts, with a pooled
+  eight-observation prior on each ending and half-counts for pooled outcomes.
+  No target-stem names, test labels or quire metadata enter the predictions.
+- Measure extra log probability in bits per held-out occurrence over the
+  same training set's pooled, ending-free model. To control for context and
+  exposure, shuffle the ending assignments on the test observations 999 times
+  within quire, illustration class, Davis hand, complete-word length and
+  complete-word frequency band in the reserved test data (1, 2–3, 4–7, etc).
+  The stricter control also matches the identical graphic stem. Restrict each
+  calculation to cells containing at least two different endings; other
+  cells have no pertinent contrast. "Excess bits" gives the actual information
+  gain minus the shuffles' average. A positive excess can coexist with weak
+  or negative absolute gain if the fitted probabilities shift across quires.
+
+Findings
+For -dy / -ey / -ol trained in even quires, the right-hand neighbour was
+moderately more predictable on the novel odd-quire stems. In ZL the strict
+test retained 245 word occurrences on 12 stems, with gain 0.0669 bits per
+token over ignoring endings and 0.0429 bits above matched shuffled endings
+(one-sided Monte Carlo p = 0.002). Takahashi gave 255 occurrences on 13 stems,
+0.0608 bits over ignoring endings and 0.0352 above shuffle (p = 0.003).
+The primary design contains 12 related comparisons per edition (two cuts,
+three outcomes, two controls). These two strict right-neighbour results are
+each below 0.05/12. The editions describe the same manuscript.
+
+In even-quire ZL training, daiin followed words in -ol 26/519 times and words
+in -dy 18/1247 times. Across the qualifying novel odd-quire target forms
+before matched-cell filtering those figures were 18/202 and 4/431. Clear
+examples include cthol daiin at f1r.24 and qotedy qokeedy at f77r.42. These
+counts illustrate the fitted difference; they do not assign a meaning to daiin
+or the ending. The alternative -ey / -ol / -or trio produced no comparable
+strict-context result for any of the three outcomes in either edition (e.g.,
+the following word has p = 0.217 in ZL and 0.201 in IT).
+
+What the right-neighbour result can mean
+A writing system which attaches a qualifier to a word could favour different
+next-word classes. So could local copying or an encoder which favours similarly
+shaped strings. To check the latter, remove targets whose following form equals
+the target or differs by one EVA character insertion, deletion or substitution.
+The surviving excess falls to 0.0191 bits in ZL (219 observations, p = 0.032)
+and 0.0135 in IT (228, p = 0.123). Quire 13 alone and the other odd quires
+separately give positive excess, but outside quire 13 only 3–4 stems remain
+in strictly comparable cells. These are post-hoc sensitivity checks. Exchange
+tests act on individual tokens; dependence between nearby tokens can also
+make significance look stronger. The design supports a small local association
+in one trio and does not discriminate grammatical inflection, scribal habits
+and a mechanically generated text. No meanings or messages are decoded.
+
+Verification and output
+pipeline-checks.csv runs the identical classifier and matched null on an
+artificial next-token annotation: the correct association was recovered with
+80% planted endings (p = 0.001); independent uniform outcomes gave p = 0.103.
+These fixtures verify the scoring logic and provide no historical evidence.
+discovery.csv contains the full counts for both quire splits/editions.
+held-out-families.csv lists the three forms and an example locus per cell
+for every complete reserved-stem family. role-tests.csv contains every primary
+comparison. fitted-role-probabilities.csv lists the training counts and
+probabilities; sensitivity.csv contains the three follow-up comparisons.
+
+Reproduction
+Use Python 3.10+ with the supplied folder structure. From this folder run
+"python ending_test.py --output results". Add "--inputs source_directory" to
+use local ZL3b-n.txt and IT2a-n.txt. The shared corpus helper verifies their
+SHA-256 hashes. Permutation and stem partition seeds/rules are fixed.
+https://www.voynich.nu/transcr.html
+https://www.voynich.nu/software/ivtt/IVTFF_format.pdf
