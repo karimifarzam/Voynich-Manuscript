@@ -1,0 +1,41 @@
+mode,scope,source_locus,source_role,sequence,outside_panel_clean,outside_panel_flagged,outside_panel_alt_only,within_any_other_label,complete_other_label,zodiac_figure_label,q13_figure_label,q13_tube_label,q13_other_label
+IT ordinary spaces,complete source locus,f68r3.10,companion star,dchol dal,0,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.11,seven-star cluster,doaro,0,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.12,connector,oalcheol,0,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.13,neighboring star field,okos,7,0,0,1,1,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.14,neighboring star field,otory,3,0,0,2,2,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.15,neighboring star field,chdy yky,0,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.16,neighboring star field,a cphy,0,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.17,neighboring star field,okolchy,2,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.18,neighboring star field,o cthyd,0,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.19,neighboring star field,otydm,0,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.20,neighboring star field,darall,0,0,0,0,0,0,0,0,0
+IT ordinary spaces,complete source locus,f68r3.21,neighboring star field,okchoda,1,0,0,0,0,0,0,0,0
+IT ordinary spaces,companion component only,f68r3.10,companion star,dchol,25,0,0,1,1,0,0,0,0
+IT ordinary spaces,companion component only,f68r3.10,companion star,dal,252,0,0,4,1,0,3,0,0
+ZL split commas,complete source locus,f68r3.10,companion star,dchol day,0,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.11,seven-star cluster,doaro,0,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.12,connector,oalcheol,0,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.13,neighboring star field,okos,5,1,1,1,1,0,0,0,0
+ZL split commas,complete source locus,f68r3.14,neighboring star field,otary,5,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.15,neighboring star field,chky oky,1,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.16,neighboring star field,e cphy,0,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.17,neighboring star field,okolchy,2,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.18,neighboring star field,o cthyd,0,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.19,neighboring star field,otydg,0,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.20,neighboring star field,darall,0,0,0,0,0,0,0,0,0
+ZL split commas,complete source locus,f68r3.21,neighboring star field,okchody,5,0,2,0,0,0,0,0,0
+ZL split commas,companion component only,f68r3.10,companion star,dchol,23,0,1,1,1,0,0,0,0
+ZL split commas,companion component only,f68r3.10,companion star,day,0,0,1,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.10,companion star,dcholday,0,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.11,seven-star cluster,doaro,0,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.12,connector,oalcheol,0,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.13,neighboring star field,okos,5,1,0,1,1,0,0,0,0
+ZL joined commas,complete source locus,f68r3.14,neighboring star field,otary,5,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.15,neighboring star field,chky oky,1,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.16,neighboring star field,e cphy,0,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.17,neighboring star field,okolchy,2,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.18,neighboring star field,o cthyd,0,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.19,neighboring star field,otydg,0,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.20,neighboring star field,darall,0,0,0,0,0,0,0,0,0
+ZL joined commas,complete source locus,f68r3.21,neighboring star field,okchody,6,0,2,0,0,0,0,0,0

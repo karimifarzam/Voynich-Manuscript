@@ -1,0 +1,10 @@
+mode,cohort,source_loci,clean_complete_loci,exact_complete_label_on_another_panel,distinct_matching_source_forms,numerator_source_loci
+IT ordinary spaces,cluster + connector + companion,3,3,0,0,
+IT ordinary spaces,other nine star labels on f68r3,9,9,2,2,f68r3.13 f68r3.14
+IT ordinary spaces,"all other Ls star labels, leave own panel out",65,65,4,4,f67r2.62 f68r1.25 f68r1.28 f68r1.29
+ZL split commas,cluster + connector + companion,3,3,0,0,
+ZL split commas,other nine star labels on f68r3,9,9,1,1,f68r3.13
+ZL split commas,"all other Ls star labels, leave own panel out",65,62,6,6,f67r2.62 f68r1.10 f68r1.23 f68r1.25 f68r1.28 f68r1.29
+ZL joined commas,cluster + connector + companion,3,3,0,0,
+ZL joined commas,other nine star labels on f68r3,9,9,1,1,f68r3.13
+ZL joined commas,"all other Ls star labels, leave own panel out",65,62,6,6,f67r2.62 f68r1.10 f68r1.23 f68r1.25 f68r1.28 f68r1.29

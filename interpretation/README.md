@@ -41,6 +41,8 @@ A reproductive-health reading deserves consideration for some of the human figur
 
 The written-sign inventory treats 31 plain grouped EVA units, 90 extended codes, 107 ways of recording ligatures, and three exceptional or unresolved notations separately. Some occur only in alternate readings or editorial notes. Counting these together does not give the size of a medieval alphabet. The illustrated motif dictionary links representative objects to folios, including marked exceptions and later hands. The manuscript has neither fixed object outlines nor an agreed canonical count of its drawn motifs. [Written signs and photographs](signs/README.md) · [Pictorial families](motifs/README.md)
 
+The [follow-up on the Pleiades, the Flood and the guarded books](pleiades/README.md) brings historical parallels to bear on one of the astronomical pages. Both the star count and the position of the cluster make testable predictions.
+
 ## The twenty-eight absent sides
 
 The later foliation skips **14 leaf numbers**. Each supplies a recto and a verso to imagine. Foldouts, missing gatherings, and losses before numbering leave the original number of drawings and text panels unknown. The following are bets on contents, with different amounts of evidence behind them. [Formal collation by Layfield and Davis, 2026](https://journals.openedition.org/digitalmedievalist/2331) · [Evidence and neighboring images for every side](losses/README.md)

@@ -351,6 +351,8 @@ def artifact_bytes(path):
 def rebuild():
     """Run each generator in isolation; ignore gzip container metadata, compare the complete payload."""
     jobs = [
+        ("pleiades/text/compare.py", "pleiades/text"),
+        ("pleiades/geometry/compare.py", "pleiades/geometry"),
         ("reader/build.py", "reader"), ("reader/passages.py", "reader"),
         ("zodiac-sequence/check.py", "zodiac-sequence/results.csv"),
         ("signs/build.py", "signs"), ("calibration/check.py", "calibration"),
@@ -371,6 +373,9 @@ def rebuild():
             "signs/sign-catalog.csv", "signs/editorial-notation.csv", "signs/CATALOG.md", "signs/marked-sites.csv.gz",
             "calibration/hidden-sides.csv", "calibration/results.csv", "calibration/gap-predictions.csv",
             "baths-text/star-counts.csv", "wheels/lunar-stations.csv", "zodiac-sequence/results.csv",
+            "pleiades/geometry/pairwise.csv", "pleiades/geometry/results.csv",
+            "pleiades/text/summary.csv", "pleiades/text/matches.csv", "pleiades/text/coverage.csv",
+            "pleiades/text/order.csv", "pleiades/text/baseline.csv", "pleiades/text/substring.csv",
         }
         expected.update(f"reader/sections/{section}.md" for section in
                         ("astronomical", "biological", "cosmological", "herbal", "pharmaceutical", "stars", "text", "zodiac"))
