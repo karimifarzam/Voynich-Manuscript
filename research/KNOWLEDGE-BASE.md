@@ -10,6 +10,8 @@ A sourced summary of what is known about Beinecke MS 408 as of **1 December 2026
 | [04 Text statistics](knowledge-base/04-text-statistics.md) | Transliterations, counts, entropy, word structure, Currier's languages, line effects, labels |
 | [05 Word boundaries and models](knowledge-base/05-word-boundaries-and-models.md) | The link between neighbouring words, spaces, line breaks and drawings, generators and ciphers, the 2026 preprints |
 
+For the six-claim investigation, use the [project overview](../README.md). The [original source catalogue](../source-guide.csv) and [later folio comparisons](../interpretation/README.md) retain their own dates, methods and references.
+
 ## Established
 
 - **Date.** Four leaves give a combined radiocarbon range of 1404–1438 at 95.4%. It dates the calfskin. The text and the drawings use the same iron-gall ink, and the quire numbers, the foliation and the f1r alphabet use three other inks. The radiocarbon result was never published in a journal. [01](knowledge-base/01-physical.md)

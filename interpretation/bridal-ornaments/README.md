@@ -2,6 +2,10 @@
 
 **A medieval Jewish reader could connect a bride, water, the number 24 and Scripture. Folio 68r2 even supplies a real set of 24 inscriptions. The identities of the things being counted are where the proposed reading breaks down.** Efraim Palvanov’s article gives us two specific candidates to test: the names of 24 biblical books and the names of 24 kinds of finery. We tested both on those star captions, compared the bathing figures and checked a six-word prayer whose 24 letters are explicitly discussed in *Tikkunei Zohar*. No proposed Hebrew text gave a complete reading. [Palvanov, 14 May 2019](https://www.mayimachronim.com/the-24-ornaments-of-a-bride-and-tikkun-leil-shavuot/) · [Yale, original foldout](https://collections.library.yale.edu/catalog/2002046?child_oid=1006196)
 
+**Follow the number twenty-four**
+
+[Count stars, labels and people separately](counts/README.md) · [Test the book and finery names](books/README.md) · [Test the six-word prayer](prayer/README.md) · [Date the textual and ritual parallels](chronology.md) · [Compare objects in paintings](images.md)
+
 ## What the article adds to the bathing hypothesis
 
 In *Genesis Rabbah* 18:1, God adorns Eve with twenty-four kinds of ornament. By around 1100, Rashi explicitly likened the twenty-four ornaments of a bride to the **twenty-four books a Torah scholar should know**. The units have identifiable owners. One bride wears the ornaments, a scholar knows the books, and in *Zohar* I 8a the companions’ learning through the night adorns the divine bride. A picture of numerous figures could conceivably distribute the acts of adornment among attendants or personify the texts studied. The medieval sources furnish no rule for assigning a woman to each book, and no fixed book-to-jewel key emerged. The water and the ornaments can belong to one coherent theological interpretation: purify the bride, prepare her for union, and adorn her through learning. [*Genesis Rabbah* 18:1](https://www.sefaria.org/Bereshit_Rabbah.18.1) · [Rashi on Exodus 31:18](https://www.sefaria.org/Rashi_on_Exodus.31.18.2) · [The distinct Zohar passages and textual variants](sources.md)

@@ -1,6 +1,6 @@
 # Provenance and attribution
 
-The historical and current-literature search was conducted with Exa. The first survey has a baseline of **30 November 2026**. On **1 December 2026** every claim was checked again against a retrieved page, and the results were written into a knowledge base of nearly 600 claims, each with its source and a quotation. The source catalogue now includes 77 records covering the survey, boundary study and modern model comparison. [Knowledge base](KNOWLEDGE-BASE.md) · [Audit](AUDIT.md) Later comparisons and historical decipherments have their own references. [Source catalogue](../source-guide.csv) · [Medieval comparanda](../patterns/historical-comparanda.csv) · [Historical decipherments](../decipherment/historical) · [October 2026 boundary-model comparison](../decipherment/nulls/README.txt)
+The [six-claim overview](../README.md) links the studies of Jewish mysticism. Each study cites its own texts, folios and comparison images. This page records shared inputs and their attribution. The original Exa survey dates to 30 November 2026. Its 1 December audit and 77-record source catalogue cover the foundation, boundary and modern-model studies. Newer documentary research is cited in the relevant study. [Survey catalogue](../source-guide.csv) · [Knowledge base](KNOWLEDGE-BASE.md) · [Audit](AUDIT.md) · [Historical comparisons](../patterns/historical-comparanda.csv) · [Decipherment cases](../decipherment/historical) · [Boundary-model comparison](../decipherment/nulls/README.txt)
 
 | Material | Origin and treatment |
 |---|---|

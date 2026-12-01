@@ -2,6 +2,10 @@
 
 **The most specific parallel we found is a Jewish text that actually combines celestial knowledge, a book preserved through the Flood, and the timing of birth and healing.** The preface to *Sefer ha-Razim I* names the Moon, Kimah (the Pleiades), two other star groups, and the overseers of the heavens. A Hebrew fragment in Oxford preserves the star name and the introduction about Noah. This makes the relationship historically substantive. The Voynich evidence is more limited. F68r3 has a cluster, a curved link, a moon-like face and writing. A specific narrative about the Flood or a protected pregnancy has yet to be identified there. [The three books in their own words](books.md) · [Oxford, fol. 30 in the parallel Hebrew text](https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx?mishibbur=627000&page=1) · [Yale, original foldout, rightmost panel](https://collections.library.yale.edu/catalog/2002046?child_oid=1006196)
 
+**Trace the seven-star identification**
+
+[The f68r3 photograph and an Arabic comparison](images/README.md) · [Star spacing](geometry/README.md) · [Where the captions recur](text/README.md) · [Who acts in the Mandaic and Jewish amulets](amulets.md) · [European manuscripts that transmitted these traditions](transmission.md)
+
 ## What is the parallel, exactly?
 
 | Witness | Relationship the passage establishes | What would single it out in the Voynich |

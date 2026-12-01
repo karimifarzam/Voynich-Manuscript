@@ -4,6 +4,10 @@
 
 The register covers every astronomical and cosmological panel in quires 9–10, all twelve surviving zodiac wheels on ten signs, the whole six-panel interior of the Rosettes foldout, and all six exterior faces. It also cross-references the anomalous f. 57v ring, its conjugate f. 66r and the starred prose on f. 58r–v. A row records the panel, region, supplied PDF page, section, visible features, location of writing, proposed reader action or message, a counterreading, and two links for inspection. The descriptions were checked against the supplied scan photographs and the specialist folio inventory. For Cancer the supplied photo on page 130 has a rolled edge. The fuller separate photograph confirms the two animals in its centre. [Supplied image register](../../scan-register.csv) · [Cancer photograph](https://www.voynich.nu/q11/f072r3_crd.jpg) · [Fuller foldout photographs](../../foldout-supplement.pdf)
 
+**Find a wheel or a matched diagram**
+
+[Panel register and PDF page numbers](register.csv) · [Zodiac panel order](../zodiac-sequence/README.md) · [Names tested on the radial entries](lunar-stations.csv) · [Rosettes map](rosettes-map.jpg) · [Seasonal and mystical readings assessed together](../../research/hypothesis/stars-and-symbols.md)
+
 ## Twenty-eight entries and a testable lunar reading
 
 ![The Munich diagram, with multiple concentric bands of vignettes and writing, beside the Voynich wheel of radial labels and blue-green tubes.](lunar-wheels.jpg)

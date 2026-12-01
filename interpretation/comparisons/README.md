@@ -2,6 +2,8 @@
 
 Two illustrated manuscripts put the Voynich bathing pages in different company. Konrad von Megenberg's *Buch der Natur* places diverse figures among wonders of flowing water. Giovanni Fontana's book of machines shows how a fountain's parts fit together. Voynich f78r invites the eye to follow water-like connections between groups of figures, while f77v links a sequence of occupied vessels. The historical comparisons clarify these pictorial possibilities. They leave the identity of a place, an organ or a mechanism unresolved. [Full-size illustrated plate](fountains-and-pools.png) · [Seven-witness comparison table](comparanda.csv)
 
+Use the same comparison of actors and watercourses for the documented Hamburg ritual bath, the Salviana therapeutic spring and the Talmudic two-basin treatment. [Ritual and purpose](../../research/hypothesis/ritual-and-purpose.md)
+
 ![Megenberg's rectangular fountains beside two green Voynich pools, followed by Fontana's component and fountain drawings beside the linked figures at the top of f77v](fountains-and-pools.png)
 
 ## Two groups around springs, two groups inside pools

@@ -6,6 +6,8 @@ Compiled 2026-12-01. Scope: the classic, replicated observations any theory must
 
 ---
 
+**Which word count is used in this project?** The historical cross-check below accepts a first editorial reading and flattens ligatures when the resulting spelling contains only letters. With doubtful spaces split it gives 38,622 ZL tokens and 5,521 singleton spellings. The stricter concordance excludes any token flagged as an alternative, ligature, special sign or unreadable. On the same split that gives 37,608 tokens and 5,056 singleton spellings. The label census on the front page uses this second convention so that its numerator and denominator come from the same selection. [Parser and definitions](../../lexicon/INDEX.md) · [Label census](../../corpus/label-census.csv)
+
 ## 1. Transcription systems and alphabets
 
 - **FSG (1940s).** First large machine transliteration, by Friedman's First Study Group; capitals and digits; paragraph text only, so incomplete (4,060 loci; 33,332 words in the IVTFF copy). https://www.voynich.nu/transcr.html — "The earliest well-known transliteration of large parts of the Voynich MS was made in the 1940's by the so-called First Study Group (FSG) of William Friedman" [specialist blog]

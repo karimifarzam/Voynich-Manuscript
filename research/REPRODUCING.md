@@ -12,9 +12,18 @@ python scripts/reproduce.py all
 
 On Windows, activate the environment with `.venv\Scripts\activate`, or call the Python executable inside that directory directly. Run commands from the repository root. Use `python scripts/reproduce.py --help` for the available analyses.
 
+## Which checks bear on the hypothesis?
+
+- For a proposed Hebrew reading, use `hannig-prefix` for Hannig's grammar, `cipher-formula` for a fixed Hebrew inscription or `bridal-plant-phrases` for quotations about a flower and a well. Hauer and Kondrak's published language-ranking experiment uses different inputs and methods. [Hebrew evidence](hypothesis/hebrew-and-labels.md)
+- For rare labels, run `label-census` for the shares of all words and label spellings in the README. Use `purpose-local` for same-panel reuse of plant, figure and star labels. The [concordance](../lexicon/INDEX.md) gives manuscript-wide occurrences of specific spellings.
+- For zodiac and ritual identifications, `kabbalah-zodiac` compares named signs, `kabbalah-rose` tests the rose correspondence and `feminine-labels` checks proposed names at the pools. Historical arguments about motives for concealment depend on dated documents and provenance. [Historical case](hypothesis/concealment.md)
+
+## All replay commands
+
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
 | `sukkot-connections`, `sukkot-plants`, `sukkot-names` | Compare figure, plant-fragment and zodiac labels in both editions, trace the f83r captions, validate all 129 herbal assessments, and test the historical Hebrew plant names under a common key. [Report and figures](../interpretation/sukkot/README.md) |
+| `label-census` | Count label words, unique spellings and words confined to one herbal panel in both transcriptions. [Definitions and results](hypothesis/hebrew-and-labels.md) |
 | `bridal-plant-phrases` | Search for the two Song of Songs phrases about flowers and water in the bathing gathering and the rest of the prose, across both transcriptions. [Design and results](../interpretation/bridal-plants/phrases/README.md) |
 | `bridal-counts`, `bridal-names`, `bridal-prayer` | Count complete picture groups, test Hebrew title and ornament lists on f68r2 and search continuous writing for a six-word prayer. [Source predictions and results](../interpretation/bridal-ornaments/README.md) |
 | `feminine-labels` | Test Leah/Rachel against the paired labels on f75v in both editions and compare their spelling with every reassignment of lower labels. [Numbered image, controls and results](../interpretation/feminine/test/README.md) |

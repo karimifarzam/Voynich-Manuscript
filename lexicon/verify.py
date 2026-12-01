@@ -54,7 +54,8 @@ def verify_artifacts(work):
     data = work / "index"
     run("index.py", "--output", data)
     released = HERE / "index-data"
-    if {p.name for p in released.iterdir()} != {p.name for p in data.iterdir()}:
+    released_artifacts = {p.name for p in released.iterdir()} - {"README.md"}
+    if released_artifacts != {p.name for p in data.iterdir()}:
         raise ValueError("Unexpected concordance artifact set")
     for p in data.iterdir():
         q = released / p.name
