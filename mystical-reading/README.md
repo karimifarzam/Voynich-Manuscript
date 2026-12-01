@@ -1,0 +1,43 @@
+# A predicted mystical reading
+
+**This folder answers one question: if the Voynich Manuscript were a Hebrew and Aramaic handbook of Kabbalistic teaching, what would each page most likely say?** The answer is a PDF that sets every public scan beside a predicted English reading. [Open the PDF](mystical-reading.pdf)
+
+**It is conjecture, not a translation.** Nobody can read the script. The reading starts from the assumption that the book is Jewish and mystical, and asks what would follow. It does not test that assumption, and the tests elsewhere in this repository have not confirmed it.
+
+The folder stands apart from the rest of the repository. The readings were written without consulting the other studies, and nothing here changes them.
+
+## How a page is read
+
+1. **The picture.** Each scan was looked at, and what is drawn decides what the page is about.
+2. **The layout.** A page is divided into the pieces a reader takes in one at a time: a paragraph, a label beside a drawing, a ring of writing round a wheel, a spoke. Each piece gets English about as long as the original. Running text is read as running text, and the bathing section is read as one continuous discourse. Labels, herb pages and the starred entries are read one by one.
+3. **Recurring words.** 136 common words each have one fixed motif. The motif comes from a Hebrew or Aramaic word that the modern transliteration happens to resemble. The letters of that transliteration are not sounds, so this is a device for consistency and no more. In the PDF, words in blue echo the recurring words of that piece. [Word table](anchors.csv)
+4. **The assumed book.** A handbook in six gates: herbs, the heavens, the months, the waters of purification, compounds and daily remedies. [Plan, voice and rules](CONVENTIONS.md)
+
+## What is here
+
+| File | What it holds |
+|---|---|
+| [mystical-reading.pdf](mystical-reading.pdf) | Every scan with its reading beside it. Long readings run on to continuation sheets. |
+| [pages/](pages/) | One file per scan: what is drawn, what the page is taken to say, what shaped the reading, and the English for each piece. |
+| [CONVENTIONS.md](CONVENTIONS.md) | The assumed plan of the book, the label rules, the voice, the length rules and a worked example. |
+| [anchors.csv](anchors.csv) | The 136 recurring words, the Hebrew or Aramaic word each is read as, and its motif. |
+| [pages.csv](pages.csv) | All 209 scans with their panels, and how many pieces and words each has. |
+| `layout.py`, `check.py`, `build.py` | Cut the scans and layouts, check the readings against the layouts, and build the PDF. |
+| `ivtff.py` | A copy of the transliteration reader, kept here so that the folder does not depend on other code. |
+
+## Rebuild
+
+```
+python mystical-reading/layout.py
+python mystical-reading/check.py
+python mystical-reading/build.py
+```
+
+The scripts read the public facsimile in `facsimile/`, the Zandbergen–Landini transliteration in `transcriptions/` and the scan list `scan-register.csv`. They need `pymupdf`, `Pillow`, `reportlab` and the DejaVu fonts. `layout.py` writes its images and layouts to `work/`, which is not kept in the repository.
+
+## Limits
+
+- The scans are those of the public facsimile, mostly 1,536 pixels tall. Small details were enlarged from them and cannot be sharper than the source.
+- The transliteration gives the order of labels but not their position, so a label's name is matched to a drawing by its order and the look of the page.
+- One foldout panel, f101v, is listed on two scans and is read on the first.
+- The last page, f116v, is mostly in a later hand and in ordinary letters. Its reading says so.

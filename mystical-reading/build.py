@@ -1,0 +1,379 @@
+"""Lay every scan beside its predicted reading and write mystical-reading.pdf.
+
+Each sheet shows the manuscript page on the left and the English reading on
+the right. Long readings run on to continuation sheets that repeat the page as
+a thumbnail. Reads pages/*.json, the layouts made by layout.py, anchors.csv and
+the public facsimile.
+
+    python mystical-reading/layout.py     # once, to cut the images and layouts
+    python mystical-reading/build.py
+"""
+import argparse
+import csv
+import json
+import re
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+from PIL import Image
+from reportlab.lib.colors import HexColor
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen import canvas
+from reportlab.platypus import Paragraph, Spacer
+from reportlab.platypus.frames import Frame
+
+HERE = Path(__file__).resolve().parent
+WORK = HERE / "work"
+PAGES = HERE / "pages"
+W, H = 841.89, 595.28          # A4 landscape, in points
+MARGIN, TOP, BOTTOM = 36, 548, 40
+INK, SOFT, RULE, ACCENT, ECHO = HexColor("#16181d"), HexColor("#5b6272"), HexColor("#d5d8de"), HexColor("#9a3b1f"), HexColor("#26418f")
+FONT_DIRS = [HERE / "fonts", Path("/usr/share/fonts/truetype/dejavu"), Path("/usr/share/fonts/dejavu"),
+             Path("/Library/Fonts"), Path.home() / "Library/Fonts", Path("C:/Windows/Fonts")]
+FACES = {"Serif": "DejaVuSerif.ttf", "SerifBold": "DejaVuSerif-Bold.ttf", "Sans": "DejaVuSans.ttf",
+         "SansBold": "DejaVuSans-Bold.ttf", "Mono": "DejaVuSansMono.ttf"}
+NOTICE = "Predicted reading. Conjecture, not a translation."
+PLAIN = {"this", "thus", "which", "that", "not", "for", "behold", "he", "it", "here", "so", "rightly", "and", "upon",
+         "over", "of", "to", "the", "a", "an", "is", "in", "there", "none", "without", "when", "still", "yet", "now",
+         "one", "as", "let", "be", "may", "who", "she", "shall", "all", "toward", "god", "therefore", "likewise",
+         "comes", "whole", "side", "master", "falls", "begins", "together", "made", "thing", "beneath"}
+
+
+def fonts():
+    for name, filename in FACES.items():
+        for folder in FONT_DIRS:
+            if (folder / filename).exists():
+                pdfmetrics.registerFont(TTFont(name, str(folder / filename)))
+                break
+        else:
+            raise SystemExit(f"{filename} not found. Install the DejaVu fonts or put the files in mystical-reading/fonts/.")
+    pdfmetrics.registerFontFamily("Serif", normal="Serif", bold="SerifBold", italic="Serif", boldItalic="SerifBold")
+    pdfmetrics.registerFontFamily("Sans", normal="Sans", bold="SansBold", italic="Sans", boldItalic="SansBold")
+
+
+def style(name, font, size, lead, color=INK, **more):
+    return ParagraphStyle(name, fontName=font, fontSize=size, leading=lead, textColor=color, **more)
+
+
+def styles(size):
+    """Paragraph styles for one body size."""
+    lead = round(size * 1.34, 1)
+    return {
+        "body": style("body", "Serif", size, lead, spaceAfter=size * 0.55),
+        "gist": style("gist", "SansBold", size + 0.5, lead + 1.5, spaceAfter=size * 0.9),
+        "mark": style("mark", "Sans", 6.6, 9, SOFT, spaceBefore=1.5, spaceAfter=1.2),
+        "panel": style("panel", "SansBold", size + 1.5, lead + 3, ACCENT, spaceBefore=size * 0.6, spaceAfter=size * 0.35),
+        "apart": style("apart", "SansBold", size - 0.3, lead, spaceAfter=size * 0.55),
+        "row": style("row", "Sans", size - 0.8, lead - 1.2, leftIndent=0, spaceAfter=1.6),
+        "why": style("why", "Sans", 7.4, 10, SOFT, spaceBefore=size * 0.5),
+    }
+
+
+def part_of(layout):
+    number, kind = layout["scan"], layout["class"]
+    if "binding" in kind:
+        return "Binding"
+    named = [(3, 3, "Opening"), (114, 114, "The fourfold writing"), (115, 116, "Teachings under three stars"),
+             (119, 119, "List and teaching"), (121, 126, "Wheels of the heavens"), (127, 134, "Gate of the months"),
+             (135, 154, "Gate of the waters"), (155, 157, "Turnings of the year"), (158, 158, "The nine palaces"),
+             (183, 205, "Gate of the days"), (206, 206, "Last page")]
+    for first, last, name in named:
+        if first <= number <= last:
+            return name
+    return "Gate of the compounds" if "pharma" in kind else "Gate of the herbs"
+
+
+def echo_words(unit):
+    """Stems of the content words among a unit's motifs."""
+    words = re.findall(r"[A-Za-z]+", unit.get("motifs", ""))
+    return {w.lower()[:5] for w in words if w.lower() not in PLAIN and len(w) > 2}
+
+
+def marked(text, unit):
+    """The reading with words that echo the unit's recurring words set in blue."""
+    stems = echo_words(unit)
+    out = []
+    for piece in re.split(r"([A-Za-z]+)", text):
+        if piece.isalpha() and piece.lower()[:5] in stems and piece.lower() not in PLAIN:
+            out.append(f'<font color="#26418f">{piece}</font>')
+        else:
+            out.append(escape(piece))
+    return "".join(out)
+
+
+def spelling(unit):
+    text = re.sub(r"@\d+;", "\u25e6", unit["eva"])
+    return escape(text if len(text) <= 26 else text[:25] + "\u2026")
+
+
+def story(layout, page, s):
+    """The flowables for one scan, in reading order."""
+    out = [Paragraph(escape(page.get("gist", "")), s["gist"])]
+    several = len(layout["panels"]) > 1
+    texts = page.get("units", {})
+    for panel in layout["panels"]:
+        if several:
+            out.append(Paragraph(escape(panel["panel"]), s["panel"]))
+        if panel.get("read_on_scan"):
+            out.append(Paragraph(f"The writing on this panel is read with scan {panel['read_on_scan']}.", s["why"]))
+            continue
+        counts = {}
+        for unit in panel["units"]:
+            kind = unit["kind"]
+            counts[kind] = counts.get(kind, 0) + 1
+            text = texts.get(unit["id"], "")
+            if not text:
+                continue
+            lines = f"{unit['lines']} line{'s' if unit['lines'] != 1 else ''}"
+            if kind == "paragraph":
+                head = f"\u2726 Entry {unit['entry']}" if "entry" in unit else f"Paragraph {counts[kind]}"
+                mark = Paragraph(f"{head} \u00b7 {lines}".upper(), s["mark"])
+                mark.keep = 34
+                out += [mark, Paragraph(marked(text, unit), s["body"])]
+            elif kind == "ring of writing":
+                mark = Paragraph(f"Ring of writing {counts[kind]}".upper(), s["mark"])
+                mark.keep = 34
+                out += [mark, Paragraph(marked(text, unit), s["body"])]
+            elif kind == "spoke of writing":
+                out.append(Paragraph(f'<font name="Mono" size="6.6" color="#5b6272">spoke {counts[kind]}</font>'
+                                     f'&nbsp;&nbsp;{marked(text, unit)}', s["row"]))
+            elif "line" in kind:
+                mark = Paragraph(kind.upper(), s["mark"])
+                mark.keep = 28
+                out += [mark, Paragraph(marked(text, unit), s["apart"])]
+            else:
+                out.append(Paragraph(f'<font name="Mono" size="6.6" color="#5b6272">{spelling(unit)}</font>'
+                                     f'&nbsp;&nbsp;{marked(text, unit)}', s["row"]))
+        out.append(Spacer(1, 4))
+    if page.get("why"):
+        out.append(Paragraph("What shaped this reading: " + escape(page["why"]), s["why"]))
+    return out
+
+
+def fill(frame, flowables, pdf):
+    """Draw as much of the list as fits in the frame; long paragraphs split."""
+    while flowables:
+        head = flowables[0]
+        if getattr(head, "keep", 0) > frame._y - frame._y1p:
+            return
+        if frame.add(head, pdf):
+            flowables.pop(0)
+            continue
+        parts = frame.split(head, pdf)
+        if len(parts) > 1 and frame.add(parts[0], pdf):
+            flowables[0:1] = parts[1:]
+        return
+
+
+def chrome(pdf, title, part, sheet, more=False):
+    pdf.setFillColor(INK)
+    pdf.setFont("SansBold", 15)
+    pdf.drawString(MARGIN, 564, title)
+    width = pdf.stringWidth(title, "SansBold", 15)
+    pdf.setFont("Sans", 8.5)
+    pdf.setFillColor(SOFT)
+    pdf.drawString(MARGIN + width + 12, 565, part + (" \u00b7 continued" if more else ""))
+    pdf.setFillColor(ACCENT)
+    pdf.drawRightString(W - MARGIN, 565, NOTICE)
+    pdf.setStrokeColor(RULE)
+    pdf.setLineWidth(0.6)
+    pdf.line(MARGIN, 556, W - MARGIN, 556)
+    pdf.setFillColor(SOFT)
+    pdf.setFont("Sans", 7)
+    pdf.drawString(MARGIN, 22, "Beinecke MS 408: a predicted mystical reading. Words in blue echo recurring words of the page.")
+    pdf.drawRightString(W - MARGIN, 22, str(sheet))
+
+
+def picture(pdf, path, x, top, box_w, box_h):
+    """Draw the image inside a box, anchored top-left. Returns its drawn width and height."""
+    with Image.open(path) as image:
+        w, h = image.size
+    scale = min(box_w / w, box_h / h)
+    pdf.drawImage(str(path), x, top - h * scale, w * scale, h * scale)
+    pdf.setStrokeColor(RULE)
+    pdf.rect(x, top - h * scale, w * scale, h * scale)
+    return w * scale, h * scale
+
+
+def columns(x, width, count, top, bottom, gap=18):
+    each = (width - gap * (count - 1)) / count
+    return [Frame(x + i * (each + gap), bottom, each, top - bottom, leftPadding=0, rightPadding=0,
+                  topPadding=0, bottomPadding=0) for i in range(count)]
+
+
+def scan_sheets(pdf, layout, page, image, sheet):
+    """Draw one scan on as many sheets as its reading needs. Returns the next sheet number."""
+    words = sum(len(t.split()) for t in page.get("units", {}).values())
+    with Image.open(image) as picture_file:
+        wide = picture_file.size[0] > picture_file.size[1]
+    title, part = layout["label"], part_of(layout)
+    size = 10.4 if words <= 260 else 9.8 if words <= 520 else 9.2
+    s = styles(size)
+    flow = story(layout, page, s)
+    caption = style("caption", "Sans", 7.6, 10.2, SOFT)
+    shows = Paragraph(f"Scan {layout['scan']}. On the page: " + escape(page.get("shows", "")), caption)
+    chrome(pdf, title, part, sheet)
+    if wide:
+        w, h = picture(pdf, image, MARGIN, TOP, 430, 330)
+        _, used = shows.wrap(w, 80)
+        shows.drawOn(pdf, MARGIN, TOP - h - 8 - used)
+        right = MARGIN + 430 + 24
+        frames = columns(right, W - MARGIN - right, 1, TOP, BOTTOM)
+        frames += columns(MARGIN, 430, 2, TOP - h - used - 22, BOTTOM)
+    else:
+        box_w = 400 if words <= 260 else 360 if words <= 520 else 300
+        w, h = picture(pdf, image, MARGIN, TOP, box_w, 452)
+        _, used = shows.wrap(w, 60)
+        shows.drawOn(pdf, MARGIN, TOP - h - 8 - used)
+        right = MARGIN + w + 26
+        frames = columns(right, W - MARGIN - right, 1 if words <= 520 else 2, TOP, BOTTOM)
+    for frame in frames:
+        fill(frame, flow, pdf)
+    pdf.showPage()
+    sheet += 1
+    while flow:
+        before = len(flow)
+        chrome(pdf, title, part, sheet, more=True)
+        w, h = picture(pdf, image, MARGIN, TOP, 120, 170)
+        pdf.setFont("Sans", 7)
+        pdf.setFillColor(SOFT)
+        pdf.drawString(MARGIN, TOP - h - 12, f"Scan {layout['scan']}, continued")
+        right = MARGIN + 120 + 24
+        for frame in columns(right, W - MARGIN - right, 3, TOP, BOTTOM):
+            fill(frame, flow, pdf)
+        pdf.showPage()
+        sheet += 1
+        if len(flow) == before and flow:
+            raise SystemExit(f"A unit of scan {layout['scan']} does not fit on a sheet")
+    return sheet
+
+
+def front(pdf, sheet, done, total, thumbs):
+    """Title sheet, method sheet and the table of recurring words."""
+    big = style("big", "SansBold", 30, 35)
+    lede = style("lede", "Serif", 13, 19, SOFT)
+    body = style("fbody", "Serif", 10.4, 15, spaceAfter=7)
+    head = style("fhead", "SansBold", 11, 15, ACCENT, spaceBefore=8, spaceAfter=4)
+    box = style("box", "Sans", 10, 14.5)
+    frame = Frame(MARGIN, 60, 470, 480, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
+    fill(frame, [
+        Paragraph("The Voynich Manuscript:<br/>a predicted mystical reading", big), Spacer(1, 14),
+        Paragraph("What each page might say if the book were a Hebrew and Aramaic handbook of Kabbalistic teaching, "
+                  "set beside the page itself.", lede), Spacer(1, 22),
+        Paragraph(f"Beinecke MS 408, Yale University Library. {done} of {total} public scans read. "
+                  "Made on 1 December 2026 in an AI-assisted investigation.", style("small", "Sans", 8.5, 12, SOFT)),
+    ], pdf)
+    pdf.setFillColor(HexColor("#fbf3ee"))
+    pdf.setStrokeColor(ACCENT)
+    pdf.rect(540, 404, 265, 136, fill=1)
+    note = Frame(552, 412, 241, 118, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
+    fill(note, [Paragraph("This is conjecture", style("nb", "SansBold", 12, 16, ACCENT, spaceAfter=6)),
+                Paragraph("Nobody can read the script of this manuscript. The English in this book is a prediction "
+                          "of what each page would say under one assumption about what the book is. It is not a "
+                          "translation, and no test has confirmed the assumption.", box)], pdf)
+    # six pages from across the book along the foot of the title sheet
+    strip = [(4, "Herbs"), (123, "The heavens"), (127, "The months"), (141, "The waters"), (175, "Compounds"), (183, "The days")]
+    x = MARGIN
+    pdf.setFont("Sans", 7.5)
+    for number, name in strip:
+        path = thumbs.get(number)
+        if path:
+            w, h = picture(pdf, path, x, 300, 118, 168)
+            pdf.setFillColor(SOFT)
+            pdf.drawString(x, 300 - h - 12, name)
+        x += 130
+    pdf.showPage()
+    sheet += 1
+
+    chrome(pdf, "How the reading was made", "Method", sheet)
+    left, right = columns(MARGIN, W - 2 * MARGIN, 2, TOP, BOTTOM, gap=34)
+    fill(left, [
+        Paragraph("Four things shape each page", head),
+        Paragraph("<b>The picture.</b> Each scan was looked at, and what is drawn on it decides what the page is about: "
+                  "the form of a root, the number of figures in a pool, the sign at the centre of a wheel.", body),
+        Paragraph("<b>The layout.</b> A page is divided into the pieces a reader would take in one at a time: a "
+                  "paragraph, a single label beside a drawing, a ring of writing round a wheel, a spoke. Each piece has "
+                  "its own English, about as long as the original. Running text is read as running text. Labels and "
+                  "separate entries are read one by one.", body),
+        Paragraph("<b>Recurring words.</b> 136 common words are each given one fixed motif, listed on the following "
+                  "sheets. The motif comes from a Hebrew or Aramaic word that the modern transliteration of the script "
+                  "happens to resemble. The letters of that transliteration are not sounds, so this is a device for "
+                  "consistency and nothing more. Words in blue in a reading echo the recurring words of that piece.", body),
+        Paragraph("<b>The assumed book.</b> A handbook in six gates for a small circle: herbs, the heavens, the "
+                  "months, the waters of purification, compounds and daily remedies. Its doctrine is one line of "
+                  "Midrash: no herb grows below without a star above that strikes it and says \u201cGrow\u201d.", body),
+    ], pdf)
+    fill(right, [
+        Paragraph("How to read a sheet", head),
+        Paragraph("The manuscript page is on the left with a line saying what is drawn on it. The first line on the "
+                  "right, in bold, says what the page is taken to be about. Then come the pieces of writing in order. "
+                  "Small grey capitals name each piece and give its length in the original. Beside a label, the grey "
+                  "letters are its spelling in the standard transliteration, so that it can be found again. The last "
+                  "line says what in the picture or layout shaped the reading.", body),
+        Paragraph("What this is not", head),
+        Paragraph("The reading was written without consulting the other studies in this repository, and it does not "
+                  "change them. Those studies test whether the book is Hebrew, and so far no test has confirmed it. "
+                  "This book starts from the assumption instead and asks what would follow.", body),
+        Paragraph("Sources of the assumed book", head),
+        Paragraph("Bereshit Rabbah 10:6. Sefer Yetzirah 1:13, 2:4, 5:2. Sefer ha-Razim. Mishnah Mikvaot 1:7 and 6:7. "
+                  "Keritot 6a. Zohar II 211b, III 97b to 98b and 167b. Joseph Gikatilla, Sha\u2019arei Orah. "
+                  "Isaiah 3:18 to 24 and 6:3. Job 38:31.", body),
+    ], pdf)
+    pdf.showPage()
+    sheet += 1
+
+    with (HERE / "anchors.csv").open(encoding="utf-8") as stream:
+        anchors = list(csv.DictReader(stream))
+    row = style("anchor", "Sans", 7.6, 10.2, spaceAfter=1.8)
+    rows = [Paragraph(f'<font name="Mono" color="#26418f">{escape(a["eva"])}</font>&nbsp;&nbsp;'
+                      f'<font color="#5b6272">{escape(a["read_as"])}</font>&nbsp;&nbsp;{escape(a["motif"])}', row)
+            for a in anchors]
+    while rows:
+        chrome(pdf, "Recurring words", "The 136 anchors and their fixed motifs", sheet)
+        for frame in columns(MARGIN, W - 2 * MARGIN, 4, TOP, BOTTOM, gap=20):
+            fill(frame, rows, pdf)
+        pdf.showPage()
+        sheet += 1
+    return sheet
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path, default=HERE / "mystical-reading.pdf")
+    parser.add_argument("--scans", nargs=2, type=int, metavar=("FIRST", "LAST"))
+    parser.add_argument("--long-side", type=int, default=1100, help="pixels on the longer side of each embedded image")
+    args = parser.parse_args()
+    fonts()
+    small = WORK / "pdf-img"
+    small.mkdir(parents=True, exist_ok=True)
+    layouts = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((WORK / "layout").glob("scan-*.json"))]
+    if not layouts:
+        raise SystemExit("Run mystical-reading/layout.py first.")
+    if args.scans:
+        layouts = [l for l in layouts if args.scans[0] <= l["scan"] <= args.scans[1]]
+    ready = [(l, PAGES / f"scan-{l['scan']:03d}.json") for l in layouts]
+    ready = [(l, json.loads(p.read_text(encoding="utf-8"))) for l, p in ready if p.exists()]
+    pdf = canvas.Canvas(str(args.output), pagesize=(W, H), invariant=1, pageCompression=1)
+    pdf.setTitle("The Voynich Manuscript: a predicted mystical reading")
+    pdf.setSubject("A conjectural page-by-page reading of Beinecke MS 408. Not a translation.")
+    images = {}
+    for layout, _ in ready:
+        source = WORK / "img" / f"scan-{layout['scan']:03d}.jpg"
+        image = small / f"scan-{layout['scan']:03d}-{args.long_side}.jpg"
+        if not image.exists():
+            with Image.open(source) as full:
+                full.thumbnail((args.long_side, args.long_side), Image.LANCZOS)
+                full.save(image, "JPEG", quality=76, optimize=True)
+        images[layout["scan"]] = image
+    sheet = front(pdf, 1, len(ready), len(layouts), images)
+    for layout, page in ready:
+        sheet = scan_sheets(pdf, layout, page, images[layout["scan"]], sheet)
+    pdf.save()
+    print(f"{args.output.name}: {sheet - 1} sheets, {len(ready)} of {len(layouts)} scans, "
+          f"{args.output.stat().st_size / 1e6:.1f} MB")
+
+
+if __name__ == "__main__":
+    main()
