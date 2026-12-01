@@ -1,0 +1,23 @@
+measure,value
+benchmark all,12
+benchmark physical consensus,11
+benchmark pitch consensus,11
+fresh survey target all,16
+fresh survey target physical consensus,14
+fresh survey target pitch consensus,14
+adjacent control all,2
+adjacent control physical consensus,2
+adjacent control pitch consensus,2
+human vs consensus clip px Spearman,0.78083
+difference_clip_px measured pairs,2
+difference_clip_px lower,2
+difference_clip_px tied,0
+difference_clip_px higher,0
+difference_clip_px mean,-7.37
+difference_clip_px two-sided sign-flip ref,0.5
+difference_pitch measured pairs,2
+difference_pitch lower,2
+difference_pitch tied,0
+difference_pitch higher,0
+difference_pitch mean,-0.185003
+difference_pitch two-sided sign-flip ref,0.5

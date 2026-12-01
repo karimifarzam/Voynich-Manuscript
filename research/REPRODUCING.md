@@ -14,6 +14,8 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `exact-spacing` | Compares disputed and agreed gaps at the same two glyphs in the same local context, retaining exclusions and both readers’ measurements. |
+| `word-order`, `lexical-roles`, `planetary-bounds`, `visual-transfer` | Predict word order, identify masked Latin words, test zodiac names against historical degree tables, and predict a measured feature of held-out herbal images. |
 | `stroke-endpoints`, `shape-transfer`, `placement-transfer` | Stroke widths at disputed cuts, held-out comparisons between glyph pairs and a whole-word placement test. |
 | `line-width`, `reader-spaces` | Paired gaps on the same line and a crosswalk to independently hand-measured spaces. |
 | `ink-width`, `width-model` | Two-reader space measurements from frozen audit inputs and the generator predictions at the very same positions. |
@@ -25,7 +27,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 | `published-generator`, `layout-generator`, `copying` | Public known-message fixture, conditions for reproducing edge dependence and a fitted copying control. |
 | `variants`, `vertical`, `section-spelling` | Variation across a drawing, coordinate-aligned words across lines, and the eo spelling confound. |
 | `ink-pilot` | Score all 111 image candidates using the archived measurements and masked judgments. Optional image re-extraction is documented in [the pilot method](../boundaries/ink/README.md). |
-| `all` | All 33 registered numerical analyses and 112 reference tables. The output names for each program are listed in the expected table inventory. |
+| `all` | All registered numerical analyses. The output names for each program are listed in the expected table inventory. |
 
 The runner verifies the source-input hashes, executes each original analysis in a fresh temporary directory, verifies the names of the output tables, and compares every CSV row and cell with the reference version. It tolerates platform line endings. A mismatch exits with a failing status. To keep intermediate files or alter a parameter, run the experiment’s original script with its documented arguments. The original CSVs remain available in Git. [Input hashes](input-sha256.txt) · [Expected tables per analysis](expected-tables.csv)
 
@@ -52,3 +54,7 @@ python decipherment/objects/make_blind_sheets.py facsimile/Voynich_Manuscript.pd
 The [PDF build](../publication/README.md) has a separate command. The repository keeps the published PDFs alongside their editable sources so reading the reports requires no setup.
 
 For an independent pixel rebuild and a new visual reading, use the [full-line ink audit](../boundaries/ink-width/README.md). The primary offline runner replays the archived measurements and reader decisions. For independent recovery of the modern message from all ten perturbed or original files, use the [separate upstream decoder instructions](../boundaries/message-controls/README.md). The main runner checks the perturbations and their edge statistics without requiring the upstream decoder.
+
+## Word atlas and vector database
+
+Run `python lexicon/verify.py` to rebuild the concordance exports from the pinned transcriptions, rebuild and numerically check the four sparse vector indexes, and regenerate the offline explorer. Run `python scripts/reproduce.py all` for the registered experiments. The optional `python lexicon/plot_atlas.py` rebuilds the frequent-word panel list and the section-frequency plot with Matplotlib. Study-specific instructions cover recounting native image pixels and reconstructing the spacing specimens. [Word atlas](../lexicon/README.md) · [Corpus and SQL](../lexicon/INDEX.md) · [Vector queries](../lexicon/VECTORS.md)

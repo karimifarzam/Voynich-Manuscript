@@ -1,0 +1,31 @@
+site,role,image_clip,folio,line,zl_spot,case,zl_edge,it_edge,zl_reading,it_reading,zl_left_index,it_left_index,zl_locus_char_cut,it_locus_char_cut,group,human_gap_px,human_two_share,blind_id,one_status,two_status,pitch_px,pitch_qc_pass,one_px,two_px,consensus_clip_px,consensus_pitch,status
+c34,benchmark,c34,f104r,37,w4:2,or-aiin,r>a,r>a,joined,joined,4,4,25,25,J,10.95,0.1667,E05C5F,separate,separate,65.0,1,12.4,13.74,13.07,0.201077,accepted
+c12,benchmark,c12,f40r,4,w0,or-aiin,r>a,r>a,space,space,0,0,2,2,S,17.73,0.8369,95A2CF,separate,uncertain,53.0,1,27.14,,,,unresolved
+c45,benchmark,c45,f112v,18,w1,or-aiin,r>a,r>a,uncertain,space,1,1,7,7,D,21.29,0.9524,80FA8D,separate,separate,58.0,1,27.14,17.76,22.45,0.387069,accepted
+c24,benchmark,c24,f99r,17,w6:2,or-aiin,r>a,r>a,joined,joined,6,6,28,28,J,9.17,0.2635,2CB679,separate,separate,51.0,1,17.76,11.06,14.41,0.282549,accepted
+c11,benchmark,c11,f39v,5,w5,or-aiin,r>a,r>a,space,space,5,5,25,25,S,41.01,0.9758,0107FF,separate,separate,53.5,1,45.9,40.54,43.22,0.80785,accepted
+c47,benchmark,c47,f114r,37,w1,or-aiin,r>a,r>a,uncertain,space,1,1,6,6,D,13.38,0.9038,0F7A0C,separate,separate,53.0,1,20.44,21.78,21.11,0.398302,accepted
+c28,benchmark,c28,f101r,5,w17,or-aiin,r>a,r>a,uncertain,joined,17,18,74,74,D,16.62,0.4826,4CF14E,separate,separate,56.0,1,21.78,17.76,19.77,0.353036,accepted
+c31,benchmark,c31,f103r,17,w8,or-aiin,r>a,r>a,uncertain,space,8,8,39,39,D,16.0,0.6354,C9B3A1,separate,separate,54.5,1,21.68,17.9,19.79,0.363119,accepted
+c01,benchmark,c01,f10r,4,w5,or-aiin,r>a,r>a,space,space,5,5,25,25,S,19.82,0.8883,8B8445,separate,separate,51.5,1,24.46,19.1,21.78,0.422913,accepted
+c30,benchmark,c30,f101v,21,w6:2,or-aiin,r>a,r>a,joined,joined,6,6,35,35,J,13.38,0.6385,3DF060,separate,separate,63.0,1,20.44,15.08,17.76,0.281905,accepted
+c33,benchmark,c33,f104r,28,w12,or-aiin,r>a,r>a,uncertain,space,12,9,50,50,D,16.62,0.9151,0FC168,separate,separate,81.0,1,29.82,29.82,29.82,0.368148,accepted
+c21,benchmark,c21,f88r,27,w6,or-aiin,r>a,r>a,space,space,6,6,30,30,S,18.96,0.8413,8775B1,separate,separate,55.5,1,21.78,16.42,19.1,0.344144,accepted
+c48,fresh survey target,c48,f51r,11,w1,dy-qo,y>q,y>q,space,space,1,1,16,16,S,,0.9879,B60D9C,separate,separate,58.5,1,31.16,29.82,30.49,0.521197,accepted
+c49,fresh survey target,c49,f96r,2,w4,dy-qo,y>q,y>q,space,space,4,4,27,27,S,,0.9778,735455,separate,separate,57.0,1,24.46,24.46,24.46,0.429123,accepted
+c50,fresh survey target,c50,f105r,31,w9,dy-qo,y>q,y>q,uncertain,space,9,9,45,45,D,,0.5136,746E6F,separate,separate,65.5,1,9.72,9.72,9.72,0.148397,accepted
+c51,fresh survey target,c51,f83r,36,w4,dy-qo,y>q,y>q,uncertain,space,4,4,20,20,D,,0.4117,8BEDF0,separate,separate,58.5,1,11.06,12.4,11.73,0.200513,accepted
+c52,fresh survey target,c52,f76r,54,w5:2,ol-chedy,l>ch,l>ch,joined,joined,5,5,25,25,J,,0.1359,E64B82,separate,separate,53.5,1,13.74,11.06,12.4,0.231776,accepted
+c53,fresh survey target,c53,f112r,29,w2:2,ol-chedy,l>sh,l>sh,joined,joined,2,2,9,9,J,,0.0311,AEA147,separate,separate,62.0,1,8.38,7.04,7.71,0.124355,accepted
+c54,fresh survey target,c54,f78v,26,w4,ol-chedy,l>sh,l>sh,space,space,4,4,22,22,S,,0.9727,CD6B30,separate,separate,53.5,1,31.16,32.5,31.83,0.594953,accepted
+c55,fresh survey target,c55,f81v,19,w1,ol-chedy,l>sh,l>sh,space,space,1,1,9,9,S,,0.9645,1DDCEF,separate,separate,58.0,1,31.16,25.8,28.48,0.491034,accepted
+c56,fresh survey target,c56,f81v,6,w2,ol-chedy,l>ch,l>ch,uncertain,space,2,2,14,14,D,,0.3644,88167F,separate,separate,60.5,1,15.08,13.74,14.41,0.238182,accepted
+c57,fresh survey target,c57,f22v,4,w3:1,s-aiin,s>a,s>a,joined,joined,3,3,18,18,J,,0.01,9324EB,separate,separate,72.5,1,4.36,5.7,5.03,0.069379,accepted
+c58,fresh survey target,c58,f105r,7,w8:1,s-aiin,s>a,r>a,joined,joined,8,8,46,46,J,,0.0512,5585FA,separate,separate,63.5,1,16.42,4.36,10.39,0.163622,accepted
+c59,fresh survey target,c59,f58v,27,w1,s-aiin,s>a,s>a,space,space,1,1,6,6,S,,0.8368,E6C6C9,uncertain,uncertain,46.5,1,,,,,unresolved
+c60,fresh survey target,c60,f104r,45,w3,s-aiin,s>a,s>a,space,space,3,3,14,14,S,,0.8457,31B3F9,separate,separate,71.0,1,31.16,21.78,26.47,0.372817,accepted
+c61,fresh survey target,c61,f104r,2,w6,s-aiin,s>a,s>a,uncertain,joined,6,5,31,31,D,,0.5582,37A8B9,separate,separate,59.0,1,24.46,8.38,,,endpoints disagree
+c62,fresh survey target,c62,f39r,13,w9,s-aiin,s>a,s>a,uncertain,joined,9,9,46,46,D,,0.0661,475EFA,separate,separate,78.0,1,16.42,7.04,11.73,0.150385,accepted
+c63,fresh survey target,c63,f78v,22,w7,ol-chedy,l>ch,l>ch,uncertain,joined,7,7,32,32,D,,0.2667,A6D553,separate,separate,63.5,1,19.1,13.74,16.42,0.258583,accepted
+A78,adjacent control,c54,f78v,27,w7,ol-chedy,l>ch,l>ch,space,space,7,7,22,22,S,,,7A9B52,separate,separate,52.0,1,27.14,28.48,27.81,0.534808,accepted
+A81,adjacent control,c55,f81v,18,w2,ol-chedy,l>ch,l>ch,space,space,2,2,13,13,S,,,BD1388,separate,separate,53.5,1,20.44,15.08,17.76,0.331963,accepted

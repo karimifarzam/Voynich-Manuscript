@@ -67,3 +67,9 @@ The new work checks rectangle gaps against a published human survey and against 
 ## Field guide verification
 
 For the latest handoff, two readers scored 58 nominated stroke intervals without being asked whether the marks formed separate words. The independent positional tests also retained their negative and non-informative results. Image leads discovered through Exa were checked against original or institutional reproductions, separately from the date and provenance records. The guide corrects the folio of the Paris miniature and identifies the exact St. Gallen page and its rubric. The two readable manuscripts give the double-loop sign different roles. [Evidence and test results](VISUAL-GUIDE.md) · [Source register](visual-sources/README.md)
+
+## Word atlas and identifications tested on new material
+
+The [two-edition concordance](../lexicon/INDEX.md) preserves literal addresses and separates editorial choices. Its clean frequencies, order and page totals reconcile to the recorded occurrence slots. The [vector query](../lexicon/VECTORS.md) exposes the contribution of each feature to a similarity score. An independently coded check recovered the direction scores and the masked-Latin ranks. All exact-frequency ties at the cutoff in Peter of Eboli’s corpus leave the success criterion unmet. The study fixed that criterion internally before scoring.
+
+The [word-order test](../lexicon/order/README.md) is limited to recurrent pairs with training support. It covers 5.6% and 4.5% of otherwise eligible internal sites in the held-out readings. The [planetary predictions](../lexicon/anchors/README.md) and [herbal image predictions](../lexicon/transfer/README.md) failed on held-out material and recovered planted signals. The [Latin word-role test](../lexicon/role/README.md) recovered four exact identities within one author and none in the top five across authors. These checks permit a claim about ordering, while leaving the words’ meanings open.
