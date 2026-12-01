@@ -1,0 +1,108 @@
+edition,uncertain_spaces,hannig_proposed,exact_form,locus,slot_1_based
+GC,split,groaned,fa19s,f1r.1,1
+GC,split,farmer,9hae,f39r.11,7
+GC,split,farmer,9hae,f48v.11,3
+GC,split,farmer,9hae,f58r.14,7
+GC,split,farmer,9hae,f58r.17,4
+GC,split,farmer,9hae,f58r.40,8
+GC,split,farmer,9hae,f58v.25,10
+GC,split,farmer,9hae,f78v.11,5
+GC,split,farmer,9hae,fRos.20,11
+GC,split,farmer,9hae,f86v5.22,3
+GC,split,farmer,9hae,f94r.8,3
+GC,split,farmer,9hae,f106r.29,7
+GC,split,farmer,9hae,f107r.28,11
+GC,split,times,Akam,f1r.1,5
+GC,split,times,Akam,f43r.8,11
+GC,split,times,Akam,f112v.9,5
+GC,split,Abolays or Abulafia?,98ayai29,f1r.6,1
+GC,split,Maimonides?,81am,f1r.28,1
+GC,split,Maimonides?,81am,f20r.11,8
+GC,split,Maimonides?,81am,f35r.3,1
+GC,split,Maimonides?,81am,f68v2.2,1
+GC,join,groaned,fa19s,f1r.1,1
+GC,join,farmer,9hae,f1r.1,2
+GC,join,farmer,9hae,f39r.11,7
+GC,join,farmer,9hae,f48v.11,3
+GC,join,farmer,9hae,f58r.14,7
+GC,join,farmer,9hae,f58r.17,4
+GC,join,farmer,9hae,f58v.25,10
+GC,join,farmer,9hae,f76r.13,10
+GC,join,farmer,9hae,f78v.11,5
+GC,join,farmer,9hae,fRos.20,11
+GC,join,farmer,9hae,f86v5.9,7
+GC,join,farmer,9hae,f86v5.22,3
+GC,join,farmer,9hae,f94r.8,3
+GC,join,times,Akam,f1r.1,4
+GC,join,times,Akam,f43r.8,11
+GC,join,times,Akam,f112v.9,5
+GC,join,Abolays or Abulafia?,98ayai29,f1r.6,1
+GC,join,Maimonides?,81am,f1r.28,1
+GC,join,Maimonides?,81am,f20r.11,5
+GC,join,Maimonides?,81am,f35r.3,1
+GC,join,Maimonides?,81am,f68v2.2,1
+IT,as transcribed,groaned,fachys,f1r.1,1
+IT,as transcribed,farmer,ykal,f1r.1,2
+IT,as transcribed,farmer,ykal,f39r.11,7
+IT,as transcribed,farmer,ykal,f44r.3,7
+IT,as transcribed,farmer,ykal,f46r.3,3
+IT,as transcribed,farmer,ykal,f48v.11,4
+IT,as transcribed,farmer,ykal,f55v.10,9
+IT,as transcribed,farmer,ykal,f58r.14,7
+IT,as transcribed,farmer,ykal,f58r.17,4
+IT,as transcribed,farmer,ykal,f58v.25,9
+IT,as transcribed,farmer,ykal,f76r.13,10
+IT,as transcribed,farmer,ykal,f77v.1,2
+IT,as transcribed,farmer,ykal,f78v.11,5
+IT,as transcribed,farmer,ykal,f86v5.9,7
+IT,as transcribed,farmer,ykal,f86v5.22,3
+IT,as transcribed,farmer,ykal,f94r.8,3
+IT,as transcribed,farmer,ykal,f107r.28,11
+IT,as transcribed,times,ataiin,f1r.1,4
+IT,as transcribed,Abolays or Abulafia?,ydaraishy,f1r.6,1
+IT,as transcribed,Maimonides?,dchaiin,f1r.28,1
+IT,as transcribed,Maimonides?,dchaiin,f20r.11,5
+IT,as transcribed,Maimonides?,dchaiin,f35r.3,1
+IT,as transcribed,Maimonides?,dchaiin,f35v.12,1
+IT,as transcribed,Maimonides?,dchaiin,f68v2.2,1
+ZL,split,groaned,fachys,f1r.1,1
+ZL,split,farmer,ykal,f1r.1,2
+ZL,split,farmer,ykal,f39r.11,7
+ZL,split,farmer,ykal,f46r.3,3
+ZL,split,farmer,ykal,f48v.11,3
+ZL,split,farmer,ykal,f58r.14,6
+ZL,split,farmer,ykal,f58r.17,4
+ZL,split,farmer,ykal,f58v.25,10
+ZL,split,farmer,ykal,f78v.11,5
+ZL,split,farmer,ykal,fRos.20,10
+ZL,split,farmer,ykal,f86v5.22,3
+ZL,split,farmer,ykal,f94r.8,3
+ZL,split,times,ataiin,f1r.1,4
+ZL,split,Abolays or Abulafia?,ydaraishy,f1r.6,1
+ZL,split,Maimonides?,dchaiin,f1r.28,1
+ZL,split,Maimonides?,dchaiin,f20r.11,6
+ZL,split,Maimonides?,dchaiin,f35r.3,1
+ZL,split,Maimonides?,dchaiin,f35v.12,1
+ZL,split,Maimonides?,dchaiin,f68v2.2,1
+ZL,join,groaned,fachys,f1r.1,1
+ZL,join,farmer,ykal,f1r.1,2
+ZL,join,farmer,ykal,f39r.11,7
+ZL,join,farmer,ykal,f46r.3,3
+ZL,join,farmer,ykal,f48v.11,3
+ZL,join,farmer,ykal,f55v.10,9
+ZL,join,farmer,ykal,f58r.14,6
+ZL,join,farmer,ykal,f58r.17,4
+ZL,join,farmer,ykal,f58v.25,10
+ZL,join,farmer,ykal,f76r.13,10
+ZL,join,farmer,ykal,f77v.1,2
+ZL,join,farmer,ykal,f78v.11,5
+ZL,join,farmer,ykal,fRos.20,10
+ZL,join,farmer,ykal,f86v5.22,3
+ZL,join,farmer,ykal,f94r.8,3
+ZL,join,times,ataiin,f1r.1,4
+ZL,join,Abolays or Abulafia?,ydaraishy,f1r.6,1
+ZL,join,Maimonides?,dchaiin,f1r.28,1
+ZL,join,Maimonides?,dchaiin,f20r.11,6
+ZL,join,Maimonides?,dchaiin,f35r.3,1
+ZL,join,Maimonides?,dchaiin,f35v.12,1
+ZL,join,Maimonides?,dchaiin,f68v2.2,1

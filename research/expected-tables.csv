@@ -226,3 +226,8 @@ kabbalah-rose,perimeter.csv
 kabbalah-rose,rays.csv
 herbal-headings,counts.csv
 herbal-headings,matches.csv
+hannig-prefix,adjacent-runs.csv
+hannig-prefix,hebrew-codes.csv
+hannig-prefix,hebrew-summary.csv
+hannig-prefix,voynich-summary.csv
+hannig-prefix,worked-examples.csv
