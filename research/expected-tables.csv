@@ -237,3 +237,10 @@ purpose-local,hits.csv
 purpose-local,matrix.csv
 purpose-local,panels.csv
 purpose-local,summary.csv
+ranking-gatherings,joins.csv
+ranking-gatherings,summary.csv
+ranking-entries,summary.csv
+ranking-entries,controls.csv
+ranking-entries,coverage.csv
+ranking-entries,leaves.csv
+ranking-entries,windows.csv
