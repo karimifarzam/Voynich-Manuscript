@@ -169,3 +169,11 @@ exact-spacing,fresh-matches.csv
 exact-spacing,fresh-sites.csv
 exact-spacing,historical-matches.csv
 exact-spacing,historical-summary.csv
+lost-sections,gap-predictions.csv
+lost-sections,hidden-sides.csv
+lost-sections,results.csv
+page-register,loci.csv.gz
+page-register,panels.csv
+page-register,regions.csv
+page-register,scans.csv
+passage-register,passages.csv.gz

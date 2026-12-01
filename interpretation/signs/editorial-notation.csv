@@ -1,0 +1,15 @@
+notation,meaning,ZL,IT
+^,Locus starts here; normalized separator supplied by the parser.,5385,5214
+.,A clear editorial division between tokens.,30129,31829
+",",A doubtful editorial division between tokens.,2748,0
+-,A drawing or other interruption in the line. The raw source distinguishes <-> and <~>.,764,875
+?,Unreadable material; one placeholder need not denote one historical sign.,308,254
+<%>,The editor marks the beginning of a paragraph.,740,772
+<$>,The editor marks its end.,740,772
+[] and :,Brackets enclose alternatives; a colon separates the possible readings.,809,0
+{},Braces bind strokes into an explicit ligature.,446,0
+<!...>,"An inline editorial note, including clock positions or suggested Latin-script readings.",863,0
+<@...>,An editorial assignment such as the hand identified for the following text.,2,2
+@digits;,An extended EVA code; its digits and semicolon form an identifier.,178,0
+"<locus,...>","The editor supplies the locus, locator and register code.",5385,5215
+#,A source-file comment line outside the transcription.,2898,4

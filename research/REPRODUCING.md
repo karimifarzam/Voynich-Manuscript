@@ -14,6 +14,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `lost-sections`, `page-register`, `passage-register` | Hide surviving leaves to test section predictions and reconstruct the folio, scan, region and line indexes in the reading atlas. |
 | `exact-spacing` | Compares disputed and agreed gaps at the same two glyphs in the same local context, retaining exclusions and both readers’ measurements. |
 | `word-order`, `lexical-roles`, `planetary-bounds`, `visual-transfer` | Predict word order, identify masked Latin words, test zodiac names against historical degree tables, and predict a measured feature of held-out herbal images. |
 | `stroke-endpoints`, `shape-transfer`, `placement-transfer` | Stroke widths at disputed cuts, held-out comparisons between glyph pairs and a whole-word placement test. |

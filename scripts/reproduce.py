@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'lost-sections': ('interpretation/calibration/check.py', 'output-only'),
+    'passage-register': ('interpretation/reader/passages.py', 'output-only'),
+    'page-register': ('interpretation/reader/build.py', 'output-only'),
     'exact-spacing': ('lexicon/spacing/analyze.py', 'output-only'),
     'word-order': ('lexicon/order/compare.py', 'flags'),
     'lexical-roles': ('lexicon/role/probe.py', 'flags'),
