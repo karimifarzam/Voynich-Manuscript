@@ -50,9 +50,13 @@ def units(text):
     return ivtff.UNIT.findall(text)
 
 
-def inventory(inputs=None):
+def load(inputs=None):
+    return {e: {p.name: p for p in ivtff.load(e, inputs)} for e in ("IT", "ZL")}
+
+
+def inventory(inputs=None, editions=None):
     """Every eligible cut on lines whose IT and ZL glyph strings are identical."""
-    editions = {e: {p.name: p for p in ivtff.load(e, inputs)} for e in ("IT", "ZL")}
+    editions = editions or load(inputs)
     cuts, lines = [], Counter()
     for name, zl_page in editions["ZL"].items():
         it_page = editions["IT"].get(name)
