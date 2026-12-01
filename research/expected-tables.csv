@@ -147,6 +147,16 @@ width-model,width-model-slots.csv
 width-model,width-model-training.csv
 width-model,width-model-weights.csv
 width-model,width-model-trend.csv
+sukkot-connections,inventory.csv
+sukkot-connections,matches.csv
+sukkot-connections,scores.csv
+sukkot-connections,water-labels.csv
+sukkot-names,captions.csv
+sukkot-names,damaged-panel.csv
+sukkot-names,examples.csv
+sukkot-names,fits.csv
+sukkot-names,shuffle.csv
+sukkot-plants,summary.csv
 stroke-endpoints,coverage.csv
 stroke-endpoints,endpoints.csv
 stroke-endpoints,same-line-controls.csv

@@ -1,0 +1,169 @@
+edition,signs,vocabulary,hebrew_order,final_forms,group,size,species,loci,eva_signs,hebrew_forms,key
+ZL3b,EVA,singular,as_spelled,fold,all_panels,2,citron|myrtle,f89r2.18|f99r.35,c h e y s|d a r,אתרוג|הדס,a=ד c=א d=ה e=ר h=ת r=ס s=ג y=ו
+ZL3b,EVA,singular,as_spelled,fold,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ת c=ר h=ו s=א y=ג
+ZL3b,EVA,singular,as_spelled,fold,f99r_group_3,2,palm|myrtle,f99r.33|f99r.35,o k o s|d a r,לולב|הדס,a=ד d=ה k=ו o=ל r=ס s=ב
+ZL3b,EVA,singular,as_spelled,distinct,all_panels,2,citron|myrtle,f89r2.18|f99r.35,c h e y s|d a r,אתרוג|הדס,a=ד c=א d=ה e=ר h=ת r=ס s=ג y=ו
+ZL3b,EVA,singular,as_spelled,distinct,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ת c=ר h=ו s=א y=ג
+ZL3b,EVA,singular,as_spelled,distinct,f99r_group_3,2,palm|myrtle,f99r.33|f99r.35,o k o s|d a r,לולב|הדס,a=ד d=ה k=ו o=ל r=ס s=ב
+ZL3b,EVA,singular,reversed,fold,all_panels,2,citron|myrtle,f89r2.18|f99r.35,c h e y s|d a r,אתרוג|הדס,a=ד c=ג d=ס e=ר h=ו r=ה s=א y=ת
+ZL3b,EVA,singular,reversed,fold,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ו c=ר h=ת s=ג y=א
+ZL3b,EVA,singular,reversed,fold,f99r_group_3,1,myrtle,f99r.35,d a r,הדס,a=ד d=ס r=ה
+ZL3b,EVA,singular,reversed,distinct,all_panels,2,citron|myrtle,f89r2.18|f99r.35,c h e y s|d a r,אתרוג|הדס,a=ד c=ג d=ס e=ר h=ו r=ה s=א y=ת
+ZL3b,EVA,singular,reversed,distinct,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ו c=ר h=ת s=ג y=א
+ZL3b,EVA,singular,reversed,distinct,f99r_group_3,1,myrtle,f99r.35,d a r,הדס,a=ד d=ס r=ה
+ZL3b,EVA,leviticus,as_spelled,fold,all_panels,1,willow,f88v.13,c h e o s d y,ערבי נחל,c=ע d=ח e=ב h=ר o=י s=נ y=ל
+ZL3b,EVA,leviticus,as_spelled,distinct,all_panels,1,willow,f88v.13,c h e o s d y,ערבי נחל,c=ע d=ח e=ב h=ר o=י s=נ y=ל
+ZL3b,EVA,leviticus,reversed,fold,all_panels,1,citron,f89v1.4,d a r s h o d y,פרי עץ הדר,a=ד d=ר h=ע o=י r=ה s=צ y=פ
+ZL3b,EVA,leviticus,reversed,distinct,all_panels,1,citron,f89v1.4,d a r s h o d y,פרי עץ הדר,a=ד d=ר h=ע o=י r=ה s=ץ y=פ
+ZL3b,EVA,flexible,as_spelled,fold,all_panels,2,citron|myrtle,f88r.3|f89r2.18,o r a l d|c h e y s,אתרוג|הדסים,a=ר c=ה d=ג e=ס h=ד l=ו o=א r=ת s=מ y=י
+ZL3b,EVA,flexible,as_spelled,fold,f102v2,2,palm|myrtle,f102v2.7|f102v2.5,o k o l|s a c h y,לולב|הדסים,a=ד c=ס h=י k=ו l=ב o=ל s=ה y=מ
+ZL3b,EVA,flexible,as_spelled,fold,f99r_group_3,2,palm|myrtle,f99r.33|f99r.35,o k o s|d a r,לולב|הדס,a=ד d=ה k=ו o=ל r=ס s=ב
+ZL3b,EVA,flexible,as_spelled,distinct,all_panels,2,citron|myrtle,f88r.3|f89r2.18,o r a l d|c h e y s,אתרוג|הדסים,a=ר c=ה d=ג e=ס h=ד l=ו o=א r=ת s=ם y=י
+ZL3b,EVA,flexible,as_spelled,distinct,f102v2,2,palm|myrtle,f102v2.7|f102v2.5,o k o l|s a c h y,לולב|הדסים,a=ד c=ס h=י k=ו l=ב o=ל s=ה y=ם
+ZL3b,EVA,flexible,as_spelled,distinct,f99r_group_3,2,palm|myrtle,f99r.33|f99r.35,o k o s|d a r,לולב|הדס,a=ד d=ה k=ו o=ל r=ס s=ב
+ZL3b,EVA,flexible,reversed,fold,all_panels,2,citron|myrtle,f88r.3|f89r2.18,o r a l d|c h e y s,אתרוג|הדסים,a=ר c=מ d=א e=ס h=י l=ת o=ג r=ו s=ה y=ד
+ZL3b,EVA,flexible,reversed,fold,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ו c=ר h=ת s=ג y=א
+ZL3b,EVA,flexible,reversed,fold,f99r_group_3,1,myrtle,f99r.35,d a r,הדס,a=ד d=ס r=ה
+ZL3b,EVA,flexible,reversed,distinct,all_panels,2,citron|myrtle,f88r.3|f89r2.18,o r a l d|c h e y s,אתרוג|הדסים,a=ר c=ם d=א e=ס h=י l=ת o=ג r=ו s=ה y=ד
+ZL3b,EVA,flexible,reversed,distinct,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ו c=ר h=ת s=ג y=א
+ZL3b,EVA,flexible,reversed,distinct,f99r_group_3,1,myrtle,f99r.35,d a r,הדס,a=ד d=ס r=ה
+ZL3b,benches,singular,as_spelled,fold,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+ZL3b,benches,singular,as_spelled,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+ZL3b,benches,singular,as_spelled,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=א ckh=ר d=ה i=ו o=ת r=ס y=ג
+ZL3b,benches,singular,as_spelled,distinct,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+ZL3b,benches,singular,as_spelled,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+ZL3b,benches,singular,as_spelled,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=א ckh=ר d=ה i=ו o=ת r=ס y=ג
+ZL3b,benches,singular,reversed,fold,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+ZL3b,benches,singular,reversed,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+ZL3b,benches,singular,reversed,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס i=ת o=ו r=ה y=א
+ZL3b,benches,singular,reversed,distinct,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+ZL3b,benches,singular,reversed,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+ZL3b,benches,singular,reversed,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס i=ת o=ו r=ה y=א
+ZL3b,benches,flexible,as_spelled,fold,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+ZL3b,benches,flexible,as_spelled,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+ZL3b,benches,flexible,as_spelled,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=א ckh=ר d=ה i=ו o=ת r=ס y=ג
+ZL3b,benches,flexible,as_spelled,distinct,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+ZL3b,benches,flexible,as_spelled,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+ZL3b,benches,flexible,as_spelled,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=א ckh=ר d=ה i=ו o=ת r=ס y=ג
+ZL3b,benches,flexible,reversed,fold,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+ZL3b,benches,flexible,reversed,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+ZL3b,benches,flexible,reversed,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס i=ת o=ו r=ה y=א
+ZL3b,benches,flexible,reversed,distinct,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+ZL3b,benches,flexible,reversed,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+ZL3b,benches,flexible,reversed,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס i=ת o=ו r=ה y=א
+ZL3b,benches+runs,singular,as_spelled,fold,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+ZL3b,benches+runs,singular,as_spelled,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+ZL3b,benches+runs,singular,as_spelled,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=א ckh=ר d=ה i=ו o=ת r=ס y=ג
+ZL3b,benches+runs,singular,as_spelled,distinct,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+ZL3b,benches+runs,singular,as_spelled,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+ZL3b,benches+runs,singular,as_spelled,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=א ckh=ר d=ה i=ו o=ת r=ס y=ג
+ZL3b,benches+runs,singular,reversed,fold,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+ZL3b,benches+runs,singular,reversed,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+ZL3b,benches+runs,singular,reversed,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס i=ת o=ו r=ה y=א
+ZL3b,benches+runs,singular,reversed,distinct,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+ZL3b,benches+runs,singular,reversed,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+ZL3b,benches+runs,singular,reversed,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס i=ת o=ו r=ה y=א
+ZL3b,benches+runs,leviticus,as_spelled,fold,all_panels,1,myrtle,f89r2.11,o p ch o r o i n,ענף עץ עבת,ch=פ i=ב n=ת o=ע p=נ r=צ
+ZL3b,benches+runs,leviticus,as_spelled,distinct,all_panels,1,myrtle,f89r2.11,o p ch o r o i n,ענף עץ עבת,ch=ף i=ב n=ת o=ע p=נ r=ץ
+ZL3b,benches+runs,leviticus,reversed,fold,all_panels,1,willow,f41v.1,k e r o d a l,ערבי נחל,a=ר d=ב e=ח k=ל l=ע o=י r=נ
+ZL3b,benches+runs,leviticus,reversed,distinct,all_panels,1,willow,f41v.1,k e r o d a l,ערבי נחל,a=ר d=ב e=ח k=ל l=ע o=י r=נ
+ZL3b,benches+runs,flexible,as_spelled,fold,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+ZL3b,benches+runs,flexible,as_spelled,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+ZL3b,benches+runs,flexible,as_spelled,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=א ckh=ר d=ה i=ו o=ת r=ס y=ג
+ZL3b,benches+runs,flexible,as_spelled,distinct,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+ZL3b,benches+runs,flexible,as_spelled,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+ZL3b,benches+runs,flexible,as_spelled,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=א ckh=ר d=ה i=ו o=ת r=ס y=ג
+ZL3b,benches+runs,flexible,reversed,fold,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+ZL3b,benches+runs,flexible,reversed,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+ZL3b,benches+runs,flexible,reversed,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס i=ת o=ו r=ה y=א
+ZL3b,benches+runs,flexible,reversed,distinct,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+ZL3b,benches+runs,flexible,reversed,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+ZL3b,benches+runs,flexible,reversed,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.35,ch o ckh i y|d a r,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס i=ת o=ו r=ה y=א
+IT2a,EVA,singular,as_spelled,fold,all_panels,3,citron|palm|myrtle,f89v2.5|f99r.39|f99r.40,s h e o l|r o r y|d a m,אתרוג|לולב|הדס,a=ד d=ה e=ר h=ת l=ג m=ס o=ו r=ל s=א y=ב
+IT2a,EVA,singular,as_spelled,fold,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ת c=ר h=ו s=א y=ג
+IT2a,EVA,singular,as_spelled,fold,f99r_group_3,2,palm|myrtle,f99r.33|f99r.40,o k o s|d a m,לולב|הדס,a=ד d=ה k=ו m=ס o=ל s=ב
+IT2a,EVA,singular,as_spelled,distinct,all_panels,3,citron|palm|myrtle,f89v2.5|f99r.39|f99r.40,s h e o l|r o r y|d a m,אתרוג|לולב|הדס,a=ד d=ה e=ר h=ת l=ג m=ס o=ו r=ל s=א y=ב
+IT2a,EVA,singular,as_spelled,distinct,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ת c=ר h=ו s=א y=ג
+IT2a,EVA,singular,as_spelled,distinct,f99r_group_3,2,palm|myrtle,f99r.33|f99r.40,o k o s|d a m,לולב|הדס,a=ד d=ה k=ו m=ס o=ל s=ב
+IT2a,EVA,singular,reversed,fold,all_panels,3,citron|myrtle|willow,f100v.2|f101v.4|f101v.11,c h o l s|y t a|a r o m,אתרוג|הדס|ערבה,a=ה c=ג h=ו l=ת m=ע o=ר r=ב s=א t=ד y=ס
+IT2a,EVA,singular,reversed,fold,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ו c=ר h=ת s=ג y=א
+IT2a,EVA,singular,reversed,fold,f99r_group_3,1,myrtle,f99r.35,d o r,הדס,d=ס o=ד r=ה
+IT2a,EVA,singular,reversed,distinct,all_panels,3,citron|myrtle|willow,f100v.2|f101v.4|f101v.11,c h o l s|y t a|a r o m,אתרוג|הדס|ערבה,a=ה c=ג h=ו l=ת m=ע o=ר r=ב s=א t=ד y=ס
+IT2a,EVA,singular,reversed,distinct,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ו c=ר h=ת s=ג y=א
+IT2a,EVA,singular,reversed,distinct,f99r_group_3,1,myrtle,f99r.35,d o r,הדס,d=ס o=ד r=ה
+IT2a,EVA,leviticus,as_spelled,fold,all_panels,1,willow,f88v.13,c h e o s d y,ערבי נחל,c=ע d=ח e=ב h=ר o=י s=נ y=ל
+IT2a,EVA,leviticus,as_spelled,fold,f99r_group_3,1,willow,f99r.37,r c h e y o t,ערבי נחל,c=ר e=י h=ב o=ח r=ע t=ל y=נ
+IT2a,EVA,leviticus,as_spelled,distinct,all_panels,1,palm,f102v1.4,d o i i s a l y,כפת תמרים,a=ר d=כ i=ת l=י o=פ s=מ y=ם
+IT2a,EVA,leviticus,as_spelled,distinct,f99r_group_3,1,willow,f99r.37,r c h e y o t,ערבי נחל,c=ר e=י h=ב o=ח r=ע t=ל y=נ
+IT2a,EVA,leviticus,reversed,fold,all_panels,1,citron,f89v1.4,d a r s h o d y,פרי עץ הדר,a=ד d=ר h=ע o=י r=ה s=צ y=פ
+IT2a,EVA,leviticus,reversed,fold,f99r_group_3,1,willow,f99r.37,r c h e y o t,ערבי נחל,c=ח e=י h=נ o=ר r=ל t=ע y=ב
+IT2a,EVA,leviticus,reversed,distinct,all_panels,1,citron,f89v1.4,d a r s h o d y,פרי עץ הדר,a=ד d=ר h=ע o=י r=ה s=ץ y=פ
+IT2a,EVA,leviticus,reversed,distinct,f99r_group_3,1,willow,f99r.37,r c h e y o t,ערבי נחל,c=ח e=י h=נ o=ר r=ל t=ע y=ב
+IT2a,EVA,flexible,as_spelled,fold,all_panels,3,citron|palm|myrtle,f89v2.5|f99r.39|f99r.40,s h e o l|r o r y|d a m,אתרוג|לולב|הדס,a=ד d=ה e=ר h=ת l=ג m=ס o=ו r=ל s=א y=ב
+IT2a,EVA,flexible,as_spelled,fold,f102v2,2,palm|myrtle,f102v2.7|f102v2.5,o t o l|s a c h y,לולב|הדסים,a=ד c=ס h=י l=ב o=ל s=ה t=ו y=מ
+IT2a,EVA,flexible,as_spelled,fold,f99r_group_3,2,palm|myrtle,f99r.33|f99r.40,o k o s|d a m,לולב|הדס,a=ד d=ה k=ו m=ס o=ל s=ב
+IT2a,EVA,flexible,as_spelled,distinct,all_panels,3,citron|palm|myrtle,f89v2.5|f99r.39|f99r.40,s h e o l|r o r y|d a m,אתרוג|לולב|הדס,a=ד d=ה e=ר h=ת l=ג m=ס o=ו r=ל s=א y=ב
+IT2a,EVA,flexible,as_spelled,distinct,f102v2,2,palm|myrtle,f102v2.7|f102v2.5,o t o l|s a c h y,לולב|הדסים,a=ד c=ס h=י l=ב o=ל s=ה t=ו y=ם
+IT2a,EVA,flexible,as_spelled,distinct,f99r_group_3,2,palm|myrtle,f99r.33|f99r.40,o k o s|d a m,לולב|הדס,a=ד d=ה k=ו m=ס o=ל s=ב
+IT2a,EVA,flexible,reversed,fold,all_panels,3,citron|myrtle|willow,f100v.2|f101v.4|f101v.11,c h o l s|y t a|a r o m,אתרוג|הדס|ערבה,a=ה c=ג h=ו l=ת m=ע o=ר r=ב s=א t=ד y=ס
+IT2a,EVA,flexible,reversed,fold,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ו c=ר h=ת s=ג y=א
+IT2a,EVA,flexible,reversed,fold,f99r_group_3,2,myrtle|willow,f99r.40|f99r.37,d a m|r c h e y o t,הדס|ערבי נחל,a=ד c=ח d=ס e=י h=נ m=ה o=ר r=ל t=ע y=ב
+IT2a,EVA,flexible,reversed,distinct,all_panels,3,citron|myrtle|willow,f100v.2|f101v.4|f101v.11,c h o l s|y t a|a r o m,אתרוג|הדס|ערבה,a=ה c=ג h=ו l=ת m=ע o=ר r=ב s=א t=ד y=ס
+IT2a,EVA,flexible,reversed,distinct,f102v2,1,citron,f102v2.5,s a c h y,אתרוג,a=ו c=ר h=ת s=ג y=א
+IT2a,EVA,flexible,reversed,distinct,f99r_group_3,2,myrtle|willow,f99r.40|f99r.37,d a m|r c h e y o t,הדס|ערבי נחל,a=ד c=ח d=ס e=י h=נ m=ה o=ר r=ל t=ע y=ב
+IT2a,benches,singular,as_spelled,fold,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+IT2a,benches,singular,as_spelled,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+IT2a,benches,singular,as_spelled,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=א ckh=ר d=ה h=ו m=ס o=ת y=ג
+IT2a,benches,singular,as_spelled,distinct,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+IT2a,benches,singular,as_spelled,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+IT2a,benches,singular,as_spelled,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=א ckh=ר d=ה h=ו m=ס o=ת y=ג
+IT2a,benches,singular,reversed,fold,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+IT2a,benches,singular,reversed,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+IT2a,benches,singular,reversed,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס h=ת m=ה o=ו y=א
+IT2a,benches,singular,reversed,distinct,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+IT2a,benches,singular,reversed,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+IT2a,benches,singular,reversed,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס h=ת m=ה o=ו y=א
+IT2a,benches,leviticus,as_spelled,fold,all_panels,1,willow,f89v2.3,d a r ch e o s,ערבי נחל,a=ר ch=י d=ע e=נ o=ח r=ב s=ל
+IT2a,benches,leviticus,as_spelled,distinct,all_panels,1,palm,f102v1.4,d o i i s a l y,כפת תמרים,a=ר d=כ i=ת l=י o=פ s=מ y=ם
+IT2a,benches,leviticus,reversed,fold,all_panels,1,willow,f89v2.3,d a r ch e o s,ערבי נחל,a=ח ch=י d=ל e=ב o=ר r=נ s=ע
+IT2a,benches,leviticus,reversed,distinct,all_panels,1,willow,f89v2.3,d a r ch e o s,ערבי נחל,a=ח ch=י d=ל e=ב o=ר r=נ s=ע
+IT2a,benches,flexible,as_spelled,fold,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+IT2a,benches,flexible,as_spelled,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+IT2a,benches,flexible,as_spelled,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=א ckh=ר d=ה h=ו m=ס o=ת y=ג
+IT2a,benches,flexible,as_spelled,distinct,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+IT2a,benches,flexible,as_spelled,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+IT2a,benches,flexible,as_spelled,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=א ckh=ר d=ה h=ו m=ס o=ת y=ג
+IT2a,benches,flexible,reversed,fold,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+IT2a,benches,flexible,reversed,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+IT2a,benches,flexible,reversed,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס h=ת m=ה o=ו y=א
+IT2a,benches,flexible,reversed,distinct,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+IT2a,benches,flexible,reversed,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+IT2a,benches,flexible,reversed,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס h=ת m=ה o=ו y=א
+IT2a,benches+runs,singular,as_spelled,fold,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+IT2a,benches+runs,singular,as_spelled,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+IT2a,benches+runs,singular,as_spelled,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=א ckh=ר d=ה h=ו m=ס o=ת y=ג
+IT2a,benches+runs,singular,as_spelled,distinct,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+IT2a,benches+runs,singular,as_spelled,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+IT2a,benches+runs,singular,as_spelled,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=א ckh=ר d=ה h=ו m=ס o=ת y=ג
+IT2a,benches+runs,singular,reversed,fold,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+IT2a,benches+runs,singular,reversed,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+IT2a,benches+runs,singular,reversed,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס h=ת m=ה o=ו y=א
+IT2a,benches+runs,singular,reversed,distinct,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+IT2a,benches+runs,singular,reversed,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+IT2a,benches+runs,singular,reversed,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס h=ת m=ה o=ו y=א
+IT2a,benches+runs,leviticus,as_spelled,fold,all_panels,1,willow,f41v.1,k e r o d a l,ערבי נחל,a=ח d=נ e=ר k=ע l=ל o=י r=ב
+IT2a,benches+runs,leviticus,as_spelled,distinct,all_panels,1,willow,f41v.1,k e r o d a l,ערבי נחל,a=ח d=נ e=ר k=ע l=ל o=י r=ב
+IT2a,benches+runs,leviticus,reversed,fold,all_panels,1,willow,f41v.1,k e r o d a l,ערבי נחל,a=ר d=ב e=ח k=ל l=ע o=י r=נ
+IT2a,benches+runs,leviticus,reversed,distinct,all_panels,1,willow,f41v.1,k e r o d a l,ערבי נחל,a=ר d=ב e=ח k=ל l=ע o=י r=נ
+IT2a,benches+runs,flexible,as_spelled,fold,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+IT2a,benches+runs,flexible,as_spelled,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+IT2a,benches+runs,flexible,as_spelled,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=א ckh=ר d=ה h=ו m=ס o=ת y=ג
+IT2a,benches+runs,flexible,as_spelled,distinct,all_panels,2,citron|willow,f88r.3|f102v2.5,o r a l d|s a ch y,אתרוג|ערבה,a=ר ch=ב d=ג l=ו o=א r=ת s=ע y=ה
+IT2a,benches+runs,flexible,as_spelled,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ת l=ג o=ו r=ר s=א
+IT2a,benches+runs,flexible,as_spelled,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=א ckh=ר d=ה h=ו m=ס o=ת y=ג
+IT2a,benches+runs,flexible,reversed,fold,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+IT2a,benches+runs,flexible,reversed,fold,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+IT2a,benches+runs,flexible,reversed,fold,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס h=ת m=ה o=ו y=א
+IT2a,benches+runs,flexible,reversed,distinct,all_panels,2,citron|willow,f88r.17|f89r2.18,o t y d a|ch e y s,אתרוג|ערבה,a=א ch=ה d=ת e=ב o=ג s=ע t=ו y=ר
+IT2a,benches+runs,flexible,reversed,distinct,f102v2,1,citron,f102v2.14,s a r o l,אתרוג,a=ו l=א o=ת r=ר s=ג
+IT2a,benches+runs,flexible,reversed,distinct,f99r_group_3,2,citron|myrtle,f99r.36|f99r.40,ch o ckh h y|d a m,אתרוג|הדס,a=ד ch=ג ckh=ר d=ס h=ת m=ה o=ו y=א
