@@ -1,0 +1,101 @@
+edition,wheel,list,tradition,positions,score,same_first_letter,same_last_letter,length,starts_at,direction,shuffles,shuffles_as_good,p
+ZL,"f67r1, twelve rays",Hebrew months from Nisan,Jewish,12,0.732,-0.054,0.073,0.712,טבת,forward,1000,277,0.2777
+ZL,"f67r1, twelve rays",Hebrew zodiac signs from Aries,Jewish,12,0.590,-0.029,0.077,0.542,גדי,forward,1000,608,0.6084
+ZL,"f67r1, twelve rays",Twelve tribes in birth order,Jewish,12,0.484,0.046,0.272,0.166,אשר,forward,1000,912,0.9121
+ZL,"f67r1, twelve rays",Twelve tribes in camp order,Jewish,12,0.734,-0.056,0.272,0.518,אשר,forward,1000,270,0.2707
+ZL,"f67r1, twelve rays",Twelve faculties of the simple letters,Jewish,12,0.677,0.089,-0.167,0.755,הלוך,forward,1000,466,0.4665
+ZL,"f67r1, twelve rays",Latin months from January,Latin,12,0.732,-0.007,0.102,0.637,iunius,reverse,1000,301,0.3017
+ZL,"f67r1, twelve rays",Latin zodiac signs from Aries,Latin,12,0.649,0.019,0.040,0.590,leo,forward,1000,565,0.5654
+ZL,"f67r1, twelve rays",Twelve winds,Latin,12,0.641,0.009,-0.006,0.637,zephyrus,forward,1000,570,0.5704
+ZL,"f67r1, twelve rays",Twelve apostles,Latin,12,0.750,0.033,-0.032,0.749,iudas,forward,1000,247,0.2478
+ZL,"f67r2, twelve outer labels",Hebrew months from Nisan,Jewish,12,0.506,0.439,0.225,-0.158,אלול,forward,1000,769,0.7692
+ZL,"f67r2, twelve outer labels",Hebrew zodiac signs from Aries,Jewish,12,0.534,-0.029,0.031,0.533,סרטן,reverse,1000,600,0.6004
+ZL,"f67r2, twelve outer labels",Twelve tribes in birth order,Jewish,12,0.799,0.259,0.008,0.531,לוי,forward,1000,201,0.2018
+ZL,"f67r2, twelve outer labels",Twelve tribes in camp order,Jewish,12,0.593,0.060,-0.082,0.614,זבולן,forward,1000,550,0.5504
+ZL,"f67r2, twelve outer labels",Twelve faculties of the simple letters,Jewish,12,0.574,0.054,-0.007,0.526,הלוך,forward,1000,653,0.6533
+ZL,"f67r2, twelve outer labels",Latin months from January,Latin,12,0.445,0.085,-0.014,0.375,december,reverse,1000,894,0.8941
+ZL,"f67r2, twelve outer labels",Latin zodiac signs from Aries,Latin,12,0.152,0.003,-0.108,0.256,capricornus,forward,1000,1000,1.0000
+ZL,"f67r2, twelve outer labels",Twelve winds,Latin,12,0.693,-0.115,0.237,0.571,auster,forward,1000,366,0.3666
+ZL,"f67r2, twelve outer labels",Twelve apostles,Latin,12,0.476,0.105,0.030,0.340,iohannes,forward,1000,819,0.8192
+ZL,"f67r2, twelve sector labels",Hebrew months from Nisan,Jewish,12,0.584,-0.033,0.037,0.580,תמוז,forward,1000,625,0.6254
+ZL,"f67r2, twelve sector labels",Hebrew zodiac signs from Aries,Jewish,12,0.590,0.129,-0.033,0.494,גדי,reverse,1000,475,0.4755
+ZL,"f67r2, twelve sector labels",Twelve tribes in birth order,Jewish,12,0.771,0.353,0.083,0.335,שמעון,forward,1000,240,0.2408
+ZL,"f67r2, twelve sector labels",Twelve tribes in camp order,Jewish,12,0.633,0.096,0.083,0.454,ראובן,reverse,1000,491,0.4915
+ZL,"f67r2, twelve sector labels",Twelve faculties of the simple letters,Jewish,12,0.590,0.020,0.487,0.083,שיחה,forward,1000,680,0.6803
+ZL,"f67r2, twelve sector labels",Latin months from January,Latin,12,0.697,0.012,0.346,0.339,aprilis,reverse,1000,366,0.3666
+ZL,"f67r2, twelve sector labels",Latin zodiac signs from Aries,Latin,12,0.596,0.037,0.574,-0.015,aquarius,reverse,1000,523,0.5235
+ZL,"f67r2, twelve sector labels",Twelve winds,Latin,12,0.700,0.041,0.099,0.560,zephyrus,reverse,1000,441,0.4416
+ZL,"f67r2, twelve sector labels",Twelve apostles,Latin,12,0.747,0.298,-0.085,0.534,matthaeus,reverse,1000,237,0.2378
+ZL,"f67v1, twelve rim labels",Hebrew months from Nisan,Jewish,12,0.680,0.165,0.264,0.251,תמוז,forward,1000,434,0.4346
+ZL,"f67v1, twelve rim labels",Hebrew zodiac signs from Aries,Jewish,12,1.072,0.068,0.279,0.725,גדי,reverse,1000,12,0.0130
+ZL,"f67v1, twelve rim labels",Twelve tribes in birth order,Jewish,12,0.542,-0.086,0.043,0.584,דן,reverse,1000,753,0.7532
+ZL,"f67v1, twelve rim labels",Twelve tribes in camp order,Jewish,12,0.518,-0.058,-0.148,0.724,דן,forward,1000,834,0.8342
+ZL,"f67v1, twelve rim labels",Twelve faculties of the simple letters,Jewish,12,0.544,0.499,-0.035,0.080,לעיטה,reverse,1000,789,0.7892
+ZL,"f67v1, twelve rim labels",Latin months from January,Latin,12,0.426,0.135,-0.013,0.304,maius,reverse,1000,910,0.9101
+ZL,"f67v1, twelve rim labels",Latin zodiac signs from Aries,Latin,12,0.572,-0.112,0.015,0.669,leo,forward,1000,739,0.7393
+ZL,"f67v1, twelve rim labels",Twelve winds,Latin,12,0.442,-0.062,0.041,0.463,auster,reverse,1000,929,0.9291
+ZL,"f67v1, twelve rim labels",Twelve apostles,Latin,12,0.761,0.050,0.102,0.609,iacobus,reverse,1000,211,0.2118
+ZL,"f68v2, twelve sector texts",Hebrew months from Nisan,Jewish,12,0.771,0.188,-0.051,0.634,אדר,reverse,1000,198,0.1988
+ZL,"f68v2, twelve sector texts",Hebrew zodiac signs from Aries,Jewish,12,0.641,0.118,-0.072,0.595,דלי,forward,1000,386,0.3866
+ZL,"f68v2, twelve sector texts",Twelve tribes in birth order,Jewish,12,0.569,-0.080,0.048,0.601,אשר,forward,1000,797,0.7972
+ZL,"f68v2, twelve sector texts",Twelve tribes in camp order,Jewish,12,0.725,-0.055,0.310,0.470,אשר,forward,1000,344,0.3447
+ZL,"f68v2, twelve sector texts",Twelve faculties of the simple letters,Jewish,12,0.580,-0.207,0.366,0.421,ראיה,forward,1000,841,0.8412
+ZL,"f68v2, twelve sector texts",Latin months from January,Latin,12,1.177,0.251,0.426,0.499,iulius,reverse,1000,21,0.0220
+ZL,"f68v2, twelve sector texts",Latin zodiac signs from Aries,Latin,12,0.547,0.028,0.455,0.065,gemini,reverse,1000,863,0.8631
+ZL,"f68v2, twelve sector texts",Twelve winds,Latin,12,1.190,0.133,0.479,0.578,aquilo,reverse,1000,68,0.0689
+ZL,"f68v2, twelve sector texts",Twelve apostles,Latin,12,0.967,0.272,-0.121,0.817,andreas,reverse,1000,63,0.0639
+ZL,"f69r, twenty-two radial texts",Names of the twenty-two letters,Jewish,22,0.524,0.000,0.017,0.507,מם,forward,1000,295,0.2957
+ZL,"f69v, twenty-eight radial entries",Arabic lunar mansions,Arabic,28,0.511,0.151,0.082,0.278,butain,forward,1000,464,0.4645
+ZL,"f69v, twenty-eight radial entries",Hebrew lunar mansions (Abraham bar Hiyya),Jewish,28,0.524,0.056,0.035,0.432,ראש-תאומים,reverse,1000,207,0.2078
+ZL,"f67v1, seventeen rays","Seventeen-word childbirth list, written four times",Jewish,17,0.628,0.054,0.485,0.088,מרבניאל,reverse,1000,214,0.2148
+ZL,"f57v, ring of seventeen single signs","Seventeen-word childbirth list, written four times",Jewish,17,0.138,0.131,0.007,0.000,אדוניאל,forward,1000,805,0.8052
+IT,"f67r1, twelve rays",Hebrew months from Nisan,Jewish,12,0.837,-0.054,0.114,0.777,טבת,forward,1000,145,0.1459
+IT,"f67r1, twelve rays",Hebrew zodiac signs from Aries,Jewish,12,0.625,-0.029,0.031,0.623,גדי,forward,1000,548,0.5485
+IT,"f67r1, twelve rays",Twelve tribes in birth order,Jewish,12,0.595,0.046,0.369,0.180,אשר,forward,1000,682,0.6823
+IT,"f67r1, twelve rays",Twelve tribes in camp order,Jewish,12,0.664,-0.056,0.279,0.441,אשר,forward,1000,459,0.4595
+IT,"f67r1, twelve rays",Twelve faculties of the simple letters,Jewish,12,0.676,0.089,-0.081,0.669,הלוך,forward,1000,483,0.4835
+IT,"f67r1, twelve rays",Latin months from January,Latin,12,0.817,0.111,0.045,0.660,iulius,reverse,1000,127,0.1279
+IT,"f67r1, twelve rays",Latin zodiac signs from Aries,Latin,12,0.607,0.019,-0.029,0.617,leo,forward,1000,669,0.6693
+IT,"f67r1, twelve rays",Twelve winds,Latin,12,0.704,0.009,0.110,0.584,zephyrus,forward,1000,406,0.4066
+IT,"f67r1, twelve rays",Twelve apostles,Latin,12,0.815,0.033,-0.015,0.798,iudas,forward,1000,98,0.0989
+IT,"f67r2, twelve outer labels",Hebrew months from Nisan,Jewish,12,0.571,-0.021,0.314,0.278,טבת,reverse,1000,702,0.7023
+IT,"f67r2, twelve outer labels",Hebrew zodiac signs from Aries,Jewish,12,0.523,-0.029,-0.079,0.630,בתולה,forward,1000,729,0.7293
+IT,"f67r2, twelve outer labels",Twelve tribes in birth order,Jewish,12,0.773,0.077,-0.008,0.704,זבולן,reverse,1000,298,0.2987
+IT,"f67r2, twelve outer labels",Twelve tribes in camp order,Jewish,12,0.820,0.108,0.080,0.632,יהודה,reverse,1000,146,0.1469
+IT,"f67r2, twelve outer labels",Twelve faculties of the simple letters,Jewish,12,0.514,-0.075,-0.104,0.693,ריחה,reverse,1000,824,0.8242
+IT,"f67r2, twelve outer labels",Latin months from January,Latin,12,0.384,0.023,0.014,0.346,december,forward,1000,965,0.9650
+IT,"f67r2, twelve outer labels",Latin zodiac signs from Aries,Latin,12,0.171,0.049,-0.205,0.327,pisces,reverse,1000,1000,1.0000
+IT,"f67r2, twelve outer labels",Twelve winds,Latin,12,0.688,-0.059,0.334,0.413,auster,forward,1000,456,0.4565
+IT,"f67r2, twelve outer labels",Twelve apostles,Latin,12,0.643,0.204,-0.008,0.446,iohannes,forward,1000,452,0.4525
+IT,"f67r2, twelve sector labels",Hebrew months from Nisan,Jewish,12,0.597,-0.033,0.037,0.593,מרחשון,reverse,1000,633,0.6334
+IT,"f67r2, twelve sector labels",Hebrew zodiac signs from Aries,Jewish,12,0.572,-0.029,0.088,0.512,תאומים,forward,1000,571,0.5714
+IT,"f67r2, twelve sector labels",Twelve tribes in birth order,Jewish,12,0.740,0.353,0.083,0.304,שמעון,forward,1000,271,0.2717
+IT,"f67r2, twelve sector labels",Twelve tribes in camp order,Jewish,12,0.733,0.096,0.083,0.554,ראובן,reverse,1000,280,0.2807
+IT,"f67r2, twelve sector labels",Twelve faculties of the simple letters,Jewish,12,0.738,0.020,0.487,0.230,שיחה,forward,1000,464,0.4645
+IT,"f67r2, twelve sector labels",Latin months from January,Latin,12,0.714,0.012,0.346,0.356,aprilis,reverse,1000,339,0.3397
+IT,"f67r2, twelve sector labels",Latin zodiac signs from Aries,Latin,12,0.757,0.037,0.574,0.145,aquarius,reverse,1000,226,0.2268
+IT,"f67r2, twelve sector labels",Twelve winds,Latin,12,0.730,0.041,0.099,0.589,zephyrus,reverse,1000,379,0.3796
+IT,"f67r2, twelve sector labels",Twelve apostles,Latin,12,0.697,0.298,-0.085,0.484,matthaeus,reverse,1000,364,0.3646
+IT,"f67v1, twelve rim labels",Hebrew months from Nisan,Jewish,12,0.713,0.165,0.264,0.284,תמוז,forward,1000,357,0.3576
+IT,"f67v1, twelve rim labels",Hebrew zodiac signs from Aries,Jewish,12,1.010,0.068,0.279,0.663,גדי,reverse,1000,16,0.0170
+IT,"f67v1, twelve rim labels",Twelve tribes in birth order,Jewish,12,0.472,0.009,0.043,0.420,ראובן,reverse,1000,897,0.8971
+IT,"f67v1, twelve rim labels",Twelve tribes in camp order,Jewish,12,0.535,-0.058,-0.148,0.742,דן,forward,1000,779,0.7792
+IT,"f67v1, twelve rim labels",Twelve faculties of the simple letters,Jewish,12,0.630,0.499,-0.035,0.166,לעיטה,reverse,1000,607,0.6074
+IT,"f67v1, twelve rim labels",Latin months from January,Latin,12,0.391,0.135,-0.013,0.269,maius,reverse,1000,980,0.9800
+IT,"f67v1, twelve rim labels",Latin zodiac signs from Aries,Latin,12,0.485,-0.112,0.015,0.583,aries,reverse,1000,927,0.9271
+IT,"f67v1, twelve rim labels",Twelve winds,Latin,12,0.603,-0.062,0.041,0.624,auster,reverse,1000,594,0.5944
+IT,"f67v1, twelve rim labels",Twelve apostles,Latin,12,0.758,0.050,0.102,0.606,iacobus,reverse,1000,203,0.2038
+IT,"f68v2, twelve sector texts",Hebrew months from Nisan,Jewish,12,0.866,0.536,0.229,0.101,אלול,reverse,1000,131,0.1319
+IT,"f68v2, twelve sector texts",Hebrew zodiac signs from Aries,Jewish,12,0.684,0.118,-0.027,0.593,דלי,forward,1000,344,0.3447
+IT,"f68v2, twelve sector texts",Twelve tribes in birth order,Jewish,12,0.648,-0.080,0.154,0.574,אשר,forward,1000,637,0.6374
+IT,"f68v2, twelve sector texts",Twelve tribes in camp order,Jewish,12,0.568,-0.055,0.154,0.470,אשר,forward,1000,776,0.7762
+IT,"f68v2, twelve sector texts",Twelve faculties of the simple letters,Jewish,12,0.683,0.213,0.207,0.263,רוגז,forward,1000,744,0.7443
+IT,"f68v2, twelve sector texts",Latin months from January,Latin,12,1.007,0.251,0.280,0.475,iulius,reverse,1000,71,0.0719
+IT,"f68v2, twelve sector texts",Latin zodiac signs from Aries,Latin,12,0.633,0.028,0.643,-0.037,gemini,reverse,1000,717,0.7173
+IT,"f68v2, twelve sector texts",Twelve winds,Latin,12,0.947,0.133,0.312,0.502,aquilo,reverse,1000,179,0.1798
+IT,"f68v2, twelve sector texts",Twelve apostles,Latin,12,0.959,0.272,-0.116,0.803,andreas,reverse,1000,79,0.0799
+IT,"f69r, twenty-two radial texts",Names of the twenty-two letters,Jewish,22,0.472,0.000,-0.048,0.520,מם,forward,1000,519,0.5195
+IT,"f69v, twenty-eight radial entries",Arabic lunar mansions,Arabic,28,0.465,0.011,0.005,0.449,fargh-muqaddam,forward,1000,625,0.6254
+IT,"f69v, twenty-eight radial entries",Hebrew lunar mansions (Abraham bar Hiyya),Jewish,28,0.516,0.056,-0.001,0.461,ראש-תאומים,reverse,1000,215,0.2158
+IT,"f67v1, seventeen rays","Seventeen-word childbirth list, written four times",Jewish,17,0.665,0.016,0.398,0.252,מתנאל,reverse,1000,260,0.2607
+IT,"f57v, ring of seventeen single signs","Seventeen-word childbirth list, written four times",Jewish,17,0.262,0.247,0.014,0.000,אדוניאל,forward,1000,204,0.2048
