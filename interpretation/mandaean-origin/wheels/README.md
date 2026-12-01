@@ -1,0 +1,26 @@
+# Are the figures marking a Mandaean river feast?
+
+The ordinary month is a good numerical fit. Nine of the ten surviving zodiac signs have **30 people** each after the two Aries and two Taurus panels are combined. Pisces has 29. A stricter reading makes a prediction at an identifiable point in the surviving sequence. Drower places five additional days, the great baptismal river feast of Parwanaya (Panja), **between Shumbulta and Qaina**, the months associated with Virgo and Libra. Neither Voynich panel has an extra group of five. This favors an ordinary thirty-part scheme over a picture of the complete Mandaean festival year. Thirty degrees per sign also explains the recurring unit. [Drower, printed pp. 83–84](https://archive.org/download/MN41560ucmf_1/MN41560ucmf_1.pdf#page=150) · [Description of the feast, printed pp. 89–90](https://archive.org/download/MN41560ucmf_1/MN41560ucmf_1.pdf#page=156) · [Counts and competing uses of the wheels](../../wheels/README.md)
+
+## Where the five figures actually occur
+
+| Voynich sign | People in the bands | What the arrangement contributes |
+|---|---|---|
+| Virgo, f72v2 | 12 + 18 = 30 | Two rings. No separated group between this wheel and Libra was apparent on the surviving views. [Yale](https://collections.library.yale.edu/catalog/2002046?child_oid=1006204) |
+| Libra, f72v1 | 10 + 20 = 30 | Two rings around a balance, with no additional figures above. [Yale](https://collections.library.yale.edu/catalog/2002046?child_oid=1006205) |
+| Gemini, f72r2 | 9 + 16 + 5 = 30 | Five figures **do** sit above the main rings. They complete the sign’s ordinary thirty and occur several signs away from the feast. [Yale](https://collections.library.yale.edu/catalog/2002046?child_oid=1006203) |
+| Pisces, f70v2 | 10 + 19 = 29 | A separate inscribed star in the central field offers a possible thirtieth marked position. Its inclusion changes the counting unit. [Yale](https://collections.library.yale.edu/catalog/2002046?child_oid=1006200) |
+
+Across all twelve surviving panels there are 299 people. Scorpio and Sagittarius each place four of their thirty people above their rings. Capricorn and Aquarius are missing. Their loss limits any annual total, but the proposed site of intercalation survives. A calendar used for ordinary months might omit the feast entirely, as might a horoscope. These results address a day-per-person interpretation. [All ten totals](calendar.csv) · [Recorded figure counts](../../bridal-ornaments/counts/zodiac-figures.csv) · [Comparison with Hebrew month lengths](../../sukkot/calendar.md)
+
+## Are the patterned shapes beside the figures sanctuaries?
+
+![Two enlarged Voynich zodiac details and an original simplified plan showing a hut with a door, separate pool, two channels and river.](zodiac-huts.jpg)
+
+The post points to the inner ring of “f70r.” With the modern foldout numbering, **f70r1 and f70r2 contain geometric diagrams**. The close visual candidates are on the reverse. Pisces (f70v2) and dark Aries (f70v1) have figures whose torsos project above patterned forms. Some rims curve around the bodies. The figures in these examples occupy the apparent openings. I see neither a roof spanning those openings nor a separate doorway. On the pale Taurus wheel (f71v), a decorated form likewise sits below a figure. Its red Taurus neighbor (f72r1) includes figures with visible legs instead. None of the inspected arrangements combines a recognizable hut, a separate pool and two channels to a river. Patterned bands alone could suggest reedwork, decoration or clothing. The function of these objects remains open. [Recto](https://collections.library.yale.edu/catalog/2002046?child_oid=1006199) · [Pisces](https://collections.library.yale.edu/catalog/2002046?child_oid=1006200) · [Dark Aries](https://collections.library.yale.edu/catalog/2002046?child_oid=1006201) · [Two Taurus panels](https://collections.library.yale.edu/catalog/2002046?child_oid=1006203)
+
+Drower’s fig. 7 identifies the river, two channels, pool, enclosure and sanctuary by name. In her description the roof slopes down to low walls, and the entrance in the south wall faces the pool. Her description records Iraqi fieldwork in the twentieth century. A medieval schematic could omit architecture or show it differently. The strongest visual parallel to this source occurs elsewhere in the Voynich, where the bathing pages repeatedly connect basins with conduits. [Original site plan, fig. 7](https://archive.org/download/MN41560ucmf_1/MN41560ucmf_1.pdf#page=238) · [Sanctuary and pool, printed pp. 125–126](https://archive.org/download/MN41560ucmf_1/MN41560ucmf_1.pdf#page=220) · [Nineteen bathing faces](../scenes/README.md)
+
+## Reproduce
+
+Run `python interpretation/mandaean-origin/wheels/count.py --output /tmp/voy-calendar` to recompute the ten sign totals from the deposited band roster and sign sequence. The code checks that every included panel has exactly one whole-panel entry. The [design](design.md) distinguishes the directed visual judgments from the arithmetic. To rebuild the plate from the facsimile, use `python interpretation/mandaean-origin/wheels/plate.py --output /tmp/voy-calendar` with Pillow, Poppler and DejaVu Sans installed. The schematic follows the spatial relations in fig. 7 and omits ritual stations, enclosure and other features outside this comparison.

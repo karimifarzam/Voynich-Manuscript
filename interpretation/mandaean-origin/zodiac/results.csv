@@ -1,0 +1,449 @@
+source,edition,pool,parsing,direction,mode,rotation,maximum_other_signs,witnesses
+Drower_1949,ZL,figure,grouped,forward,anchored,0,0,
+Drower_1949,ZL,figure,grouped,forward,anchored,1,0,
+Drower_1949,ZL,figure,grouped,forward,anchored,2,0,
+Drower_1949,ZL,figure,grouped,forward,anchored,3,0,
+Drower_1949,ZL,figure,grouped,forward,anchored,4,0,
+Drower_1949,ZL,figure,grouped,forward,anchored,5,0,
+Drower_1949,ZL,figure,grouped,forward,anchored,6,0,
+Drower_1949,ZL,figure,grouped,forward,anchored,7,0,
+Drower_1949,ZL,figure,grouped,forward,anchored,8,0,
+Drower_1949,ZL,figure,grouped,forward,unanchored,0,1,Aries f70v1.6 otaly
+Drower_1949,ZL,figure,grouped,forward,unanchored,1,1,Aries f72r2.10 okaly
+Drower_1949,ZL,figure,grouped,forward,unanchored,2,1,Scorpio f70v2.3 ykary
+Drower_1949,ZL,figure,grouped,forward,unanchored,3,1,Pisces f72r3.32 aral
+Drower_1949,ZL,figure,grouped,forward,unanchored,4,2,Pisces f72v3.24 laly | Leo f73v.28 ykey
+Drower_1949,ZL,figure,grouped,forward,unanchored,5,1,Pisces f72v2.22 ockhol
+Drower_1949,ZL,figure,grouped,forward,unanchored,6,1,Aries f73r.1 otaly
+Drower_1949,ZL,figure,grouped,forward,unanchored,7,1,Aries f73v.11 ofals
+Drower_1949,ZL,figure,grouped,forward,unanchored,8,1,Pisces f73v.1 okol
+Drower_1949,ZL,figure,grouped,reverse,anchored,,,anchor has incompatible repeated positions
+Drower_1949,ZL,figure,grouped,reverse,unanchored,0,1,Aries f70v1.6 otaly
+Drower_1949,ZL,figure,grouped,reverse,unanchored,1,1,Libra f73r.20 okeos
+Drower_1949,ZL,figure,grouped,reverse,unanchored,2,1,Scorpio f70v2.3 ykary
+Drower_1949,ZL,figure,grouped,reverse,unanchored,3,1,Sagittarius f72r2.19 orary
+Drower_1949,ZL,figure,grouped,reverse,unanchored,4,1,Leo f73v.28 ykey
+Drower_1949,ZL,figure,grouped,reverse,unanchored,5,1,Scorpio f72r3.28 yfary
+Drower_1949,ZL,figure,grouped,reverse,unanchored,6,1,Aries f73r.1 otaly
+Drower_1949,ZL,figure,grouped,reverse,unanchored,7,1,Aries f73v.11 ofals
+Drower_1949,ZL,figure,grouped,reverse,unanchored,8,1,Scorpio f72v1.17 ytaly
+Right_Ginza,ZL,figure,grouped,forward,anchored,0,0,
+Right_Ginza,ZL,figure,grouped,forward,anchored,1,0,
+Right_Ginza,ZL,figure,grouped,forward,anchored,2,0,
+Right_Ginza,ZL,figure,grouped,forward,anchored,3,0,
+Right_Ginza,ZL,figure,grouped,forward,anchored,4,0,
+Right_Ginza,ZL,figure,grouped,forward,anchored,5,0,
+Right_Ginza,ZL,figure,grouped,forward,anchored,6,0,
+Right_Ginza,ZL,figure,grouped,forward,anchored,7,0,
+Right_Ginza,ZL,figure,grouped,forward,anchored,8,0,
+Right_Ginza,ZL,figure,grouped,forward,unanchored,0,1,Aries f70v1.6 otaly
+Right_Ginza,ZL,figure,grouped,forward,unanchored,1,1,Aries f72r2.10 okaly
+Right_Ginza,ZL,figure,grouped,forward,unanchored,2,1,Scorpio f70v2.3 ykary
+Right_Ginza,ZL,figure,grouped,forward,unanchored,3,1,Pisces f72r3.32 aral
+Right_Ginza,ZL,figure,grouped,forward,unanchored,4,2,Pisces f72v3.24 laly | Leo f73v.28 ykey
+Right_Ginza,ZL,figure,grouped,forward,unanchored,5,1,Pisces f72v2.22 ockhol
+Right_Ginza,ZL,figure,grouped,forward,unanchored,6,1,Virgo f72r2.2 oklairdy
+Right_Ginza,ZL,figure,grouped,forward,unanchored,7,1,Aries f73v.11 ofals
+Right_Ginza,ZL,figure,grouped,forward,unanchored,8,1,Pisces f73v.1 okol
+Right_Ginza,ZL,figure,grouped,reverse,anchored,,,anchor has incompatible repeated positions
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,0,1,Aries f70v1.6 otaly
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,1,1,Libra f73r.20 okeos
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,2,1,Scorpio f70v2.3 ykary
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,3,1,Sagittarius f72r2.19 orary
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,4,1,Leo f73v.28 ykey
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,5,1,Virgo f70v1.3 opcheysal
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,6,1,Virgo f72r2.2 oklairdy
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,7,1,Aries f73v.11 ofals
+Right_Ginza,ZL,figure,grouped,reverse,unanchored,8,1,Scorpio f72v1.17 ytaly
+Drower_1949,ZL,figure,constituent,forward,anchored,0,0,
+Drower_1949,ZL,figure,constituent,forward,anchored,1,0,
+Drower_1949,ZL,figure,constituent,forward,anchored,2,0,
+Drower_1949,ZL,figure,constituent,forward,anchored,3,0,
+Drower_1949,ZL,figure,constituent,forward,anchored,4,0,
+Drower_1949,ZL,figure,constituent,forward,anchored,5,0,
+Drower_1949,ZL,figure,constituent,forward,anchored,6,0,
+Drower_1949,ZL,figure,constituent,forward,anchored,7,0,
+Drower_1949,ZL,figure,constituent,forward,anchored,8,0,
+Drower_1949,ZL,figure,constituent,forward,unanchored,0,1,Aries f70v1.6 otaly
+Drower_1949,ZL,figure,constituent,forward,unanchored,1,1,Aries f72r2.10 okaly
+Drower_1949,ZL,figure,constituent,forward,unanchored,2,1,Scorpio f70v2.3 ykary
+Drower_1949,ZL,figure,constituent,forward,unanchored,3,1,Pisces f72r3.32 aral
+Drower_1949,ZL,figure,constituent,forward,unanchored,4,2,Pisces f72v3.24 laly | Leo f73v.28 ykey
+Drower_1949,ZL,figure,constituent,forward,unanchored,5,1,Scorpio f72r3.28 yfary
+Drower_1949,ZL,figure,constituent,forward,unanchored,6,1,Aries f73r.1 otaly
+Drower_1949,ZL,figure,constituent,forward,unanchored,7,1,Aries f73v.7 sheol
+Drower_1949,ZL,figure,constituent,forward,unanchored,8,1,Pisces f73v.1 okol
+Drower_1949,ZL,figure,constituent,reverse,anchored,,,anchor has incompatible repeated positions
+Drower_1949,ZL,figure,constituent,reverse,unanchored,0,1,Aries f70v1.6 otaly
+Drower_1949,ZL,figure,constituent,reverse,unanchored,1,1,Libra f73r.20 okeos
+Drower_1949,ZL,figure,constituent,reverse,unanchored,2,1,Scorpio f70v2.3 ykary
+Drower_1949,ZL,figure,constituent,reverse,unanchored,3,1,Gemini f72v2.6 oshesy
+Drower_1949,ZL,figure,constituent,reverse,unanchored,4,1,Leo f73v.28 ykey
+Drower_1949,ZL,figure,constituent,reverse,unanchored,5,1,Scorpio f72r3.28 yfary
+Drower_1949,ZL,figure,constituent,reverse,unanchored,6,1,Aries f73r.1 otaly
+Drower_1949,ZL,figure,constituent,reverse,unanchored,7,1,Aries f73v.7 sheol
+Drower_1949,ZL,figure,constituent,reverse,unanchored,8,1,Scorpio f72v1.17 ytaly
+Right_Ginza,ZL,figure,constituent,forward,anchored,0,0,
+Right_Ginza,ZL,figure,constituent,forward,anchored,1,0,
+Right_Ginza,ZL,figure,constituent,forward,anchored,2,0,
+Right_Ginza,ZL,figure,constituent,forward,anchored,3,0,
+Right_Ginza,ZL,figure,constituent,forward,anchored,4,0,
+Right_Ginza,ZL,figure,constituent,forward,anchored,5,0,
+Right_Ginza,ZL,figure,constituent,forward,anchored,6,0,
+Right_Ginza,ZL,figure,constituent,forward,anchored,7,0,
+Right_Ginza,ZL,figure,constituent,forward,anchored,8,0,
+Right_Ginza,ZL,figure,constituent,forward,unanchored,0,1,Aries f70v1.6 otaly
+Right_Ginza,ZL,figure,constituent,forward,unanchored,1,1,Aries f72r2.10 okaly
+Right_Ginza,ZL,figure,constituent,forward,unanchored,2,1,Scorpio f70v2.3 ykary
+Right_Ginza,ZL,figure,constituent,forward,unanchored,3,1,Pisces f72r3.32 aral
+Right_Ginza,ZL,figure,constituent,forward,unanchored,4,2,Pisces f72v3.24 laly | Leo f73v.28 ykey
+Right_Ginza,ZL,figure,constituent,forward,unanchored,5,1,Scorpio f72r3.28 yfary
+Right_Ginza,ZL,figure,constituent,forward,unanchored,6,1,Virgo f72r2.1 ofchdamy
+Right_Ginza,ZL,figure,constituent,forward,unanchored,7,1,Aries f73v.7 sheol
+Right_Ginza,ZL,figure,constituent,forward,unanchored,8,1,Pisces f73v.1 okol
+Right_Ginza,ZL,figure,constituent,reverse,anchored,,,anchor has incompatible repeated positions
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,0,1,Aries f70v1.6 otaly
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,1,1,Libra f73r.20 okeos
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,2,1,Scorpio f70v2.3 ykary
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,3,1,Gemini f72v2.6 oshesy
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,4,1,Leo f73v.28 ykey
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,5,1,Scorpio f72r3.28 yfary
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,6,1,Virgo f72r2.1 ofchdamy
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,7,1,Aries f73v.7 sheol
+Right_Ginza,ZL,figure,constituent,reverse,unanchored,8,1,Scorpio f72v1.17 ytaly
+Drower_1949,ZL,word,grouped,forward,anchored,0,0,
+Drower_1949,ZL,word,grouped,forward,anchored,1,0,
+Drower_1949,ZL,word,grouped,forward,anchored,2,0,
+Drower_1949,ZL,word,grouped,forward,anchored,3,0,
+Drower_1949,ZL,word,grouped,forward,anchored,4,0,
+Drower_1949,ZL,word,grouped,forward,anchored,5,0,
+Drower_1949,ZL,word,grouped,forward,anchored,6,0,
+Drower_1949,ZL,word,grouped,forward,anchored,7,0,
+Drower_1949,ZL,word,grouped,forward,anchored,8,0,
+Drower_1949,ZL,word,grouped,forward,unanchored,0,1,Pisces f70v2.21#4 aral
+Drower_1949,ZL,word,grouped,forward,unanchored,1,2,Pisces f71r.10#2 rary | Aries f72r2.6#23 otchey
+Drower_1949,ZL,word,grouped,forward,unanchored,2,1,Gemini f72v3.20#7 cheokey
+Drower_1949,ZL,word,grouped,forward,unanchored,3,2,Scorpio f71r.12#16 lkchol | Pisces f72r3.32#1 aral
+Drower_1949,ZL,word,grouped,forward,unanchored,4,2,Pisces f72v3.24#1 laly | Leo f73v.28#1 ykey
+Drower_1949,ZL,word,grouped,forward,unanchored,5,2,Scorpio f72r3.14#41 ykoly | Pisces f72v2.33#12 rary
+Drower_1949,ZL,word,grouped,forward,unanchored,6,2,Pisces f72v1.22#3 otol | Aries f73r.14#1 shekal
+Drower_1949,ZL,word,grouped,forward,unanchored,7,1,Pisces f73r.5#33 alar
+Drower_1949,ZL,word,grouped,forward,unanchored,8,1,Leo f72r3.1#3 oteo
+Drower_1949,ZL,word,grouped,reverse,anchored,,,anchor has incompatible repeated positions
+Drower_1949,ZL,word,grouped,reverse,unanchored,0,1,Sagittarius f73v.5#35 orary
+Drower_1949,ZL,word,grouped,reverse,unanchored,1,2,Libra f73r.5#5 oteos | Aries f72r2.10#1 okaly
+Drower_1949,ZL,word,grouped,reverse,unanchored,2,2,Sagittarius f70v1.12#14 chekey | Aries f72r3.1#8 chocthar
+Drower_1949,ZL,word,grouped,reverse,unanchored,3,2,Libra f70v2.32#20 oteos | Aries f72v3.9#1 okaly
+Drower_1949,ZL,word,grouped,reverse,unanchored,4,2,Libra f71r.2#1 oteos | Aries f72v2.24#1 opalg
+Drower_1949,ZL,word,grouped,reverse,unanchored,5,2,Libra f72r2.6#1 oteos | Aries f72v1.22#12 okaly
+Drower_1949,ZL,word,grouped,reverse,unanchored,6,2,Libra f72r3.1#20 okeos | Aries f73r.1#1 otaly
+Drower_1949,ZL,word,grouped,reverse,unanchored,7,2,Libra f72v3.20#9 oteor | Aries f73v.11#1 ofals
+Drower_1949,ZL,word,grouped,reverse,unanchored,8,1,Leo f72r3.1#3 oteo
+Right_Ginza,ZL,word,grouped,forward,anchored,0,0,
+Right_Ginza,ZL,word,grouped,forward,anchored,1,0,
+Right_Ginza,ZL,word,grouped,forward,anchored,2,0,
+Right_Ginza,ZL,word,grouped,forward,anchored,3,0,
+Right_Ginza,ZL,word,grouped,forward,anchored,4,0,
+Right_Ginza,ZL,word,grouped,forward,anchored,5,0,
+Right_Ginza,ZL,word,grouped,forward,anchored,6,0,
+Right_Ginza,ZL,word,grouped,forward,anchored,7,0,
+Right_Ginza,ZL,word,grouped,forward,anchored,8,0,
+Right_Ginza,ZL,word,grouped,forward,unanchored,0,1,Pisces f70v2.21#4 aral
+Right_Ginza,ZL,word,grouped,forward,unanchored,1,2,Pisces f71r.10#2 rary | Aries f72r2.6#23 otchey
+Right_Ginza,ZL,word,grouped,forward,unanchored,2,1,Gemini f72v3.20#7 cheokey
+Right_Ginza,ZL,word,grouped,forward,unanchored,3,2,Scorpio f71r.12#16 lkchol | Pisces f72r3.32#1 aral
+Right_Ginza,ZL,word,grouped,forward,unanchored,4,2,Pisces f72v3.24#1 laly | Leo f73v.28#1 ykey
+Right_Ginza,ZL,word,grouped,forward,unanchored,5,2,Scorpio f72r3.14#41 ykoly | Pisces f72v2.33#12 rary
+Right_Ginza,ZL,word,grouped,forward,unanchored,6,2,Pisces f72v1.22#3 otol | Aries f73r.14#1 shekal
+Right_Ginza,ZL,word,grouped,forward,unanchored,7,1,Pisces f73r.5#33 alar
+Right_Ginza,ZL,word,grouped,forward,unanchored,8,1,Leo f72r3.1#3 oteo
+Right_Ginza,ZL,word,grouped,reverse,anchored,,,anchor has incompatible repeated positions
+Right_Ginza,ZL,word,grouped,reverse,unanchored,0,1,Virgo f72v2.33#8 chetolain
+Right_Ginza,ZL,word,grouped,reverse,unanchored,1,2,Virgo f72v1.1#24 okchedaly | Libra f73r.5#5 oteos
+Right_Ginza,ZL,word,grouped,reverse,unanchored,2,2,Sagittarius f70v1.12#14 chekey | Aries f72r3.1#8 chocthar
+Right_Ginza,ZL,word,grouped,reverse,unanchored,3,2,Libra f70v2.32#20 oteos | Aries f72v3.9#1 okaly
+Right_Ginza,ZL,word,grouped,reverse,unanchored,4,2,Libra f71r.2#1 oteos | Aries f72v2.24#1 opalg
+Right_Ginza,ZL,word,grouped,reverse,unanchored,5,2,Libra f72r2.6#1 oteos | Aries f72v1.22#12 okaly
+Right_Ginza,ZL,word,grouped,reverse,unanchored,6,2,Libra f72r3.1#20 okeos | Aries f73r.1#1 otaly
+Right_Ginza,ZL,word,grouped,reverse,unanchored,7,2,Libra f72v3.20#9 oteor | Aries f73v.11#1 ofals
+Right_Ginza,ZL,word,grouped,reverse,unanchored,8,1,Leo f72r3.1#3 oteo
+Drower_1949,ZL,word,constituent,forward,anchored,0,0,
+Drower_1949,ZL,word,constituent,forward,anchored,1,0,
+Drower_1949,ZL,word,constituent,forward,anchored,2,0,
+Drower_1949,ZL,word,constituent,forward,anchored,3,0,
+Drower_1949,ZL,word,constituent,forward,anchored,4,0,
+Drower_1949,ZL,word,constituent,forward,anchored,5,0,
+Drower_1949,ZL,word,constituent,forward,anchored,6,0,
+Drower_1949,ZL,word,constituent,forward,anchored,7,0,
+Drower_1949,ZL,word,constituent,forward,anchored,8,0,
+Drower_1949,ZL,word,constituent,forward,unanchored,0,2,Sagittarius f73v.5#35 orary | Aries f71r.18#5 cheky
+Drower_1949,ZL,word,constituent,forward,unanchored,1,1,Scorpio f73v.33#9 ytaly
+Drower_1949,ZL,word,constituent,forward,unanchored,2,1,Scorpio f70v2.3#1 ykary
+Drower_1949,ZL,word,constituent,forward,unanchored,3,2,Sagittarius f72r2.19#1 orary | Aries f72v3.1#15 shedy
+Drower_1949,ZL,word,constituent,forward,unanchored,4,2,Pisces f72v3.24#1 laly | Leo f73v.28#1 ykey
+Drower_1949,ZL,word,constituent,forward,unanchored,5,2,Pisces f72v2.33#12 rary | Scorpio f72r3.14#41 ykoly
+Drower_1949,ZL,word,constituent,forward,unanchored,6,1,Virgo f72r2.6#38 qokeodal
+Drower_1949,ZL,word,constituent,forward,unanchored,7,2,Pisces f73r.5#33 alar | Aries f73v.5#11 cheor
+Drower_1949,ZL,word,constituent,forward,unanchored,8,2,Gemini f71r.1#29 shckhy | Scorpio f72v1.17#1 ytaly
+Drower_1949,ZL,word,constituent,reverse,anchored,,,anchor has incompatible repeated positions
+Drower_1949,ZL,word,constituent,reverse,unanchored,0,1,Sagittarius f73v.5#35 orary
+Drower_1949,ZL,word,constituent,reverse,unanchored,1,2,Libra f73r.5#5 oteos | Aries f72r2.10#1 okaly
+Drower_1949,ZL,word,constituent,reverse,unanchored,2,1,Scorpio f70v2.3#1 ykary
+Drower_1949,ZL,word,constituent,reverse,unanchored,3,2,Libra f70v2.32#20 oteos | Aries f72v3.2#1 ocham
+Drower_1949,ZL,word,constituent,reverse,unanchored,4,2,Libra f71r.2#1 oteos | Aries f72v2.24#1 opalg
+Drower_1949,ZL,word,constituent,reverse,unanchored,5,2,Libra f72r2.6#1 oteos | Aries f72v1.22#12 okaly
+Drower_1949,ZL,word,constituent,reverse,unanchored,6,2,Libra f72r3.1#20 okeos | Aries f73r.1#1 otaly
+Drower_1949,ZL,word,constituent,reverse,unanchored,7,2,Libra f72v3.20#9 oteor | Aries f73v.11#1 ofals
+Drower_1949,ZL,word,constituent,reverse,unanchored,8,2,Gemini f71r.1#29 shckhy | Leo f72r3.26#22 shes
+Right_Ginza,ZL,word,constituent,forward,anchored,0,0,
+Right_Ginza,ZL,word,constituent,forward,anchored,1,0,
+Right_Ginza,ZL,word,constituent,forward,anchored,2,0,
+Right_Ginza,ZL,word,constituent,forward,anchored,3,0,
+Right_Ginza,ZL,word,constituent,forward,anchored,4,0,
+Right_Ginza,ZL,word,constituent,forward,anchored,5,0,
+Right_Ginza,ZL,word,constituent,forward,anchored,6,0,
+Right_Ginza,ZL,word,constituent,forward,anchored,7,0,
+Right_Ginza,ZL,word,constituent,forward,anchored,8,0,
+Right_Ginza,ZL,word,constituent,forward,unanchored,0,2,Sagittarius f73v.5#35 orary | Aries f71r.18#5 cheky
+Right_Ginza,ZL,word,constituent,forward,unanchored,1,1,Virgo f72v1.1#7 okchesal
+Right_Ginza,ZL,word,constituent,forward,unanchored,2,1,Virgo f73r.22#19 oparchey
+Right_Ginza,ZL,word,constituent,forward,unanchored,3,2,Sagittarius f72r2.19#1 orary | Aries f72v3.1#15 shedy
+Right_Ginza,ZL,word,constituent,forward,unanchored,4,2,Pisces f72v3.24#1 laly | Leo f73v.28#1 ykey
+Right_Ginza,ZL,word,constituent,forward,unanchored,5,2,Pisces f72v2.33#12 rary | Scorpio f72r3.14#41 ykoly
+Right_Ginza,ZL,word,constituent,forward,unanchored,6,1,Pisces f72v1.1#2 alar
+Right_Ginza,ZL,word,constituent,forward,unanchored,7,2,Pisces f73r.5#33 alar | Aries f73v.5#11 cheor
+Right_Ginza,ZL,word,constituent,forward,unanchored,8,2,Gemini f71r.1#29 shckhy | Scorpio f72v1.17#1 ytaly
+Right_Ginza,ZL,word,constituent,reverse,anchored,,,anchor has incompatible repeated positions
+Right_Ginza,ZL,word,constituent,reverse,unanchored,0,1,Virgo f72v2.33#9 sheodaly
+Right_Ginza,ZL,word,constituent,reverse,unanchored,1,2,Libra f73r.5#5 oteos | Aries f72r2.10#1 okaly
+Right_Ginza,ZL,word,constituent,reverse,unanchored,2,1,Virgo f73r.22#19 oparchey
+Right_Ginza,ZL,word,constituent,reverse,unanchored,3,2,Libra f70v2.32#20 oteos | Aries f72v3.2#1 ocham
+Right_Ginza,ZL,word,constituent,reverse,unanchored,4,2,Libra f71r.2#1 oteos | Aries f72v2.24#1 opalg
+Right_Ginza,ZL,word,constituent,reverse,unanchored,5,2,Libra f72r2.6#1 oteos | Aries f72v1.22#12 okaly
+Right_Ginza,ZL,word,constituent,reverse,unanchored,6,2,Libra f72r3.1#20 okeos | Aries f73r.1#1 otaly
+Right_Ginza,ZL,word,constituent,reverse,unanchored,7,2,Libra f72v3.20#9 oteor | Aries f73v.11#1 ofals
+Right_Ginza,ZL,word,constituent,reverse,unanchored,8,2,Gemini f71r.1#29 shckhy | Leo f72r3.26#22 shes
+Drower_1949,IT,figure,grouped,forward,anchored,0,0,
+Drower_1949,IT,figure,grouped,forward,anchored,1,0,
+Drower_1949,IT,figure,grouped,forward,anchored,2,0,
+Drower_1949,IT,figure,grouped,forward,anchored,3,0,
+Drower_1949,IT,figure,grouped,forward,anchored,4,0,
+Drower_1949,IT,figure,grouped,forward,anchored,5,0,
+Drower_1949,IT,figure,grouped,forward,anchored,6,0,
+Drower_1949,IT,figure,grouped,forward,anchored,7,0,
+Drower_1949,IT,figure,grouped,forward,anchored,8,0,
+Drower_1949,IT,figure,grouped,forward,unanchored,0,1,Aries f71r.9 chsary
+Drower_1949,IT,figure,grouped,forward,unanchored,1,1,Sagittarius f70v2.22 saram
+Drower_1949,IT,figure,grouped,forward,unanchored,2,0,
+Drower_1949,IT,figure,grouped,forward,unanchored,3,1,Sagittarius f72r2.19 orary
+Drower_1949,IT,figure,grouped,forward,unanchored,4,2,Pisces f72v3.24 loly | Leo f73v.28 ykey
+Drower_1949,IT,figure,grouped,forward,unanchored,5,1,Scorpio f72r3.28 yfary
+Drower_1949,IT,figure,grouped,forward,unanchored,6,1,Aries f73r.3 okedy
+Drower_1949,IT,figure,grouped,forward,unanchored,7,1,Aries f73v.4 cheody
+Drower_1949,IT,figure,grouped,forward,unanchored,8,1,Pisces f73v.1 okol
+Drower_1949,IT,figure,grouped,reverse,anchored,,,anchor has incompatible repeated positions
+Drower_1949,IT,figure,grouped,reverse,unanchored,0,1,Aries f71r.9 chsary
+Drower_1949,IT,figure,grouped,reverse,unanchored,1,1,Libra f73r.20 okeos
+Drower_1949,IT,figure,grouped,reverse,unanchored,2,1,Libra f73v.19 okeos
+Drower_1949,IT,figure,grouped,reverse,unanchored,3,1,Libra f70v2.7 otyor
+Drower_1949,IT,figure,grouped,reverse,unanchored,4,1,Leo f73v.28 ykey
+Drower_1949,IT,figure,grouped,reverse,unanchored,5,1,Scorpio f72r3.28 yfary
+Drower_1949,IT,figure,grouped,reverse,unanchored,6,1,Aries f73r.3 okedy
+Drower_1949,IT,figure,grouped,reverse,unanchored,7,2,Libra f72v3.2 ogeom | Aries f73v.11 opals
+Drower_1949,IT,figure,grouped,reverse,unanchored,8,1,Scorpio f72v1.17 ytaly
+Right_Ginza,IT,figure,grouped,forward,anchored,0,0,
+Right_Ginza,IT,figure,grouped,forward,anchored,1,0,
+Right_Ginza,IT,figure,grouped,forward,anchored,2,0,
+Right_Ginza,IT,figure,grouped,forward,anchored,3,0,
+Right_Ginza,IT,figure,grouped,forward,anchored,4,0,
+Right_Ginza,IT,figure,grouped,forward,anchored,5,0,
+Right_Ginza,IT,figure,grouped,forward,anchored,6,0,
+Right_Ginza,IT,figure,grouped,forward,anchored,7,0,
+Right_Ginza,IT,figure,grouped,forward,anchored,8,0,
+Right_Ginza,IT,figure,grouped,forward,unanchored,0,1,Aries f71r.9 chsary
+Right_Ginza,IT,figure,grouped,forward,unanchored,1,1,Sagittarius f70v2.22 saram
+Right_Ginza,IT,figure,grouped,forward,unanchored,2,0,
+Right_Ginza,IT,figure,grouped,forward,unanchored,3,1,Sagittarius f72r2.19 orary
+Right_Ginza,IT,figure,grouped,forward,unanchored,4,2,Pisces f72v3.24 loly | Leo f73v.28 ykey
+Right_Ginza,IT,figure,grouped,forward,unanchored,5,1,Virgo f70v1.3 opcheysal
+Right_Ginza,IT,figure,grouped,forward,unanchored,6,1,Virgo f72r2.2 oklairdy
+Right_Ginza,IT,figure,grouped,forward,unanchored,7,1,Aries f73v.4 cheody
+Right_Ginza,IT,figure,grouped,forward,unanchored,8,1,Pisces f73v.1 okol
+Right_Ginza,IT,figure,grouped,reverse,anchored,,,anchor has incompatible repeated positions
+Right_Ginza,IT,figure,grouped,reverse,unanchored,0,1,Aries f71r.9 chsary
+Right_Ginza,IT,figure,grouped,reverse,unanchored,1,1,Libra f73r.20 okeos
+Right_Ginza,IT,figure,grouped,reverse,unanchored,2,1,Libra f73v.19 okeos
+Right_Ginza,IT,figure,grouped,reverse,unanchored,3,1,Libra f70v2.7 otyor
+Right_Ginza,IT,figure,grouped,reverse,unanchored,4,1,Leo f73v.28 ykey
+Right_Ginza,IT,figure,grouped,reverse,unanchored,5,1,Virgo f70v1.3 opcheysal
+Right_Ginza,IT,figure,grouped,reverse,unanchored,6,1,Virgo f72r2.2 oklairdy
+Right_Ginza,IT,figure,grouped,reverse,unanchored,7,2,Libra f72v3.2 ogeom | Aries f73v.11 opals
+Right_Ginza,IT,figure,grouped,reverse,unanchored,8,1,Scorpio f72v1.17 ytaly
+Drower_1949,IT,figure,constituent,forward,anchored,0,0,
+Drower_1949,IT,figure,constituent,forward,anchored,1,0,
+Drower_1949,IT,figure,constituent,forward,anchored,2,0,
+Drower_1949,IT,figure,constituent,forward,anchored,3,0,
+Drower_1949,IT,figure,constituent,forward,anchored,4,0,
+Drower_1949,IT,figure,constituent,forward,anchored,5,0,
+Drower_1949,IT,figure,constituent,forward,anchored,6,0,
+Drower_1949,IT,figure,constituent,forward,anchored,7,0,
+Drower_1949,IT,figure,constituent,forward,anchored,8,0,
+Drower_1949,IT,figure,constituent,forward,unanchored,0,1,Sagittarius f73v.26 oiair
+Drower_1949,IT,figure,constituent,forward,unanchored,1,1,Sagittarius f70v2.22 saram
+Drower_1949,IT,figure,constituent,forward,unanchored,2,0,
+Drower_1949,IT,figure,constituent,forward,unanchored,3,1,Gemini f72v2.6 oshesy
+Drower_1949,IT,figure,constituent,forward,unanchored,4,2,Pisces f72v3.24 loly | Leo f73v.28 ykey
+Drower_1949,IT,figure,constituent,forward,unanchored,5,1,Scorpio f72r3.28 yfary
+Drower_1949,IT,figure,constituent,forward,unanchored,6,1,Aries f73r.3 okedy
+Drower_1949,IT,figure,constituent,forward,unanchored,7,1,Aries f73v.7 sheol
+Drower_1949,IT,figure,constituent,forward,unanchored,8,1,Pisces f73v.1 okol
+Drower_1949,IT,figure,constituent,reverse,anchored,,,anchor has incompatible repeated positions
+Drower_1949,IT,figure,constituent,reverse,unanchored,0,1,Sagittarius f73v.26 oiair
+Drower_1949,IT,figure,constituent,reverse,unanchored,1,1,Libra f73r.20 okeos
+Drower_1949,IT,figure,constituent,reverse,unanchored,2,1,Libra f73v.19 okeos
+Drower_1949,IT,figure,constituent,reverse,unanchored,3,1,Gemini f72v2.6 oshesy
+Drower_1949,IT,figure,constituent,reverse,unanchored,4,1,Leo f73v.28 ykey
+Drower_1949,IT,figure,constituent,reverse,unanchored,5,1,Scorpio f72r3.28 yfary
+Drower_1949,IT,figure,constituent,reverse,unanchored,6,1,Aries f73r.3 okedy
+Drower_1949,IT,figure,constituent,reverse,unanchored,7,2,Libra f72v3.2 ogeom | Aries f73v.11 opals
+Drower_1949,IT,figure,constituent,reverse,unanchored,8,1,Scorpio f72v1.17 ytaly
+Right_Ginza,IT,figure,constituent,forward,anchored,0,0,
+Right_Ginza,IT,figure,constituent,forward,anchored,1,0,
+Right_Ginza,IT,figure,constituent,forward,anchored,2,0,
+Right_Ginza,IT,figure,constituent,forward,anchored,3,0,
+Right_Ginza,IT,figure,constituent,forward,anchored,4,0,
+Right_Ginza,IT,figure,constituent,forward,anchored,5,0,
+Right_Ginza,IT,figure,constituent,forward,anchored,6,0,
+Right_Ginza,IT,figure,constituent,forward,anchored,7,0,
+Right_Ginza,IT,figure,constituent,forward,anchored,8,0,
+Right_Ginza,IT,figure,constituent,forward,unanchored,0,1,Sagittarius f73v.26 oiair
+Right_Ginza,IT,figure,constituent,forward,unanchored,1,1,Sagittarius f70v2.22 saram
+Right_Ginza,IT,figure,constituent,forward,unanchored,2,0,
+Right_Ginza,IT,figure,constituent,forward,unanchored,3,1,Gemini f72v2.6 oshesy
+Right_Ginza,IT,figure,constituent,forward,unanchored,4,2,Pisces f72v3.24 loly | Leo f73v.28 ykey
+Right_Ginza,IT,figure,constituent,forward,unanchored,5,1,Scorpio f72r3.28 yfary
+Right_Ginza,IT,figure,constituent,forward,unanchored,6,1,Virgo f72r2.2 oklairdy
+Right_Ginza,IT,figure,constituent,forward,unanchored,7,1,Aries f73v.7 sheol
+Right_Ginza,IT,figure,constituent,forward,unanchored,8,1,Pisces f73v.1 okol
+Right_Ginza,IT,figure,constituent,reverse,anchored,,,anchor has incompatible repeated positions
+Right_Ginza,IT,figure,constituent,reverse,unanchored,0,1,Sagittarius f73v.26 oiair
+Right_Ginza,IT,figure,constituent,reverse,unanchored,1,1,Libra f73r.20 okeos
+Right_Ginza,IT,figure,constituent,reverse,unanchored,2,1,Libra f73v.19 okeos
+Right_Ginza,IT,figure,constituent,reverse,unanchored,3,1,Gemini f72v2.6 oshesy
+Right_Ginza,IT,figure,constituent,reverse,unanchored,4,1,Leo f73v.28 ykey
+Right_Ginza,IT,figure,constituent,reverse,unanchored,5,1,Scorpio f72r3.28 yfary
+Right_Ginza,IT,figure,constituent,reverse,unanchored,6,1,Virgo f72r2.2 oklairdy
+Right_Ginza,IT,figure,constituent,reverse,unanchored,7,2,Libra f72v3.2 ogeom | Aries f73v.11 opals
+Right_Ginza,IT,figure,constituent,reverse,unanchored,8,1,Scorpio f72v1.17 ytaly
+Drower_1949,IT,word,grouped,forward,anchored,0,0,
+Drower_1949,IT,word,grouped,forward,anchored,1,0,
+Drower_1949,IT,word,grouped,forward,anchored,2,0,
+Drower_1949,IT,word,grouped,forward,anchored,3,0,
+Drower_1949,IT,word,grouped,forward,anchored,4,0,
+Drower_1949,IT,word,grouped,forward,anchored,5,0,
+Drower_1949,IT,word,grouped,forward,anchored,6,0,
+Drower_1949,IT,word,grouped,forward,anchored,7,0,
+Drower_1949,IT,word,grouped,forward,anchored,8,0,
+Drower_1949,IT,word,grouped,forward,unanchored,0,2,Sagittarius f73v.5#34 orary | Aries f71r.18#6 chetshy
+Drower_1949,IT,word,grouped,forward,unanchored,1,1,Leo f72v2.32#1 okeo
+Drower_1949,IT,word,grouped,forward,unanchored,2,1,Gemini f72v3.20#5 cheokey
+Drower_1949,IT,word,grouped,forward,unanchored,3,1,Pisces f72r3.1#21 okos
+Drower_1949,IT,word,grouped,forward,unanchored,4,2,Pisces f72v3.24#1 loly | Leo f73v.28#1 ykey
+Drower_1949,IT,word,grouped,forward,unanchored,5,1,Pisces f72v2.20#24 otol
+Drower_1949,IT,word,grouped,forward,unanchored,6,2,Leo f70v1.1#8 sais | Aries f73r.22#16 oteas
+Drower_1949,IT,word,grouped,forward,unanchored,7,2,Pisces f73r.5#33 alar | Aries f73v.10#1 ykeor
+Drower_1949,IT,word,grouped,forward,unanchored,8,1,Leo f72r3.1#3 oteo
+Drower_1949,IT,word,grouped,reverse,anchored,,,anchor has incompatible repeated positions
+Drower_1949,IT,word,grouped,reverse,unanchored,0,2,Sagittarius f73v.26#1 oiair | Aries f70v1.3#1 opchey
+Drower_1949,IT,word,grouped,reverse,unanchored,1,2,Libra f73r.5#5 oteos | Aries f72r2.6#9 olcthhy
+Drower_1949,IT,word,grouped,reverse,unanchored,2,2,Libra f73v.19#1 okeos | Aries f72r3.21#2 oiral
+Drower_1949,IT,word,grouped,reverse,unanchored,3,2,Libra f70v2.32#19 otchos | Aries f72v3.17#1 okaly
+Drower_1949,IT,word,grouped,reverse,unanchored,4,2,Libra f71r.2#1 oteos | Aries f72v2.24#1 opalg
+Drower_1949,IT,word,grouped,reverse,unanchored,5,2,Pisces f72v2.1#34 olal | Aries f72v1.1#26 otedy
+Drower_1949,IT,word,grouped,reverse,unanchored,6,2,Libra f72r3.1#19 okeos | Aries f73r.6#1 otaly
+Drower_1949,IT,word,grouped,reverse,unanchored,7,2,Libra f72v3.1#6 oteos | Aries f73v.22#19 okchdy
+Drower_1949,IT,word,grouped,reverse,unanchored,8,2,Libra f72v2.1#3 oteos | Aries f70v2.8#1 okaly
+Right_Ginza,IT,word,grouped,forward,anchored,0,0,
+Right_Ginza,IT,word,grouped,forward,anchored,1,0,
+Right_Ginza,IT,word,grouped,forward,anchored,2,0,
+Right_Ginza,IT,word,grouped,forward,anchored,3,0,
+Right_Ginza,IT,word,grouped,forward,anchored,4,0,
+Right_Ginza,IT,word,grouped,forward,anchored,5,0,
+Right_Ginza,IT,word,grouped,forward,anchored,6,0,
+Right_Ginza,IT,word,grouped,forward,anchored,7,0,
+Right_Ginza,IT,word,grouped,forward,anchored,8,0,
+Right_Ginza,IT,word,grouped,forward,unanchored,0,2,Sagittarius f73v.5#34 orary | Aries f71r.18#6 chetshy
+Right_Ginza,IT,word,grouped,forward,unanchored,1,1,Leo f72v2.32#1 okeo
+Right_Ginza,IT,word,grouped,forward,unanchored,2,1,Gemini f72v3.20#5 cheokey
+Right_Ginza,IT,word,grouped,forward,unanchored,3,1,Pisces f72r3.1#21 okos
+Right_Ginza,IT,word,grouped,forward,unanchored,4,2,Pisces f72v3.24#1 loly | Leo f73v.28#1 ykey
+Right_Ginza,IT,word,grouped,forward,unanchored,5,1,Pisces f72v2.20#24 otol
+Right_Ginza,IT,word,grouped,forward,unanchored,6,2,Leo f70v1.1#8 sais | Aries f73r.22#16 oteas
+Right_Ginza,IT,word,grouped,forward,unanchored,7,2,Pisces f73r.5#33 alar | Aries f73v.10#1 ykeor
+Right_Ginza,IT,word,grouped,forward,unanchored,8,1,Leo f72r3.1#3 oteo
+Right_Ginza,IT,word,grouped,reverse,anchored,,,anchor has incompatible repeated positions
+Right_Ginza,IT,word,grouped,reverse,unanchored,0,2,Sagittarius f73v.26#1 oiair | Aries f70v1.3#1 opchey
+Right_Ginza,IT,word,grouped,reverse,unanchored,1,2,Libra f73r.5#5 oteos | Aries f72r2.6#9 olcthhy
+Right_Ginza,IT,word,grouped,reverse,unanchored,2,2,Libra f73v.19#1 okeos | Aries f72r3.21#2 oiral
+Right_Ginza,IT,word,grouped,reverse,unanchored,3,2,Libra f70v2.32#19 otchos | Aries f72v3.17#1 okaly
+Right_Ginza,IT,word,grouped,reverse,unanchored,4,2,Libra f71r.2#1 oteos | Aries f72v2.24#1 opalg
+Right_Ginza,IT,word,grouped,reverse,unanchored,5,2,Pisces f72v2.1#34 olal | Aries f72v1.1#26 otedy
+Right_Ginza,IT,word,grouped,reverse,unanchored,6,2,Libra f72r3.1#19 okeos | Aries f73r.6#1 otaly
+Right_Ginza,IT,word,grouped,reverse,unanchored,7,2,Libra f72v3.1#6 oteos | Aries f73v.22#19 okchdy
+Right_Ginza,IT,word,grouped,reverse,unanchored,8,2,Libra f72v2.1#3 oteos | Aries f70v2.8#1 okaly
+Drower_1949,IT,word,constituent,forward,anchored,0,0,
+Drower_1949,IT,word,constituent,forward,anchored,1,0,
+Drower_1949,IT,word,constituent,forward,anchored,2,0,
+Drower_1949,IT,word,constituent,forward,anchored,3,0,
+Drower_1949,IT,word,constituent,forward,anchored,4,0,
+Drower_1949,IT,word,constituent,forward,anchored,5,0,
+Drower_1949,IT,word,constituent,forward,anchored,6,0,
+Drower_1949,IT,word,constituent,forward,anchored,7,0,
+Drower_1949,IT,word,constituent,forward,anchored,8,0,
+Drower_1949,IT,word,constituent,forward,unanchored,0,2,Scorpio f73r.5#29 ytchy | Sagittarius f73v.5#34 orary
+Drower_1949,IT,word,constituent,forward,unanchored,1,2,Pisces f70v1.11#1 otol | Aries f72r2.6#23 ckhal
+Drower_1949,IT,word,constituent,forward,unanchored,2,1,Leo f72v1.22#14 yaly
+Drower_1949,IT,word,constituent,forward,unanchored,3,2,Pisces f72r3.1#21 okos | Aries f72v3.20#29 cheis
+Drower_1949,IT,word,constituent,forward,unanchored,4,2,Pisces f72v3.24#1 loly | Leo f73v.28#1 ykey
+Drower_1949,IT,word,constituent,forward,unanchored,5,1,Pisces f72v2.20#24 otol
+Drower_1949,IT,word,constituent,forward,unanchored,6,2,Leo f70v1.1#8 sais | Aries f73r.22#16 oteas
+Drower_1949,IT,word,constituent,forward,unanchored,7,2,Pisces f73r.5#33 alar | Aries f73v.10#1 ykeor
+Drower_1949,IT,word,constituent,forward,unanchored,8,2,Leo f72r3.26#23 shes | Pisces f73v.5#21 ydys
+Drower_1949,IT,word,constituent,reverse,anchored,,,anchor has incompatible repeated positions
+Drower_1949,IT,word,constituent,reverse,unanchored,0,2,Sagittarius f73v.26#1 oiair | Aries f71r.12#21 okchy
+Drower_1949,IT,word,constituent,reverse,unanchored,1,2,Libra f73r.5#5 oteos | Aries f72r2.10#1 okaly
+Drower_1949,IT,word,constituent,reverse,unanchored,2,2,Libra f73v.19#1 okeos | Aries f72r3.21#2 oiral
+Drower_1949,IT,word,constituent,reverse,unanchored,3,2,Libra f70v2.32#20 oteos | Aries f72v3.17#1 okaly
+Drower_1949,IT,word,constituent,reverse,unanchored,4,2,Libra f71r.2#1 oteos | Aries f72v2.24#1 opalg
+Drower_1949,IT,word,constituent,reverse,unanchored,5,2,Pisces f72v2.1#34 olal | Scorpio f72r3.31#1 octho
+Drower_1949,IT,word,constituent,reverse,unanchored,6,2,Libra f72r3.1#19 okeos | Aries f73r.6#1 otaly
+Drower_1949,IT,word,constituent,reverse,unanchored,7,2,Libra f72v3.2#1 ogeom | Aries f73v.11#1 opals
+Drower_1949,IT,word,constituent,reverse,unanchored,8,2,Libra f72v2.1#3 oteos | Aries f70v2.8#1 okaly
+Right_Ginza,IT,word,constituent,forward,anchored,0,0,
+Right_Ginza,IT,word,constituent,forward,anchored,1,0,
+Right_Ginza,IT,word,constituent,forward,anchored,2,0,
+Right_Ginza,IT,word,constituent,forward,anchored,3,0,
+Right_Ginza,IT,word,constituent,forward,anchored,4,0,
+Right_Ginza,IT,word,constituent,forward,anchored,5,0,
+Right_Ginza,IT,word,constituent,forward,anchored,6,0,
+Right_Ginza,IT,word,constituent,forward,anchored,7,0,
+Right_Ginza,IT,word,constituent,forward,anchored,8,0,
+Right_Ginza,IT,word,constituent,forward,unanchored,0,2,Scorpio f73r.5#29 ytchy | Sagittarius f73v.5#34 orary
+Right_Ginza,IT,word,constituent,forward,unanchored,1,2,Pisces f70v1.11#1 otol | Aries f72r2.6#23 ckhal
+Right_Ginza,IT,word,constituent,forward,unanchored,2,1,Leo f72v1.22#14 yaly
+Right_Ginza,IT,word,constituent,forward,unanchored,3,2,Pisces f72r3.1#21 okos | Aries f72v3.20#29 cheis
+Right_Ginza,IT,word,constituent,forward,unanchored,4,2,Pisces f72v3.24#1 loly | Leo f73v.28#1 ykey
+Right_Ginza,IT,word,constituent,forward,unanchored,5,1,Pisces f72v2.20#24 otol
+Right_Ginza,IT,word,constituent,forward,unanchored,6,2,Leo f70v1.1#8 sais | Aries f73r.22#16 oteas
+Right_Ginza,IT,word,constituent,forward,unanchored,7,2,Pisces f73r.5#33 alar | Aries f73v.10#1 ykeor
+Right_Ginza,IT,word,constituent,forward,unanchored,8,2,Leo f72r3.26#23 shes | Pisces f73v.5#21 ydys
+Right_Ginza,IT,word,constituent,reverse,anchored,,,anchor has incompatible repeated positions
+Right_Ginza,IT,word,constituent,reverse,unanchored,0,2,Sagittarius f73v.26#1 oiair | Aries f71r.12#21 okchy
+Right_Ginza,IT,word,constituent,reverse,unanchored,1,2,Libra f73r.5#5 oteos | Aries f72r2.10#1 okaly
+Right_Ginza,IT,word,constituent,reverse,unanchored,2,2,Libra f73v.19#1 okeos | Aries f72r3.21#2 oiral
+Right_Ginza,IT,word,constituent,reverse,unanchored,3,2,Libra f70v2.32#20 oteos | Aries f72v3.17#1 okaly
+Right_Ginza,IT,word,constituent,reverse,unanchored,4,2,Libra f71r.2#1 oteos | Aries f72v2.24#1 opalg
+Right_Ginza,IT,word,constituent,reverse,unanchored,5,2,Pisces f72v2.1#34 olal | Scorpio f72r3.31#1 octho
+Right_Ginza,IT,word,constituent,reverse,unanchored,6,2,Libra f72r3.1#19 okeos | Aries f73r.6#1 otaly
+Right_Ginza,IT,word,constituent,reverse,unanchored,7,2,Libra f72v3.2#1 ogeom | Aries f73v.11#1 opals
+Right_Ginza,IT,word,constituent,reverse,unanchored,8,2,Libra f72v2.1#3 oteos | Aries f70v2.8#1 okaly
