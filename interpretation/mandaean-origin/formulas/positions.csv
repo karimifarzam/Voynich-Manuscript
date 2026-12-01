@@ -1,0 +1,13 @@
+edition,doubtful,scope,form,whole_book_clean_occurrences,whole_book_clean_slots,paragraphs,all_slots,all_hits,all_paragraphs,start_slots,start_hits,start_paragraphs,end_slots,end_hits,end_paragraphs,interior_slots,interior_hits,interior_paragraphs,first3_slots,first3_hits,first3_paragraphs,last3_slots,last3_hits,last3_paragraphs
+IT,split,all_prose,dain,211,37759,727,32876,188,137,726,3,3,726,3,3,31424,182,134,2177,6,6,2176,10,10
+IT,split,all_prose,daiin,863,37759,727,32876,798,373,726,2,2,726,27,27,31424,769,365,2177,23,23,2176,66,64
+IT,split,bathing_prose,dain,211,37759,85,6105,35,24,85,0,0,85,0,0,5935,35,24,255,0,0,254,0,0
+IT,split,bathing_prose,daiin,863,37759,85,6105,81,38,85,0,0,85,0,0,5935,81,38,255,2,2,254,0,0
+ZL,split,all_prose,dain,212,37608,696,30872,182,133,650,2,2,666,2,2,29556,178,132,1993,3,3,2023,10,10
+ZL,split,all_prose,daiin,847,37608,696,30872,734,355,650,0,0,666,28,28,29556,706,348,1993,18,18,2023,62,61
+ZL,split,bathing_prose,dain,212,37608,84,5934,38,26,79,0,0,79,0,0,5776,38,26,242,0,0,244,0,0
+ZL,split,bathing_prose,daiin,847,37608,84,5934,79,38,79,0,0,79,0,0,5776,79,38,242,2,2,244,0,0
+ZL,joined,all_prose,dain,194,34867,696,28623,167,124,649,2,2,666,1,1,27308,164,124,1991,4,4,2020,11,11
+ZL,joined,all_prose,daiin,787,34867,696,28623,688,345,649,0,0,666,23,23,27308,665,340,1991,16,16,2020,57,57
+ZL,joined,bathing_prose,dain,194,34867,84,5522,35,25,79,0,0,79,0,0,5364,35,25,242,0,0,244,0,0
+ZL,joined,bathing_prose,daiin,787,34867,84,5522,73,37,79,0,0,79,0,0,5364,73,37,242,2,2,244,1,1
