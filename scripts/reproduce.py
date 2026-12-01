@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'cluster-text': ('interpretation/pleiades/text/compare.py', 'output-only'),
+    'cluster-shape': ('interpretation/pleiades/geometry/compare.py', 'output-only'),
     'lost-sections': ('interpretation/calibration/check.py', 'output-only'),
     'passage-register': ('interpretation/reader/passages.py', 'output-only'),
     'page-register': ('interpretation/reader/build.py', 'output-only'),

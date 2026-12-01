@@ -177,3 +177,11 @@ page-register,panels.csv
 page-register,regions.csv
 page-register,scans.csv
 passage-register,passages.csv.gz
+cluster-text,summary.csv
+cluster-text,matches.csv
+cluster-text,order.csv
+cluster-text,baseline.csv
+cluster-text,coverage.csv
+cluster-text,substring.csv
+cluster-shape,pairwise.csv
+cluster-shape,results.csv
