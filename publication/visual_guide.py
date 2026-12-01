@@ -222,6 +222,11 @@ def figure(src, caption=None, cls='', style=''):
     return f'<figure class="{cls}" style="{style}"><img src="{src}" alt="">{cap}</figure>'
 
 
+def spell(n):
+    words = ('zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine')
+    return words[int(n)] if int(n) < 10 else str(n)
+
+
 def stat(value, label, cls=''):
     return f'<div class="stat {cls}"><div class="v">{value}</div><div class="l">{label}</div></div>'
 
@@ -673,6 +678,7 @@ def build():
     dots.append(f'<text x="{scale(20):.1f}" y="170" text-anchor="middle" class="tick">ink gap between r and a, scan pixels</text>')
     dot_chart = svg(560, 176, ''.join(dots))
     surv = round(float(allm['share_surviving_exact_match']) * 100)
+    face = {r['design']: r for r in read_csv('lexicon/spacing/historical-summary.csv')}['folio']
     cmp = []
     for i, (label, mean, lo, hi, color) in enumerate([
             ('Any agreed space', allm['mean_shape_blind_difference'], allm['blind_low'], allm['blind_high'], '#c7c7cc'),
@@ -705,10 +711,10 @@ def build():
             {stat(f"{float(allm['share_narrower_than_exact']):.0%}", 'of disputed spaces are narrower than their matched agreed spaces')}
             {stat(f"{stroke['disputed']['accepted']} of {stroke['disputed']['presented']}", 'disputed gaps on six lines measured directly by two readers')}
           </div>
-          <p class="small">The shapes of the neighbouring letters explain under a fifth of the difference. None of this shows where the scribe meant a word to end.</p>
+          <p class="small">The shapes of the neighbouring letters explain under a fifth of the difference. On the {spell(face['strata'])} pages where hand-measured ink allows the same test, the disputed gap was the narrower one in {spell(face['lower'])} of {spell(face['pairs'])} comparisons. None of this shows where the scribe meant a word to end.</p>
         </div>
       </div>
-      {links(('The matched-letter analysis', REPO + 'boundaries/matched-pairs/README.md'), ('Stroke measurements', REPO + 'boundaries/stroke-endpoints/README.md'), ('Gheuens’s survey data', 'https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/results'))}'''))
+      {links(('The matched-letter analysis', REPO + 'boundaries/matched-pairs/README.md'), ('Same-page ink comparison', REPO + 'lexicon/spacing/README.md'), ('Stroke measurements', REPO + 'boundaries/stroke-endpoints/README.md'), ('Gheuens’s survey data', 'https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/results'))}'''))
 
     # 22 What is still open -------------------------------------------------
     open_q = [('What is the text?', 'A language, a cipher or a procedure that produces no message. There is still no reading.'),
@@ -719,7 +725,7 @@ def build():
               ('Which plants?', 'Few identifications command agreement.')]
     oq = ''.join(f'<div class="oq"><h4>{E(a)}</h4><p>{E(b)}</p></div>' for a, b in open_q)
     explore = [('Illustrated folio atlas', 'Every scan, described', REPO + 'folio-atlas.pdf'),
-               ('Scan register', '209 images with folio names and Yale links', REPO + 'scan-register.csv'),
+               ('Word atlas', 'Every word, located on its folio', REPO + 'lexicon/README.md'),
                ('Yale’s digital facsimile', 'The original photographs', YALE),
                ('Knowledge base', 'Nearly 600 sourced claims', REPO + 'research/KNOWLEDGE-BASE.md'),
                ('Spacing study', 'Ink, readers and word order', REPO + 'spacing-study.pdf'),
