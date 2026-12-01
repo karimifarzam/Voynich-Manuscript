@@ -1,0 +1,65 @@
+edition,context_a,context_b,jensen_shannon_bits
+ZL,"after a clear space, previous ends otherwise",paragraph start,0.6114
+ZL,"after a clear space, previous ends otherwise",line start,0.1873
+ZL,"after a clear space, previous ends otherwise",after a doubtful space,0.1097
+ZL,"after a clear space, previous ends otherwise",after a drawing,0.1020
+ZL,"after a clear space, previous ends otherwise",label: unattached,0.1913
+ZL,"after a clear space, previous ends otherwise",label: zodiac figure,0.2793
+ZL,"after a clear space, previous ends otherwise",label: plant fragment,0.1633
+ZL,"after a clear space, previous ends in y",paragraph start,0.5451
+ZL,"after a clear space, previous ends in y","after a clear space, previous ends otherwise",0.1021
+ZL,"after a clear space, previous ends in y",line start,0.1279
+ZL,"after a clear space, previous ends in y",after a doubtful space,0.2099
+ZL,"after a clear space, previous ends in y",after a drawing,0.2029
+ZL,"after a clear space, previous ends in y",label: unattached,0.2288
+ZL,"after a clear space, previous ends in y",label: zodiac figure,0.4081
+ZL,"after a clear space, previous ends in y",label: plant fragment,0.2680
+ZL,line start,paragraph start,0.5365
+ZL,after a doubtful space,paragraph start,0.4530
+ZL,after a doubtful space,line start,0.2489
+ZL,after a doubtful space,after a drawing,0.2222
+ZL,after a doubtful space,label: unattached,0.2360
+ZL,after a doubtful space,label: zodiac figure,0.4649
+ZL,after a doubtful space,label: plant fragment,0.2804
+ZL,after a drawing,paragraph start,0.7080
+ZL,after a drawing,line start,0.0925
+ZL,after a drawing,label: unattached,0.1207
+ZL,after a drawing,label: zodiac figure,0.2535
+ZL,after a drawing,label: plant fragment,0.0984
+ZL,label: unattached,paragraph start,0.6183
+ZL,label: unattached,line start,0.1414
+ZL,label: unattached,label: zodiac figure,0.1827
+ZL,label: zodiac figure,paragraph start,0.8298
+ZL,label: zodiac figure,line start,0.4052
+ZL,label: plant fragment,paragraph start,0.7186
+ZL,label: plant fragment,line start,0.2114
+ZL,label: plant fragment,label: unattached,0.0788
+ZL,label: plant fragment,label: zodiac figure,0.1205
+IT,"after a clear space, previous ends otherwise",paragraph start,0.5864
+IT,"after a clear space, previous ends otherwise",line start,0.1858
+IT,"after a clear space, previous ends otherwise",after a drawing,0.0980
+IT,"after a clear space, previous ends otherwise",label: unattached,0.2085
+IT,"after a clear space, previous ends otherwise",label: zodiac figure,0.2974
+IT,"after a clear space, previous ends otherwise",label: plant fragment,0.1736
+IT,"after a clear space, previous ends in y",paragraph start,0.5186
+IT,"after a clear space, previous ends in y","after a clear space, previous ends otherwise",0.1051
+IT,"after a clear space, previous ends in y",line start,0.1199
+IT,"after a clear space, previous ends in y",after a drawing,0.1913
+IT,"after a clear space, previous ends in y",label: unattached,0.2048
+IT,"after a clear space, previous ends in y",label: zodiac figure,0.4089
+IT,"after a clear space, previous ends in y",label: plant fragment,0.2652
+IT,line start,paragraph start,0.5299
+IT,after a drawing,paragraph start,0.6802
+IT,after a drawing,line start,0.0897
+IT,after a drawing,label: unattached,0.1245
+IT,after a drawing,label: zodiac figure,0.2564
+IT,after a drawing,label: plant fragment,0.0999
+IT,label: unattached,paragraph start,0.5316
+IT,label: unattached,line start,0.0959
+IT,label: unattached,label: zodiac figure,0.3160
+IT,label: zodiac figure,paragraph start,0.8209
+IT,label: zodiac figure,line start,0.3963
+IT,label: plant fragment,paragraph start,0.7103
+IT,label: plant fragment,line start,0.2051
+IT,label: plant fragment,label: unattached,0.1461
+IT,label: plant fragment,label: zodiac figure,0.1072

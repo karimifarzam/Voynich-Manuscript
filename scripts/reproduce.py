@@ -33,6 +33,11 @@ ANALYSES = {
     'body-column': ('decipherment/ring/f66-rows.py', 'column'),
     'outer-column': ('decipherment/ring/f66-left.py', 'column'),
     'objects': ('decipherment/objects/test_object_scores.py', 'objects'),
+    'junction': ('boundaries/junction.py', 'flags'),
+    'distance': ('boundaries/distance.py', 'flags'),
+    'registers': ('boundaries/registers.py', 'flags'),
+    'predict-q': ('boundaries/predict_q.py', 'flags'),
+    'labels-q': ('boundaries/labels_revisited.py', 'flags'),
 }
 FIXTURES = {
     'body-column': ['f66-rows-register.csv'],

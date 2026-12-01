@@ -1,0 +1,7 @@
+edition,language,spaces,pair_types,weighted_correlation,pixels_per_bit,permutation_p,permutations
+IT,all,27892,75,-0.611,-0.519,0.0010,1000
+IT,A,7963,52,-0.607,-0.576,0.0010,1000
+IT,B,19257,56,-0.546,-0.415,0.0010,1000
+ZL,all,21014,67,-0.607,-0.440,0.0010,1000
+ZL,A,5723,39,-0.580,-0.480,0.0010,1000
+ZL,B,14615,44,-0.556,-0.341,0.0010,1000

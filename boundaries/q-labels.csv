@@ -1,0 +1,11 @@
+edition,labels_scored_as,labels,observed_with_q,expected_with_q,bits_per_label
+ZL,paragraph start,250,6,164.9,1.6470
+ZL,line start,250,6,141.6,1.2774
+ZL,after a drawing,250,6,33.2,0.2719
+ZL,"after a clear space, left neighbour ends in n",250,6,56.7,0.4234
+ZL,"after a clear space, left neighbour ends in y",250,6,149.3,1.3894
+IT,paragraph start,225,6,134.4,1.4125
+IT,line start,225,6,117.9,1.1564
+IT,after a drawing,225,6,30.5,0.2978
+IT,"after a clear space, left neighbour ends in n",225,6,46.4,0.4076
+IT,"after a clear space, left neighbour ends in y",225,6,126.6,1.2857

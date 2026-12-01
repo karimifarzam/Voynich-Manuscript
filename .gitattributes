@@ -4,3 +4,4 @@
 *.jpg binary
 transcriptions/*.txt -text
 inputs/latin/sections.jsonl -text
+inputs/geometry/word-boxes.csv -text

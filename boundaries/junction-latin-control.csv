@@ -1,0 +1,6 @@
+text,words_used,boundary,pairs,excess_bits,monte_carlo_p
+De pictura,14763,narrow,1033,0.0237,0.0459
+De pictura,14763,clear,11209,0.0330,0.0020
+De pictura,14763,gap,619,-0.0174,0.8064
+De pictura,14763,line,1627,0.0153,0.0559
+De pictura,14763,para,141,-0.0249,0.7026

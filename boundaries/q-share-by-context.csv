@@ -1,0 +1,47 @@
+edition,language,context,o_gallows_openings,with_q,share_with_q,share_low,share_high
+ZL,all,"after a clear space, previous ends otherwise",3051,946,0.310,0.282,0.338
+ZL,all,"after a clear space, previous ends in y",4282,2767,0.646,0.612,0.679
+ZL,all,line start,574,387,0.674,0.622,0.725
+ZL,all,after a drawing,151,22,0.146,0.083,0.218
+ZL,all,after a doubtful space,76,40,0.526,0.403,0.655
+ZL,all,paragraph start,29,17,0.586,0.357,0.774
+ZL,all,label: unattached,80,3,0.037,0.000,0.300
+ZL,all,label: star,34,1,0.029,0.000,0.143
+ZL,all,label: zodiac figure,168,1,0.006,0.000,0.020
+ZL,all,label: bathing figure,27,2,0.074,0.000,0.240
+ZL,all,label: tube or tub,25,1,0.040,0.000,0.107
+ZL,all,label: plant fragment,70,0,0.000,0.000,0.000
+ZL,A,"after a clear space, previous ends otherwise",838,289,0.345,0.304,0.388
+ZL,A,"after a clear space, previous ends in y",611,329,0.538,0.487,0.590
+ZL,A,line start,265,157,0.592,0.541,0.647
+ZL,A,after a drawing,80,6,0.075,0.026,0.127
+ZL,A,label: plant fragment,70,0,0.000,0.000,0.000
+ZL,B,after a drawing,69,16,0.232,0.123,0.356
+ZL,B,line start,305,228,0.748,0.667,0.822
+ZL,B,"after a clear space, previous ends in y",3636,2424,0.667,0.630,0.703
+ZL,B,"after a clear space, previous ends otherwise",2190,652,0.298,0.264,0.334
+ZL,B,after a doubtful space,66,37,0.561,0.410,0.691
+ZL,B,label: unattached,65,3,0.046,0.016,1.000
+ZL,B,label: bathing figure,27,2,0.074,0.000,0.231
+ZL,B,label: tube or tub,25,1,0.040,0.000,0.111
+IT,all,"after a clear space, previous ends otherwise",3278,1014,0.309,0.282,0.336
+IT,all,"after a clear space, previous ends in y",4459,2863,0.642,0.606,0.675
+IT,all,line start,599,403,0.673,0.619,0.725
+IT,all,after a drawing,155,24,0.155,0.093,0.223
+IT,all,paragraph start,30,17,0.567,0.357,0.759
+IT,all,label: star,35,1,0.029,0.000,0.136
+IT,all,label: zodiac figure,177,1,0.006,0.000,0.019
+IT,all,label: bathing figure,28,2,0.071,0.000,0.231
+IT,all,label: tube or tub,27,1,0.037,0.000,0.103
+IT,all,label: plant fragment,74,0,0.000,0.000,0.000
+IT,A,"after a clear space, previous ends otherwise",909,316,0.348,0.305,0.392
+IT,A,"after a clear space, previous ends in y",652,345,0.529,0.481,0.576
+IT,A,line start,280,167,0.596,0.543,0.648
+IT,A,after a drawing,88,7,0.080,0.025,0.135
+IT,A,label: plant fragment,74,0,0.000,0.000,0.000
+IT,B,after a drawing,65,17,0.262,0.140,0.391
+IT,B,line start,315,234,0.743,0.658,0.818
+IT,B,"after a clear space, previous ends in y",3771,2504,0.664,0.625,0.700
+IT,B,"after a clear space, previous ends otherwise",2346,693,0.295,0.260,0.332
+IT,B,label: bathing figure,28,2,0.071,0.000,0.214
+IT,B,label: tube or tub,27,1,0.037,0.000,0.105
