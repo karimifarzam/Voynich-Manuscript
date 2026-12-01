@@ -20,6 +20,10 @@ The strongest parallel is the *Zohar*’s account of a bride and her companions 
 <a id="pick-up-the-investigation"></a>
 <a id="reading-the-evidence"></a>
 
+## A separate test of Mandaean origin
+
+A Mandaic astrological text describes women’s nativities, and a field account links a remedy to the hour an illness began. Both offer possible reasons to bring people, stars and plants together. The proposed Mandaic reading of the Taurus label predicted **none of the other nine surviving signs**. A review of all 19 illustrated bathing faces found connected pools and conduits, with no uniquely identifiable Mandaean narrative. A fourteenth-century Tuscan manuscript documents a route by which a European reader could have known something of these rites. [Source passages, folios, tests and historical route](interpretation/mandaean-origin/README.md)
+
 ## Find the evidence
 
 - **Inspect a page.** Start with the [227-panel reader](interpretation/reader/README.md), the [illustrated atlas](interpretation/reader-atlas.pdf) or the [original facsimile](facsimile/Voynich_Manuscript.pdf). The [28 reconstructions](interpretation/reconstructions/README.md) are identified as conjectural.

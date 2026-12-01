@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'mandaean-calendar': ('interpretation/mandaean-origin/wheels/count.py', 'output-only'),
+    'mandaean-formulas': ('interpretation/mandaean-origin/formulas/check.py', 'output-only'),
+    'mandaean-zodiac': ('interpretation/mandaean-origin/zodiac/test_names.py', 'output-only'),
     'sukkot-connections': ('interpretation/sukkot/connections/check.py', 'output-only'),
     'sukkot-plants': ('interpretation/sukkot/herbal/check.py', 'output-only'),
     'sukkot-names': ('interpretation/sukkot/names/check.py', 'output-only'),

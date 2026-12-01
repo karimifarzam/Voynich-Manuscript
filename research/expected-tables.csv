@@ -130,6 +130,13 @@ line-width,line-width-uncertainty.csv
 reader-spaces,crosswalk.csv
 reader-spaces,ink-ranges.csv
 reader-spaces,rank-comparisons.csv
+mandaean-calendar,calendar.csv
+mandaean-formulas,edge-hits.csv
+mandaean-formulas,line-controls.csv
+mandaean-formulas,positions.csv
+mandaean-zodiac,coverage.csv
+mandaean-zodiac,proper-panel-candidates.csv
+mandaean-zodiac,results.csv
 message-controls,message-edges.csv
 message-controls,message-perturbations.csv
 productive-spellings,metrics.csv
