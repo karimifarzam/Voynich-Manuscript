@@ -1,0 +1,81 @@
+edition,doubtful_gaps,signs,column,upper_locus,lower_locus,upper_reading,lower_reading,upper_units,lower_units,eligible,similarity,length_3_and_3,name_pattern_fits
+IT,split,grouped,1,f75v.18,f75v.19,okshy,saral,o k sh y,s a r a l,1,0.0,0,0
+IT,split,grouped,2,f75v.20,f75v.21,dokal,darol,d o k a l,d a r o l,1,0.4,0,0
+IT,split,grouped,3,f75v.22,f75v.23,dal.dy,dal.shd,,,0,,,
+IT,split,grouped,4,f75v.24,f75v.25,dalkar,qokal,d a l k a r,q o k a l,1,0.3333333333333333,0,0
+IT,split,grouped,5,f75v.26,f75v.27,dly,ory,d l y,o r y,1,0.3333333333333333,1,0
+IT,split,grouped,6,f75v.28,f75v.29,oty,lchy,o t y,l ch y,1,0.3333333333333333,1,0
+IT,split,grouped,7,f75v.30,f75v.31,dary,dal,d a r y,d a l,1,0.5,0,0
+IT,split,grouped,8,f75v.32,f75v.33,daldy,qoted,d a l d y,q o t e d,1,0.0,0,0
+IT,split,grouped,9,f75v.34,f75v.35,rkal,ykedy,r k a l,y k e d y,1,0.2,0,0
+IT,split,grouped,10,f75v.36,f75v.37,olkchy,otoly,o l k ch y,o t o l y,1,0.4,0,0
+IT,split,constituent,1,f75v.18,f75v.19,okshy,saral,o k s h y,s a r a l,1,0.0,0,0
+IT,split,constituent,2,f75v.20,f75v.21,dokal,darol,d o k a l,d a r o l,1,0.4,0,0
+IT,split,constituent,3,f75v.22,f75v.23,dal.dy,dal.shd,,,0,,,
+IT,split,constituent,4,f75v.24,f75v.25,dalkar,qokal,d a l k a r,q o k a l,1,0.3333333333333333,0,0
+IT,split,constituent,5,f75v.26,f75v.27,dly,ory,d l y,o r y,1,0.3333333333333333,1,0
+IT,split,constituent,6,f75v.28,f75v.29,oty,lchy,o t y,l c h y,1,0.25,0,0
+IT,split,constituent,7,f75v.30,f75v.31,dary,dal,d a r y,d a l,1,0.5,0,0
+IT,split,constituent,8,f75v.32,f75v.33,daldy,qoted,d a l d y,q o t e d,1,0.0,0,0
+IT,split,constituent,9,f75v.34,f75v.35,rkal,ykedy,r k a l,y k e d y,1,0.2,0,0
+IT,split,constituent,10,f75v.36,f75v.37,olkchy,otoly,o l k c h y,o t o l y,1,0.3333333333333333,0,0
+IT,join,grouped,1,f75v.18,f75v.19,okshy,saral,o k sh y,s a r a l,1,0.0,0,0
+IT,join,grouped,2,f75v.20,f75v.21,dokal,darol,d o k a l,d a r o l,1,0.4,0,0
+IT,join,grouped,3,f75v.22,f75v.23,dal.dy,dal.shd,,,0,,,
+IT,join,grouped,4,f75v.24,f75v.25,dalkar,qokal,d a l k a r,q o k a l,1,0.3333333333333333,0,0
+IT,join,grouped,5,f75v.26,f75v.27,dly,ory,d l y,o r y,1,0.3333333333333333,1,0
+IT,join,grouped,6,f75v.28,f75v.29,oty,lchy,o t y,l ch y,1,0.3333333333333333,1,0
+IT,join,grouped,7,f75v.30,f75v.31,dary,dal,d a r y,d a l,1,0.5,0,0
+IT,join,grouped,8,f75v.32,f75v.33,daldy,qoted,d a l d y,q o t e d,1,0.0,0,0
+IT,join,grouped,9,f75v.34,f75v.35,rkal,ykedy,r k a l,y k e d y,1,0.2,0,0
+IT,join,grouped,10,f75v.36,f75v.37,olkchy,otoly,o l k ch y,o t o l y,1,0.4,0,0
+IT,join,constituent,1,f75v.18,f75v.19,okshy,saral,o k s h y,s a r a l,1,0.0,0,0
+IT,join,constituent,2,f75v.20,f75v.21,dokal,darol,d o k a l,d a r o l,1,0.4,0,0
+IT,join,constituent,3,f75v.22,f75v.23,dal.dy,dal.shd,,,0,,,
+IT,join,constituent,4,f75v.24,f75v.25,dalkar,qokal,d a l k a r,q o k a l,1,0.3333333333333333,0,0
+IT,join,constituent,5,f75v.26,f75v.27,dly,ory,d l y,o r y,1,0.3333333333333333,1,0
+IT,join,constituent,6,f75v.28,f75v.29,oty,lchy,o t y,l c h y,1,0.25,0,0
+IT,join,constituent,7,f75v.30,f75v.31,dary,dal,d a r y,d a l,1,0.5,0,0
+IT,join,constituent,8,f75v.32,f75v.33,daldy,qoted,d a l d y,q o t e d,1,0.0,0,0
+IT,join,constituent,9,f75v.34,f75v.35,rkal,ykedy,r k a l,y k e d y,1,0.2,0,0
+IT,join,constituent,10,f75v.36,f75v.37,olkchy,otoly,o l k c h y,o t o l y,1,0.3333333333333333,0,0
+ZL,split,grouped,1,f75v.18,f75v.19,okshy,saral,o k sh y,s a r a l,1,0.0,0,0
+ZL,split,grouped,2,f75v.20,f75v.21,dokal,darol,d o k a l,d a r o l,1,0.4,0,0
+ZL,split,grouped,3,f75v.22,f75v.23,daldy,"dal,shd",d a l d y,,0,,,
+ZL,split,grouped,4,f75v.24,f75v.25,dalkar,qokal,d a l k a r,q o k a l,1,0.3333333333333333,0,0
+ZL,split,grouped,5,f75v.26,f75v.27,dly,ory,d l y,o r y,1,0.3333333333333333,1,0
+ZL,split,grouped,6,f75v.28,f75v.29,oty,lchy,o t y,l ch y,1,0.3333333333333333,1,0
+ZL,split,grouped,7,f75v.30,f75v.31,dary,dal,d a r y,d a l,1,0.5,0,0
+ZL,split,grouped,8,f75v.32,f75v.33,daldy,qoted,d a l d y,q o t e d,1,0.0,0,0
+ZL,split,grouped,9,f75v.34,f75v.35,rkal,ykedy,r k a l,y k e d y,1,0.2,0,0
+ZL,split,grouped,10,f75v.36,f75v.37,olkchy,otoly,o l k ch y,o t o l y,1,0.4,0,0
+ZL,split,constituent,1,f75v.18,f75v.19,okshy,saral,o k s h y,s a r a l,1,0.0,0,0
+ZL,split,constituent,2,f75v.20,f75v.21,dokal,darol,d o k a l,d a r o l,1,0.4,0,0
+ZL,split,constituent,3,f75v.22,f75v.23,daldy,"dal,shd",d a l d y,,0,,,
+ZL,split,constituent,4,f75v.24,f75v.25,dalkar,qokal,d a l k a r,q o k a l,1,0.3333333333333333,0,0
+ZL,split,constituent,5,f75v.26,f75v.27,dly,ory,d l y,o r y,1,0.3333333333333333,1,0
+ZL,split,constituent,6,f75v.28,f75v.29,oty,lchy,o t y,l c h y,1,0.25,0,0
+ZL,split,constituent,7,f75v.30,f75v.31,dary,dal,d a r y,d a l,1,0.5,0,0
+ZL,split,constituent,8,f75v.32,f75v.33,daldy,qoted,d a l d y,q o t e d,1,0.0,0,0
+ZL,split,constituent,9,f75v.34,f75v.35,rkal,ykedy,r k a l,y k e d y,1,0.2,0,0
+ZL,split,constituent,10,f75v.36,f75v.37,olkchy,otoly,o l k c h y,o t o l y,1,0.3333333333333333,0,0
+ZL,join,grouped,1,f75v.18,f75v.19,okshy,saral,o k sh y,s a r a l,1,0.0,0,0
+ZL,join,grouped,2,f75v.20,f75v.21,dokal,darol,d o k a l,d a r o l,1,0.4,0,0
+ZL,join,grouped,3,f75v.22,f75v.23,daldy,"dal,shd",d a l d y,d a l sh d,1,0.6,0,0
+ZL,join,grouped,4,f75v.24,f75v.25,dalkar,qokal,d a l k a r,q o k a l,1,0.3333333333333333,0,0
+ZL,join,grouped,5,f75v.26,f75v.27,dly,ory,d l y,o r y,1,0.3333333333333333,1,0
+ZL,join,grouped,6,f75v.28,f75v.29,oty,lchy,o t y,l ch y,1,0.3333333333333333,1,0
+ZL,join,grouped,7,f75v.30,f75v.31,dary,dal,d a r y,d a l,1,0.5,0,0
+ZL,join,grouped,8,f75v.32,f75v.33,daldy,qoted,d a l d y,q o t e d,1,0.0,0,0
+ZL,join,grouped,9,f75v.34,f75v.35,rkal,ykedy,r k a l,y k e d y,1,0.2,0,0
+ZL,join,grouped,10,f75v.36,f75v.37,olkchy,otoly,o l k ch y,o t o l y,1,0.4,0,0
+ZL,join,constituent,1,f75v.18,f75v.19,okshy,saral,o k s h y,s a r a l,1,0.0,0,0
+ZL,join,constituent,2,f75v.20,f75v.21,dokal,darol,d o k a l,d a r o l,1,0.4,0,0
+ZL,join,constituent,3,f75v.22,f75v.23,daldy,"dal,shd",d a l d y,d a l s h d,1,0.5,0,0
+ZL,join,constituent,4,f75v.24,f75v.25,dalkar,qokal,d a l k a r,q o k a l,1,0.3333333333333333,0,0
+ZL,join,constituent,5,f75v.26,f75v.27,dly,ory,d l y,o r y,1,0.3333333333333333,1,0
+ZL,join,constituent,6,f75v.28,f75v.29,oty,lchy,o t y,l c h y,1,0.25,0,0
+ZL,join,constituent,7,f75v.30,f75v.31,dary,dal,d a r y,d a l,1,0.5,0,0
+ZL,join,constituent,8,f75v.32,f75v.33,daldy,qoted,d a l d y,q o t e d,1,0.0,0,0
+ZL,join,constituent,9,f75v.34,f75v.35,rkal,ykedy,r k a l,y k e d y,1,0.2,0,0
+ZL,join,constituent,10,f75v.36,f75v.37,olkchy,otoly,o l k c h y,o t o l y,1,0.3333333333333333,0,0

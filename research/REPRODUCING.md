@@ -14,6 +14,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `feminine-labels` | Test Leah/Rachel against the paired labels on f75v in both editions and compare their spelling with every reassignment of lower labels. [Numbered image, controls and results](../interpretation/feminine/test/README.md) |
 | `ranking-gatherings`, `ranking-entries` | Check illustration changes at numbered gathering edges and vocabulary recurrence across marked entries. [Ranking, methods and controls](../interpretation/ranking/README.md) |
 | `purpose-local` | Compare figure, plant and star labels with the prose on their own panels and matched leaves in both editions, and replay the exact permutations. [Design and outcomes](../interpretation/purpose/test/README.md) |
 | `hannig-prefix` | Compare Hannig’s proposed verbal prefix with Voynich running text, labels and two Hebrew controls. The [Claston comparison](../interpretation/hannig/opening/README.md) has a separate command for his original sign inventory. |

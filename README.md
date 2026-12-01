@@ -8,6 +8,8 @@ This project tests what can be learned from the layout, pictures and writing of 
 
 **[Was it a Flood book, a purification manual, or a concealed book of magic?](interpretation/purpose/README.md)** Compare all three with a 1443 handbook that explicitly connects the Moon and bathing, two illustrated Hebrew manuscripts, a fourteenth-century ark plan, and an actual hidden seal. A [two-transcription test](interpretation/purpose/test/README.md) checks where picture labels recur in their page’s prose.
 
+**[Could the bathers be the divine bride and her attendants?](interpretation/feminine/README.md)** A *Zohar* passage attested around 1400 describes their group immersion. Compare it with Mandaean figures and rites, [gestures across 19 Voynich faces](interpretation/feminine/pools/README.md) and [ten paired inscriptions on f75v](interpretation/feminine/test/README.md).
+
 **[Why so many bathing women?](interpretation/baths-text/dimperio/README.md)** Check D’Imperio’s 230-figure inventory against three medieval Jewish witnesses and a named therapeutic bath. Compare the paired green forms on f83v with the plant on f90r1.
 
 **[Rainer Hannig’s proposed Hebrew reading, checked](interpretation/hannig/README.md).** Read the original farmer passage, test the four proposed credits against the first-page layout, and follow Hannig’s “times” to two further folios. [Three-transcription comparison](interpretation/hannig/opening/README.md) · [Hebrew verb-prefix test](interpretation/hannig/test/README.md)
