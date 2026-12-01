@@ -1,0 +1,16 @@
+locus,consensus_EVA,instances,Hamming_1_from_otoky,Hamming_1_from_otaly,one_indel_from_otoky,one_indel_from_otaly
+f88r.5,otoky,2,0,0,0,0
+f88r.6,otaly,2,0,0,0,0
+f88r.15,okol,2,0,0,0,0
+f89r1.4,otoldy,3,0,0,0,0
+f89r2.32,otalsy,1,0,0,0,1
+f99r.4,oky,2,0,0,0,0
+f99r.14,otoldy,3,0,0,0,0
+f99r.24,oky,2,0,0,0,0
+f99v.2,otoldy,3,0,0,0,0
+f99v.6,otaly,2,0,0,0,0
+f99v.9,otoky,2,0,0,0,0
+f99v.27,otal,1,0,0,0,1
+f101v.2,otaldy,1,0,0,0,1
+f101v.10,okol,2,0,0,0,0
+f102v2.8,otory,1,1,0,0,0

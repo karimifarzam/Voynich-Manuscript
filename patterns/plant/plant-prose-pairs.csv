@@ -1,0 +1,19 @@
+edition,fragment,herbal_page,pharmaceutical_panel,cosine,panel_rank,total_candidate_panels,eligible_herbal_control_leaves,shared_distinct_words,five_lowest_document_frequency_words_with_df,shared_words_all,within_line_bigrams_all
+ZL3b-n.txt,54,f48v,f89v2,0.084871,1,16,2,17,otees (2) | air (15) | am (18) | okeey (21) | okar (22),aiin air am chey chody cthey dain dy okal okar okeey ol or otal otees shey y,
+ZL3b-n.txt,61,f48r,f89v2,0.041893,12,16,2,11,sheody (19) | l (24) | otal (25) | otaiin (28) | dam (37),aiin daiin dain dal dam dol l o otaiin otal sheody,
+ZL3b-n.txt,203,f37v,f102r1,0.038565,13,16,4,7,sol (20) | dor (34) | dain (62) | dy (89) | chol (99),chol daiin dain dor dy s sol,chol daiin
+ZL3b-n.txt,204,f1v,f102r1,0.030332,16,16,8,6,okol (31) | dol (42) | dal (54) | or (75) | chol (99),chol daiin dal dol okol or,chol daiin
+ZL3b-n.txt,205,f47v,f102r2,0.037871,15,16,4,7,ody (23) | dor (34) | saiin (34) | sheey (35) | chody (43),chody chol daiin dor ody saiin sheey,
+ZL3b-n.txt,206,f32v,f102r2,0.087421,1,16,6,14,da (6) | d (23) | l (24) | dor (34) | cthol (35),chckhy chey chol cthol d da daiin dor l o ol or qotchy s,
+ZL3b-n.txt,212,f18v,f102r2,0.032865,13,16,8,6,dor (34) | qokol (35) | qotchy (40) | or (75) | s (99),daiin dor or qokol qotchy s,qokol daiin
+ZL3b-n.txt,213,f23r,f102r2,0.046179,15,16,8,9,okol (31) | qokeey (31) | qokol (35) | dol (42) | ol (69),chol daiin dol okol ol qokeey qokol s y,
+ZL3b-n.txt,240,f19r,f102v1,0.039132,13,16,8,8,os (14) | y (72) | or (75) | dar (78) | chor (88),chol chor daiin dar dy or os y,
+IT2a-n.txt,54,f48v,f89v2,0.061344,7,16,2,14,okeey (20) | am (21) | okar (23) | otal (25) | al (26),aiin al am chey chody cthey dain dy okal okar okeey ol or otal,
+IT2a-n.txt,61,f48r,f89v2,0.03976,13,16,2,11,sheody (20) | otal (25) | al (26) | otaiin (30) | dam (40),aiin al daiin dain dal dam dol or otaiin otal sheody,
+IT2a-n.txt,203,f37v,f102r1,0.035772,14,16,4,7,sol (22) | dor (39) | shey (46) | dain (62) | dy (86),chol daiin dain dor dy shey sol,chol daiin
+IT2a-n.txt,204,f1v,f102r1,0.031536,16,16,8,5,okol (31) | dol (42) | or (73) | chol (102) | daiin (136),chol daiin dol okol or,chol daiin
+IT2a-n.txt,205,f47v,f102r2,0.041583,14,16,4,8,ody (24) | cheky (25) | sheey (35) | dor (39) | cheor (40),cheky cheor chody chol daiin dor ody sheey,
+IT2a-n.txt,206,f32v,f102r2,0.047801,9,16,6,9,qotcho (9) | cthol (35) | chckhy (39) | dor (39) | chey (59),chckhy chey chol cthol daiin dor ol or qotcho,
+IT2a-n.txt,212,f18v,f102r2,0.026096,15,16,8,4,qokol (33) | dor (39) | or (73) | daiin (136),daiin dor or qokol,qokol daiin
+IT2a-n.txt,213,f23r,f102r2,0.043964,13,16,8,7,qokeey (30) | okol (31) | qokol (33) | dol (42) | ol (67),chol daiin dol okol ol qokeey qokol,
+IT2a-n.txt,240,f19r,f102v1,0.022098,16,16,8,6,or (73) | dar (76) | dy (86) | chor (90) | chol (102),chol chor daiin dar dy or,

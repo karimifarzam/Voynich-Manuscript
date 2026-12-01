@@ -1,0 +1,35 @@
+example,EVA,locus,locus_type,illustration_class,quire,bifolium,Davis_hand,Currier,edition,left_context,right_context,begins_locus,ends_locus
+paragraph and circular band,aiin al y,f58v.27,P0,stars,8,2,3,A,ZL3b-n.txt,qokar s,qokchedy ? odaiin,0,0
+paragraph and circular band,aiin al y,f58v.27,P0,stars,8,2,3,A,IT2a-n.txt,qokar s,qokchedy qoekaly odaiin,0,0
+paragraph and circular band,aiin al y,f72r2.6,Cc,zodiac,11,1,4,,ZL3b-n.txt,chy d r,? chekaiin okedal,0,0
+paragraph and circular band,aiin al y,f72r2.6,Cc,zodiac,11,1,4,,IT2a-n.txt,chy d r,sho chekaiin ?,0,0
+herbal passages in different quires,chaiin chcthy ctho,f10r.4,P0,herbal,2,2,1,A,ZL3b-n.txt,sor,ckhy or aiin,0,0
+herbal passages in different quires,chaiin chcthy ctho,f10r.4,P0,herbal,2,2,1,A,IT2a-n.txt,sor,ckhy or aiin,0,0
+herbal passages in different quires,chaiin chcthy ctho,f44v.12,P0,herbal,6,4,1,A,ZL3b-n.txt,ychey teol,cthol,0,0
+herbal passages in different quires,chaiin chcthy ctho,f44v.12,P0,herbal,6,4,1,A,IT2a-n.txt,ychey teol,cthol,0,0
+"star-entry paragraphs, repeated last token",chedy qokeey qokeey,f103r.53,P0,stars,20,1,3,B,ZL3b-n.txt,qokaiin shdy qokeey,lchedy loty,0,0
+"star-entry paragraphs, repeated last token",chedy qokeey qokeey,f103r.53,P0,stars,20,1,3,B,IT2a-n.txt,qokaiin shdy qokeey,lchedy loty,0,0
+"star-entry paragraphs, repeated last token",chedy qokeey qokeey,f108v.46,P0,stars,20,6,3,B,ZL3b-n.txt,qokalor cheol keol,ral,0,0
+"star-entry paragraphs, repeated last token",chedy qokeey qokeey,f108v.46,P0,stars,20,6,3,B,IT2a-n.txt,or cheol keol,ral,0,0
+"star-entry paragraphs, repeated last token",chedy qokeey qokeey,f112v.16,P0,stars,20,5,3,B,ZL3b-n.txt,sheey qoteedy qokey,chdaly,0,0
+"star-entry paragraphs, repeated last token",chedy qokeey qokeey,f112v.16,P0,stars,20,5,3,B,IT2a-n.txt,sheey qoteedy qokey,chdaly,0,0
+bath and star-entry paragraphs,chey qol chedy,f81v.25,P0,biological,13,4,2,B,ZL3b-n.txt,y shchey ol,tchd oky,0,0
+bath and star-entry paragraphs,chey qol chedy,f81v.25,P0,biological,13,4,2,B,IT2a-n.txt,chedy yshchey ol,tchd oky,0,0
+bath and star-entry paragraphs,chey qol chedy,f82r.21,P0,biological,13,3,2,B,ZL3b-n.txt,lkedy salshey daiin,qokeey dal,0,0
+bath and star-entry paragraphs,chey qol chedy,f82r.21,P0,biological,13,3,2,B,IT2a-n.txt,lkedy rolshey daiin,qokeey dal,0,0
+bath and star-entry paragraphs,chey qol chedy,f104v.4,P0,stars,20,2,3,B,ZL3b-n.txt,qotol qotched chol,qoeeey qokeedy,0,0
+bath and star-entry paragraphs,chey qol chedy,f104v.4,P0,stars,20,2,3,B,IT2a-n.txt,qotol qotched chol,qoeeey qokeedy,0,0
+bath and star-entry paragraphs,chey qol chedy,f111v.32,P0,stars,20,6,3,B,ZL3b-n.txt,tain chkar alkar,okain chey l,0,0
+bath and star-entry paragraphs,chey qol chedy,f111v.32,P0,stars,20,6,3,B,IT2a-n.txt,tain chkar alkar,okain chey lcheey,0,0
+three copies in succession,chol chol chol,f8v.8,P0,herbal,1,1,1,A,ZL3b-n.txt,okcholksh ?,cthaiin dain,0,0
+three copies in succession,chol chol chol,f8v.8,P0,herbal,1,1,1,A,IT2a-n.txt,okchol ksh ?,cthaiin dain,0,0
+three copies in succession,chol chol chol,f47r.7,P0,herbal,6,2,1,A,ZL3b-n.txt,schesy kchor cthaiin,chor ?,0,0
+three copies in succession,chol chol chol,f47r.7,P0,herbal,6,2,1,A,IT2a-n.txt,schesy kchor cthaiin,chor ckhhy,0,0
+shared line opening,daiin cthor chol,f15v.12,P0,herbal,2,2,1,A,ZL3b-n.txt,,chor,1,0
+shared line opening,daiin cthor chol,f15v.12,P0,herbal,2,2,1,A,IT2a-n.txt,,chor,1,0
+shared line opening,daiin cthor chol,f19r.10,P0,herbal,3,3,1,A,ZL3b-n.txt,,ykchor chordy,1,0
+shared line opening,daiin cthor chol,f19r.10,P0,herbal,3,3,1,A,IT2a-n.txt,,ykchor chordy,1,0
+longest confirmed repeat,ol shedy qokedy qokeedy,f75v.47,P0,biological,13,1,2,B,ZL3b-n.txt,olshey qokain dar,qotar olshedy oldy,0,0
+longest confirmed repeat,ol shedy qokedy qokeedy,f75v.47,P0,biological,13,1,2,B,IT2a-n.txt,olshey qokain dar,qokar olshedy oldy,0,0
+longest confirmed repeat,ol shedy qokedy qokeedy,f84r.22,P0,biological,13,1,2,B,ZL3b-n.txt,qotchsdy ykeedy qokal,qokeedy chedy raiin,0,0
+longest confirmed repeat,ol shedy qokedy qokeedy,f84r.22,P0,biological,13,1,2,B,IT2a-n.txt,qotchsdy ykeedy qokal,qokeedy chedy raiin,0,0

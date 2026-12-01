@@ -1,0 +1,25 @@
+edition,unit,names,scope,duplicate_wheels,individually_possible,max_under_one_key,one_example
+ZL3b-n.txt,characters,usual nominatives,all,either,6,2,leo=del | taurus=sharam
+ZL3b-n.txt,characters,usual nominatives,all,both,4,2,leo=del | virgo=tchol
+ZL3b-n.txt,characters,usual nominatives,figure labels,either,5,2,leo=oky | taurus=sharam
+ZL3b-n.txt,characters,Sacrobosco verse,all,either,6,2,leo=del | taurus=sharam
+ZL3b-n.txt,characters,Sacrobosco verse,all,both,4,2,leo=del | virgo=tchol
+ZL3b-n.txt,characters,Sacrobosco verse,figure labels,either,5,2,leo=oky | taurus=sharam
+ZL3b-n.txt,bench units,usual nominatives,all,either,7,2,leo=chdy | taurus=okalam
+ZL3b-n.txt,bench units,usual nominatives,all,both,5,2,leo=chdy | libra=chotar
+ZL3b-n.txt,bench units,usual nominatives,figure labels,either,5,1,leo=oky
+ZL3b-n.txt,bench units,Sacrobosco verse,all,either,7,2,leo=chdy | taurus=okalam
+ZL3b-n.txt,bench units,Sacrobosco verse,all,both,5,2,leo=chdy | libra=chotar
+ZL3b-n.txt,bench units,Sacrobosco verse,figure labels,either,5,1,leo=oky
+IT2a-n.txt,characters,usual nominatives,all,either,6,2,leo=del | taurus=charam
+IT2a-n.txt,characters,usual nominatives,all,both,4,2,leo=yal | virgo=cheol
+IT2a-n.txt,characters,usual nominatives,figure labels,either,5,2,leo=oky | taurus=charam
+IT2a-n.txt,characters,Sacrobosco verse,all,either,6,2,leo=del | taurus=charam
+IT2a-n.txt,characters,Sacrobosco verse,all,both,4,2,leo=yal | virgo=cheol
+IT2a-n.txt,characters,Sacrobosco verse,figure labels,either,5,2,leo=oky | taurus=charam
+IT2a-n.txt,bench units,usual nominatives,all,either,7,2,leo=chdy | taurus=okalam
+IT2a-n.txt,bench units,usual nominatives,all,both,5,2,leo=aly | virgo=chotey
+IT2a-n.txt,bench units,usual nominatives,figure labels,either,5,1,leo=oky
+IT2a-n.txt,bench units,Sacrobosco verse,all,either,7,2,leo=chdy | taurus=okalam
+IT2a-n.txt,bench units,Sacrobosco verse,all,both,5,2,leo=aly | virgo=chotey
+IT2a-n.txt,bench units,Sacrobosco verse,figure labels,either,5,1,leo=oky

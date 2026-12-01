@@ -1,0 +1,13 @@
+edition,units,trial,replicates,score,mean,minimum,maximum,at_least_observed,histogram
+ZL3b-n.txt,characters,shuffled sign identities,499,2,1.996,1,3,496,1:3 2:495 3:1
+ZL3b-n.txt,characters,one inserted name per panel / usual nominatives,1,10,,,,,
+ZL3b-n.txt,characters,one inserted name per panel / Sacrobosco verse,1,10,,,,,
+ZL3b-n.txt,bench units,shuffled sign identities,499,2,2.016,1,3,498,1:1 2:489 3:9
+ZL3b-n.txt,bench units,one inserted name per panel / usual nominatives,1,10,,,,,
+ZL3b-n.txt,bench units,one inserted name per panel / Sacrobosco verse,1,10,,,,,
+IT2a-n.txt,characters,shuffled sign identities,499,2,2.006,1,3,498,1:1 2:494 3:4
+IT2a-n.txt,characters,one inserted name per panel / usual nominatives,1,10,,,,,
+IT2a-n.txt,characters,one inserted name per panel / Sacrobosco verse,1,10,,,,,
+IT2a-n.txt,bench units,shuffled sign identities,499,2,2.038,2,3,499,2:480 3:19
+IT2a-n.txt,bench units,one inserted name per panel / usual nominatives,1,10,,,,,
+IT2a-n.txt,bench units,one inserted name per panel / Sacrobosco verse,1,10,,,,,

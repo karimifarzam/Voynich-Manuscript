@@ -1,0 +1,38 @@
+from paths import BUILD, SCAN, FONT_DIR
+import pymupdf as f
+src=f.open(SCAN);pdf=f.open();p=pdf.new_page(width=790,height=680)
+ink=(.11,.15,.15);soft=(.27,.32,.33); linkc=(.1,.31,.41)
+def t(x,y,text,size=11,bold=False,col=ink):
+ p.insert_text((x,y),text,fontsize=size,fontname='hebo' if bold else 'helv',color=col)
+def crop(n,tw,th,box,dst):
+ b=src[n-1].rect;x0,y0,x1,y1=box
+ p.show_pdf_page(f.Rect(*dst),src,n-1,clip=f.Rect(x0/tw*b.width,y0/th*b.height,x1/tw*b.width,y1/th*b.height))
+def link(x,y,label,url):
+ t(x,y,label,10,col=linkc);p.insert_link({'kind':f.LINK_URI,'from':f.Rect(x,y-12,x+135,y+3),'uri':url})
+t(32,40,'Can the drawings predict a caption?',25,True)
+t(32,64,'Two raters scored unlabeled crops before seeing the captions. Enlargements below restore the original context.',12,col=soft)
+t(32,101,'A repeated caption on the same page',15,True)
+t(32,125,'Fragment 70',12,True);t(285,125,'Fragment 84',12,True);t(538,125,'Fragment 85 (control)',12,True)
+crop(175,575,800,(191,40,228,128),(35,133,246,250))
+crop(175,575,800,(259,243,368,315),(287,133,498,250))
+crop(175,575,800,(358,246,420,320),(540,133,751,250))
+t(32,272,'f99r.4     oky',12,True);t(285,272,'f99r.24     oky',12,True);t(538,272,'f99r.25     okeoly',12,True)
+t(32,292,'One tapered, segmented body.',11);t(285,292,'Multiple splayed strands.',11);t(538,292,'Multiple strands under a swollen top.',11)
+t(32,317,'Both raters scored the three-strand feature absent on 70 and present on 84 and 85.',12)
+p.draw_line((32,332),(755,332),color=(.77,.8,.79),width=.7)
+t(32,361,'The closest same-length neighbor of otoky',15,True)
+t(32,386,'Fragment 218 (control)',12,True);t(285,386,'Fragment 219',12,True);t(538,386,'Fragment 220 (control)',12,True)
+crop(181,639,800,(288,77,354,154),(35,395,246,492))
+crop(181,639,800,(345,80,450,181),(287,395,498,492))
+crop(181,639,800,(449,66,540,159),(540,395,751,492))
+t(32,514,'f102v2.7     okol / otol',12,True);t(285,514,'f102v2.8     otory',12,True);t(538,514,'f102v2.9     uncertain',12,True)
+t(32,540,'The earlier otoky examples suggested a spindle. Both raters instead saw a broad blade without a spindle',12)
+t(32,559,'at 219 and at both controls. The substitution may mark an unrelated word.',12)
+t(32,596,'Across all five examples in the exact-caption comparison, the three-feature agreement score was 0.722.',12)
+t(32,614,'The mean across 243 same-row control assignments was 0.750. The ratings give no reliable object definition.',12)
+p.draw_line((32,634),(755,634),color=(.77,.8,.79),width=.7)
+t(32,653,'Beinecke MS 408, Yale University Library. Source PDF, pp. 175 and 181.',10,col=soft)
+link(495,653,'Folio 99r at Yale','https://collections.library.yale.edu/catalog/2002046?child_oid=1006246')
+link(630,653,'Folio 102v at Yale','https://collections.library.yale.edu/catalog/2002046?child_oid=1006252')
+pdf.set_metadata({'title':'Can the drawings predict a caption?','subject':'Controlled blind scoring of Voynich manuscript plant illustrations'})
+pdf.save(str(BUILD / 'plant-test-plate.pdf'),garbage=4,deflate=True)

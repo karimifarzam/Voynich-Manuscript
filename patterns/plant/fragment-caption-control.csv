@@ -1,0 +1,2 @@
+retained_loci,distinct_types,panels,observed_max_shared_types_between_two_panels_on_distinct_leaves,pairs_at_max,replicates,null_maximum_distribution,one_sided_p
+129,123,15,2,f88r/f99v,50000,"[(0, 4), (1, 41493), (2, 8313), (3, 187), (4, 3)]",0.17007659846803064

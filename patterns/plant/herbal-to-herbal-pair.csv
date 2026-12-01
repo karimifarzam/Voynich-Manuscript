@@ -1,0 +1,5 @@
+edition,source,target,cosine,eligible_target_panels,rank,shared_within_line_bigrams,shared_words_all
+ZL3b-n.txt,f39r,f95r2,0.121656,6,4,0,chckhy chdy chedy cheol chol chor daiin eeedy kar okam ol or otal qokal shol y
+ZL3b-n.txt,f95r2,f39r,0.121656,20,13,0,chckhy chdy chedy cheol chol chor daiin eeedy kar okam ol or otal qokal shol y
+IT2a-n.txt,f39r,f95r2,0.110679,6,5,0,chckhy chdy chedy chol chor daiin eeedy kar okam ol or qokal shol tedy y
+IT2a-n.txt,f95r2,f39r,0.110679,20,14,0,chckhy chdy chedy chol chor daiin eeedy kar okam ol or qokal shol tedy y

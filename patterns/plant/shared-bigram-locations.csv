@@ -1,0 +1,5 @@
+edition,shared_bigram,paragraph_panels,herbal_panels,pharmaceutical_panels,all_panels
+ZL3b-n.txt,chol daiin,31,26,4,f1v f2v f3r f10r f10v f14v f15r f15v f19v f20v f21r f21v f24r f25v f28v f32v f35v f36v f37r f37v f47r f49v f51v f54r f56v f85r2 f89r2 f96r f100r f101r f102r1
+ZL3b-n.txt,qokol daiin,7,4,2,f3r f18v f22v f23v f89v1 f102r2 f104v
+IT2a-n.txt,chol daiin,32,27,3,f1v f2v f3r f10r f10v f14v f15r f15v f19v f20v f21r f21v f24r f25v f28v f32v f35v f36v f37r f37v f47r f49r f49v f51v f54r f56v f67r2 f85r2 f96r f100r f101r f102r1
+IT2a-n.txt,qokol daiin,8,5,2,f3r f18v f22v f23v f53v f89v1 f102r2 f104v

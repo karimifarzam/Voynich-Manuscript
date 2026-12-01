@@ -1,0 +1,4 @@
+edition,comma_spacing,panels,folios,labels,hits,permutations,null_mean_hits,one_sided_exact_p
+ZL3b-n.txt,split,15,6,164,13,4608,12.0,0.375
+ZL3b-n.txt,join,15,6,170,11,4608,11.0,0.65625
+IT2a-n.txt,as transcribed,15,6,171,11,4608,10.75,0.59375

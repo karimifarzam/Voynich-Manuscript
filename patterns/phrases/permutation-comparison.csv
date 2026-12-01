@@ -1,0 +1,5 @@
+edition,tokens_in_sequence,observed_repeated_types,null_repetitions,seed,null_mean,null_2.5pct,null_97.5pct,null_min,null_max,permutations_at_or_above_observed,one_sided_monte_carlo_p
+ZL3b-n.txt,3,131,199,408610,49.43,35,64,26,70,0,0.005
+ZL3b-n.txt,4,1,199,408610,0.42,0,2,0,3,71,0.36
+IT2a-n.txt,3,110,199,408610,46.29,34,58,32,62,0,0.005
+IT2a-n.txt,4,2,199,408610,0.39,0,2,0,3,12,0.065

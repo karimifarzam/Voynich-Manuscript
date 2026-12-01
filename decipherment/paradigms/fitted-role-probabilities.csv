@@ -1,0 +1,253 @@
+edition,training_quires,held_out_quires,endings,task,ending,outcome,training_observations,P_given_ending,pooled_P
+ZL3b-n.txt,odd,even,ey / ol / or,position,ey,end,52,0.04839,0.03886
+ZL3b-n.txt,odd,even,ey / ol / or,position,ey,inside,914,0.85172,0.83831
+ZL3b-n.txt,odd,even,ey / ol / or,position,ey,start,107,0.09989,0.12283
+ZL3b-n.txt,odd,even,ey / ol / or,position,ol,end,27,0.02912,0.03886
+ZL3b-n.txt,odd,even,ey / ol / or,position,ol,inside,804,0.86429,0.83831
+ZL3b-n.txt,odd,even,ey / ol / or,position,ol,start,99,0.10659,0.12283
+ZL3b-n.txt,odd,even,ey / ol / or,position,or,end,20,0.03601,0.03886
+ZL3b-n.txt,odd,even,ey / ol / or,position,or,inside,428,0.77076,0.83831
+ZL3b-n.txt,odd,even,ey / ol / or,position,or,start,108,0.19323,0.12283
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,ol,33,0.03786,0.02988
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,daiin,20,0.02304,0.0289
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,chol,8,0.00929,0.01951
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,or,14,0.01609,0.01556
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,chor,9,0.01038,0.01457
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,shedy,17,0.01949,0.01358
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,s,8,0.00923,0.0126
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,aiin,11,0.01263,0.01161
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ey,OTHER,750,0.86199,0.85379
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,ol,17,0.02271,0.02988
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,daiin,25,0.03324,0.0289
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,chol,24,0.03183,0.01951
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,or,9,0.01202,0.01556
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,chor,10,0.01333,0.01457
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,shedy,8,0.01068,0.01358
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,s,11,0.01463,0.0126
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,aiin,7,0.00935,0.01161
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,ol,OTHER,640,0.85221,0.85379
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,ol,10,0.02516,0.02988
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,daiin,13,0.03251,0.0289
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,chol,7,0.01758,0.01951
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,or,8,0.01996,0.01556
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,chor,10,0.02486,0.01457
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,shedy,2,0.00518,0.01358
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,s,6,0.01499,0.0126
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,aiin,5,0.01251,0.01161
+ZL3b-n.txt,odd,even,ey / ol / or,previous token,or,OTHER,338,0.84725,0.85379
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,daiin,29,0.0335,0.05174
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,chol,5,0.0059,0.0221
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,ol,8,0.00926,0.01676
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,qokain,29,0.03317,0.01579
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,s,11,0.01267,0.01579
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,or,10,0.01151,0.01287
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,qokeey,18,0.02061,0.01142
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,chor,3,0.00351,0.00996
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ey,OTHER,757,0.86987,0.84358
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,daiin,61,0.07813,0.05174
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,chol,31,0.03967,0.0221
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,ol,16,0.02053,0.01676
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,qokain,2,0.00271,0.01579
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,s,14,0.01797,0.01579
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,or,8,0.01031,0.01287
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,qokeey,4,0.00521,0.01142
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,chor,9,0.01155,0.00996
+ZL3b-n.txt,odd,even,ey / ol / or,following token,ol,OTHER,633,0.81393,0.84358
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,daiin,16,0.03965,0.05174
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,chol,9,0.02217,0.0221
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,ol,10,0.02448,0.01676
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,qokain,1,0.00272,0.01579
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,s,7,0.01721,0.01579
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,or,8,0.01957,0.01287
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,qokeey,1,0.00264,0.01142
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,chor,8,0.01952,0.00996
+ZL3b-n.txt,odd,even,ey / ol / or,following token,or,OTHER,346,0.85205,0.84358
+ZL3b-n.txt,even,odd,dy / ey / ol,position,dy,end,101,0.06884,0.05045
+ZL3b-n.txt,even,odd,dy / ey / ol,position,dy,inside,1294,0.88326,0.88069
+ZL3b-n.txt,even,odd,dy / ey / ol,position,dy,start,70,0.0479,0.06885
+ZL3b-n.txt,even,odd,dy / ey / ol,position,ey,end,49,0.04166,0.05045
+ZL3b-n.txt,even,odd,dy / ey / ol,position,ey,inside,1043,0.88537,0.88069
+ZL3b-n.txt,even,odd,dy / ey / ol,position,ey,start,86,0.07298,0.06885
+ZL3b-n.txt,even,odd,dy / ey / ol,position,ol,end,14,0.02308,0.05045
+ZL3b-n.txt,even,odd,dy / ey / ol,position,ol,inside,534,0.86706,0.88069
+ZL3b-n.txt,even,odd,dy / ey / ol,position,ol,start,68,0.10986,0.06885
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,aiin,19,0.01526,0.02109
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,daiin,19,0.01525,0.02001
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,chedy,27,0.02162,0.01965
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,l,20,0.01603,0.01604
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,qokeedy,24,0.01921,0.01568
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,qokeey,12,0.00965,0.01568
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,chol,13,0.01044,0.01388
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,shedy,20,0.01601,0.0128
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,dy,OTHER,1094,0.87653,0.86515
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,aiin,29,0.02843,0.02109
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,daiin,24,0.02355,0.02001
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,chedy,24,0.02355,0.01965
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,l,20,0.01962,0.01604
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,qokeedy,14,0.01377,0.01568
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,qokeey,26,0.02546,0.01568
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,chol,5,0.00498,0.01388
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,shedy,14,0.01375,0.0128
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ey,OTHER,862,0.8469,0.86515
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,aiin,10,0.0199,0.02109
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,daiin,12,0.0238,0.02001
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,chedy,3,0.00618,0.01965
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,l,4,0.00808,0.01604
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,qokeedy,5,0.01003,0.01568
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,qokeey,5,0.01003,0.01568
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,chol,20,0.03936,0.01388
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,shedy,1,0.00216,0.0128
+ZL3b-n.txt,even,odd,dy / ey / ol,previous token,ol,OTHER,443,0.88047,0.86515
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,qokeey,34,0.02726,0.0271
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,qokeedy,41,0.03283,0.02531
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,daiin,18,0.01449,0.02316
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,qokaiin,25,0.02003,0.01669
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,qokain,15,0.01205,0.01598
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,chedy,20,0.01603,0.01418
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,chol,6,0.00485,0.01131
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,qokedy,21,0.0168,0.01095
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,dy,OTHER,1067,0.85565,0.85532
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,qokeey,37,0.03638,0.0271
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,qokeedy,22,0.0217,0.02531
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,daiin,20,0.01973,0.02316
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,qokaiin,17,0.01675,0.01669
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,qokain,23,0.02261,0.01598
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,chedy,9,0.00891,0.01418
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,chol,8,0.00791,0.01131
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,qokedy,8,0.00791,0.01095
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ey,OTHER,871,0.85811,0.85532
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,qokeey,4,0.008,0.0271
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,qokeedy,7,0.01367,0.02531
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,daiin,26,0.04969,0.02316
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,qokaiin,4,0.00784,0.01669
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,qokain,6,0.01163,0.01598
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,chedy,10,0.01919,0.01418
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,chol,17,0.03243,0.01131
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,qokedy,1,0.00206,0.01095
+ZL3b-n.txt,even,odd,dy / ey / ol,following token,ol,OTHER,444,0.85549,0.85532
+IT2a-n.txt,odd,even,ey / ol / or,position,ey,end,53,0.04867,0.03732
+IT2a-n.txt,odd,even,ey / ol / or,position,ey,inside,918,0.84446,0.8352
+IT2a-n.txt,odd,even,ey / ol / or,position,ey,start,116,0.10687,0.12749
+IT2a-n.txt,odd,even,ey / ol / or,position,ol,end,27,0.0282,0.03732
+IT2a-n.txt,odd,even,ey / ol / or,position,ol,inside,828,0.86227,0.8352
+IT2a-n.txt,odd,even,ey / ol / or,position,ol,start,105,0.10952,0.12749
+IT2a-n.txt,odd,even,ey / ol / or,position,or,end,18,0.03055,0.03732
+IT2a-n.txt,odd,even,ey / ol / or,position,or,inside,458,0.77576,0.8352
+IT2a-n.txt,odd,even,ey / ol / or,position,or,start,115,0.19369,0.12749
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,daiin,23,0.02585,0.02715
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,ol,30,0.03365,0.02715
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,chol,10,0.01131,0.01913
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,chor,10,0.01127,0.01488
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,or,13,0.0146,0.01393
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,shedy,16,0.01793,0.01299
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,sol,12,0.01346,0.0111
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,chey,15,0.0168,0.01063
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ey,OTHER,761,0.85513,0.86305
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,daiin,23,0.02909,0.02715
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,ol,18,0.02283,0.02715
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,chol,24,0.03027,0.01913
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,chor,10,0.01268,0.01488
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,or,9,0.01142,0.01393
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,shedy,9,0.01141,0.01299
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,sol,9,0.01139,0.0111
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,chey,5,0.00637,0.01063
+IT2a-n.txt,odd,even,ey / ol / or,previous token,ol,OTHER,683,0.86454,0.86305
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,daiin,11,0.02544,0.02715
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,ol,9,0.0209,0.02715
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,chol,6,0.01395,0.01913
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,chor,11,0.02521,0.01488
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,or,7,0.01613,0.01393
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,shedy,2,0.00477,0.01299
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,sol,2,0.00474,0.0111
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,chey,2,0.00473,0.01063
+IT2a-n.txt,odd,even,ey / ol / or,previous token,or,OTHER,383,0.88414,0.86305
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,daiin,27,0.03014,0.04955
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,chol,5,0.00568,0.02005
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,ol,9,0.01004,0.01544
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,qokain,27,0.02983,0.01406
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,or,8,0.0089,0.01129
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,qokaiin,20,0.0221,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,qokeey,18,0.0199,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,s,7,0.0078,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,ey,OTHER,780,0.86563,0.85711
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,daiin,64,0.07844,0.04955
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,chol,30,0.03674,0.02005
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,ol,12,0.01477,0.01544
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,qokain,2,0.00257,0.01406
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,or,8,0.00985,0.01129
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,qokaiin,3,0.00376,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,qokeey,4,0.00498,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,s,10,0.01229,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,ol,OTHER,680,0.83661,0.85711
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,daiin,16,0.03572,0.04955
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,chol,8,0.01778,0.02005
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,ol,12,0.02641,0.01544
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,qokain,1,0.00242,0.01406
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,or,8,0.01763,0.01129
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,qokaiin,0,0.00019,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,qokeey,1,0.00237,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,s,6,0.01326,0.01083
+IT2a-n.txt,odd,even,ey / ol / or,following token,or,OTHER,399,0.88422,0.85711
+IT2a-n.txt,even,odd,dy / ey / ol,position,dy,end,100,0.06972,0.04914
+IT2a-n.txt,even,odd,dy / ey / ol,position,dy,inside,1263,0.88195,0.87616
+IT2a-n.txt,even,odd,dy / ey / ol,position,dy,start,69,0.04833,0.0747
+IT2a-n.txt,even,odd,dy / ey / ol,position,ey,end,46,0.03837,0.04914
+IT2a-n.txt,even,odd,dy / ey / ol,position,ey,inside,1058,0.8809,0.87616
+IT2a-n.txt,even,odd,dy / ey / ol,position,ey,start,97,0.08073,0.0747
+IT2a-n.txt,even,odd,dy / ey / ol,position,ol,end,15,0.02332,0.04914
+IT2a-n.txt,even,odd,dy / ey / ol,position,ol,inside,558,0.85607,0.87616
+IT2a-n.txt,even,odd,dy / ey / ol,position,ol,start,79,0.1206,0.0747
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,chedy,26,0.02076,0.01946
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,daiin,17,0.01361,0.01911
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,aiin,16,0.01282,0.01876
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,qokeey,12,0.00963,0.01666
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,chol,13,0.01041,0.0142
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,qokeedy,22,0.01755,0.0142
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,shedy,20,0.01595,0.0128
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,chey,6,0.00483,0.01105
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,dy,OTHER,1120,0.89444,0.87375
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,chedy,25,0.02366,0.01946
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,daiin,24,0.02272,0.01911
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,aiin,29,0.02742,0.01876
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,qokeey,27,0.02553,0.01666
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,chol,9,0.00857,0.0142
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,qokeedy,13,0.01234,0.0142
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,shedy,14,0.01327,0.0128
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,chey,21,0.01984,0.01105
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ey,OTHER,893,0.84665,0.87375
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,chedy,4,0.00758,0.01946
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,daiin,13,0.024,0.01911
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,aiin,8,0.01487,0.01876
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,qokeey,8,0.01484,0.01666
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,chol,18,0.03305,0.0142
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,qokeedy,5,0.00933,0.0142
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,shedy,2,0.00384,0.0128
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,chey,4,0.00746,0.01105
+IT2a-n.txt,even,odd,dy / ey / ol,previous token,ol,OTHER,478,0.88502,0.87375
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,qokeey,33,0.02648,0.02646
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,qokeedy,37,0.02966,0.02366
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,daiin,19,0.0153,0.02295
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,qokain,16,0.01287,0.017
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,qokaiin,26,0.02084,0.0163
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,chedy,21,0.01683,0.01384
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,qokedy,23,0.01841,0.01139
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,chol,7,0.00565,0.01104
+IT2a-n.txt,even,odd,dy / ey / ol,following token,dy,OTHER,1064,0.85395,0.85737
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,qokeey,37,0.03511,0.02646
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,qokeedy,23,0.02188,0.02366
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,daiin,20,0.01904,0.02295
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,qokain,26,0.02466,0.017
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,qokaiin,16,0.01522,0.0163
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,chedy,8,0.00765,0.01384
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,qokedy,8,0.00763,0.01139
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,chol,10,0.00952,0.01104
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ey,OTHER,904,0.8593,0.85737
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,qokeey,5,0.00932,0.02646
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,qokeedy,7,0.01286,0.02366
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,daiin,26,0.04684,0.02295
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,qokain,6,0.01098,0.017
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,qokaiin,4,0.00739,0.0163
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,chedy,10,0.01809,0.01384
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,qokedy,1,0.00195,0.01139
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,chol,14,0.0252,0.01104
+IT2a-n.txt,even,odd,dy / ey / ol,following token,ol,OTHER,478,0.86737,0.85737

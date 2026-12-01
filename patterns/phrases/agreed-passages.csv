@@ -1,0 +1,85 @@
+length,EVA,confirmed_loci,distinct_leaf_units,distinct_quires,distinct_bifolia,illustration_classes,same_loci_both_editions
+3,aiin al y,2,2,2,2,stars | zodiac,f58v.27 | f72r2.6
+3,aiin okal otal,2,2,2,2,herbal | stars,f33r.5 | f58r.18
+3,aiin oteey qokaiin,2,2,2,2,biological | stars,f82r.26 | f113r.9
+3,chaiin chcthy ctho,2,2,2,2,herbal,f10r.4 | f44v.12
+3,chedy okain chey,2,2,2,2,biological | stars,f84r.15 | f111v.32
+3,chedy qokain chckhy,2,2,1,2,biological | text only,f76r.23 | f80v.41
+3,chedy qokain checthy,2,2,1,2,biological,f80r.44 | f83r.16
+3,chedy qokeey qokeey,3,3,1,3,stars,f103r.53 | f108v.46 | f112v.16
+3,cheedy qokeedy otedy,2,2,2,2,biological | stars,f81r.15 | f108r.38
+3,cheey chey qokeey,2,2,1,2,stars,f103r.50 | f108r.15
+3,cheey daiin shey,2,2,1,2,biological,f80v.20 | f82r.1
+3,chey ol aiin,2,2,1,2,stars,f106v.33 | f114v.16
+3,chey qokeedy qokedy,2,2,1,2,stars,f105r.8 | f108v.38
+3,chey qokeey okeey,2,2,1,1,stars,f103r.50 | f116r.17
+3,chey qol chedy,4,4,2,4,biological | stars,f81v.25 | f82r.21 | f104v.4 | f111v.32
+3,cho s chol,2,2,2,2,herbal,f6r.7 | f93r.6
+3,choky chol dam,2,2,2,2,herbal | stars,f44r.10 | f114v.16
+3,chol chol chol,2,2,2,2,herbal,f8v.8 | f47r.7
+3,chol chol kor,2,2,2,2,herbal | text only,f1r.15 | f29v.3
+3,chol chy chaiin,2,2,2,2,herbal,f4r.3 | f47r.3
+3,chol daiin chkaiin,2,2,2,2,herbal,f21r.12 | f28v.5
+3,chol daiin cthy,2,2,2,2,herbal,f3r.3 | f15v.11
+3,chor chol daiin,2,2,2,2,herbal,f21r.12 | f32v.10
+3,cthor chol chor,2,2,1,2,herbal,f9v.2 | f15v.12
+3,daiin chey lchedy,2,2,1,1,biological | text only,f76r.42 | f83r.3
+3,daiin cthor chol,2,2,2,2,herbal,f15v.12 | f19r.10
+3,dain dy daiin,2,2,1,2,biological,f81v.4 | f84v.11
+3,dar ar al,2,2,2,2,herbal | stars,f39r.7 | f115r.8
+3,dar okal dal,2,2,2,2,biological | pharmaceutical,f78v.5 | f89v2.16
+3,dar shey cthar,2,2,1,1,herbal | text only,f1r.23 | f8v.7
+3,okal dal olchedy,2,2,1,2,biological,f75v.3 | f78v.5
+3,okedy okedy qokedy,2,2,2,2,biological | herbal,f31r.10 | f84v.14
+3,okeeor cheey okeey,2,2,2,2,pharmaceutical | zodiac,f72v2.1 | f102v2.36
+3,ol aiin chedy,2,2,2,2,biological | stars,f78r.38 | f104v.25
+3,ol chedy qol,2,2,1,1,biological,f75v.44 | f84v.16
+3,ol cheedy qokeedy,2,2,1,2,biological,f81r.15 | f83v.24
+3,ol cheey daiin,2,2,1,2,biological,f80v.20 | f84v.11
+3,ol s aiin,4,4,4,4,biological | herbal | text only,f55v.10 | f78r.37 | f85r1.13 | f94v.9
+3,ol s al,2,2,2,2,biological | pharmaceutical,f80r.51 | f101r.8
+3,ol shedy qokedy,4,3,1,2,biological,f75v.47 | f81v.18 | f84r.22 | f84v.16
+3,ol shedy qokeey,2,2,1,2,biological | text only,f76r.56 | f84v.36
+3,or aiin cheol,2,2,2,2,pharmaceutical | stars,f101r.5 | f112r.20
+3,or aiin chody,2,2,2,2,herbal | text only,f55r.2 | f86v5.32
+3,or aiin okaiin,2,2,2,2,herbal,f39v.5 | f55v.9
+3,or aiin ol,3,2,2,2,biological | cosmological | text only,f79r.13 | f86v4.7 | f86v6.7
+3,or aiin otaiin,2,2,2,2,herbal | stars,f33r.5 | f113v.43
+3,or or aiin,2,2,2,2,biological | cosmological,f79v.39 | f85r2.2
+3,otedy qokedy qokedy,2,2,2,2,biological | stars,f78r.7 | f108r.31
+3,otedy shedy qokeedy,2,2,1,2,biological,f78v.7 | f84r.37
+3,qokaiin chedy qokeedy,2,2,2,2,biological | stars,f83r.6 | f107v.35
+3,qokain ol chedy,2,2,1,1,biological,f75v.44 | f84v.34
+3,qokain olshey qokain,2,2,1,2,biological,f75v.47 | f80v.31
+3,qokal otal otam,2,2,1,2,stars,f106v.12 | f107r.41
+3,qokal shedy qokedy,2,2,1,2,biological,f77v.36 | f83r.23
+3,qokar shedy qokain,2,2,1,1,biological | text only,f76r.29 | f83v.26
+3,qokedy lchedy qokedy,2,2,2,2,biological | stars,f77v.36 | f106r.10
+3,qokedy qokedy qokedy,2,2,1,2,biological,f75r.13 | f79v.19
+3,qokedy qokeedy qokedy,2,2,1,2,biological | text only,f76r.52 | f84r.15
+3,qokedy qokeedy qokeedy,2,2,2,2,biological | stars,f84r.22 | f108r.48
+3,qokeedy qokar ol,2,2,1,1,biological,f79v.40 | f80r.16
+3,qokeedy qokeedy chedy,2,2,2,2,biological | stars,f84r.22 | f108v.52
+3,qoky dar al,2,2,2,2,stars,f58r.32 | f116r.15
+3,qoky shedy qokaiin,2,2,2,2,biological | stars,f82v.29 | f103v.6
+3,qol chedy qokeey,2,2,1,2,biological,f81r.20 | f82r.21
+3,qol chedy qol,2,2,1,2,biological,f75v.44 | f78v.11
+3,qol cheey chey,2,2,2,2,biological | stars,f79r.14 | f103r.50
+3,qol shedy ol,2,2,1,2,biological | text only,f76r.53 | f84r.23
+3,r ol dain,2,2,2,2,biological | stars,f80r.24 | f111v.18
+3,saiin or aiin,2,2,2,2,herbal | stars,f39v.3 | f112v.18
+3,shedy qokaiin chedy,2,2,1,2,stars,f103v.6 | f107v.35
+3,shedy qokedy qokeedy,3,2,1,1,biological,f75v.47 | f84r.15 | f84r.22
+3,shedy qokedy shedy,2,2,1,2,biological,f83v.2 | f84v.28
+3,shedy qokeedy qokedy,2,2,1,2,biological,f77r.21 | f78v.7
+3,shedy qol shedy,2,2,1,2,biological,f78r.40 | f80r.35
+3,shedy qotain oteedy,2,2,2,2,biological | stars,f79r.41 | f108v.30
+3,sheedy qokedy chedy,3,3,1,3,biological | text only,f76r.23 | f77v.9 | f84r.39
+3,sheey qokol cheol,2,2,2,2,pharmaceutical | text only,f86v6.9 | f89v1.6
+3,shey qokain chedy,2,2,2,2,biological | stars,f75r.22 | f111v.39
+3,shey qokar shedy,2,2,1,2,biological,f79r.25 | f83v.26
+3,sho cthy daiin,2,2,1,1,herbal,f20v.7 | f21v.5
+3,shy qokal chdy,2,2,2,2,cosmological | herbal,f40r.3 | f70r2.12
+3,ykeey okeey cheor,2,2,2,2,biological | herbal,f17v.20 | f79r.31
+3,yty dy dy,2,2,2,2,cosmological | herbal,f10r.3 | f68v3.5
+4,ol shedy qokedy qokeedy,2,2,1,1,biological,f75v.47 | f84r.22

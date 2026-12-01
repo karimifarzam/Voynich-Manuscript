@@ -1,0 +1,74 @@
+Could a diplomatic sign's Latin value transfer to Voynich word openings?
+
+The 4o-like graphic proposed for comparison has been associated with QUA
+and with Q in two different historical keys. For this numerical test, assume
+that written word boundaries correspond and that a word-initial EVA qo always
+encodes that particular Latin opening. Count all lowercase-equivalent Latin
+words beginning qua-, including qua itself, and then all words beginning q-,
+including the qua- words. The latter test gives the Q proposal more latitude.
+The Q test treats the entire 4o-like sign as a single cipher unit; treating the
+EVA q and o as separately meaningful would be a different model. Visual
+similarity alone cannot identify a sign, its segmentation or its reading.
+
+Controls were chosen on date and subject, before inspecting these counts.
+1. Leon Battista Alberti, De pictura, conventionally dated 1435, the original
+   Latin prose treatise on painting. All 63 numbered sections in the three
+   books are included. The separate dedication, headings and navigation are
+   excluded. The Latin Wikisource transcription follows Cecil Grayson's edition,
+   Opere volgari, volume III (Laterza, Bari, 1973).
+   https://la.wikisource.org/wiki/De_pictura
+   https://la.wikisource.org/wiki/De_pictura/Liber_I
+   https://la.wikisource.org/wiki/De_pictura/Liber_II
+   https://la.wikisource.org/wiki/De_pictura/Liber_III
+2. Peter of Eboli, De balneis Puteolanis, the southern Italian work about
+   therapeutic baths around Pozzuoli. This is earlier verse, generally dated
+   to the early thirteenth century. It was selected for its subject. We use
+   the Latin text as represented in Michael Hanly's 1996 Traditio edition
+   (the ALIM digital transcription's prologue plus 33 pieces). Other witnesses
+   and editions differ. Rubrics, line numbers and the website interface are
+   excluded. Letters expanded in editorial brackets are retained. We preserve
+   the source spellings, so medieval que is not automatically changed to quae.
+   http://www.alim.dfll.univr.it/alim/letteratura.nsf/430c876ec415252ec12569950039071a/203addc7a0b0e680c1257016005f62b4!OpenDocument
+   https://doi.org/10.1017/S0362152900013428
+   https://www.arlima.net/mp/pietro_da_eboli/de_balneis_puteolanis.html
+
+Counts
+ZL yields 5,093 qo-initial tokens in 33,941 clean paragraph tokens (15.01%).
+The Takahashi edition yields 5,189/34,411 (15.08%). Closing doubtful word
+gaps increases ZL's estimate to 15.99%. Frequencies vary widely across the
+codex; they include 9.06% in ZL herbal and 24.54% in pools-and-figures. In
+the small astronomical paragraph subset, the estimate is 17/271, or 6.27%.
+There is no paragraph text in the IVTFF zodiac category, hence its blank rate.
+
+Alberti has 482/14,763 qua-initial words (3.26%) and 1,121/14,763 q-initial
+words (7.59%). Its three books have q- rates from 6.80% to 8.66%. Peter has
+32/2,551 qua-initial words (1.25%) and 135/2,551 q-initial words (5.29%).
+The inequality is informative even if some plaintext q-/qua- occurrences
+receive *other* cipher forms: that allowance can only lower the expected
+fraction spelled qo. The converse allowance, that qo has additional values,
+could raise it, but would abandon the simple fixed reading.
+
+Inference
+At the manuscript-wide average, literal QUA would need about 4.6 times as
+many qua-initial words as Alberti uses. Literal Q would need about twice as
+many q-initial words as occur there. With different subjects, registers,
+word divisions, spelling habits, homography, nulls or a different cipher unit,
+these comparisons can change. Some manuscript subsections have frequencies
+near a control's. These two works cannot characterize every form of Italian
+Latin. No population p-value or universal rejection of Latin is warranted.
+The form could have been borrowed while the assigned value changed; indeed,
+the two proposed key entries already represent different assignments.
+
+Reproduction
+Run "python test_transfer.py --output results --latin-cache downloaded-html".
+Python 3.10+ and lxml are required. The IVTFF helper in ../../corpus/analyze.py
+retrieves both source editions, byte-checks them and counts only wholly plain
+tokens in paragraph loci. To use local IVTFF files add "--inputs directory".
+The script reads each work in canonical order, checks the SHA-256 digest of
+its normalized stream, and records all 97 control-section counts and individual
+source URLs. The digest covers words lowercased and joined by single ASCII
+spaces. The Latin is processed separately from the Voynich transliteration.
+
+prefix-counts.csv gives primary and sensitivity counts. latin-sections.csv
+lets the reader inspect how each Latin text contributes, including per-unit
+hashes, and follow the exact textual source.

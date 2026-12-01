@@ -1,0 +1,102 @@
+REPEATED PASSAGES AND LINE OPENINGS
+
+What repeats on another leaf?
+We searched contiguous sequences within every transcribed locus, including
+paragraph text, captions, bands and radii, comparing Zandbergen–Landini (ZL3b)
+and Takahashi (IT2a) separately. The 227 ZL panels include all 102 surviving
+numbered leaves. Both sides of a leaf share an ID. The entire f85/86 foldout
+is one comparison unit so that an overlap on the Rosettes sheet cannot count
+as two leaves. Each retained unit is an unannotated lowercase EVA token.
+Alternative readings, special glyphs, ligature annotations, unreadable signs
+and interior drawing breaks interrupt a sequence. This conservative drawing
+rule differs from simply treating an interrupted written line as continuous.
+The transcription's clear and doubtful word spaces both separate tokens. A
+phrase never crosses from one numbered text location to another. These rules
+lose phrases interrupted by line breaks or ambiguous glyphs.
+
+The longest cross-leaf sequence in each edition has four tokens. Both record
+"ol shedy qokedy qokeedy" on f75v.47 and f84r.22. Each lies inside a paragraph
+line in the figures-and-baths section, and the context changes. The two leaves
+are conjugate halves of quire 13's first bifolium. Takahashi alone also has
+"shedy qol shedy qokaiin" at f78r.40 and f80r.35. No five-token sequence
+recurs on different leaves under these rules. Distinct types of length three
+number 131 in ZL and 110 in IT. The agreement criterion is the same sequence
+at the SAME loci on different leaves in BOTH editions. Eighty-three triples
+meet it, including 74 that recur on different bifolia, 45 in different quires
+and 43 in different illustration classes. The group counts overlap.
+
+Reading neighbouring words
+- "daiin cthor chol" starts f15v.12 and f19r.10. The first line continues
+  with "chor" and ends. The second continues with "ykchor chordy". These are
+  herbal paragraphs in different quires. A recurring descriptive construction
+  is one possible explanation. No property, ingredient, instruction or plant
+  name can be assigned to it.
+- "chey qol chedy" occurs in two baths-section paragraphs (f81v.25, f82r.21)
+  and two star-entry paragraphs (f104v.4, f111v.32). All four are on different
+  bifolia. This makes an expression confined to labels naming a single bath
+  illustration difficult to sustain. It could belong to shared vocabulary,
+  a grammatical construction, copying practice or a generation rule.
+- "chedy qokeey qokeey" recurs inside paragraph lines on three different
+  bifolia of quire 20 (f103r.53, f108v.46, f112v.16). A fixed wording, a
+  repetitive copying procedure or a local encoding constraint would give a
+  similar result. The star-marked layout permits an interpretation involving
+  repeated entries; none of these words has an established meaning.
+- "chaiin chcthy ctho" is shared by f10r.4 and f44v.12, both herbal.
+  "aiin al y" bridges the paragraph f58v.27 and the circular zodiac inscription
+  f72r2.6. It shows that a short sequence can recur across layouts. Short and
+  common forms, especially a single-glyph token such as y, count under the rule.
+
+Control for short repeated passages
+In each of 199 shuffles per edition, we randomised only the interior token
+order in each uninterrupted run, holding the run's first and last tokens,
+length, complete vocabulary, locus, leaf, section and hand fixed. Runs of
+three tokens or fewer cannot change, making the control conservative there.
+The statistic counts different triples or quadruples occurring on at least
+two different leaf units anywhere in the codex. ZL had 131 repeated triples,
+compared with mean 49.43 (range 26–70); IT had 110, versus 46.29 (32–62).
+Monte Carlo p = 0.005 in each edition; this is the minimum attainable value
+with 199 shuffles. ZL's single four-token repeat has p = 0.36; IT's two,
+p = 0.065. Frequent words and section-specific vocabulary alone in that
+line-internal shuffle do not explain the triple count. Ordinary adjacent-
+word preferences, fixed expression, encipherment and nonsemantic mechanisms
+all remain viable. These are two readings of one manuscript.
+
+Line-opening frames
+A second test examines the first three tokens in the 2,770 paragraph loci
+where both editions agree on all three. A frame takes the form A [one word] C.
+It must occur on at least three different leaf units and have at least two
+different middle forms. Seven frames qualify. The most widespread, "daiin
+[...] chol", begins six lines and has five middle forms. To account for seeking
+the strongest example, we shuffled third-position tokens among eligible lines
+in the same illustration class, Currier group and Davis hand, retaining the
+first and middle tokens. In the 199 permutations the most widespread frame
+spanned three to seven different leaves. Twenty-one permutations yielded a
+frame spanning at least six (Monte Carlo p = 0.11). Seven qualifying frames
+in total is also ordinary under this control (mean 7.73, p = 0.705). This
+particular gap pattern has weaker evidence than adjacent triples collectively.
+
+Files
+passage-lengths.csv gives counts in each edition, beginning with bigrams.
+agreed-passages.csv indexes all corroborated cross-leaf triples and quadruples.
+paired-excerpts.csv provides position and up to three neighbouring tokens each
+side for seven illustrative sequences, including both editions independently.
+A question mark in the context marks an editorial exclusion/drawing boundary.
+permutation-comparison.csv gives the adjacent-sequence null distributions.
+line-opening-frames.csv and line-opening-null.csv show the frame examples
+and their selection-adjusted check.
+
+To reproduce, use Python 3.10+ with the supplied directory structure. From
+this folder run "python repeated_passages.py --output results". Add
+"--inputs source_directory" for offline use with copies of the two original
+files. The companion corpus/analyze.py verifies the source SHA-256 digests.
+Transcription catalogue: https://www.voynich.nu/transcr.html
+Format reference: https://www.voynich.nu/software/ivtt/IVTFF_format.pdf
+Yale digital manuscript: https://collections.library.yale.edu/catalog/2002046
+
+Spacing sensitivity
+doubtful-spaces.csv reruns the seven example lookups after joining across all
+ZL doubtful spaces. The shared quadruple and both herbal "daiin cthor chol"
+openings survive. "chey qol chedy" survives on three of its four leaves in
+both sections (f81v.25 drops out). "chaiin chcthy ctho" at f10r.4 depends
+on accepting a doubtful space after ctho, so the cross-leaf pairing disappears.
+This is one reason to prefer the other examples as leads.

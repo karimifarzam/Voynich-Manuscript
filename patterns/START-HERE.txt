@@ -1,0 +1,27 @@
+PAIRED READINGS OF THE VOYNICH MANUSCRIPT
+
+Read paired-readings.pdf in the top folder. Its eight sections use all 227
+transcribed panels for the global phrase search and explicitly selected pages
+for close comparisons. Four further pages illustrate the roots and the pools.
+historical-comparanda.csv lists 15 documentary and research records for the
+glyph and visual searches. The evidence is exploratory. Independent editions
+let us check readings of one medieval manuscript.
+
+Browse the patterns subfolders for the supporting tables and scripts.
+  plant      The two captions, nine repeated drawings and control pairings.
+  phrases    All agreed recurring three- and four-token passages with loci.
+  pools      Tests of both physical joins against the other leaf pairings.
+  entries    Margin-star alternation and recurring entry openings.
+  labels     Rare forms shared among different illustration sections.
+  zodiac     Corresponding halves of signs and the Gemini/Cancer difference.
+  signs      Circle versus marginal lists, and positions of EVA y and q.
+  transfer   Two period cipher values compared with real Latin controls.
+
+Each subfolder contains methods and execution instructions. Keep the top-level
+corpus folder alongside patterns. Several scripts import its IVTFF reader.
+The Latin transfer program also requires lxml. Find the two checksum-verified
+EVA editions at https://www.voynich.nu/transcr.html or in the pinned backup
+listed in corpus/README.txt. Sources and available access formats are recorded
+in the PDF and within each study. The linked scan and Yale inventory use
+different page-numbering conventions. Folio references specify the leaf/panel
+and the dot suffix specifies an IVTFF text locus.

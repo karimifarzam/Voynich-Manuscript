@@ -1,0 +1,3 @@
+# Verified with Python 3.12. See research/REPRODUCING.md for optional rendering.
+numpy==2.3.5
+lxml==6.1.1

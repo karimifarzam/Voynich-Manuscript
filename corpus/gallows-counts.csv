@@ -1,0 +1,5 @@
+edition,subset,panels,loci,clean_tokens,kch,tch,pch,fch,ckhch,cthch,cphch,cfhch,pedestalled_examples
+ZL3b-n.txt,Q20,23,1084,10684,283,217,307,52,0,0,0,0,
+ZL3b-n.txt,all paragraph loci,207,4130,34189,944,895,688,167,1,0,1,0,f36v.5 cphchar | f84r.34 shckhchy
+IT2a-n.txt,Q20,23,1083,10673,290,216,314,56,0,0,0,0,
+IT2a-n.txt,all paragraph loci,206,4118,34411,1000,928,703,180,3,2,1,0,f36v.5 cphchar | f39r.6 shockhchy | f57r.8 ckhchdy | f84r.34 shckhchy | f90v1.2 cthchy | f102r2.11 cthchy

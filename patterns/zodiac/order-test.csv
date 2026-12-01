@@ -1,0 +1,7 @@
+edition,test,groups,observed,shuffled_mean,trials,upper_tail_fraction
+ZL3b-n.txt,"adjacent normalized EVA edit similarity, all wheels",28,0.34936,0.33244,9999,0.0386
+ZL3b-n.txt,"adjacent normalized EVA edit similarity, without Gemini",25,0.34261,0.32388,9999,0.0349
+ZL3b-n.txt,"fixed-slot similarity, matching emblems",4,0.33988,0.31867,9999,0.1465
+IT2a-n.txt,"adjacent normalized EVA edit similarity, all wheels",28,0.33469,0.32102,9999,0.0463
+IT2a-n.txt,"adjacent normalized EVA edit similarity, without Gemini",25,0.32774,0.31252,9999,0.0372
+IT2a-n.txt,"fixed-slot similarity, matching emblems",4,0.31647,0.31208,9999,0.4058

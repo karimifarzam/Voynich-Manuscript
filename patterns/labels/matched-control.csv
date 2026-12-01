@@ -1,0 +1,4 @@
+transcription_spacing,clean_tokens_min_four,single_token_label_loci_min_four,doubletons_across_different_sections,observed_cross_section_label_pairs,mean_shuffled_pairs,shuffled_min,shuffled_max,upper_tail_mc,shuffles
+ZL3b-n.txt / split spaces,30368,697,508,3,1.9794,1,5,0.23958,10000
+ZL3b-n.txt / join uncertain spaces,29927,729,521,3,1.5389,0,5,0.13869,10000
+IT2a-n.txt / split spaces,31172,640,531,3,2.5743,1,6,0.51495,10000
