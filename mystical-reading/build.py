@@ -207,7 +207,7 @@ def scan_sheets(pdf, layout, page, image, sheet):
     """Draw one scan on as many sheets as its reading needs. Returns the next sheet number."""
     words = sum(len(t.split()) for t in page.get("units", {}).values())
     with Image.open(image) as picture_file:
-        wide = picture_file.size[0] > picture_file.size[1]
+        wide = picture_file.size[0] > 1.15 * picture_file.size[1]
     title, part = layout["label"], part_of(layout)
     size = 10.4 if words <= 260 else 9.8 if words <= 520 else 9.2
     s = styles(size)
@@ -223,7 +223,7 @@ def scan_sheets(pdf, layout, page, image, sheet):
         frames = columns(right, W - MARGIN - right, 1, TOP, BOTTOM)
         frames += columns(MARGIN, 430, 2, TOP - h - used - 22, BOTTOM)
     else:
-        box_w = 400 if words <= 260 else 360 if words <= 520 else 300
+        box_w = 452 if words <= 260 else 360 if words <= 520 else 300
         w, h = picture(pdf, image, MARGIN, TOP, box_w, 452)
         _, used = shows.wrap(w, 60)
         shows.drawOn(pdf, MARGIN, TOP - h - 8 - used)
@@ -343,6 +343,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=HERE / "mystical-reading.pdf")
     parser.add_argument("--scans", nargs=2, type=int, metavar=("FIRST", "LAST"))
+    parser.add_argument("--pages", type=Path, default=PAGES, help="folder of page readings")
     parser.add_argument("--long-side", type=int, default=1100, help="pixels on the longer side of each embedded image")
     args = parser.parse_args()
     fonts()
@@ -353,7 +354,7 @@ def main():
         raise SystemExit("Run mystical-reading/layout.py first.")
     if args.scans:
         layouts = [l for l in layouts if args.scans[0] <= l["scan"] <= args.scans[1]]
-    ready = [(l, PAGES / f"scan-{l['scan']:03d}.json") for l in layouts]
+    ready = [(l, args.pages / f"scan-{l['scan']:03d}.json") for l in layouts]
     ready = [(l, json.loads(p.read_text(encoding="utf-8"))) for l, p in ready if p.exists()]
     pdf = canvas.Canvas(str(args.output), pagesize=(W, H), invariant=1, pageCompression=1)
     pdf.setTitle("The Voynich Manuscript: a predicted mystical reading")
