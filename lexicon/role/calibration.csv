@@ -1,0 +1,9 @@
+corpus,rule,ranks_per_shuffle_block,total_tokens,types,pool,present,first,top_five,mrr,null_95th,p_ge
+Alberti even,ordered context,40,7140,2868,40,6,4,5,0.73611,0.24230,0.0010
+Alberti even,ordered context,10,7140,2868,40,6,4,5,0.73611,0.38254,0.0010
+Alberti even,frequency only,40,7140,2868,40,6,2,6,0.59722,0.24468,0.0010
+Alberti even,frequency only,10,7140,2868,40,6,2,6,0.59722,0.48773,0.0090
+De balneis,ordered context,40,2551,1400,40,6,0,0,0.07062,0.23006,0.6040
+De balneis,ordered context,10,2551,1400,40,6,0,0,0.07062,0.23243,0.7090
+De balneis,frequency only,40,2551,1400,40,6,2,4,0.53447,0.24118,0.0010
+De balneis,frequency only,10,2551,1400,40,6,2,4,0.53447,0.46256,0.0090

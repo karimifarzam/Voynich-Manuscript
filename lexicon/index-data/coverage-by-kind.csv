@@ -1,0 +1,40 @@
+edition,kind,register,loci,panels,all_slots,clean_slots,other_slots
+IT,Cc,circular,72,26,2029,1974,55
+IT,L0,label,158,9,204,194,10
+IT,La,label,5,2,7,7,0
+IT,Lc,label,37,12,40,36,4
+IT,Lf,label,194,15,215,211,4
+IT,Ln,label,63,8,68,68,0
+IT,Lp,label,2,2,4,4,0
+IT,Ls,label,76,4,82,82,0
+IT,Lt,label,47,10,55,55,0
+IT,Lx,label,1,1,3,3,0
+IT,Lz,label,299,12,367,363,4
+IT,P0,paragraph,3884,203,33455,33383,72
+IT,P1,paragraph,72,7,390,388,2
+IT,Pb,other paragraph,123,10,519,515,4
+IT,Pc,other paragraph,17,17,56,54,2
+IT,Pr,other paragraph,12,11,49,49,0
+IT,Pt,other paragraph,10,5,22,22,0
+IT,Ri,radial,75,6,170,169,1
+IT,Ro,radial,67,6,183,182,1
+ZL,Ca,circular,1,1,3,2,1
+ZL,Cc,circular,83,27,2395,2242,153
+ZL,L0,label,297,12,368,320,48
+ZL,La,label,7,2,10,8,2
+ZL,Lc,label,40,12,40,35,5
+ZL,Lf,label,194,15,210,194,16
+ZL,Ln,label,63,8,65,62,3
+ZL,Lp,label,3,3,5,4,1
+ZL,Ls,label,76,4,86,83,3
+ZL,Lt,label,47,10,56,51,5
+ZL,Lx,label,3,3,9,9,0
+ZL,Lz,label,299,12,350,321,29
+ZL,P0,paragraph,3885,203,33976,32894,1082
+ZL,P1,paragraph,72,7,397,382,15
+ZL,Pb,other paragraph,134,11,566,534,32
+ZL,Pc,other paragraph,17,17,60,56,4
+ZL,Pr,other paragraph,12,11,54,54,0
+ZL,Pt,other paragraph,10,5,22,21,1
+ZL,Ri,radial,75,6,173,163,10
+ZL,Ro,radial,67,6,181,173,8

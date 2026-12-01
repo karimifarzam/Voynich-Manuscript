@@ -1,0 +1,4 @@
+edition,spacing,all_clean_occurrences,clean_types,hapax_types_and_occurrences,recurring_types,recurring_occurrences,recurring_one_panel_types,recurring_one_panel_occurrences,multi_panel_types,multi_panel_occurrences,most_frequent_count
+IT,editorial spaces,37759,8026,5527,2499,32232,28,62,2471,32170,863
+ZL,doubtful spaces split,37608,7457,5056,2401,32552,20,45,2381,32507,847
+ZL,doubtful spaces joined,34867,8499,6060,2439,28807,25,54,2414,28753,787

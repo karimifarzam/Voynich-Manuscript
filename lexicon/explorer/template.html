@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Voynich word explorer</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #26352e;
+        --muted: #4f6259;
+        --green: #245542;
+        --paper: #faf9f5;
+        --line: #d7ddd3;
+        --panel: #edf1ea;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+      main {
+        max-width: 1050px;
+        margin: auto;
+        padding: 2.4rem clamp(1rem, 4vw, 3rem) 3rem;
+      }
+      h1,
+      h2 {
+        font-family: Baskervville, Georgia, serif;
+        font-weight: 500;
+        line-height: 1.12;
+      }
+      h1 {
+        font-size: clamp(2.2rem, 6vw, 4rem);
+        letter-spacing: -0.045em;
+        margin: 0 0 0.48rem;
+      }
+      h2 {
+        font-size: 1.52rem;
+        margin: 0 0 0.55rem;
+      }
+      p {
+        margin: 0.3rem 0 0.8rem;
+      }
+      a {
+        color: var(--green);
+        text-underline-offset: 3px;
+      }
+      form {
+        display: grid;
+        grid-template-columns: minmax(11rem, 2fr) minmax(10rem, 1.1fr) minmax(10rem, 1.15fr) auto;
+        gap: 0.8rem;
+        align-items: end;
+        padding: 1.25rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+      label {
+        display: grid;
+        gap: 0.3rem;
+        color: var(--muted);
+        font-size: 0.91rem;
+      }
+      select,
+      input,
+      button {
+        font: inherit;
+      }
+      input,
+      select {
+        width: 100%;
+        border: 1px solid #9aa89b;
+        border-radius: 0.3rem;
+        padding: 0.48rem 0.55rem;
+        background: #fff;
+        color: var(--ink);
+        min-height: 2.7rem;
+      }
+      button {
+        cursor: pointer;
+        color: var(--green);
+      }
+      form button,
+      .more {
+        border: 1px solid var(--green);
+        border-radius: 0.3rem;
+        padding: 0.47rem 0.86rem;
+        min-height: 2.7rem;
+      }
+      form button {
+        background: var(--green);
+        color: white;
+      }
+      .more {
+        background: transparent;
+        margin-top: 0.65rem;
+      }
+      :focus-visible {
+        outline: 3px solid #bb651a;
+        outline-offset: 3px;
+      }
+      section {
+        margin: 1.5rem 0;
+      }
+      .summary {
+        font-size: 1.05rem;
+        color: var(--muted);
+      }
+      code,
+      .word {
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+      }
+      .word {
+        overflow-wrap: anywhere;
+      }
+      .tiles {
+        display: flex;
+        gap: 0.32rem;
+        flex-wrap: wrap;
+      }
+      .tile {
+        padding: 0.22rem 0.52rem;
+        border: 1px solid var(--line);
+        border-radius: 0.25rem;
+        background: var(--panel);
+        font-family: ui-monospace, monospace;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.3rem 0.85rem;
+      }
+      .links a,
+      .links span {
+        white-space: nowrap;
+      }
+      .context {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.3rem;
+      }
+      .sub {
+        font-size: 0.87rem;
+        color: var(--muted);
+        margin-bottom: 0.4rem;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.3rem;
+      }
+      .chip {
+        padding: 0.2rem 0.5rem;
+        border: 1px solid var(--line);
+        border-radius: 0.25rem;
+        background: transparent;
+        font-size: 0.9rem;
+      }
+      .chip:hover,
+      .more:hover {
+        background: var(--panel);
+      }
+      .scroll {
+        overflow-x: auto;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.95rem;
+      }
+      th,
+      td {
+        padding: 0.42rem 0.55rem;
+        text-align: left;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        color: var(--muted);
+        font-weight: 600;
+      }
+      td:nth-child(3),
+      td:nth-child(4),
+      td:nth-child(5) {
+        font-family: ui-monospace, monospace;
+      }
+      td:nth-child(4) {
+        font-weight: 650;
+      }
+      small {
+        color: var(--muted);
+      }
+      details {
+        border-top: 1px solid var(--line);
+        padding-top: 1rem;
+        color: var(--muted);
+      }
+      summary {
+        cursor: pointer;
+      }
+      @media (max-width: 720px) {
+        form {
+          grid-template-columns: 1fr 1fr;
+        }
+        .context {
+          grid-template-columns: 1fr;
+        }
+        main {
+          padding-top: 1.4rem;
+        }
+      }
+      @media (max-width: 390px) {
+        form {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Voynich word explorer</h1>
+        <p>Find a written form in the manuscript and read the words beside it.</p>
+      </header>
+      <form id="search">
+        <label
+          >Written form in EVA<input
+            id="word"
+            name="word"
+            list="suggest"
+            value="qokedy"
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false" /></label
+        ><datalist id="suggest"></datalist>
+        <label
+          >Transcription<select id="edition">
+            <option value="ZL">Zandbergen–Landini</option>
+            <option value="IT">Takahashi</option>
+          </select></label
+        >
+        <label
+          >Readings<select id="scope">
+            <option value="clean">Strict plain EVA</option>
+            <option value="all">All first readings</option>
+          </select></label
+        ><button type="submit">Find word</button>
+      </form>
+      <section aria-live="polite">
+        <h2 id="title"></h2>
+        <p class="summary" id="summary"></p>
+      </section>
+      <div id="records" hidden>
+        <section>
+          <h2>Units in writing order</h2>
+          <div class="tiles" id="units"></div>
+        </section>
+        <section>
+          <h2>Panels</h2>
+          <p class="sub">
+            Each panel links to its Yale scan. Parentheses give the count on that panel.
+          </p>
+          <div class="links" id="pages"></div>
+        </section>
+        <section>
+          <h2>Immediate neighbors</h2>
+          <p class="sub">
+            Up to ten on each side. Select a form to look it up. A dot marks a clear space, a comma
+            a doubtful one.
+          </p>
+          <div class="context">
+            <div>
+              <div class="sub">Preceding</div>
+              <div class="chips" id="left"></div>
+            </div>
+            <div>
+              <div class="sub">Following</div>
+              <div class="chips" id="right"></div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2>Exact occurrences</h2>
+          <p class="sub">
+            Slots start at zero. Neighboring words here include the original separator, including a
+            dash at a drawing.
+          </p>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Locus</th>
+                  <th>Slot</th>
+                  <th>Preceding</th>
+                  <th>Written form</th>
+                  <th>Following</th>
+                  <th>Type</th>
+                  <th>Source line</th>
+                </tr>
+              </thead>
+              <tbody id="occ"></tbody>
+            </table>
+          </div>
+          <button type="button" id="more" class="more" hidden></button>
+        </section>
+      </div>
+      <details>
+        <summary>What the search includes</summary>
+        <p>
+          These are two transcriptions of the same manuscript. Search uses literal, case-sensitive
+          first readings. Strict plain EVA omits editorial alternatives, marked ligatures,
+          unreadable signs and extended codes. All first readings includes them and displays the
+          original transcription at each occurrence. Both views split doubtful spaces.
+        </p>
+        <p>
+          The neighbor counts use clear or doubtful spaces on the same locus and require both tokens
+          to be clean. A written form’s neighbors and frequency can describe its usage. Its meaning
+          remains unknown. Full sparse cosine search and feature weights are available in
+          <code>lexicon/query.py</code>. Searches work offline. Opening a Yale scan requires
+          connectivity.
+        </p>
+      </details>
+    </main>
+    <script type="application/json" id="corpus">
+      CORPUS_DATA_HERE
+    </script>
+    <script>
+      "use strict";
+      const data = JSON.parse(document.getElementById("corpus").textContent);
+      const byId = (id) => document.getElementById(id);
+      const wordIds = new Map(data.words.map((word, id) => [word, id]));
+      const separators = "^.,-";
+      const cache = new Map();
+      let allRows = [],
+        currentEdition = "";
+      const form = byId("search"),
+        input = byId("word"),
+        edition = byId("edition"),
+        scope = byId("scope");
+      function element(tag, text) {
+        const el = document.createElement(tag);
+        el.textContent = text;
+        return el;
+      }
+      function unpack(code) {
+        return {
+          id: Math.floor(code / 8),
+          sep: separators[(code >> 1) & 3],
+          clean: code % 2 === 1,
+        };
+      }
+      function lookupIndex(ed) {
+        if (cache.has(ed)) return cache.get(ed);
+        const byWord = new Map();
+        data.editions[ed].lines.forEach((line, li) =>
+          line[5].forEach((code, slot) => {
+            const id = Math.floor(code / 8);
+            if (!byWord.has(id)) byWord.set(id, []);
+            byWord.get(id).push([li, slot]);
+          }),
+        );
+        cache.set(ed, byWord);
+        return byWord;
+      }
+      function getToken(line, slot, ed) {
+        if (slot < 0 || slot >= line[5].length) return null;
+        const t = unpack(line[5][slot]);
+        t.word = data.words[t.id];
+        t.raw = data.editions[ed].flagged[line[4] + slot] ?? t.word;
+        return t;
+      }
+      function openScan(text, url) {
+        if (!url) return element("span", text);
+        const a = element("a", text);
+        a.href = url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        return a;
+      }
+      function showOccurrences(all) {
+        const max = all ? allRows.length : Math.min(12, allRows.length);
+        const tbody = byId("occ");
+        tbody.replaceChildren();
+        for (const [li, slot] of allRows.slice(0, max)) {
+          const line = data.editions[currentEdition].lines[li],
+            [page, scans] = data.pages[line[0]];
+          const prev = getToken(line, slot - 1, currentEdition),
+            token = getToken(line, slot, currentEdition),
+            next = getToken(line, slot + 1, currentEdition);
+          const tr = document.createElement("tr"),
+            td = document.createElement("td");
+          td.append(openScan(page + "." + line[1], scans[0]?.[1]));
+          tr.append(td);
+          for (const value of [
+            slot,
+            prev ? prev.raw + " " + token.sep : "—",
+            token.raw,
+            next ? next.sep + " " + next.raw : "—",
+            line[2],
+            line[3],
+          ])
+            tr.append(element("td", value));
+          tbody.append(tr);
+        }
+        const more = byId("more");
+        more.hidden = max === allRows.length;
+        more.textContent = "Show all " + allRows.length + " occurrences";
+      }
+      function showNeighbors(id, counts) {
+        const box = byId(id);
+        box.replaceChildren();
+        const ranked = [...counts]
+          .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))
+          .slice(0, 10);
+        if (!ranked.length) box.append(element("span", "No eligible neighbor."));
+        for (const [key, count] of ranked) {
+          const sep = key[0],
+            word = key.slice(1),
+            btn = element("button", word + " [" + sep + "] ×" + count);
+          btn.className = "chip";
+          btn.type = "button";
+          btn.addEventListener("click", () => {
+            input.value = word;
+            search(true);
+          });
+          box.append(btn);
+        }
+      }
+      function search(updateHash) {
+        const word = input.value.trim(),
+          ed = edition.value,
+          all = scope.value === "all";
+        const ids = lookupIndex(ed).get(wordIds.get(word)) ?? [],
+          lines = data.editions[ed].lines;
+        allRows = ids.filter(([i, slot]) => all || unpack(lines[i][5][slot]).clean);
+        currentEdition = ed;
+        byId("title").textContent = word || "Enter a written form";
+        byId("records").hidden = !allRows.length;
+        if (updateHash) {
+          const nextHash = "#" + [ed, scope.value, encodeURIComponent(word)].join("/");
+          if (location.hash !== nextHash) location.hash = nextHash;
+        }
+        if (!allRows.length) {
+          byId("summary").textContent = ids.length
+            ? "This spelling occurs only among flagged or non-plain readings in this edition. Choose All first readings."
+            : "No literal first-reading match in this edition.";
+          return;
+        }
+        const panels = new Map(),
+          before = new Map(),
+          after = new Map();
+        for (const [i, slot] of allRows) {
+          const line = lines[i],
+            t = getToken(line, slot, ed),
+            prev = getToken(line, slot - 1, ed),
+            next = getToken(line, slot + 1, ed);
+          panels.set(line[0], (panels.get(line[0]) ?? 0) + 1);
+          if (t.clean && prev?.clean && ".,".includes(t.sep)) {
+            const k = t.sep + prev.word;
+            before.set(k, (before.get(k) ?? 0) + 1);
+          }
+          if (t.clean && next?.clean && ".,".includes(next.sep)) {
+            const k = next.sep + next.word;
+            after.set(k, (after.get(k) ?? 0) + 1);
+          }
+        }
+        const number = allRows.length,
+          size = panels.size;
+        byId("summary").textContent =
+          number +
+          " occurrence" +
+          (number === 1 ? "" : "s") +
+          " on " +
+          size +
+          " panel" +
+          (size === 1 ? "" : "s") +
+          " in " +
+          edition.selectedOptions[0].text +
+          ".";
+        const u = byId("units");
+        u.replaceChildren();
+        for (const sign of word.match(/@\d+;|c[tkpf]h|ch|sh|./gu) ?? []) {
+          const tile = element("span", sign);
+          tile.className = "tile";
+          u.append(tile);
+        }
+        const pageBox = byId("pages");
+        pageBox.replaceChildren();
+        for (const [id, n] of panels) {
+          const [name, scans] = data.pages[id];
+          pageBox.append(openScan(name + " (" + n + ")", scans[0]?.[1]));
+          for (const [num, url] of scans.slice(1))
+            pageBox.append(openScan(name + " · scan " + num, url));
+        }
+        showNeighbors("left", before);
+        showNeighbors("right", after);
+        showOccurrences(false);
+      }
+      function suggestions() {
+        const list = byId("suggest"),
+          prefix = input.value.trim();
+        list.replaceChildren();
+        if (!prefix) return;
+        const present = lookupIndex(edition.value);
+        for (const word of data.words) {
+          if (word.startsWith(prefix) && present.has(wordIds.get(word))) {
+            const opt = document.createElement("option");
+            opt.value = word;
+            list.append(opt);
+            if (list.children.length >= 12) break;
+          }
+        }
+      }
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        search(true);
+      });
+      for (const field of [scope, edition])
+        field.addEventListener("change", () => {
+          search(true);
+          suggestions();
+        });
+      input.addEventListener("input", suggestions);
+      byId("more").addEventListener("click", () => showOccurrences(true));
+      function fromHash() {
+        const [ed, s, w] = location.hash.slice(1).split("/");
+        if (["ZL", "IT"].includes(ed) && ["clean", "all"].includes(s) && w !== undefined) {
+          edition.value = ed;
+          scope.value = s;
+          try {
+            input.value = decodeURIComponent(w);
+          } catch {
+            input.value = w;
+          }
+        }
+        search(false);
+      }
+      window.addEventListener("hashchange", fromHash);
+      fromHash();
+    </script>
+  </body>
+</html>
