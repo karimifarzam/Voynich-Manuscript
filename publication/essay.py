@@ -200,7 +200,7 @@ td:last-child { text-align: right; padding-right: 0; white-space: nowrap; }
 <div class="eyebrow">Essay · The Voynich Manuscript</div>
 <h1>@@TITLE@@</h1>
 <p class="dek">@@DEK@@</p>
-<p class="by">1 December 2026 · About 14 minutes</p>
+<p class="by">1 December 2026 · About 15 minutes</p>
 @@HERO@@
 @@BODY@@
 </article>

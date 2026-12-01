@@ -300,7 +300,7 @@ def hypothesis(g, pics, rows, counts_by):
     once_all = int(al['singletons_in_subset']) / int(al['distinct_types'])
     once_lab = int(lab['singletons_in_subset']) / int(lab['distinct_types'])
     once_lab_any = int(lab['global_singletons_in_subset']) / int(lab['distinct_types'])
-    five = [('1st of 380', 'Hebrew underneath', 'A language-identification algorithm ranked Hebrew first among 380 languages.', 'lead', 'One method of three', 'ev-hebrew'),
+    five = [('1st of 380', 'Hebrew underneath', 'A language-identification measure ranked Hebrew first among 380 languages. A rerun on the whole book agrees.', 'lead', 'Word shapes, not proof', 'ev-hebrew'),
             ('1409–34', 'A reason to hide', 'Jewish books were examined, banned and seized while the parchment was being made. Kabbalah also guarded its own secrets.', 'ctx', 'Context, not proof', 'ev-hide'),
             (f'{once_all:.0%}', 'Words used once', f'Two-thirds of the distinct words occur exactly once. So do {once_lab:.0%} of label spellings.', 'seen', 'Measured', 'ev-labels'),
             ('10 of 12', 'A zodiac calendar', 'Ten signs survive and two fall on a lost leaf. Libra’s thirty figures match the thirty days of Tishri.', 'lead', 'Partly matches', 'ev-zodiac'),
@@ -313,41 +313,50 @@ def hypothesis(g, pics, rows, counts_by):
       <a class="five-story" href="#story"><b>And one story that would tie them together</b><span>The Zohar’s bride and her attendants at a fragrant spring</span></a>'''))
 
     # 1 Hebrew --------------------------------------------------------------
-    def dx(v):
-        return 14 + v / .06 * 380
-    dist = svg(520, 132, ''.join([
-        '<line x1="14" y1="62" x2="394" y2="62" stroke="#d2d2d7" stroke-width="2"/>',
-        ''.join(f'<line x1="{dx(v):.0f}" y1="56" x2="{dx(v):.0f}" y2="68" stroke="#d2d2d7" stroke-width="2"/>'
-                f'<text x="{dx(v):.0f}" y="88" text-anchor="middle" class="tick">{v:.2f}</text>' for v in (0, .02, .04, .06)),
-        f'<circle cx="{dx(.020):.0f}" cy="62" r="10" fill="{HY}" stroke="#fff" stroke-width="3"/>',
-        f'<text x="{dx(.020):.0f}" y="36" text-anchor="middle" class="lab" fill="{HY}">Hebrew 0.020</text>',
-        f'<circle cx="{dx(.048):.0f}" cy="62" r="8" fill="#8e8e93" stroke="#fff" stroke-width="3"/>',
-        f'<text x="{dx(.048):.0f}" y="36" text-anchor="middle" class="lab">Malay 0.048</text>',
-        '<text x="408" y="66" class="tick">378 further away</text>',
-        '<text x="14" y="118" class="tick">Distance between word-pattern profiles. Smaller is closer.</text>']))
     letters = ''.join(f'<span class="pt-l{" r" if c in "se" else ""}">{c}</span>' for c in 'seems')
+    ordinal = lambda n: f'{n}{"st" if n == 1 else "nd" if n == 2 else "rd" if n == 3 else "th"}'  # noqa: E731
+    units = ('EVA characters', 'benched groups joined', 'benches and i-strokes joined')
+    rerun = {(r['edition'], r['glyph_units']): r for r in read_csv('interpretation/hebrew-ranking/ranking.csv')
+             if r['text'] == 'whole text' and r['method'] == 'word patterns' and r['doubtful_spaces'] == 'split'}
+    controls = read_csv('interpretation/hebrew-ranking/controls.csv')
+    cipher = {r['glyph_units']: int(r['hebrew_rank']) for r in controls if r['text'].startswith('Naibbe')}
+    generated = [int(r['hebrew_rank']) for r in controls if 'generator' in r['text']]
+
+    def pills(ranks):
+        return ''.join(f'<span class="rk{" top" if n == 1 else ""}">{ordinal(n)}</span>' for n in ranks)
+
+    def rank_row(label, cells):
+        return f'<div class="rr"><span>{E(label)}</span><div>{cells}</div></div>'
+    zl = rerun['ZL', units[0]]
+    rows_html = ''.join(rank_row(name, pills(int(rerun[ed, u]['hebrew_rank']) for u in units))
+                        for ed, name in (('ZL', 'Voynich, Zandbergen–Landini text'), ('IT', 'Voynich, Takahashi text')))
+    control_html = (rank_row('Latin put through a modern cipher', pills(cipher[u] for u in units))
+                    + rank_row('Generated text with no message', f'<span class="rk-t">1st in {spell(sum(n == 1 for n in generated))} '
+                               f'of {spell(len(generated))} rankings, never below {ordinal(max(generated))}</span>'))
     out.append(g.add('ev-hebrew', 'hypothesis', 'Hebrew underneath', f'''
       {ev(1, 'Hebrew underneath', 'In 2016 two computer scientists at the University of Alberta compared the Voynich text with samples of 380 languages. On their measure of how letters repeat inside words, Hebrew came first.')}
       <div class="two hy-two">
         <div>
           <div class="hy-big" style="color:{HY}">1st of 380</div>
           <div class="sub">Hauer and Kondrak, 2016: 43 pages and 17,597 words of the manuscript</div>
-          {dist}
+          <div class="pt"><div class="pt-word">{letters}</div><div class="pt-arrow">→</div><div class="pt-out">2 · 2 · 1</div></div>
+          <p class="small pt-note">The measure counts how often each letter repeats inside a word. Hebrew is written largely without vowels, and Kabbalists had long permuted the letters of sacred words, so the authors proposed vowelless Hebrew with the letters of each word rearranged.</p>
         </div>
         <div>
-          <div class="pt"><div class="pt-word">{letters}</div><div class="pt-arrow">→</div><div class="pt-out">2 · 2 · 1</div></div>
-          <p class="small pt-note">The measure counts how often each letter repeats inside a word. The pattern survives any substitution of symbols and any shuffling of letters within the word.</p>
-          <h4 class="mt">Why Hebrew is a natural candidate</h4>
-          <p>Hebrew is written largely without vowels, so its words are short. The authors proposed that the scribe also rearranged the letters inside each word. Kabbalists had long permuted the letters of sacred words: Abraham Abulafia built a method on it in the 1280s.</p>
+          <h4 class="ch">Rerun on the whole manuscript</h4>
+          <div class="sub">Hebrew’s rank among {zl['languages']} languages for all {int(zl['words']):,} words of running text, with the signs divided three ways.</div>
+          {rows_html}
+          <div class="rr-h">The same measure on texts that are not Hebrew</div>
+          {control_html}
         </div>
       </div>
-      {stands('Hebrew led one of the paper’s three measures. Letter frequencies favoured Mazatec, and the authors wrote that none of their decipherments was “syntactically correct or semantically consistent”. Hebrew scholars rejected the sample sentence. Still needed: one continuous Hebrew passage from a leaf that played no part in building the key.')}
-      {links(('Hauer and Kondrak, 2016', 'https://aclanthology.org/Q16-1006/'), ('Results, critiques and reading tests', REPO + 'research/hypothesis/hebrew-and-labels.md'))}'''))
+      {stands('The ranking holds across the whole book, and medieval Hebrew fits as well as modern. But the measure also puts Hebrew first for enciphered Latin and for text with no message: it describes the shape of the words, not their language. The 2016 authors found no coherent passage. Still needed: one continuous Hebrew passage from a leaf held back in advance.')}
+      {links(('Hauer and Kondrak, 2016', 'https://aclanthology.org/Q16-1006/'), ('The rerun and its controls', REPO + 'interpretation/hebrew-ranking/README.md'), ('Critiques and reading tests', REPO + 'research/hypothesis/hebrew-and-labels.md'))}'''))
 
     # 2 Concealment ---------------------------------------------------------
     events = [('1409', 'A pope sends an inquisitor against “Christians and Jews who are sorcerers”, from Avignon to Savoy.'),
               ('1415', 'A papal bull bans owning or reading the Talmud.'),
-              ('1417–30', 'Savoy: Hebrew books are examined three times.'),
+              ('1416–29', 'Savoy: Hebrew books are seized, the Talmud is burned, houses are searched.'),
               ('1420–21', 'Vienna: executions and expulsion. Hebrew books are seized.'),
               ('1434', 'Castile: a “Book of Raziel”, owned by a Christian noble, is burned.')]
     cards = ''.join(f'<div class="pe"><div class="pe-d">{E(d)}</div><p>{E(t)}</p></div>' for d, t in events)
@@ -405,7 +414,7 @@ def hypothesis(g, pics, rows, counts_by):
       <div class="cols3 hy-cols zo-notes">
         <div><h4>Twelve signs, ten surviving</h4><p>The series runs in order from Pisces to Sagittarius. Capricorn and Aquarius would complete it, on the missing leaf 74.</p></div>
         <div><h4>Days, not only degrees</h4><p>Pisces has 29 figures, not 30: the length of Adar. Libra’s 30 match Tishri, the month of Sukkot. Five of eight fixed months agree.</p></div>
-        <div><h4>Stars and women’s health</h4><p>A medieval Hebrew medical codex binds a zodiac with drawings of the child in the womb. The stars timed care of the body.</p></div>
+        <div><h4>Stars and the body</h4><p>Hebrew regimen calendars of the 1200s and 1300s head each month with its sign and give rules for bathing, bloodletting and herbs. A Hebrew medical codex joins a zodiac to drawings of the child in the womb.</p></div>
       </div>
       {stands('The order of the signs is secure. But the emblems follow a Christian calendar model from the German-speaking lands, and none of the marks of Jewish zodiac art appears. A Jewish maker could have borrowed that model, as Ashkenazi prayer-book painters did. Three months miss by a day; thirty degrees per sign is the rival reading.')}
       {links(('Zodiac order, counts and the Hebrew calendar test', REPO + 'research/hypothesis/stars-and-symbols.md'))}'''))
@@ -432,13 +441,13 @@ def hypothesis(g, pics, rows, counts_by):
           <blockquote>“Just as a rose has thirteen petals, so Assembly of Israel has thirteen qualities of compassion surrounding Her on every side.”<cite>Zohar 1:1a, translated by Daniel Matt</cite></blockquote>
           <div class="sy-three">
             <div><div class="sy-mini" style="background-image:url('{im('sun', None, 500)}')"></div><b>Sun and moon</b><span>Both have faces. In the Zohar the moon is the Shekhinah, lit by the sun.</span></div>
-            <div><div class="sy-mini tree">{svg(140, 166, tree)}</div><b>A centre and eight</b><span>Like the Rosettes, a Kabbalistic tree of c. 1390 sets eight powers round one.</span></div>
+            <div><div class="sy-mini tree">{svg(140, 166, tree)}</div><b>A centre and eight</b><span>Like the Rosettes, a Kabbalistic tree dated by its script to the late 1300s sets eight powers round one.</span></div>
             <div><div class="sy-mini" style="background-image:url('{im('hub', (.38, .5, 1, 1), 600)}')"></div><b>Six into one</b><span>On f83r six streams join a single vessel, as in the Bahir.</span></div>
           </div>
         </div>
       </div>
-      {stands(f'Only the number matches the rose: the Zohar’s red and white and its five leaves are absent, and a nearby roundel has {spell(rays["R6"])} rays. The rose passage opens the printed Zohar of 1558; its place in earlier copies is not known. A search for the 72 divine names in the captions did no better than shuffled orders.')}
-      {links(('The rose and the thirteen rays', REPO + 'interpretation/jewish-mysticism/rose/README.md'), ('Symbols, sources and tests', REPO + 'research/hypothesis/stars-and-symbols.md'))}'''))
+      {stands(f'Only the number matches the rose: the Zohar’s red and white and its five leaves are absent, and a nearby roundel has {spell(rays["R6"])} rays. The rose passage opens the printed Zohar of 1558; its place in earlier copies is not known. Tests of the 72 divine names and of ordered Jewish name lists against the wheel labels did no better than chance.')}
+      {links(('The rose and the thirteen rays', REPO + 'interpretation/jewish-mysticism/rose/README.md'), ('Name lists tested on the wheels', REPO + 'interpretation/celestial-lists/README.md'), ('Symbols, sources and tests', REPO + 'research/hypothesis/stars-and-symbols.md'))}'''))
 
     # The story, as the Zohar tells it --------------------------------------
     scenes = [('The vigil', 'On the night the Bride is joined to her Husband, Rabbi Shimon and his companions stay awake and study.', 'Zohar 1:8a'),
@@ -464,7 +473,7 @@ def hypothesis(g, pics, rows, counts_by):
 
     # The story on the page -------------------------------------------------
     shared = Counter(r['group_in_shared_water'] for r in read_csv('interpretation/feminine/pools/observations.csv'))
-    beats = [(im('pools', (0, 0, 1, .36), 800), 'A place of welling waters', 'Pipes feed two linked pools.', 'seen', 'Folio 78r'),
+    beats = [(im('pools', (0, 0, 1, .5), 800), 'Two pools joined by a pipe', 'The Mishnah lets an upper and a lower ritual pool be joined by a pipe.', 'seen', 'Two basins, one connector: five pages'),
              (im('pool-upper'), 'The bride and her maidens', 'Women share the water, page after page.', 'seen', f'{shared["yes"]} of {sum(shared.values())} bathing pages'),
              (im('crowned'), 'Crowned', 'One bather wears a crown, beside a pouring pipe.', 'lead', 'Folio 80r'),
              (im('reach'), 'An attendant’s hand', 'A figure reaches toward another’s head.', 'open', 'Folio 80r. No handover of a crown seen')]
@@ -475,8 +484,11 @@ def hypothesis(g, pics, rows, counts_by):
       <h2>The story on the page</h2>
       <p class="lede">The bathing section shows what the passage describes: flowing water, a company of women, a crown. It does not yet show the sequence.</p>
       <div class="beats">{tiles}</div>
-      <div class="story-foot">Still missing: one woman who can be followed from the water to the crown. In the Zohar the maidens stand for scholars, and the scene is one sentence of a parable.</div>
-      {links(('All nineteen bathing pages, gesture by gesture', REPO + 'interpretation/feminine/pools/README.md'), ('Bridal, ritual and medical readings compared', REPO + 'research/hypothesis/ritual-and-purpose.md'))}''', 'dark'))
+      <div class="story-foot">
+        <div><b>From a bath to the Shekhinah</b><span>A Kabbalistic text copied in 1437 says that after a woman’s immersion “the king bestows influence upon her, and all of this alludes to the female” above.</span></div>
+        <div><b>Still missing</b><span>One woman who can be followed from the water to the crown. The pool law concerns water, not bathers, and ritual baths of the time were single pools entered alone. In the Zohar the maidens stand for scholars.</span></div>
+      </div>
+      {links(('All nineteen bathing pages, gesture by gesture', REPO + 'interpretation/feminine/pools/README.md'), ('Pools, immersion and the 1437 text', REPO + 'reports/Voynich%20Jewish%20handbook%20new%20evidence.md'), ('Bridal, ritual and medical readings compared', REPO + 'research/hypothesis/ritual-and-purpose.md'))}''', 'dark'))
 
     # The plants ------------------------------------------------------------
     herbal = {r['measure']: r['count'] for r in read_csv('interpretation/sukkot/herbal/summary.csv')}
@@ -500,7 +512,8 @@ def hypothesis(g, pics, rows, counts_by):
              ('Most labels are words used once', 'seen', 'Measured'),
              ('A roundel has thirteen rays', 'seen', None),
              ('Groups of women share water', 'seen', None),
-             ('Hebrew fits the letter patterns', 'lead', None),
+             ('Word shapes rank closest to Hebrew', 'seen', None),
+             ('A continuous Hebrew passage', 'open', None),
              ('A bride is crowned after bathing', 'open', None),
              ('The plants are the Four Species', 'open', None),
              ('Hebrew names appear in the labels', 'fail', None)]
@@ -1261,7 +1274,13 @@ table.claims{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.
 .hy-two{margin-top:30px;gap:64px}
 .hy-big{font-family:Display;font-weight:600;font-size:76px;letter-spacing:-.04em;line-height:1;margin-bottom:10px}
 .hy-two h4.mt{margin-top:22px}
-.pt{display:flex;align-items:center;gap:16px}
+.rr{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #e8e8ed;font-size:14px}
+.rr > div{display:flex;gap:6px}
+.rk{display:inline-block;min-width:44px;text-align:center;font-size:12.5px;font-weight:600;padding:5px 0;border-radius:8px;background:#f5f5f7;color:#424245;font-feature-settings:'tnum'}
+.rk.top{background:#5E5CE6;color:#fff}
+.rk-t{font-size:12.5px;font-weight:600;color:#424245}
+.rr-h{font-size:12.5px;font-weight:600;color:#86868b;margin-top:18px;padding-bottom:6px;border-bottom:1px solid #e8e8ed}
+.pt{display:flex;align-items:center;gap:16px;margin-top:22px}
 .pt-word{display:flex;gap:6px}
 .pt-l{font-family:Mono;font-size:24px;width:42px;height:50px;border-radius:10px;background:#f5f5f7;display:flex;align-items:center;justify-content:center}
 .pt-l.r{background:#EAEAFB;color:#3A3A9C}
@@ -1326,7 +1345,7 @@ blockquote cite{display:block;font-family:Inter;font-style:normal;font-weight:40
 .sy-three span{display:block;font-size:12.5px;line-height:1.45;color:#6e6e73;margin-top:2px}
 .dark .lede{max-width:900px}
 .beats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
-.beat-img{height:240px;border-radius:14px;background-size:cover;background-position:center}
+.beat-img{height:200px;border-radius:14px;background-size:cover;background-position:center}
 .beat h4{color:#f5f5f7;margin-top:16px}
 .narrow .sec-main{width:400px}
 .narrow footer{left:456px}
@@ -1341,7 +1360,9 @@ blockquote cite{display:block;font-family:Inter;font-style:normal;font-weight:40
 .themes p{font-size:14px;color:#c7c7cc}
 .scn-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 .beat p{font-size:13.5px;margin-bottom:12px}
-.story-foot{position:absolute;left:72px;right:72px;bottom:98px;font-size:14px;color:#c7c7cc}
+.story-foot{position:absolute;left:72px;right:72px;bottom:96px;display:grid;grid-template-columns:1fr 1fr;gap:48px;border-top:1px solid #2c2c2e;padding-top:14px}
+.story-foot b{display:block;font-size:12.5px;font-weight:600;color:#9B99FF;margin-bottom:3px}
+.story-foot span{font-size:13.5px;line-height:1.5;color:#c7c7cc}
 .sp-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
 .sp{background:#f5f5f7;border-radius:18px;overflow:hidden;height:348px;padding-bottom:18px}
 .sp-img{height:144px;background-size:cover;background-position:center}
