@@ -14,6 +14,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `herbal-headings` | Compare the Paris herbal’s ordered plant captions and later headings with Voynich pharmaceutical and starred entry openings. |
 | `kabbalah-names`, `kabbalah-gates`, `kabbalah-acrostic`, `kabbalah-zodiac`, `kabbalah-circles`, `kabbalah-rose` | Search the diagrams for consecutive names derived from Exodus, check letter inventory on f57v, test a Hebrew prayer’s word initials in the prose, and attempt the attested Hebrew zodiac names under one shared substitution, allow circular figure sequences, and compare the upper Rosettes roundel with the Zohar rose. |
 | `cipher-degrees`, `cipher-degree-prefix`, `cipher-formula`, `cipher-spacing`, `cipher-fontana` | Check the Barberini Aries and Taurus degree codes as whole labels and as sign markers, search for a specific medieval Hebrew formula, compare alternating-word extraction across word divisions, and match word edges with three deciphered passages from Fontana. |
 | `razim-names`, `razim-variants`, `razim-bands` | Test twelve named rulers against f67r2, compare variant spellings and all equal-size sets of suffix positions, and shuffle the zodiac labels within each drawn band. |
