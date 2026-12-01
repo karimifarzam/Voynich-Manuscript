@@ -1,0 +1,101 @@
+edition,cohort,outcome,quire,lines,additive_RMSE_px,pair_RMSE_px,improvement_MSE_px2,quire_boot_p025,quire_boot_p975,two_sided_sign_p,positive_quires,contributing_quires
+IT,all,manuscript,all,1705,4.792925,4.736601,0.536741,-0.149906,0.927053,0.285156,7,9
+IT,all,manuscript,1,158,4.914148,4.977076,-0.622428,,,,,1
+IT,all,manuscript,3,162,4.385297,4.374121,0.097899,,,,,1
+IT,all,manuscript,5,139,4.440411,4.357851,0.726378,,,,,1
+IT,all,manuscript,7,161,5.427778,5.413147,0.158612,,,,,1
+IT,all,manuscript,9,22,6.247627,5.992970,3.117153,,,,,1
+IT,all,manuscript,13,730,4.468753,4.343360,1.104978,,,,,1
+IT,all,manuscript,15,136,5.382487,5.370147,0.132683,,,,,1
+IT,all,manuscript,17,92,5.046571,4.982159,0.645971,,,,,1
+IT,all,manuscript,19,105,5.374472,5.446259,-0.776784,,,,,1
+IT,matched ending,manuscript,all,1163,4.830983,4.760744,0.673714,-0.190447,1.075222,0.273438,7,9
+IT,matched ending,manuscript,1,92,5.304600,5.383641,-0.844805,,,,,1
+IT,matched ending,manuscript,3,103,4.359822,4.314155,0.396113,,,,,1
+IT,matched ending,manuscript,5,93,4.098565,3.976431,0.986229,,,,,1
+IT,matched ending,manuscript,7,112,5.563329,5.493967,0.766954,,,,,1
+IT,matched ending,manuscript,9,12,5.896780,5.760661,1.586802,,,,,1
+IT,matched ending,manuscript,13,535,4.402828,4.256546,1.266710,,,,,1
+IT,matched ending,manuscript,15,88,5.610264,5.600678,0.107464,,,,,1
+IT,matched ending,manuscript,17,66,5.383073,5.380856,0.023862,,,,,1
+IT,matched ending,manuscript,19,62,5.815377,5.904731,-1.047241,,,,,1
+IT,matched opening,manuscript,all,542,4.710223,4.684376,0.242829,-0.367925,0.755462,0.496094,5,9
+IT,matched opening,manuscript,1,66,4.311281,4.347365,-0.312447,,,,,1
+IT,matched opening,manuscript,3,59,4.429420,4.476882,-0.422711,,,,,1
+IT,matched opening,manuscript,5,46,5.061495,5.041597,0.201028,,,,,1
+IT,matched opening,manuscript,7,49,5.104449,5.223723,-1.231884,,,,,1
+IT,matched opening,manuscript,9,10,6.644233,6.260372,4.953574,,,,,1
+IT,matched opening,manuscript,13,195,4.644821,4.573085,0.661254,,,,,1
+IT,matched opening,manuscript,15,48,4.937681,4.919529,0.178919,,,,,1
+IT,matched opening,manuscript,17,26,4.069264,3.785992,2.225172,,,,,1
+IT,matched opening,manuscript,19,43,4.665973,4.707242,-0.386822,,,,,1
+IT,all,synthetic additive only,all,1705,4.729229,4.732327,-0.029315,-0.118603,0.011956,0.308594,4,9
+IT,all,synthetic additive only,1,158,4.990567,4.992632,-0.020625,,,,,1
+IT,all,synthetic additive only,3,162,4.614979,4.619173,-0.038723,,,,,1
+IT,all,synthetic additive only,5,139,4.305213,4.314170,-0.077205,,,,,1
+IT,all,synthetic additive only,7,161,5.129216,5.122962,0.064116,,,,,1
+IT,all,synthetic additive only,9,22,6.810420,6.798290,0.165077,,,,,1
+IT,all,synthetic additive only,13,730,4.477254,4.475625,0.014584,,,,,1
+IT,all,synthetic additive only,15,136,4.909074,4.930502,-0.210844,,,,,1
+IT,all,synthetic additive only,17,92,5.100432,5.098488,0.019828,,,,,1
+IT,all,synthetic additive only,19,105,4.986904,5.013064,-0.261605,,,,,1
+IT,all,synthetic 3 px interaction,all,1705,5.956089,4.805258,12.384489,10.096689,16.493005,0.003906,9,9
+IT,all,synthetic 3 px interaction,1,158,6.984082,5.243217,21.286077,,,,,1
+IT,all,synthetic 3 px interaction,3,162,6.175784,4.656398,16.458272,,,,,1
+IT,all,synthetic 3 px interaction,5,139,5.669340,4.400298,12.778787,,,,,1
+IT,all,synthetic 3 px interaction,7,161,6.738274,5.409290,16.143915,,,,,1
+IT,all,synthetic 3 px interaction,9,22,6.947237,6.837597,1.511376,,,,,1
+IT,all,synthetic 3 px interaction,13,730,5.455025,4.482096,9.668112,,,,,1
+IT,all,synthetic 3 px interaction,15,136,6.190886,5.009139,13.235599,,,,,1
+IT,all,synthetic 3 px interaction,17,92,6.306518,5.152610,13.222774,,,,,1
+IT,all,synthetic 3 px interaction,19,105,5.490596,4.939843,5.744602,,,,,1
+ZL,all,manuscript,all,1430,4.559209,4.509839,0.447732,-0.043065,0.681113,0.164062,7,9
+ZL,all,manuscript,1,130,4.973992,5.033796,-0.598509,,,,,1
+ZL,all,manuscript,3,129,3.763663,3.754169,0.071372,,,,,1
+ZL,all,manuscript,5,116,4.338315,4.276252,0.534640,,,,,1
+ZL,all,manuscript,7,106,4.914847,4.851231,0.621281,,,,,1
+ZL,all,manuscript,9,21,5.840950,5.738930,1.181385,,,,,1
+ZL,all,manuscript,13,656,4.473489,4.387267,0.763992,,,,,1
+ZL,all,manuscript,15,113,4.987796,4.956151,0.314678,,,,,1
+ZL,all,manuscript,17,77,3.884664,3.817968,0.513735,,,,,1
+ZL,all,manuscript,19,82,5.084185,5.108260,-0.245386,,,,,1
+ZL,matched ending,manuscript,all,982,4.509606,4.463210,0.416303,-0.262243,0.687989,0.476562,5,9
+ZL,matched ending,manuscript,1,70,5.221898,5.279414,-0.603999,,,,,1
+ZL,matched ending,manuscript,3,87,3.829908,3.785703,0.336654,,,,,1
+ZL,matched ending,manuscript,5,81,4.075873,3.998591,0.624007,,,,,1
+ZL,matched ending,manuscript,7,69,4.949783,4.892373,0.565036,,,,,1
+ZL,matched ending,manuscript,9,13,5.599260,5.586449,0.143293,,,,,1
+ZL,matched ending,manuscript,13,494,4.323528,4.229791,0.801764,,,,,1
+ZL,matched ending,manuscript,15,65,5.135233,5.137514,-0.023430,,,,,1
+ZL,matched ending,manuscript,17,54,4.132905,4.155876,-0.190403,,,,,1
+ZL,matched ending,manuscript,19,49,5.479279,5.578683,-1.099200,,,,,1
+ZL,matched opening,manuscript,all,448,4.666091,4.610399,0.516624,0.008344,0.960028,0.082031,7,9
+ZL,matched opening,manuscript,1,60,4.668159,4.731153,-0.592105,,,,,1
+ZL,matched opening,manuscript,3,42,3.622588,3.687991,-0.478139,,,,,1
+ZL,matched opening,manuscript,5,35,4.891980,4.858358,0.327819,,,,,1
+ZL,matched opening,manuscript,7,37,4.849023,4.773558,0.726170,,,,,1
+ZL,matched opening,manuscript,9,8,6.213679,5.978421,2.868284,,,,,1
+ZL,matched opening,manuscript,13,162,4.902535,4.835912,0.648810,,,,,1
+ZL,matched opening,manuscript,15,48,4.780900,4.699412,0.772533,,,,,1
+ZL,matched opening,manuscript,17,23,3.227658,2.872429,2.166929,,,,,1
+ZL,matched opening,manuscript,19,33,4.433038,4.316183,1.022397,,,,,1
+ZL,all,synthetic additive only,all,1430,4.465927,4.473530,-0.067967,-0.272178,0.020515,0.257812,3,9
+ZL,all,synthetic additive only,1,130,4.950276,4.983105,-0.326105,,,,,1
+ZL,all,synthetic additive only,3,129,4.393389,4.381718,0.102411,,,,,1
+ZL,all,synthetic additive only,5,116,4.053839,4.060639,-0.055185,,,,,1
+ZL,all,synthetic additive only,7,106,4.521543,4.531800,-0.092866,,,,,1
+ZL,all,synthetic additive only,9,21,5.345079,5.417928,-0.784067,,,,,1
+ZL,all,synthetic additive only,13,656,4.282246,4.277271,0.042588,,,,,1
+ZL,all,synthetic additive only,15,113,4.798587,4.849114,-0.487465,,,,,1
+ZL,all,synthetic additive only,17,77,4.488011,4.502970,-0.134489,,,,,1
+ZL,all,synthetic additive only,19,82,4.925326,4.922599,0.026858,,,,,1
+ZL,all,synthetic 3 px interaction,all,1430,5.813392,4.574923,12.865607,10.291910,17.524452,0.003906,9,9
+ZL,all,synthetic 3 px interaction,1,130,6.748832,5.392168,16.471256,,,,,1
+ZL,all,synthetic 3 px interaction,3,129,6.030618,4.653974,14.708879,,,,,1
+ZL,all,synthetic 3 px interaction,5,116,6.105439,4.191144,19.710702,,,,,1
+ZL,all,synthetic 3 px interaction,7,106,5.926587,4.512550,14.761317,,,,,1
+ZL,all,synthetic 3 px interaction,9,21,7.551438,5.956244,21.547381,,,,,1
+ZL,all,synthetic 3 px interaction,13,656,5.210621,4.279972,8.832407,,,,,1
+ZL,all,synthetic 3 px interaction,15,113,6.296964,4.961916,15.031152,,,,,1
+ZL,all,synthetic 3 px interaction,17,77,5.625669,4.490309,11.485274,,,,,1
+ZL,all,synthetic 3 px interaction,19,82,6.755231,5.016304,20.469849,,,,,1

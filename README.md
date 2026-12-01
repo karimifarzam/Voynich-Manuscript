@@ -1,8 +1,12 @@
 # The Voynich Manuscript research notebook
 
-This project tests what can be learned from the layout, pictures and writing of Yale’s Beinecke MS 408. No word of the manuscript has a demonstrated translation, here or anywhere else. The repository holds the 209-scan facsimile, two transcriptions, a sourced knowledge base current to **1 December 2026**, and the evidence and code behind seven illustrated reports.
+This project tests what can be learned from the layout, pictures and writing of Yale’s Beinecke MS 408. No word of the manuscript has a demonstrated translation, here or anywhere else. The repository holds the 209-scan facsimile, two transcriptions, a sourced knowledge base current to **1 December 2026**, and the evidence and code behind eight illustrated reports.
 
-**Start with [the new illustrated study](spacing-study.pdf) or [the results and images](research/SPACING.md).** We matched 47 hand-measured spaces to the manuscript and both transcriptions. At two sites with identically overlapping word boxes, the original survey’s readers chose “two words” 32% and 95% of the time. On the same writing line, frequently associated sign pairs learned from other quires tend to occupy the tighter position. We also shuffled a modern book with a known message: rearranging words within pages erased the measured edge pattern while preserving all 608 plaintext bytes.
+**[Open the new visual field guide](visual-guide.pdf).** Fourteen illustrated pages trace a glyph from the original ink to a test, place five types of historical comparisons beside dated works, and show which predictions held up. In the latest experiment two readers located both stroke endpoints at 12 of 14 disputed divisions. Appearance still gives no dependable word reading. [Accessible guide, results and next experiments](research/VISUAL-GUIDE.md) · [Medieval images and credits](research/visual-sources/README.md)
+
+[![A page from the visual guide comparing two readers’ stroke measurements with agreed and disputed boundaries](research/visual-sources/guide-preview.jpg)](visual-guide.pdf)
+
+The [spacing and word-order study](spacing-study.pdf) matched a human reader survey to the manuscript and tested a modern book with a known message. [Full findings](research/SPACING.md)
 
 In the [preceding study](research/MECHANISMS.md), a modern Voynich-like manuscript yielded its known 608-byte message on read-back. It also produced 0.189 bits of association between adjacent word edges within lines and 0.003 bits across a line break. The historical editions give 0.198/0.176 bits within lines and values near zero across breaks. This particular contrast can coexist with an encoded message. Its presence does not identify the mechanism or a plaintext for Beinecke MS 408. [Public fixture, method and constraints](boundaries/published-generator-notes.md)
 

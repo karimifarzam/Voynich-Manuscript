@@ -1,6 +1,6 @@
 # Reproducing the analyses
 
-The pinned environment is Python 3.12 with NumPy and lxml at the versions in [requirements.txt](../requirements.txt). The earlier boundary release was also verified on Python 3.13 with NumPy 2.5. The quick check uses only the standard library. The primary scan, both IVTFF editions, normalized Latin controls, word rectangles the human reader survey’s aggregate item file and the published Voynichizer fixture are included. The replay reads local files. The new fixed-seed simulation runs can take several minutes.
+The pinned environment is Python 3.12 with NumPy and lxml at the versions in [requirements.txt](../requirements.txt). The earlier boundary release was also verified on Python 3.13 with NumPy 2.5. The quick check uses only the standard library. The primary scan, both IVTFF editions, normalized Latin controls, word rectangles, the human reader survey’s aggregate item file and the published Voynichizer fixture are included. The replay reads local files. The new fixed-seed simulation runs can take several minutes.
 
 ```sh
 python3 scripts/reproduce.py quick
@@ -14,6 +14,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `stroke-endpoints`, `shape-transfer`, `placement-transfer` | Stroke widths at disputed cuts, held-out comparisons between glyph pairs and a whole-word placement test. |
 | `line-width`, `reader-spaces` | Paired gaps on the same line and a crosswalk to independently hand-measured spaces. |
 | `ink-width`, `width-model` | Two-reader space measurements from frozen audit inputs and the generator predictions at the very same positions. |
 | `productive-spellings`, `mixed-quire`, `message-controls` | Spelling proposals, identifiable objects and controlled changes to a modern book with known plaintext. |

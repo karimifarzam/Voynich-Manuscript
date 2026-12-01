@@ -1,5 +1,7 @@
 # Spacing, spelling and word order
 
+The three experiments proposed below were continued in the [visual guide and current handoff](VISUAL-GUIDE.md).
+
 This investigation continues revision `25bbf0c`, which found that one generator could imitate close gaps while missing wide ones. The new work compares the rectangle measurements with the ink, identifies which learned associations transfer within a single writing line, and tests separately what happens to a known message when its words change places. [Illustrated report](../spacing-study.pdf) · [Previous findings](MECHANISMS.md)
 
 ## Where editorial spacing tracks the ink

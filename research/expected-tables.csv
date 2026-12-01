@@ -137,3 +137,14 @@ width-model,width-model-slots.csv
 width-model,width-model-training.csv
 width-model,width-model-weights.csv
 width-model,width-model-trend.csv
+stroke-endpoints,coverage.csv
+stroke-endpoints,endpoints.csv
+stroke-endpoints,same-line-controls.csv
+shape-transfer,shape-effects.csv
+shape-transfer,shape-loci.csv
+shape-transfer,shape-placebo.csv
+shape-transfer,shape-support.csv
+placement-transfer,placement-ranking.csv
+placement-transfer,placement-cases.csv
+placement-transfer,placement-panels.csv
+placement-transfer,placement-test.csv

@@ -1,6 +1,8 @@
 # Research handoff
 
-**Current continuation from `25bbf0c`.** The [new results](SPACING.md) include a two-reader examination of fresh scan lines, externally hand-measured spacing, the same-line width test, the wide-gap model control, productive spellings, the shuffled-message experiment and a held-out caption check. [Illustrated report](../spacing-study.pdf)
+**Current work continues `0a7f8f6`.** All three directions in the prior handoff have been tested. The [visual field guide](../visual-guide.pdf) and [results and next experiments](VISUAL-GUIDE.md#the-next-handoff) cover disputed stroke endpoints, shared-shape spacing, a failed prediction for dain, and dated historical comparisons.
+
+**Previous continuation from `25bbf0c`.** The [new results](SPACING.md) include a two-reader examination of fresh scan lines, externally hand-measured spacing, the same-line width test, the wide-gap model control, productive spellings, the shuffled-message experiment and a held-out caption check. [Illustrated report](../spacing-study.pdf)
 
 The follow-up starts from `06cc8c2`, which added the boundary study, the word rectangles and a historical audit. The earlier tagged deposit ends at `1aacd86`. Both Zandbergen–Landini and Takahashi transcribe the same historical object. The modern fixture is a different object with a verifiable plaintext.
 
