@@ -4,6 +4,8 @@ This project tests what can be learned from the layout, pictures and writing of 
 
 **[What the manuscript may have been for](interpretation/README.md).** The [259-page illustrated reading atlas](interpretation/reader-atlas.pdf) gives a proposed use and a competing reading for every surviving catalogue panel. Explore [each local passage](interpretation/reader/README.md), [written signs](interpretation/signs/CATALOG.md) and [45 pictorial motifs](interpretation/motifs/README.md). The [illustrated gallery of all 28 missing sides](interpretation/reconstructions/missing-leaves.pdf) traces each conjecture to the remaining leaves and identifies its invented text. [Evidence for each gap](interpretation/losses/README.md) · [Historical manuscript comparisons](interpretation/comparisons/README.md)
 
+**[Why so many bathing women?](interpretation/baths-text/dimperio/README.md)** Check D’Imperio’s 230-figure inventory against three medieval Jewish witnesses and a named therapeutic bath. Compare the paired green forms on f83v with the plant on f90r1.
+
 **[Rainer Hannig’s proposed Hebrew reading, checked](interpretation/hannig/README.md).** Read the original farmer passage, test the four proposed credits against the first-page layout, and follow Hannig’s “times” to two further folios. [Three-transcription comparison](interpretation/hannig/opening/README.md) · [Hebrew verb-prefix test](interpretation/hannig/test/README.md)
 
 **[The Guardian’s Jewish-physician claim, checked](interpretation/skinner-claim/README.md).** Compare Stephen Skinner’s 2017 account with a documented mikveh, a named Italian thermal bath and a Hebrew herbal with identifiable links between drawings and entries. [Plant-heading experiment](interpretation/skinner-claim/headings/README.md)

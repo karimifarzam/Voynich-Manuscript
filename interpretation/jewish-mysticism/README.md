@@ -1,5 +1,7 @@
 # Can Jewish mystical manuscripts help us read the Voynich?
 
+[The bathing figures and Jewish mystical imagery](../baths-text/dimperio/README.md) compares D’Imperio’s inventory with medieval Hebrew manuscripts that depict bathing, letter meditation and the divine powers.
+
 **The closest visual parallel in this study is a particular kabbalistic tree in Brescia.** It arranges eight medallions around a centre and lets the reader move from that centre to the zodiac, calendar, tribes of Israel and permutations of the divine name. There is documentary evidence that Jewish esoteric texts and signs reached Latin readers in fifteenth-century Italy. Both findings make concrete kinds of borrowing historically plausible. Direct tests of the Hebrew zodiac names, divine names, letter wheel and a liturgical acrostic have yet to recover a Voynich phrase. The most promising-looking short sequence broke on the next figure. [Brescia and Voynich side by side](diagrams/README.md) · [Hebrew material in a Latin manuscript](transmission.md) · [Sagittarius sequence](names/README.md)
 
 ## Reading the pictures
