@@ -2,6 +2,8 @@
 
 **The surviving herbal and pharmaceutical panels use two distinct ways to organize information.** Most herbal panels portray a whole plant, often keeping root, foliage and terminal structures visible around one or more blocks of writing. Many pharmaceutical panels group detached parts in horizontal registers beside vessels, short inscriptions and longer passages. Identification or comparison of materials is a plausible shared purpose. In the second layout an entry could also associate a material with a group, a preparation, a property or a storage reference. The pictures provide far stronger evidence for these arrangements than for any individual plant name, recipe or drug. [Historical comparisons](sources.md)
 
+To evaluate a plant as a religious attribute, compare the arrangement on f30r with the separate actions recorded for a wedding guest holding myrtle and an attendant using hyssop. [Ritual and purpose](../../research/hypothesis/ritual-and-purpose.md)
+
 | Read the catalogue | Coverage |
 | --- | --- |
 | [Whole-plant portraits](herbal.md) | All 129 Zandbergen–Landini herbal panels, including label-only f65r and the foldout plant portraits in quires 15 and 17. |

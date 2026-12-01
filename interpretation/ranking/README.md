@@ -2,6 +2,8 @@
 
 **I rank a practical handbook of plants, bodily care and celestial timing first, an illustrated collection teaching relationships in nature and the cosmos second, and a book combining intelligible illustrations with largely generated or non-prose writing third.** The first two could coexist. The third asks whether a reader could ever have translated the running text into ordinary sentences. None of the evidence identifies the writer's religion or demonstrates an intention to hide a language. This ranking is a judgment about the surviving object, current to 1 December 2026. [Yale manuscript](https://collections.library.yale.edu/catalog/2002046) · [Page-by-page atlas](../reader/README.md)
 
+For the specific Jewish mystical proposal, the comparison follows the bridal spring and divine conduit down to individual Voynich figures and checks a Talmudic medical alternative. [Ritual and purpose](../../research/hypothesis/ritual-and-purpose.md)
+
 ## How the ranking was made
 
 I gave the greatest weight to a proposed reader's task that explains several conspicuous features **in the same book** and has a readable, roughly contemporary example. I then looked for a prediction that could fail on a Voynich folio or a text held out of a model. A method that generates a convincing specimen earns credit for feasibility. To identify an author, a religious tradition or a motive requires evidence particular to this book. A star, a nude woman and a plant can occur in numerous contexts. Counting each resemblance as a separate vote would manufacture precision.

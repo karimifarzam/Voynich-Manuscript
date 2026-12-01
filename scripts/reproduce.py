@@ -51,6 +51,7 @@ ANALYSES = {
     'planetary-bounds': ('lexicon/anchors/planetary_bounds.py', 'flags'),
     'visual-transfer': ('lexicon/transfer/transfer.py', 'output-only'),
     'inventory': ('corpus/analyze.py', 'flags'),
+    'label-census': ('corpus/label_census.py', 'output-only'),
     'gallows': ('corpus/gallows.py', 'flags'),
     'plant-cribs': ('cribs/check_plant_labels.py', 'stdout'),
     'entries': ('patterns/entries/entries.py', 'flags'),

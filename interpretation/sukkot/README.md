@@ -4,6 +4,10 @@
 
 The [comparison of where these ideas appear together](plant-growth.md#where-could-a-reader-have-learned-this-way-of-using-plants) sets the *Zohar*'s explanation of purifying hyssop beside a 1443 health calendar that describes herbs, Aries and bathing on one page.
 
+**Trace a proposed festival reading**
+
+[Libra, Tishri and the figures per month](calendar.md) · [The four species on the botanical pages](herbal/README.md) · [Architecture around the bathing figures](water/README.md) · [Plant, star and bathing captions compared](connections/README.md) · [Plant growth in the cited texts](plant-growth.md)
+
 ## Start with f83r
 
 In *Sefer ha-Bahir* §178 the six travel along one path through one conduit into the sea. The passage identifies the sea with the citron, a feminine symbol in the surrounding discussion of the Four Species. On f83r six spray-like ends meet at a blue hub. A single winding tube joins it to a container occupied by a figure. This is a closer parallel than the much-reproduced f78r, where two arms join at a Y and seven people stand in the upper pool. On f83r the droplets are at the **outer** tips. The drawing could show one stream dividing into six. The figure's container has no identifiable citron, and a separate device at left ends in three sprays. One reviewer traced the structures across all 19 illustrated faces in the gathering. [*Bahir* §178](https://www.sefaria.org/Sefer_HaBahir.178) · [Original f83r detail](https://collections.library.yale.edu/iiif/2/1006224/0,1650,1390,1630/950,/0/default.jpg) · [Face-by-face record](water/README.md)

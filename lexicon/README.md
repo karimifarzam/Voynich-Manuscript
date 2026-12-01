@@ -4,6 +4,8 @@ Which written forms recur, what comes before and after them, and can those patte
 
 **[Download the offline word explorer](https://github.com/karimifarzam/Voynich-Manuscript/raw/refs/heads/main/lexicon/explorer/word-explorer.zip)** and open the HTML file inside the ZIP in a browser. Enter `daiin`, `qokedy` or any EVA spelling. Select an edition to see the count, glyph order, every folio panel, words on either side and all original positions. Open a Yale link to examine the manuscript. The explorer searches locally. The [vector query](VECTORS.md) adds exact cosine similarity, named feature weights and JSON export. [Concordance and SQL](INDEX.md) · [Research plan and historical precedents](METHODS.md)
 
+For the current Hebrew and Kabbalah investigation, see the [language-ranking evidence](../research/hypothesis/hebrew-and-labels.md#1-does-the-language-ranking-identify-hebrew), the [label and plant-word counts](../research/hypothesis/hebrew-and-labels.md#3-how-much-of-the-text-is-a-one-off-label) and the [complete census by edition](../corpus/label-census.csv).
+
 ## How many forms repeat?
 
 “Word” here means an editorial group of glyphs. The census covers all text layouts, including running text, captions, rings and radial writing. The counts below use plain, unflagged readings. The database preserves flagged and alternative readings for inspection. A folio panel can be part of a foldout, so panel counts differ from the number of PDF images.

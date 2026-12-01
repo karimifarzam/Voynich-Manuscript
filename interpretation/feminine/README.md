@@ -2,6 +2,8 @@
 
 **The closest parallel is a bridal immersion in the medieval *Zohar*.** It accounts for something that initially seemed surprising about a Jewish mystical reading of the Voynich. A group of women bathing together already had a place in a kabbalistic allegory available around the time the manuscript’s parchment was made. The independent evidence for identifying any particular Voynich figure as a bride, a mother or a named divine power is much weaker. Mandaean texts supply different, equally testable combinations of a female figure, living water, plants and regalia. [Voynich f78r](https://collections.library.yale.edu/catalog/2002046?child_oid=1006214) · [*Zohar*, *Emor* §§170–173](https://www.zohar.com/zohar/Emor/chapters/30) · [Mandaean *Book of John*, ch. 35](https://doi.org/10.1515/9783110487862-013)
 
+The assessment of the whole manuscript weighs the separate Shavuot, Sukkot and Yom Kippur sources against a Jewish medical use of plants and two basins. [Ritual and purpose](../../research/hypothesis/ritual-and-purpose.md)
+
 The [study of the twenty-four bridal ornaments](../bridal-ornaments/README.md) follows the Shavuot comparison into Isaiah, the Shekhinah as a pitcher and the 24 labeled stars on Voynich f68r2.
 
 ## The bride, her attendants and the spring

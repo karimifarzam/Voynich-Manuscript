@@ -2,6 +2,7 @@
 
 Run python interpretation/verify.py. Add --pdf to check both navigable PDFs (PyMuPDF)
 and --rebuild to regenerate the machine-derived interpretation tables in a temporary directory.
+Use --docs-only to check local Markdown links across the repository with the standard library.
 """
 import argparse
 import csv
@@ -257,36 +258,61 @@ def source_tables():
                     f"art source hash for {r['asset']}")
 
 
-def markdown_links():
+def markdown_files(scope):
+    """Check working files, including new documentation and files extracted from source archives."""
+    excluded = {".git", ".venv", ".ruff_cache", ".pytest_cache", ".mypy_cache", "__pycache__",
+                "build", "replay", "node_modules", "venv"}
+    for folder, dirs, files in os.walk(scope):
+        if "pyvenv.cfg" in files:
+            dirs.clear()
+            continue
+        dirs[:] = sorted(d for d in dirs if d not in excluded)
+        for name in sorted(files):
+            if name.lower().endswith(".md"):
+                yield Path(folder) / name
+
+
+def markdown_lines(md):
+    fence = None
+    for n, line in enumerate(md.read_text(encoding="utf-8").splitlines(), 1):
+        marker = re.match(r"^\s*(`{3,}|~{3,})(.*)$", line)
+        if fence:
+            if marker and marker[1].startswith(fence) and not marker[2].strip():
+                fence = None
+        elif marker:
+            fence = marker[1]
+        else:
+            yield n, line
+
+
+def markdown_links(scope=STUDY):
     """Accept ordinary inline and reference-definition destinations, including local image assets."""
     inline = re.compile(r"\]\(\s*(?:<([^>]+)>|((?:\\.|[^()\s]|\([^()\s]*\))+))")
     definition = re.compile(r"^\s*\[[^\]]+\]:\s*(?:<([^>]+)>|(\S+))")
     origins = defaultdict(list)
     local_links = 0
     anchors_cache = {}
-    for md in sorted(STUDY.rglob("*.md")):
-        fence = None
-        for n, line in enumerate(md.read_text(encoding="utf-8").splitlines(), 1):
-            marker = re.match(r"^\s*(`{3,}|~{3,})", line)
-            if marker:
-                if not fence:
-                    fence = marker[1]
-                elif marker[1].startswith(fence):
-                    fence = None
-                continue
-            if fence:
-                continue
+    for md in markdown_files(scope):
+        for n, line in markdown_lines(md):
+            line = re.sub(r"(`+)(.+?)\1", " ", line)
             for pattern in (inline, definition):
                 for match in pattern.finditer(line):
                     ref = urlsplit(match[1] or match[2])
                     if ref.scheme or ref.netloc:
                         continue
                     local_links += 1
-                    target = (md.parent / unquote(ref.path)).resolve() if ref.path else md
+                    path = unquote(ref.path)
+                    base = ROOT if path.startswith("/") else md.parent
+                    target = (base / path.lstrip("/")).resolve() if path else md
                     if not target.exists():
                         origins[str(target)].append(f"{md.relative_to(ROOT)}:{n}")
                         continue
-                    if ref.fragment and target.suffix == ".md":
+                    if ref.fragment and target.is_dir():
+                        target = target / "README.md"
+                        if not target.is_file():
+                            origins[f"{target}#{ref.fragment}"].append(f"{md.relative_to(ROOT)}:{n}")
+                            continue
+                    if ref.fragment and target.suffix.lower() == ".md":
                         if target not in anchors_cache:
                             anchors_cache[target] = markdown_anchors(target)
                         if unquote(ref.fragment) not in anchors_cache[target]:
@@ -297,7 +323,7 @@ def markdown_links():
 
 
 def markdown_anchors(path):
-    text = path.read_text(encoding="utf-8")
+    text = "\n".join(line for _, line in markdown_lines(path))
     results = set(re.findall(r'<(?:a|span)\s+(?:name|id)=["\']([^"\']+)', text))
     seen = Counter()
     for heading in re.findall(r"^#{1,6}\s+(.+?)\s*#*\s*$", text, re.M):
@@ -388,10 +414,17 @@ def rebuild():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--docs-only", action="store_true", help="check repository-wide local Markdown links, image paths and Markdown fragments offline")
     parser.add_argument("--pdf", action="store_true", help="read reconstruction labels and both PDFs' scan links with PyMuPDF")
     parser.add_argument("--rebuild", action="store_true", help="regenerate and compare produced tables and section guides in a temporary directory")
     args = parser.parse_args()
+    if args.docs_only and (args.pdf or args.rebuild):
+        parser.error("--docs-only runs separately from --pdf and --rebuild")
     try:
+        if args.docs_only:
+            links = markdown_links(ROOT)
+            print(f"PASS | {links:,} repository-wide local Markdown link occurrences")
+            return 0
         headers, loci = read_sources()
         photos, image, region_count = scan_coverage(headers, loci)
         slots, block_count, slot_count = passages(loci, photos)

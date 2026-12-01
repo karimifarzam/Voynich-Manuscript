@@ -2,6 +2,8 @@
 
 **Danuta Kean’s 5 July 2017 Guardian article accurately reports a hypothesis that Stephen Skinner advanced. Its headline gives the authorship claim more certainty than the evidence supports.** Skinner supplied an inferred religious identity, profession and region. He neither named an individual nor demonstrated a translation. In an interview that May, he acknowledged that he could not translate the script and suggested underlying Italian and Latin. His “85%” in the newspaper is a statement of personal confidence. I found no subsequent independently verified key or attribution to that physician as of 1 December 2026. The clipping deserves to be kept as the source of a historical hypothesis. [Original article](https://www.theguardian.com/books/2017/jul/05/author-of-mysterious-voynich-manuscript-was-italian-jew-says-scholar) · [Foreword, interview, subsequent reporting and independent evidence](publication.md) · [Yale’s manuscript record](https://collections.library.yale.edu/catalog/2002046)
 
+Trace the argument from the [original publications and interview](publication.md) through the [bathing evidence](water.md) and [Italian Jewish medical witnesses](medicine.md). The [caption test](headings/README.md) checks a prediction on the writing. The [persecution study](../../research/hypothesis/concealment.md) assesses a proposed motive for secrecy against dated evidence for particular places.
+
 ## Which clues survive checking?
 
 | Clue in the clipping | The comparison that changes its interpretation | Assessment |

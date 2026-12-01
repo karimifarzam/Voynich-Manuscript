@@ -4,6 +4,10 @@
 
 **The closest visual parallel in this study is a particular kabbalistic tree in Brescia.** It arranges eight medallions around a centre and lets the reader move from that centre to the zodiac, calendar, tribes of Israel and permutations of the divine name. There is documentary evidence that Jewish esoteric texts and signs reached Latin readers in fifteenth-century Italy. Both findings make concrete kinds of borrowing historically plausible. Direct tests of the Hebrew zodiac names, divine names, letter wheel and a liturgical acrostic have yet to recover a Voynich phrase. The most promising-looking short sequence broke on the next figure. [Brescia and Voynich side by side](diagrams/README.md) · [Hebrew material in a Latin manuscript](transmission.md) · [Sagittarius sequence](names/README.md)
 
+**Find a comparison by its witness**
+
+[Brescia medallions and channels](diagrams/README.md) · [The rose and its rays](rose/README.md) · [Hebrew zodiac captions](zodiac.md) · [The order of the 72 Names](names/README.md) · [Instructions for pregnant women](practice.md) · [Summary across the zodiac, stars and symbols](../../research/hypothesis/stars-and-symbols.md)
+
 ## Reading the pictures
 
 ![Tracing of the Brescia tree alongside the nine-roundel Voynich foldout](diagrams/brescia-and-rosettes.jpg)

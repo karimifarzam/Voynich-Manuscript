@@ -1,29 +1,33 @@
-# Rebuilding the illustrated reports
+# Illustrated reports, atlases and source files
 
-The original PDFs at the repository root are ready to read. To edit and typeset them, use Python 3.12, the dependencies below and the DejaVu Sans, Sans Bold, Sans Mono and Serif TrueType faces. On Debian or Ubuntu these are provided by `fonts-dejavu-core`. Set `VOYNICH_FONT_DIR` to their containing directory if they live outside the usual Linux location.
+Begin with the [six claims under investigation](../README.md). The reports below preserve the evidence and assessments from the studies that produced them. The historical and statistical updates are indexed in the [research notes](../research/README.md).
+
+## Find the right image or report
+
+| Open the published file | What it shows | Source or data |
+|---|---|---|
+| [Voynich facsimile, 209 scans](../facsimile/Voynich_Manuscript.pdf) | Original page images, including covers and foldouts | [Scan-to-folio register](../scan-register.csv) |
+| [Folio atlas, 37 pages](../folio-atlas.pdf) and [Cancer foldout supplement, 1 page](../foldout-supplement.pdf) | A guide to the 209 scans and the hidden wheel on f72r | [Atlas source](atlas.py) · [Foldout plate](plate_foldout.py) |
+| [Interpretive atlas, 259 pages](../interpretation/reader-atlas.pdf) | A proposed reading and alternative for each surviving catalogue panel | [Per-panel evidence and rebuild instructions](../interpretation/reader/README.md) |
+| [Botanical contact sheets, 16 pages](../interpretation/botany/contact-sheets.pdf) and [conjectural missing leaves, 30 pages](../interpretation/reconstructions/missing-leaves.pdf) | The first PDF assembles surviving plant drawings. The second constructs hypothetical examples of the 28 missing sides. | [Plant comparisons](../interpretation/botany/README.md) · [Reconstruction method and sources](../interpretation/reconstructions/README.md) |
+| [Visual field guide, 14 pages](../visual-guide.pdf) and [scrolling web guide](../visual-guide/README.md) | Examples of script, plants, stars, bathing and identified historical comparisons | [Page-by-page notes](../research/VISUAL-GUIDE.md) · [Image credits](../research/visual-sources/README.md) · [PDF source](visual_guide.py) |
+| [Foundation survey, 11 pages](../voynich-study.pdf) | Dating, ownership, proposed readings and initial investigations | [Survey source](survey.py) · [Citations by identifier](sources.tsv) · [Later source audit](../research/KNOWLEDGE-BASE.md) |
+| [Paired readings, 12 pages](../paired-readings.pdf) | Recurring captions, plant fragments, connected basins and historical ciphers | [Report source](paired.py) · [Two plant captions](../patterns/plant/two-repeated-captions.pdf) · [Joined watercourses](../patterns/pools/paired-watercourses.pdf) · [Two root drawings](../cribs/figure-root-comparison.pdf) |
+| [Decipherment study, 7 pages](../decipherment-study.pdf) | Known decipherments and tests of proposed names, positions, shape matches and plants | [Report source](decipherment.py) · [Plant test plate](../decipherment/objects/plant-test-plate.pdf) |
+| [Boundary study, 4 pages](../boundary-study.pdf) and [writing mechanisms, 4 pages](../mechanism-study.pdf) | Spelling at adjacent word edges and tests using generated text with a known message | [Boundary report source](boundaries.py) · [Mechanism report source](mechanisms.py) · [Data and interpretation](../boundaries/README.md) |
+| [Spacing study, 4 pages](../spacing-study.pdf) | Measured ink gaps, reader agreement and changes in word order | [Report source](spacing.py) · [Results with limitations](../research/SPACING.md) |
+
+## Rebuild the original reports
+
+From the repository root, use Python 3.12 and the DejaVu Sans, Sans Bold, Sans Mono and Serif TrueType fonts. On Debian and Ubuntu these come with `fonts-dejavu-core`. Set `VOYNICH_FONT_DIR` if those four fonts are installed elsewhere.
 
 ```sh
 python -m pip install -r publication/requirements.txt
 python publication/build.py
 ```
 
-The build writes to `build/reports/` and uses the tracked facsimile, artwork, registers and plate sources. It renders the foundation survey (11 pages), the illustrated folio atlas (37), paired readings (12), the decipherment study (7), the boundary study (4), the writing-mechanism study (4), the ink-spacing and word-order study (4) and the visual field guide (14). The atlas covers all 209 supplied images and ends with two larger comparison plates.
-
-| Edit | Source |
-|---|---|
-| Historical survey and research citations | [survey.py](survey.py) and [sources.tsv](sources.tsv). The first column of the TSV gives the short citation identifiers used in the source. |
-| Atlas entries and numbered scan links | [scan-register.csv](../scan-register.csv) and [atlas.py](atlas.py). Row order follows the facsimile. |
-| Paired readings, cipher comparisons and conclusions | [paired.py](paired.py) |
-| Historical decipherments and follow-up experiments | [decipherment.py](decipherment.py) |
-| Visual field guide | [visual_guide.py](visual_guide.py) places scan details, charts and dated comparanda into the fourteen-page guide. [Image sources and credits](../research/visual-sources/README.md) |
-| Ink spacing, reader judgments, spelling and word order | [spacing.py](spacing.py) uses the independently measured gaps, checked experiments and scan plate. |
-| Writing-mechanism study and model comparisons | [mechanisms.py](mechanisms.py) uses the result tables and the reviewed image pilot. |
-| Boundary study and its charts | [boundaries.py](boundaries.py). Text and charts read their numbers from the tables in [boundaries](../boundaries), so rerun those analyses first. Chart colours follow the edition: blue for Zandbergen–Landini, orange for Takahashi. |
-| An individual annotated plate | The `plate_*.py` sources, named for the foldout, root, captions, pools, plant test and ring, preserve the crop coordinates and captions. The f66r marginal registrations and original overlays are in [decipherment/ring](../decipherment/ring). |
-| Page order and appended plates | [build.py](build.py) |
-
-Several report paragraphs quote numerical results as prose. When changing an experiment, update the relevant passage and rerun both the numerical replay and PDF build. PDF metadata can vary between builds. The original text and page links provide a stronger comparison than the entire PDF’s byte hash after re-typesetting. [Source credits](../research/SOURCES.md)
+The [build script](build.py) writes the eight root reports and individual plates to `build/reports/`. The [art folder](art/) holds the five source photographs and reproductions used in these early reports. The `plate_*.py` sources preserve the crop coordinates, annotations and drawing overlays. The ink measurements and result tables can be rerun separately. Changes to those tables may also require updating numbers quoted in the report prose. [Analysis replay](../research/REPRODUCING.md) · [Source credits](../research/SOURCES.md)
 
 ## Web guide
 
-`python publication/web_guide.py` writes [visual-guide/index.html](../visual-guide/index.html) and its images. The page text and styles are in [web_guide.html](web_guide.html). The charts read `boundaries/junction-by-boundary.csv`, `junction-by-distance.csv`, `q-share-by-context.csv` and `q-held-out.csv`; figures quoted from the later studies are written in the page with a link to their source. The weights beside the three explanations are a stated judgement and live in the `LENS` object of the script.
+Run `python publication/web_guide.py` to rebuild the [web guide](../visual-guide/README.md). The [HTML template](web_guide.html) supplies the text, styles and the reader's interpretation weights. The [builder](web_guide.py) reads the boundary counts, renders the page and copies the images. The explorer's weights illustrate how a reader might assess competing explanations. They have no statistical calibration.

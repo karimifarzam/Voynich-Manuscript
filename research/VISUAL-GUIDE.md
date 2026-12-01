@@ -44,4 +44,4 @@ python scripts/reproduce.py shape-transfer
 python scripts/reproduce.py placement-transfer
 python publication/visual_guide.py
 ```
- [Reproduction guide](REPRODUCING.md) · [Full previous handoff](HANDOFF.md)
+ [Reproduction guide](REPRODUCING.md) · [Previous studies](STUDY-HISTORY.md) · [Current handoff](HANDOFF.md)

@@ -45,6 +45,7 @@ junction,junction-gap-matched.csv
 junction,junction-latin-control.csv
 junction,junction-pairs.csv
 junction,layout-displacement.csv
+label-census,label-census.csv
 labels,doubletons.csv
 labels,matched-control.csv
 labels-q,labels-without-q.csv
