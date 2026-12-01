@@ -1,0 +1,27 @@
+mode,masked_panels,left_anchor_panels,left_sign,right_anchor_panels,right_sign,retained_repeat_allowed,skipped_sign_budget,candidate_count,candidate_paths,reference_path,status
+single-panel,f70v2,,,f70v1,Aries,1,0,2,Pisces | Aries,Pisces,endpoint-unscored
+single-panel,f70v1,f70v2,Pisces,f71r,Aries,1,0,2,Pisces | Aries,Aries,ambiguous-includes-reference
+single-panel,f71r,f70v1,Aries,f71v,Taurus,1,0,2,Aries | Taurus,Aries,ambiguous-includes-reference
+single-panel,f71v,f71r,Aries,f72r1,Taurus,1,0,2,Aries | Taurus,Taurus,ambiguous-includes-reference
+single-panel,f72r1,f71v,Taurus,f72r2,Gemini,1,0,2,Taurus | Gemini,Taurus,ambiguous-includes-reference
+single-panel,f72r2,f72r1,Taurus,f72r3,Cancer,1,0,1,Gemini,Gemini,unique-correct
+single-panel,f72r3,f72r2,Gemini,f72v3,Leo,1,0,1,Cancer,Cancer,unique-correct
+single-panel,f72v3,f72r3,Cancer,f72v2,Virgo,1,0,1,Leo,Leo,unique-correct
+single-panel,f72v2,f72v3,Leo,f72v1,Libra,1,0,1,Virgo,Virgo,unique-correct
+single-panel,f72v1,f72v2,Virgo,f73r,Scorpio,1,0,1,Libra,Libra,unique-correct
+single-panel,f73r,f72v1,Libra,f73v,Sagittarius,1,0,1,Scorpio,Scorpio,unique-correct
+single-panel,f73v,f73r,Scorpio,,,1,0,2,Scorpio | Sagittarius,Sagittarius,endpoint-unscored
+distinct-group,f70v2,,,f70v1+f71r,Aries,0,0,1,Pisces,Pisces,endpoint-unscored
+distinct-group,f70v1+f71r,f70v2,Pisces,f71v+f72r1,Taurus,0,0,1,Aries,Aries,unique-correct
+distinct-group,f71v+f72r1,f70v1+f71r,Aries,f72r2,Gemini,0,0,1,Taurus,Taurus,unique-correct
+distinct-group,f72r2,f71v+f72r1,Taurus,f72r3,Cancer,0,0,1,Gemini,Gemini,unique-correct
+distinct-group,f72r3,f72r2,Gemini,f72v3,Leo,0,0,1,Cancer,Cancer,unique-correct
+distinct-group,f72v3,f72r3,Cancer,f72v2,Virgo,0,0,1,Leo,Leo,unique-correct
+distinct-group,f72v2,f72v3,Leo,f72v1,Libra,0,0,1,Virgo,Virgo,unique-correct
+distinct-group,f72v1,f72v2,Virgo,f73r,Scorpio,0,0,1,Libra,Libra,unique-correct
+distinct-group,f73r,f72v1,Libra,f73v,Sagittarius,0,0,1,Scorpio,Scorpio,unique-correct
+distinct-group,f73v,f73r,Scorpio,,,0,0,1,Sagittarius,Sagittarius,endpoint-unscored
+two-panels-no-collapse,f70v1+f71r,f70v2,Pisces,f71v,Taurus,1,0,3,Pisces > Aries | Aries > Aries | Aries > Taurus,Aries > Aries,ambiguous-includes-reference
+two-panels-no-collapse,f71v+f72r1,f71r,Aries,f72r2,Gemini,1,0,3,Aries > Taurus | Taurus > Taurus | Taurus > Gemini,Taurus > Taurus,ambiguous-includes-reference
+scorpio-one-skip,f73r,f72v1,Libra,f73v,Sagittarius,1,1,3,Libra | Scorpio | Sagittarius,Scorpio,ambiguous-includes-reference
+last-two-panels,f73r+f73v,f72v1,Libra,,,1,0,4,Libra > Libra | Libra > Scorpio | Scorpio > Scorpio | Scorpio > Sagittarius,Scorpio > Sagittarius,endpoint-unscored
