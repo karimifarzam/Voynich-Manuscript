@@ -58,13 +58,13 @@ class Word:
     paragraph: int = -1
 
 
-def locate(edition, join, raw=None):
+def locate(edition, join, raw=None, kinds=KINDS):
     if raw is None:
         raw = ivtff.read_bytes(ivtff.EDITIONS[edition])
     edges = {}
     for s in raw.splitlines():
         row = ivtff.LOCUS.match(s)
-        if row and row[4] in KINDS and row[3] != "!":
+        if row and row[4] in kinds and row[3] != "!":
             # Keep a drawing interruption at either end of the locus for cross-line triples.
             body = re.sub(r"<(?![-~]>)[^>]*>", "", row[5]).strip("., ")
             edges[f"{row[1]}.{row[2]}"] = (body.startswith(("<->", "<~>")),body.endswith(("<->", "<~>")))
@@ -75,7 +75,7 @@ def locate(edition, join, raw=None):
         active = -1
         prev_no = None
         for line in page.loci:
-            if line.kind not in KINDS or not line.tokens:
+            if line.kind not in kinds or not line.tokens:
                 active = -1
                 prev_no = None
                 continue
