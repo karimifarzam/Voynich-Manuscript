@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'bridal-counts': ('interpretation/bridal-ornaments/counts/count.py', 'output-only'),
+    'bridal-names': ('interpretation/bridal-ornaments/books/compare.py', 'output-only'),
+    'bridal-prayer': ('interpretation/bridal-ornaments/prayer/check.py', 'output-only'),
     'feminine-labels': ('interpretation/feminine/test/columns.py', 'output-only'),
     'ranking-gatherings': ('interpretation/ranking/gatherings/check.py', 'output-only'),
     'ranking-entries': ('interpretation/ranking/test/returns.py', 'output-only'),
