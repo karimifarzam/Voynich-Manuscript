@@ -1,0 +1,5 @@
+edition,training_quires,test_quires,endings,training_transitions,extra_newton_steps,last_max_weight_step,matched_targets,next_word_logloss_bits,model_expected_excess_bits,observed_minus_model,mean_applicable_copy_mass
+ZL3b-n.txt,even,odd,dy/ey/ol,10974,11,0.0000000,245,0.7921895,0.0008078,0.0421880,0.0385496
+ZL3b-n.txt,odd,even,ey/ol/or,10241,10,0.0000000,46,0.6328698,0.0001789,0.0187793,0.0444329
+IT2a-n.txt,even,odd,dy/ey/ol,11204,10,0.0000000,255,0.8428065,0.0009665,0.0340041,0.0376198
+IT2a-n.txt,odd,even,ey/ol/or,10549,10,0.0000000,53,0.4585551,0.0000743,0.0116469,0.0393220

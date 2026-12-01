@@ -1,0 +1,13 @@
+folio,line,review,predicted_minus_manual_x_at1536,predicted_minus_manual_y_at1536,clear_and_within_tolerance
+f103r,14,clear,4.27,4.55,1
+f103r,41,clear,3.33,3.53,1
+f103v,12,clear,-90.24,21.21,0
+f103v,35,ambiguous first separation,-0.59,5.54,0
+f104r,12,clear,3.0,4.52,1
+f104r,34,ambiguous first separation,4.12,6.44,0
+f104v,12,clear,3.03,-2.05,1
+f104v,34,clear,5.15,1.85,1
+f105r,11,line onset clipped,,,0
+f105r,28,line onset clipped,,,0
+f105v,10,clear,8.69,8.8,1
+f105v,29,ambiguous second separation,4.01,0.33,0

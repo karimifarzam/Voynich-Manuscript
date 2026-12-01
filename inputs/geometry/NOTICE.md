@@ -4,7 +4,7 @@
 
 ## Origin
 
-The rectangles were made by the Voynichese project (voynichese.com), which bound an EVA transcription based on Takahashi's to areas of the Beinecke page images by a semi-automated process. The project released the data under the Apache License 2.0.
+The rectangles were made by the Voynichese project (voynichese.com), which bound an EVA transcription based on Takahashi's to areas of the Beinecke page images by a semi-automated process. The project released the data under the [Apache License 2.0](LICENSE-2.0.txt).
 
 > Copyright (C) 2014 The Voynichese Project. Licensed under the Apache License, Version 2.0. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
 

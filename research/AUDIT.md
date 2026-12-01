@@ -26,13 +26,13 @@ This reviews the repository as it stood on **30 November 2026** and records what
 
 1. **Layout was ignored.** The earlier reader discards the kind of separator, the position in the line and the drawing gaps. Three 2026 preprints locate the manuscript's structure exactly there. A new reader keeps this information, and the [boundary study](../boundaries/README.md) uses it. Earlier analyses still run on the old reader.
 2. **A known effect was framed as a discovery.** The link between a final `y` and a following `q` goes back to Currier (1976) and Smith and Ponzi (2019). The README and reports now say so.
-3. **The ending study invites a grammatical reading it cannot support.** The three endings predict the next word inside a line (0.023 bits) and not across a line break (−0.001). The effect is the junction seen from the left. A fitted copying generator, proposed in the old handoff, is still not built.
+3. **The ending study has no independent grammatical identification.** The tested endings predict the next word inside a line (0.023 excess bits). The estimate across a line break is −0.001. This difference is consistent with a line-sensitive writing convention, a linguistic pattern aligned with lineation, or a generative process. The original study did not compare a fitted copying generator.
 4. **The herbal against pharmaceutical classifier is confounded.** Its 86% balanced accuracy within one hand may reflect a documented difference in spelling habit: `eo` occurs in 24.7% of pharmaceutical words and 4.9% of early herbal ones. It does not show topical vocabulary. A fair test would classify on forms with those habits removed.
 5. **Tests on a handful of drawings cannot decide anything.** The masked-rater study has five caption occurrences and two AI raters looking at the same scans. The f66r column tests rest on pixel positions marked by hand for 13 to 22 pairs. They are recorded nulls and should be read as such.
 6. **Many tests, no overall accounting.** About two dozen analyses were designed after looking at the data. Most say so. None corrects for the number of questions asked. Treat any single p value near 0.05 as a lead.
 7. **Counting conventions were unstated.** The total of 39,026 words counts every doubtful space as a break. The same file has 36,278 words otherwise. Type and hapax figures move with that choice.
 8. **Three readers.** `corpus/analyze.py`, several script-local parsers and `boundaries/ivtff.py` parse the same files. They agree on counts. They should become one.
-9. **The Latin transfer test answers a question the data have closed.** It asks whether `qo` could be a fixed code for Latin `qua`. Since `qo` depends on the neighbouring word and the layout, no fixed value fits. The test stays as a record.
+9. **The Latin transfer test has a narrow scope.** If `qo` always represents Latin `qua` and Voynich spaces preserve ordinary word boundaries, the observed rate of `qo` openings exceeds the rate of `qua`-initial words in each of the two Latin controls. Different Latin sources, segmentation or encoding rules could change the outcome. The layout correlations alone cannot establish or exclude a fixed reading.
 10. **The Quire 20 gallows count is accurate and not new.** Published word templates already forbid `ch` after a benched gallows. The wording now says this.
 11. **Verbatim label lookups were re-run.** Labels drop the initial `q`, so verbatim matching could have hidden real matches. Ignoring `q` leaves the result null (16 found, 15.25 expected). [Table](../boundaries/labels-without-q.csv)
 
@@ -55,3 +55,7 @@ Nothing else was deleted. The four folders that test whether a label recurs in n
 - [Word rectangles](../inputs/geometry/NOTICE.md) from the voynichese.com project, under the Apache License 2.0.
 - Twelve sources in the [catalogue](../source-guide.csv), now 75 records.
 - Corrections to the survey, the paired readings and the decipherment study, rebuilt from their sources.
+
+## Follow-up on the classifier and the boundary mechanism
+
+The [eo ablation and quire O check](../corpus/section-spelling.md) now measure the concern in item 4. Zandbergen’s published 24.66% applied to a pooled group that included late herbal material. The [new comparison](MECHANISMS.md) also tests an explicit copying model, a layout-conditioned generator and a separate publicly decodable book. The earlier statements about all published generators must be read in light of the v21 fixture.

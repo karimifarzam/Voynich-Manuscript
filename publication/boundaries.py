@@ -276,22 +276,20 @@ def cell(name, **where):
 
 # ---------------------------------------------------------------- page 1
 mark('Where neighbouring words depend on each other', 'Overview')
-body('In the Voynich text the last sign of a word helps predict the first sign of the next. A word beginning qo follows a '
-     'word ending in y far more often than chance. This has been known since the 1970s. This study asks where the '
-     'dependence holds. It holds between two words written close together on the same line, and nowhere else.')
+body('The last sign of a Voynich word helps predict the first sign of the next. A word beginning qo often follows a word ending in y. The overall link is strongest across close spaces. It weakens across drawings and line breaks.')
 picture(66, (0.20, 0.165, 0.97, 0.405), 186,
         'f33v. Every line of writing passes two flower stems. Words on either side of a stem are neighbours in reading '
         'order and stand apart on the page.')
-section('The link needs the two words to be side by side')
+section('The strongest link is across small spaces')
 bars()
 clear = cell('junction-by-boundary.csv', edition='ZL', language='all', boundary='clear')
 body(f"Across {int(clear['pairs']):,} clear spaces a word opens with q {float(clear['q_after_y']):.1%} of the time after a "
      f"word ending in y and {float(clear['q_after_other']):.1%} of the time otherwise. Across a drawing the two figures "
-     'are 4.1% and 2.5%, and across a line break 16.2% and 14.4%. The Takahashi edition agrees. Each measure subtracts '
-     'the value found after shuffling the second words among the pairs of one page.')
-body('Three 2026 preprints reported the stop at line breaks and drawings first. Their authors could not check it against '
-     'the page, and the fullest of them has no public code. This study repeats the measurements on two published '
-     'editions, adds distances measured on the page images, and tests the result on quires held out of fitting.')
+     'are 4.1% and 2.5%, and across a line break 16.2% and 14.4%. These are observed rates. The chart shows '
+     'the information across all sign pairs after subtracting a within-page shuffle baseline.')
+body('Rozanova and Temerev measured gaps at doubtful spaces. Schwartz tested a generator. Caniatti and Claude '
+     'reported weaker dependence at line breaks and drawings. Here we compare two editions, use word rectangles '
+     'to estimate physical separation, and test predictions on quires held out of fitting.')
 links(('f33v at Yale', yale(66)), ('Rozanova and Temerev', 'https://arxiv.org/abs/2608.17096'),
       ('Schwartz', 'https://bootloops.ai/voynich.pdf'),
       ('Caniatti and Claude', 'https://voynichizer.com/research/Caniatti_Claude_2026_Voynich_writing_system_v1.pdf'),
@@ -300,21 +298,18 @@ links(('f33v at Yale', yale(66)), ('Rozanova and Temerev', 'https://arxiv.org/ab
 # ---------------------------------------------------------------- page 2
 mark('The link fades with distance on the page', 'Measured gaps')
 cover = cell('distance-coverage.csv', edition='IT')
-body('A transliteration records that a space or a drawing separates two words. It does not record how wide the space is. '
-     'The voynichese.com project attached every transcribed word to a rectangle on the page image. Aligning those '
-     f"rectangles with the Takahashi edition locates {float(cover['share_located']):.1%} of its words and gives a "
-     f"measured gap for {int(cover['measured_pairs']):,} pairs.")
+body('The voynichese.com project placed rectangles around transcribed words. Aligning them to the Takahashi '
+     f"edition locates {float(cover['share_located']):.1%} of its words. The spaces between rectangles give "
+     f"gap estimates for {int(cover['measured_pairs']):,} pairs.")
 distance_chart()
-body('Words that touch share 0.45 bits. At a gap of two characters the dependence is gone, with no drawing involved. '
-     'A drawing ends the dependence because it puts distance between the words.')
+body('At zero gap between word boxes, the overall association is 0.45 excess bits. At 15–18 pixels it is near zero. The specific y–q contrast persists there in Takahashi: 4.4 percentage points (95% interval 0.6–8.8).')
 section('Favoured pairs are written closer together')
 scatter()
 summary = cell('pair-gap-summary.csv', edition='IT', language='all')
-body('The width of a space depends on the shapes beside it, so the comparison first gives every ending and every opening '
-     f"its own shift. Across {summary['pair_types']} pair types, pairs that occur more often than chance are written "
-     f"tighter than their shapes predict (correlation {float(summary['weighted_correlation']):.2f}, "
-     f"p = {float(summary['permutation_p']):.3f}). Avoided pairs such as y then a are written wider. The rectangles are "
-     'a third reading of the page and sit on a 3-pixel grid. They are not measurements of ink.')
+body('After accounting for each ending and opening, pairs that occur more often than chance have narrower gaps than predicted '
+     f"({summary['pair_types']} pair types, correlation {float(summary['weighted_correlation']):.2f}, "
+     f"p = {float(summary['permutation_p']):.3f}). Avoided pairs such as y then a have wider gaps. "
+     'The rectangles record an editor’s reading on a 3-pixel grid. The companion ink study measures the scans directly.')
 links(('Word rectangles and their licence', 'https://github.com/voynichese/voynichese/blob/wiki/DataSets.md'),
       ('Archive used', 'https://github.com/lrozanova/voynich-units'))
 
@@ -344,10 +339,9 @@ body(f"Words before a drawing are short ({float(before['before a drawing']['mean
      f"{float(before['before a clear space']['mean_units']):.1f} in mid-line) and often end in d or s, as line ends do. "
      f"They lack the final m of line ends ({float(before['before a drawing']['m']):.0%} against "
      f"{float(before['line end']['m']):.0%}), which belongs to the right margin alone.")
-section('The words were chosen with the layout in view')
-body('A text that exists before it is written out cannot know where lines will break or where a plant will intrude. '
-     'A displacement test keeps each page’s words in order and slides its sequence of boundaries along them by a random '
-     'offset, so each drawing and line break lands on a different pair of neighbours.')
+section('Word edges at the recorded breaks')
+body('A displacement test keeps the words in order on each page and slides its sequence of boundaries by a random '
+     'offset. Each drawing and line break then lands on a different pair of neighbours.')
 moved = {r['boundary']: r for r in rows('layout-displacement.csv', edition='ZL')}
 table(['Boundary', 'Real layout', '400 displaced layouts', 'Displaced at or below real'],
       [[label, f"{float(moved[k]['real_layout_bits']):.2f} bits",
@@ -355,9 +349,9 @@ table(['Boundary', 'Real layout', '400 displaced layouts', 'Displaced at or belo
         f"{float(moved[k]['displaced_high']):.2f})", moved[k]['displaced_at_or_below_real']]
        for k, label in (('gap', 'Drawing'), ('line', 'Line break'), ('para', 'Paragraph break'))],
       [130, 100, 150, CW - 380])
-body('These values are uncorrected, and a small sample inflates them equally in every arrangement. The real drawings and '
-     'line breaks fall where neighbouring words are unrelated. No displaced layout comes close. Whoever chose the '
-     'word forms did so while placing them on this page, or on a draft with the same lines and drawings.')
+body('For each boundary class shown, the uncorrected word-edge association in the manuscript was smaller than in '
+     'all 400 shifted layouts. This establishes a connection to lineation. A copied exemplar could already have had '
+     'those breaks, or the scribe could have chosen breaks at word or phrase boundaries.')
 
 # ---------------------------------------------------------------- page 4
 mark('Predicting q on quires never seen', 'A held-out test and what follows')
@@ -376,14 +370,12 @@ table(['Model', 'Bits per word', 'Gain over the baseline', '95% interval'],
 quires()
 body(f"The test covers {int(held['spelling']['tokens']):,} words on {held['spelling']['pages']} pages. The gain is positive in "
      '14 of 15 held-out quires and in each of four hands. Removing words whose left neighbour has the same or a '
-     'one-edit spelling does not reduce it. Layout explains about a tenth of the choice. The sign is conditioned by '
-     'its surroundings without being determined by them.')
+     'one-edit spelling leaves the gain intact. The added context reduces the spelling model’s prediction loss by '
+     'about a tenth on these eligible tokens.')
 section('What this supports')
-body('The initial q, and the pairing of endings and openings generally, were decided while writing, with the nearest '
-     'ink in view. A reading that gives q a fixed plaintext value has to explain why that value appears after a '
-     'neighbouring y and at line starts, and almost never beside a drawing or on a label. A fixed text copied out with '
-     'arbitrary line breaks is ruled out for these features. The text may still be meaningless, or carry a message in '
-     'an encoding with free choices, or have been composed for this layout. These tests cannot separate the three.')
+body('Preceding signs and page position predict q. A fixed-value sign can have context-dependent frequencies. '
+     'The pattern could reflect phrase structure, a convention for writing at a boundary, or a procedure for generating '
+     'text. These statistics do not identify plaintext or decide whether the document carries a message.')
 section('Limits')
 body('Drawing gaps are few, and three quarters lie in the herbal pages of Currier language A. The rectangles are quantised and '
      'undocumented. Two editions of one manuscript test sensitivity to transcription. They are not independent witnesses. '

@@ -73,3 +73,5 @@ boxes	Voynichese project, word positions on the page images	Dataset, Apache Lice
 units	Rozanova & Temerev, reproducibility archive with word rectangles	Code and data archive	Commit 956a7c4, Aug 2026	https://github.com/lrozanova/voynich-units
 barschius	Baresch to Kircher, Latin transcription	Primary letter in transcription	27 Apr 1639	http://philipneal.net/voynichsources/barschius_1637_latin/
 bristol	University of Bristol, statement on the Voynich research	Institutional statement	2019	https://www.bristol.ac.uk/news/2019/may/voynich-manuscript.html
+v21	Davide Caniatti, Voynichizer v21 public word generator and read-back fixture	Open-source model and comparison text	4 Oct 2026, commit 4b1383c	https://github.com/AndreottiVIII/voynichizzatore/tree/4b1383c4320e7448e98f0d106bce4163374c4d7f
+v21method	Davide Caniatti, How the Voynichizer works	Author’s methods and self-reported benchmarks	v21, consulted 1 Dec 2026	https://voynichizer.com/how.html
