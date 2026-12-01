@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'sukkot-connections': ('interpretation/sukkot/connections/check.py', 'output-only'),
+    'sukkot-plants': ('interpretation/sukkot/herbal/check.py', 'output-only'),
+    'sukkot-names': ('interpretation/sukkot/names/check.py', 'output-only'),
     'bridal-counts': ('interpretation/bridal-ornaments/counts/count.py', 'output-only'),
     'bridal-names': ('interpretation/bridal-ornaments/books/compare.py', 'output-only'),
     'bridal-prayer': ('interpretation/bridal-ornaments/prayer/check.py', 'output-only'),

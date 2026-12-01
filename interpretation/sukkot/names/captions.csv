@@ -1,0 +1,390 @@
+edition,panel,locus,raw,bench_readings,unresolved
+ZL3b,f2r,f2r.14,ytoail,y t o a i l,False
+ZL3b,f41v,f41v.1,keer[e:o]dal,k e e r e d a l|k e e r o d a l,False
+ZL3b,f65r,f65r.1,"otaim,dam.alam",o t a i m d a m a l a m,False
+ZL3b,f88r,f88r.2,osal,o s a l,False
+ZL3b,f88r,f88r.3,orald,o r a l d,False
+ZL3b,f88r,f88r.4,oldar,o l d a r,False
+ZL3b,f88r,f88r.5,otoky,o t o k y,False
+ZL3b,f88r,f88r.6,otaly,o t a l y,False
+ZL3b,f88r,f88r.13,oram,o r a m,False
+ZL3b,f88r,f88r.14,dary,d a r y,False
+ZL3b,f88r,f88r.15,okol,o k o l,False
+ZL3b,f88r,f88r.16,sorory,s o r o r y,False
+ZL3b,f88r,f88r.17,otyda,o t y d a,False
+ZL3b,f88r,f88r.24,"otor,am",o t o r a m,False
+ZL3b,f88r,f88r.25,ofaldo,o f a l d o,False
+ZL3b,f88v,f88v.2,cheocthy,ch e o cth y,False
+ZL3b,f88v,f88v.3,cpheor,cph e o r,False
+ZL3b,f88v,f88v.4,otar.arody,o t a r a r o d y,False
+ZL3b,f88v,f88v.5,otokol,o t o k o l,False
+ZL3b,f88v,f88v.12,otor[a:y],o t o r a|o t o r y,False
+ZL3b,f88v,f88v.13,cheosdy,ch e o s d y,False
+ZL3b,f88v,f88v.14,okaiin,o k a i i n,False
+ZL3b,f88v,f88v.28,otydary,o t y d a r y,False
+ZL3b,f88v,f88v.29,otdordy,o t d o r d y,False
+ZL3b,f88v,f88v.30,dararda[?:],d a r a r d a,True
+ZL3b,f89r1,f89r1.2,qkol,q k o l,False
+ZL3b,f89r1,f89r1.3,oldam,o l d a m,False
+ZL3b,f89r1,f89r1.4,otoldy,o t o l d y,False
+ZL3b,f89r1,f89r1.5,ararchodaiin,a r a r ch o d a i i n,False
+ZL3b,f89r1,f89r1.12,"chol,ches",ch o l ch e s,False
+ZL3b,f89r1,f89r1.13,otorain,o t o r a i n,False
+ZL3b,f89r1,f89r1.14,"okaiin,dan",o k a i i n d a n,False
+ZL3b,f89r1,f89r1.25,saldam,s a l d a m,False
+ZL3b,f89r1,f89r1.26,[s:r]ydarary,s y d a r a r y|r y d a r a r y,False
+ZL3b,f89r1,f89r1.27,yd{cpo}dy,y d c p o d y,False
+ZL3b,f89r2,f89r2.2,doly,d o l y,False
+ZL3b,f89r2,f89r2.3,opchosam,o p ch o s a m,False
+ZL3b,f89r2,f89r2.4,saloiinsheol,s a l o i i n sh e o l,False
+ZL3b,f89r2,f89r2.5,opcheor,o p ch e o r,False
+ZL3b,f89r2,f89r2.10,okol.shol.dy,o k o l sh o l d y,False
+ZL3b,f89r2,f89r2.11,opchoroiin,o p ch o r o i i n,False
+ZL3b,f89r2,f89r2.17,sodar,s o d a r,False
+ZL3b,f89r2,f89r2.18,cheys,ch e y s,False
+ZL3b,f89r2,f89r2.19,cheody,ch e o d y,False
+ZL3b,f89r2,f89r2.20,oporain,o p o r a i n,False
+ZL3b,f89r2,f89r2.21,okshdchos,o k sh d ch o s,False
+ZL3b,f89r2,f89r2.31,ofakal,o f a k a l,False
+ZL3b,f89r2,f89r2.32,otalsy<!faint>,o t a l s y,False
+ZL3b,f89r2,f89r2.33,ytarem,y t a r e m,False
+ZL3b,f89r2,f89r2.34,otolarol,o t o l a r o l,False
+ZL3b,f89v2,f89v2.2,okam,o k a m,False
+ZL3b,f89v2,f89v2.3,darcheor,d a r ch e o r,False
+ZL3b,f89v2,f89v2.4,chokaro,ch o k a r o,False
+ZL3b,f89v2,f89v2.5,sheol,sh e o l,False
+ZL3b,f89v2,f89v2.6,chokam,ch o k a m,False
+ZL3b,f89v2,f89v2.12,otair.chody,o t a i r ch o d y,False
+ZL3b,f89v2,f89v2.13,dykaran,d y k a r a n,False
+ZL3b,f89v2,f89v2.14,opcheedey,o p ch e e d e y,False
+ZL3b,f89v2,f89v2.24,<!58b>otaram,o t a r a m,False
+ZL3b,f89v2,f89v2.25,<!59a>chtchy,ch t ch y,False
+ZL3b,f89v2,f89v2.27,<!60>sada?,,True
+ZL3b,f89v2,f89v2.28,<!61>daseky,d a s e k y,False
+ZL3b,f89v1,f89v1.2,oto{ikh}y,o t o i k h y,False
+ZL3b,f89v1,f89v1.3,otchar,o t ch a r,False
+ZL3b,f89v1,f89v1.4,darshody,d a r sh o d y,False
+ZL3b,f89v1,f89v1.22,otorshos,o t o r sh o s,False
+ZL3b,f89v1,f89v1.23,"opol,olaiin",o p o l o l a i i n,False
+ZL3b,f89v1,f89v1.24,opaldaiin,o p a l d a i i n,False
+ZL3b,f99r,f99r.2,"<!68b>okar,y",o k a r y,False
+ZL3b,f99r,f99r.3,<!69>darar,d a r a r,False
+ZL3b,f99r,f99r.4,<!70>oky,o k y,False
+ZL3b,f99r,f99r.5,<!71>salo,s a l o,False
+ZL3b,f99r,f99r.6+7,<!72>aro.<!72>ain,a r o a i n,False
+ZL3b,f99r,f99r.8,<!73>okor,o k o r,False
+ZL3b,f99r,f99r.9,<!74>ralol,r a l o l,False
+ZL3b,f99r,f99r.10,<!75>skeeal,s k e e a l,False
+ZL3b,f99r,f99r.11,<!76>okary,o k a r y,False
+ZL3b,f99r,f99r.12,<!77>okolo,o k o l o,False
+ZL3b,f99r,f99r.13,<!78>otalam,o t a l a m,False
+ZL3b,f99r,f99r.14,<!79>otoldy,o t o l d y,False
+ZL3b,f99r,f99r.20,<!80b>oaro,o a r o,False
+ZL3b,f99r,f99r.21,<!81>aloly,a l o l y,False
+ZL3b,f99r,f99r.22,<!82>aora[?:r],a o r a r,True
+ZL3b,f99r,f99r.23,<!83>choky,ch o k y,False
+ZL3b,f99r,f99r.24,<!84>oky,o k y,False
+ZL3b,f99r,f99r.25,<!85a>okeoly,o k e o l y,False
+ZL3b,f99r,f99r.26,<!85b>yteold,y t e o l d,False
+ZL3b,f99r,f99r.27,<!86a>cheotchy,ch e o t ch y,False
+ZL3b,f99r,f99r.33,<!87b>okos,o k o s,False
+ZL3b,f99r,f99r.34,<!87c>oekey,o e k e y,False
+ZL3b,f99r,f99r.35,<!88>dar,d a r,False
+ZL3b,f99r,f99r.36,<!89>chockhi[a:y],ch o ckh i a|ch o ckh i y,False
+ZL3b,f99r,f99r.37,"<!90>r,cheyet",r ch e y e t,False
+ZL3b,f99r,f99r.38,<!91>saiiny,s a i i n y,False
+ZL3b,f99r,f99r.39,<!92>sory,s o r y,False
+ZL3b,f99r,f99r.40,<!93>dam,d a m,False
+ZL3b,f99r,f99r.46,<!94b>tolsasy,t o l s a s y,False
+ZL3b,f99v,f99v.2,<!95b>otoldy,o t o l d y,False
+ZL3b,f99v,f99v.3,<!96>otor<->chy,o t o r ch y,False
+ZL3b,f99v,f99v.4,<!97>oldy,o l d y,False
+ZL3b,f99v,f99v.5,<!98>dar<->ary,d a r a r y,False
+ZL3b,f99v,f99v.6,<!99>otaly,o t a l y,False
+ZL3b,f99v,f99v.7,<!100>olsy,o l s y,False
+ZL3b,f99v,f99v.8,<!101>arol,a r o l,False
+ZL3b,f99v,f99v.9,<!102>otoky,o t o k y,False
+ZL3b,f99v,f99v.15,<!103b>oeeesary,o e e e s a r y,False
+ZL3b,f99v,f99v.16,<!104>daiiinc,d a i i i n c,False
+ZL3b,f99v,f99v.17,<!105>sary,s a r y,False
+ZL3b,f99v,f99v.18,<!106>saiino,s a i i n o,False
+ZL3b,f99v,f99v.19,<!107>otolsar,o t o l s a r,False
+ZL3b,f99v,f99v.20,<!108>osary,o s a r y,False
+ZL3b,f99v,f99v.26,<!109b>okechy,o k e ch y,False
+ZL3b,f99v,f99v.27,<!110>otal,o t a l,False
+ZL3b,f99v,f99v.28,<!110b>chor.olekor,ch o r o l e k o r,False
+ZL3b,f99v,f99v.29,<!111>okeodor,o k e o d o r,False
+ZL3b,f99v,f99v.30,<!112>olky,o l k y,False
+ZL3b,f99v,f99v.31,<!113>doldam,d o l d a m,False
+ZL3b,f99v,f99v.44,<!114b>koleearol,k o l e e a r o l,False
+ZL3b,f100r,f100r.1,<!115>chosaroshol,ch o s a r o sh o l,False
+ZL3b,f100r,f100r.2,<!116>sochorcfhy,s o ch o r cfh y,False
+ZL3b,f100r,f100r.3,<!117>otear,o t e a r,False
+ZL3b,f100r,f100r.4,<!118>chofa[r:n]y,ch o f a r y|ch o f a n y,False
+ZL3b,f100r,f100r.5,"<!119>sar,char<->daiindy",s a r ch a r d a i i n d y,False
+ZL3b,f100r,f100r.6,<!120>o[r:s]aro,o r a r o|o s a r o,False
+ZL3b,f100r,f100r.7,<!121>chalsain,ch a l s a i n,False
+ZL3b,f100r,f100r.8,<!122>soity,s o i t y,False
+ZL3b,f100r,f100r.9,<!123>sosam,s o s a m,False
+ZL3b,f100r,f100r.10,<!124>dakocth,d a k o cth,False
+ZL3b,f100r,f100r.11,<!125>sofam,s o f a m,False
+ZL3b,f100r,f100r.16+18,<!126/1st half>okeeos.<!126/2nd half>orol,o k e e o s o r o l,False
+ZL3b,f100r,f100r.17,<!127>shockhey,sh o ckh e y,False
+ZL3b,f100r,f100r.19,<!128>olcheom,o l ch e o m,False
+ZL3b,f100r,f100r.20,<!130>oteol,o t e o l,False
+ZL3b,f100r,f100r.21,<!129>okols,o k o l s,False
+ZL3b,f100v,f100v.1,<!131>tolchd,t o l ch d,False
+ZL3b,f100v,f100v.2,<!132>chols,ch o l s,False
+ZL3b,f100v,f100v.3,<!133>opchor,o p ch o r,False
+ZL3b,f100v,f100v.4,<!134>solsy,s o l s y,False
+ZL3b,f100v,f100v.5,<!135>soleesos,s o l e e s o s,False
+ZL3b,f100v,f100v.6,<!136>ykchochdy,y k ch o ch d y,False
+ZL3b,f100v,f100v.7,<!137>ykchdy,y k ch d y,False
+ZL3b,f100v,f100v.8,<!138>dchdy,d ch d y,False
+ZL3b,f100v,f100v.9,<!139>dalsy,d a l s y,False
+ZL3b,f100v,f100v.10,<!140>okcheor,o k ch e o r,False
+ZL3b,f100v,f100v.11,<!141>ytchol,y t ch o l,False
+ZL3b,f100v,f100v.12,<!142>dykchal,d y k ch a l,False
+ZL3b,f100v,f100v.13,<!143>chos.ctharal,ch o s cth a r a l,False
+ZL3b,f101v,f101v.1,[s:r]airaly,s a i r a l y|r a i r a l y,False
+ZL3b,f101v,f101v.2,otaldy,o t a l d y,False
+ZL3b,f101v,f101v.3,otol,o t o l,False
+ZL3b,f101v,f101v.4,ytal,y t a l,False
+ZL3b,f101v,f101v.5,dokor,d o k o r,False
+ZL3b,f101v,f101v.6,orar,o r a r,False
+ZL3b,f101v,f101v.7,otarar,o t a r a r,False
+ZL3b,f101v,f101v.8,ot[o:a]ly,o t o l y|o t a l y,False
+ZL3b,f101v,f101v.9,soraly,s o r a l y,False
+ZL3b,f101v,f101v.10,okol,o k o l,False
+ZL3b,f101v,f101v.11,arom,a r o m,False
+ZL3b,f101v,f101v.12,oraram,o r a r a m,False
+ZL3b,f101v,f101v.13,oraeep,o r a e e p,False
+ZL3b,f101v,f101v.14,dytolg,d y t o l g,False
+ZL3b,f101v,f101v.15,olkor,o l k o r,False
+ZL3b,f101v,f101v.16,dolary,d o l a r y,False
+ZL3b,f101v,f101v.17,odor,o d o r,False
+ZL3b,f101v,f101v.18,olaran,o l a r a n,False
+ZL3b,f102r1,f102r1.2,<!201b>otodeeodor,o t o d e e o d o r,False
+ZL3b,f102r2,f102r2.21,<!212>koldarod,k o l d a r o d,False
+ZL3b,f102r2,f102r2.22,<!213>odalydary,o d a l y d a r y,False
+ZL3b,f102v2,f102v2.3,<!214c>oror,o r o r,False
+ZL3b,f102v2,f102v2.4,<!215>chor,ch o r,False
+ZL3b,f102v2,f102v2.5,<!216>sachy,s a ch y,False
+ZL3b,f102v2,f102v2.6,<!217>okeo[s:r],o k e o s|o k e o r,False
+ZL3b,f102v2,f102v2.7,<!218>okol,o k o l,False
+ZL3b,f102v2,f102v2.8,<!219>otory,o t o r y,False
+ZL3b,f102v2,f102v2.9,<!220>ok?,,True
+ZL3b,f102v2,f102v2.10,<!221>okody,o k o d y,False
+ZL3b,f102v2,f102v2.11,<!222>cheor,ch e o r,False
+ZL3b,f102v2,f102v2.12,<!223>okoroeey,o k o r o e e y,False
+ZL3b,f102v2,f102v2.13,<!224>opchy,o p ch y,False
+ZL3b,f102v2,f102v2.14,<!225>sarol,s a r o l,False
+ZL3b,f102v2,f102v2.15,<!226>olrodar,o l r o d a r,False
+ZL3b,f102v2,f102v2.16,<!227>to[d:?]?,,True
+ZL3b,f102v2,f102v2.25,<!229>osain,o s a i n,False
+ZL3b,f102v2,f102v2.26,<!230>aiky,a i k y,False
+ZL3b,f102v2,f102v2.27,<!231>okeeoraiin,o k e e o r a i i n,False
+ZL3b,f102v2,f102v2.28,<!232>okockhy,o k o ckh y,False
+ZL3b,f102v2,f102v2.29,<!233>os,o s,False
+ZL3b,f102v1,f102v1.2,<!234b>okeody,o k e o d y,False
+ZL3b,f102v1,f102v1.3,<!235>okeody,o k e o d y,False
+ZL3b,f102v1,f102v1.4,<!236>daiisaly,d a i i s a l y,False
+ZL3b,f102v1,f102v1.5,<!237>ypary,y p a r y,False
+ZL3b,f102v1,f102v1.6,<!238>opchyt{cy},o p ch y t c y,False
+ZL3b,f102v1,f102v1.16,<!239b>ypcholdy,y p ch o l d y,False
+ZL3b,f102v1,f102v1.17,<!240>loralody,l o r a l o d y,False
+ZL3b,f102v1,f102v1.18,<!241>opchdard,o p ch d a r d,False
+IT2a,f41v,f41v.1,keerodal,k e e r o d a l,False
+IT2a,f65r,f65r.1,otaim.dam.alam,o t a i m d a m a l a m,False
+IT2a,f88r,f88r.2,oral,o r a l,False
+IT2a,f88r,f88r.3,orald,o r a l d,False
+IT2a,f88r,f88r.4,oldar,o l d a r,False
+IT2a,f88r,f88r.5,otoky,o t o k y,False
+IT2a,f88r,f88r.6,otaly,o t a l y,False
+IT2a,f88r,f88r.13,oram,o r a m,False
+IT2a,f88r,f88r.14,dary,d a r y,False
+IT2a,f88r,f88r.15,okol,o k o l,False
+IT2a,f88r,f88r.16,sorory,s o r o r y,False
+IT2a,f88r,f88r.17,otyda,o t y d a,False
+IT2a,f88r,f88r.24,otor.am,o t o r a m,False
+IT2a,f88r,f88r.25,ofaldo,o f a l d o,False
+IT2a,f88v,f88v.2,cheocthy,ch e o cth y,False
+IT2a,f88v,f88v.3,cpheor,cph e o r,False
+IT2a,f88v,f88v.4,otar.arody,o t a r a r o d y,False
+IT2a,f88v,f88v.5,otokol,o t o k o l,False
+IT2a,f88v,f88v.12,otory,o t o r y,False
+IT2a,f88v,f88v.13,cheosdy,ch e o s d y,False
+IT2a,f88v,f88v.14,okaiin,o k a i i n,False
+IT2a,f88v,f88v.28,otydary,o t y d a r y,False
+IT2a,f88v,f88v.29,otdordy,o t d o r d y,False
+IT2a,f88v,f88v.30,dararda,d a r a r d a,False
+IT2a,f89r1,f89r1.2,qkol,q k o l,False
+IT2a,f89r1,f89r1.3,oldam,o l d a m,False
+IT2a,f89r1,f89r1.4,otoldy,o t o l d y,False
+IT2a,f89r1,f89r1.5,ararchodaiin,a r a r ch o d a i i n,False
+IT2a,f89r1,f89r1.12,chol.ches,ch o l ch e s,False
+IT2a,f89r1,f89r1.13,otorain,o t o r a i n,False
+IT2a,f89r1,f89r1.14,okaiin.dan,o k a i i n d a n,False
+IT2a,f89r1,f89r1.25,saldam,s a l d a m,False
+IT2a,f89r1,f89r1.26,sydarary,s y d a r a r y,False
+IT2a,f89r1,f89r1.27,ydcphdy,y d cph d y,False
+IT2a,f89r2,f89r2.2,doly,d o l y,False
+IT2a,f89r2,f89r2.3,opchosam,o p ch o s a m,False
+IT2a,f89r2,f89r2.4,saloiin.sheol,s a l o i i n sh e o l,False
+IT2a,f89r2,f89r2.5,opcheor,o p ch e o r,False
+IT2a,f89r2,f89r2.10,okol.shol.dy,o k o l sh o l d y,False
+IT2a,f89r2,f89r2.11,opcharoiin,o p ch a r o i i n,False
+IT2a,f89r2,f89r2.17,sodar,s o d a r,False
+IT2a,f89r2,f89r2.18,cheys,ch e y s,False
+IT2a,f89r2,f89r2.19,cheody,ch e o d y,False
+IT2a,f89r2,f89r2.20,oforain,o f o r a i n,False
+IT2a,f89r2,f89r2.21,okshd.chos,o k sh d ch o s,False
+IT2a,f89r2,f89r2.31,ofakal,o f a k a l,False
+IT2a,f89r2,f89r2.32,otalsy,o t a l s y,False
+IT2a,f89r2,f89r2.33,ytarem,y t a r e m,False
+IT2a,f89r2,f89r2.34,otolarol,o t o l a r o l,False
+IT2a,f89v2,f89v2.2,okam,o k a m,False
+IT2a,f89v2,f89v2.3,darcheos,d a r ch e o s,False
+IT2a,f89v2,f89v2.4,chokaro,ch o k a r o,False
+IT2a,f89v2,f89v2.5,sheol,sh e o l,False
+IT2a,f89v2,f89v2.6,chokam,ch o k a m,False
+IT2a,f89v2,f89v2.12,otair.chody,o t a i r ch o d y,False
+IT2a,f89v2,f89v2.13,dydariin,d y d a r i i n,False
+IT2a,f89v2,f89v2.14,opcheedoy,o p ch e e d o y,False
+IT2a,f89v2,f89v2.24,otaram,o t a r a m,False
+IT2a,f89v2,f89v2.25,chtody,ch t o d y,False
+IT2a,f89v2,f89v2.27,rady,r a d y,False
+IT2a,f89v2,f89v2.28,dareky,d a r e k y,False
+IT2a,f89v1,f89v1.2,otoikhy,o t o i k h y,False
+IT2a,f89v1,f89v1.3,otchar,o t ch a r,False
+IT2a,f89v1,f89v1.4,darshody,d a r sh o d y,False
+IT2a,f89v1,f89v1.22,otor.chos,o t o r ch o s,False
+IT2a,f89v1,f89v1.23,opol.olaiin,o p o l o l a i i n,False
+IT2a,f89v1,f89v1.24,opal.daiin,o p a l d a i i n,False
+IT2a,f99r,f99r.2,okary,o k a r y,False
+IT2a,f99r,f99r.3,darar,d a r a r,False
+IT2a,f99r,f99r.4,oky,o k y,False
+IT2a,f99r,f99r.5,salo,s a l o,False
+IT2a,f99r,f99r.6+7,oro.ain,o r o a i n,False
+IT2a,f99r,f99r.8,okor,o k o r,False
+IT2a,f99r,f99r.9,salol,s a l o l,False
+IT2a,f99r,f99r.10,skeeal,s k e e a l,False
+IT2a,f99r,f99r.11,okary,o k a r y,False
+IT2a,f99r,f99r.12,okolo,o k o l o,False
+IT2a,f99r,f99r.13,otalam,o t a l a m,False
+IT2a,f99r,f99r.14,otoldy,o t o l d y,False
+IT2a,f99r,f99r.20,oaro,o a r o,False
+IT2a,f99r,f99r.21,aloly,a l o l y,False
+IT2a,f99r,f99r.22,ooror,o o r o r,False
+IT2a,f99r,f99r.23,choky,ch o k y,False
+IT2a,f99r,f99r.24,oky,o k y,False
+IT2a,f99r,f99r.25,okeoly,o k e o l y,False
+IT2a,f99r,f99r.26,yteold,y t e o l d,False
+IT2a,f99r,f99r.27,cheotchy,ch e o t ch y,False
+IT2a,f99r,f99r.33,okos,o k o s,False
+IT2a,f99r,f99r.34,oekey,o e k e y,False
+IT2a,f99r,f99r.35,dor,d o r,False
+IT2a,f99r,f99r.36,chockhhy,ch o ckh h y,False
+IT2a,f99r,f99r.37,rchey.ot,r ch e y o t,False
+IT2a,f99r,f99r.38,saiiny,s a i i n y,False
+IT2a,f99r,f99r.39,rory,r o r y,False
+IT2a,f99r,f99r.40,dam,d a m,False
+IT2a,f99r,f99r.46,tolsasy,t o l s a s y,False
+IT2a,f99v,f99v.2,otoldy,o t o l d y,False
+IT2a,f99v,f99v.3,otor<->chy,o t o r ch y,False
+IT2a,f99v,f99v.4,oldy,o l d y,False
+IT2a,f99v,f99v.5,dar<->ary,d a r a r y,False
+IT2a,f99v,f99v.6,otaly,o t a l y,False
+IT2a,f99v,f99v.7,olsy,o l s y,False
+IT2a,f99v,f99v.8,arol,a r o l,False
+IT2a,f99v,f99v.9,otoky,o t o k y,False
+IT2a,f99v,f99v.15,oeeesary,o e e e s a r y,False
+IT2a,f99v,f99v.16,daiiine,d a i i i n e,False
+IT2a,f99v,f99v.17,sory,s o r y,False
+IT2a,f99v,f99v.18,saiino,s a i i n o,False
+IT2a,f99v,f99v.19,otolsar,o t o l s a r,False
+IT2a,f99v,f99v.20,osary,o s a r y,False
+IT2a,f99v,f99v.26,okechy,o k e ch y,False
+IT2a,f99v,f99v.27,otal,o t a l,False
+IT2a,f99v,f99v.28,chor.olekor,ch o r o l e k o r,False
+IT2a,f99v,f99v.29,okeodor,o k e o d o r,False
+IT2a,f99v,f99v.30,olky,o l k y,False
+IT2a,f99v,f99v.31,doldam,d o l d a m,False
+IT2a,f99v,f99v.44,koleearol,k o l e e a r o l,False
+IT2a,f100r,f100r.1,chosaroshol,ch o s a r o sh o l,False
+IT2a,f100r,f100r.2,sochorcfhy,s o ch o r cfh y,False
+IT2a,f100r,f100r.3,otear,o t e a r,False
+IT2a,f100r,f100r.4,chofary,ch o f a r y,False
+IT2a,f100r,f100r.5,sar.char<->daiindy,s a r ch a r d a i i n d y,False
+IT2a,f100r,f100r.6,osaro,o s a r o,False
+IT2a,f100r,f100r.7,chalsain,ch a l s a i n,False
+IT2a,f100r,f100r.8,soity,s o i t y,False
+IT2a,f100r,f100r.9,sosam,s o s a m,False
+IT2a,f100r,f100r.10,dakocth,d a k o cth,False
+IT2a,f100r,f100r.11,sofal,s o f a l,False
+IT2a,f100r,f100r.16+18,okeeos.orol,o k e e o s o r o l,False
+IT2a,f100r,f100r.17,shockhey,sh o ckh e y,False
+IT2a,f100r,f100r.19,olcheom,o l ch e o m,False
+IT2a,f100r,f100r.20,oteol,o t e o l,False
+IT2a,f100r,f100r.21,okols,o k o l s,False
+IT2a,f100v,f100v.1,tolchd,t o l ch d,False
+IT2a,f100v,f100v.2,chols,ch o l s,False
+IT2a,f100v,f100v.3,opchor,o p ch o r,False
+IT2a,f100v,f100v.4,rolsy,r o l s y,False
+IT2a,f100v,f100v.5,sol.eesos,s o l e e s o s,False
+IT2a,f100v,f100v.6,ykchochdy,y k ch o ch d y,False
+IT2a,f100v,f100v.7,ykchdy,y k ch d y,False
+IT2a,f100v,f100v.8,dchdy,d ch d y,False
+IT2a,f100v,f100v.9,dalsy,d a l s y,False
+IT2a,f100v,f100v.10,okcheor,o k ch e o r,False
+IT2a,f100v,f100v.11,ytchol,y t ch o l,False
+IT2a,f100v,f100v.12,dykchal,d y k ch a l,False
+IT2a,f100v,f100v.13,chos.cthoral,ch o s cth o r a l,False
+IT2a,f101v,f101v.1,sairaly,s a i r a l y,False
+IT2a,f101v,f101v.2,otaldy,o t a l d y,False
+IT2a,f101v,f101v.3,otal,o t a l,False
+IT2a,f101v,f101v.4,yta,y t a,False
+IT2a,f101v,f101v.5,dokor,d o k o r,False
+IT2a,f101v,f101v.6,orar,o r a r,False
+IT2a,f101v,f101v.7,otorar,o t o r a r,False
+IT2a,f101v,f101v.8,otala,o t a l a,False
+IT2a,f101v,f101v.9,soraly,s o r a l y,False
+IT2a,f101v,f101v.10,okol,o k o l,False
+IT2a,f101v,f101v.11,arom,a r o m,False
+IT2a,f101v,f101v.12,orar.am,o r a r a m,False
+IT2a,f101v,f101v.13,or?,,True
+IT2a,f101v,f101v.14,dytoly,d y t o l y,False
+IT2a,f101v,f101v.15,olkor,o l k o r,False
+IT2a,f101v,f101v.16,dolary,d o l a r y,False
+IT2a,f101v,f101v.17,odor,o d o r,False
+IT2a,f101v,f101v.18,olaran,o l a r a n,False
+IT2a,f102r1,f102r1.2,otodeeodor,o t o d e e o d o r,False
+IT2a,f102r2,f102r2.21,koldarod,k o l d a r o d,False
+IT2a,f102r2,f102r2.22,odalydary,o d a l y d a r y,False
+IT2a,f102v2,f102v2.3,oror,o r o r,False
+IT2a,f102v2,f102v2.4,eeor,e e o r,False
+IT2a,f102v2,f102v2.5,sachy,s a ch y,False
+IT2a,f102v2,f102v2.6,okeos,o k e o s,False
+IT2a,f102v2,f102v2.7,otol,o t o l,False
+IT2a,f102v2,f102v2.8,otory,o t o r y,False
+IT2a,f102v2,f102v2.9,ok??,,True
+IT2a,f102v2,f102v2.10,okody,o k o d y,False
+IT2a,f102v2,f102v2.11,cheor,ch e o r,False
+IT2a,f102v2,f102v2.12,okoroeey,o k o r o e e y,False
+IT2a,f102v2,f102v2.13,opchy,o p ch y,False
+IT2a,f102v2,f102v2.14,sarol,s a r o l,False
+IT2a,f102v2,f102v2.15,olrodar,o l r o d a r,False
+IT2a,f102v2,f102v2.16,tod?,,True
+IT2a,f102v2,f102v2.25,oran,o r a n,False
+IT2a,f102v2,f102v2.26,oika,o i k a,False
+IT2a,f102v2,f102v2.27,okeeoraiin,o k e e o r a i i n,False
+IT2a,f102v2,f102v2.28,okockhy,o k o ckh y,False
+IT2a,f102v2,f102v2.29,e???ddy,,True
+IT2a,f102v1,f102v1.2,ykeody,y k e o d y,False
+IT2a,f102v1,f102v1.3,okeody,o k e o d y,False
+IT2a,f102v1,f102v1.4,doiisaly,d o i i s a l y,False
+IT2a,f102v1,f102v1.5,ypory,y p o r y,False
+IT2a,f102v1,f102v1.6,opchytcy,o p ch y t c y,False
+IT2a,f102v1,f102v1.16,ypcholdy,y p ch o l d y,False
+IT2a,f102v1,f102v1.17,loralody,l o r a l o d y,False
+IT2a,f102v1,f102v1.18,opchdard,o p ch d a r d,False
