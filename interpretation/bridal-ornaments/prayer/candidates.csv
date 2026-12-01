@@ -1,0 +1,8 @@
+edition,doubtful_gaps,region,signs,direction,start,end,spelling,each_word_pattern_fits,whole_phrase_fits
+IT,split,prose,grouped,reverse,f86v5.19:6,f86v5.20:2,oty otain olkchdy ychor ar aiin,0,0
+IT,split,prose,grouped,forward,f102v2.22:7,f102v2.22:12,qockhy ol keor okeody okeor chos,0,0
+IT,split,prose,grouped,reverse,f108r.5:7,f108r.6:1,cheo pchedy qotedy otol ol cheol,0,0
+ZL,split,prose,grouped,reverse,f86v5.19:6,f86v5.20:2,oty otain olkchdy ychor ar aiin,0,0
+ZL,split,prose,grouped,reverse,f108r.5:8,f108r.6:1,cheo pchedy qotedy otol ol cheol,0,0
+ZL,join,prose,grouped,reverse,f86v5.19:6,f86v5.20:2,oty otain olkchdy ychor ar aiin,0,0
+ZL,join,prose,grouped,reverse,f108r.5:8,f108r.6:1,cheo pchedy qotedy otol ol cheol,0,0

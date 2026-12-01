@@ -1,5 +1,15 @@
 analysis,table
 body-column,f66-rows-results.csv
+bridal-counts,bathing-faces.csv
+bridal-counts,bathing-pools.csv
+bridal-counts,f68r-labels.csv
+bridal-counts,f68r2-image.csv
+bridal-counts,summary.csv
+bridal-counts,zodiac-figures.csv
+bridal-names,bounds.csv
+bridal-names,captions.csv
+bridal-prayer,candidates.csv
+bridal-prayer,results.csv
 calendar,free-phase-tests.csv
 calendar,held-out-wheels.csv
 calendar,position-tests.csv
