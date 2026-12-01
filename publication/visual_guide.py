@@ -553,7 +553,7 @@ def hypothesis(g, pics, rows, counts_by):
           <div class="gd-ideas">{ideas}</div>
         </div>
       </div>
-      {stands(f'This gives a mystical book a reason to hold a garden, and to keep it locked. It names no plant, and any plant can be read this way. The texts count their plantings: one tree, six cedars, ten powers. The manuscript draws {herbal["Herbal panels screened"]}. Kabbalah’s own books carry diagrams, never plant portraits.')}
+      {stands('This gives a mystical book a reason to hold a garden, and to keep it locked. It names no plant, and any plant can be read this way. Kabbalah’s own books carry diagrams, not plant portraits. Herbals with strange roots and invented plants were being made in northern Italy at this date, as books of remedies.')}
       {links(('Mayse, Gardens of the Spirit', 'https://shc.stanford.edu/arcade/publications/dibur/unusual-gardens-towards-poetics-cultivated-earth/gardens-spirit-land-text'), ('Sources on plants in Kabbalah', REPO + 'research_notes/Voynich%20plants%20as%20a%20Kabbalistic%20garden/kabbalah_plants_and_sefirot.md'), ('What kind of plant the theology predicts', REPO + 'interpretation/sukkot/plant-growth.md'))}'''))
 
     # The ten powers drawn as the usual tree, coloured by the plant each group is given.
