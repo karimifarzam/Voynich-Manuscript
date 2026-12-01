@@ -1,5 +1,7 @@
 # Research handoff
 
+**Word atlas and semantic tests, following `640c298`.** [Start with the results and exact search commands](../lexicon/README.md). The complete two-edition index includes literal source addresses, sparse similarity vectors, word and glyph order, and separate readings at doubtful spaces. Six attempts to identify Latin word roles, a medieval planetary-name model, and a photographed-color test have held-out results. The [method plan](../lexicon/METHODS.md) identifies the independent evidence needed for a reading to progress beyond a resemblance.
+
 **Spacing study, source check.** The [frame-by-frame walkthrough](../boundaries/reader-spaces/video-walkthrough.md) identifies the manuscript pages in Gheuens’s video, plots all 47 measured survey clips against the votes, and traces his comparison of 296 r–a and 175 r–q junctions to a separate sample. The author’s published analysis replayed from the original response files.
 
 **Current work continues `0a7f8f6`.** All three directions in the prior handoff have been tested. The [visual field guide](../visual-guide.pdf) and [results and next experiments](VISUAL-GUIDE.md#the-next-handoff) cover disputed stroke endpoints, shared-shape spacing, a failed prediction for dain, and dated historical comparisons.
