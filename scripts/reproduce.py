@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPTIONS = ROOT / 'transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
+    'feminine-labels': ('interpretation/feminine/test/columns.py', 'output-only'),
     'ranking-gatherings': ('interpretation/ranking/gatherings/check.py', 'output-only'),
     'ranking-entries': ('interpretation/ranking/test/returns.py', 'output-only'),
     'purpose-local': ('interpretation/purpose/test/local.py', 'output-only'),

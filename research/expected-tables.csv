@@ -204,6 +204,9 @@ cipher-degrees,loci.csv
 cipher-degrees,shared-key.csv
 cipher-degree-prefix,counts.csv
 cipher-degree-prefix,wildcards.csv
+feminine-labels,columns.csv
+feminine-labels,cross-pairs.csv
+feminine-labels,summary.csv
 kabbalah-acrostic,counts.csv
 kabbalah-acrostic,examples.csv
 kabbalah-gates,alignments.csv

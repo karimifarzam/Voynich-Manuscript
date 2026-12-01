@@ -22,6 +22,8 @@ A later comparison clarifies how alchemy could use similar imagery. On printed p
 
 ## Would a Jewish mystical book show this many nude women?
 
+A medieval kabbalistic parable explicitly places the divine bride and her attendants in a spring bath. A manuscript dated about 1400 preserves the passage. The [comparison with all 19 illustrated faces](../../feminine/pools/README.md) revisits the question of group immersion and the evidence for a bride receiving a crown. [Source and historical context](../../feminine/README.md)
+
 I would find a sustained series of this kind surprising in the late-medieval Kabbalistic manuscripts examined here. There is positive evidence for both feminine symbolism in Kabbalah and images of nude female bathers in Jewish books. Those are different historical claims. The comparisons below are named witnesses chosen for identifiable subjects. They cannot yield a frequency estimate for all surviving Jewish books.
 
 | Witness | What identifies the subject |
