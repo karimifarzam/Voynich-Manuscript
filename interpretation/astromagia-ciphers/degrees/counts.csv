@@ -1,0 +1,25 @@
+edition,sign,policy,parsing,loci,flagged,eligible,clean_excluded_spacing,one_unit,two_units,two_unit_initials_with_two_distinct_endings,matching_triple_keys,min_units,shortest,flagged_min,short_component_count,short_components
+ZL,Aries,single-split-commas,grouped,30,0,22,8,0,0,0,0,5,f70v1.6 otaly | f70v1.13 okoly | f71r.9 cheary,,2,f70v1.2 am | f70v1.2 dy
+ZL,Taurus,single-split-commas,grouped,30,3,17,10,0,0,0,0,4,f71v.6 alcphy,6,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 ys
+ZL,Aries,single-split-commas,constituent,30,0,22,8,0,0,0,0,5,f70v1.6 otaly | f70v1.13 okoly,,2,f70v1.2 am | f70v1.2 dy
+ZL,Taurus,single-split-commas,constituent,30,3,17,10,0,0,0,0,6,f71v.3 chfaly | f71v.4 okolar | f71v.6 alcphy | f71v.7 otaiin | f72r1.5 okalam | f72r1.17 otainy,6,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 ys
+ZL,Aries,single-join-commas,grouped,30,0,22,8,0,0,0,0,5,f70v1.6 otaly | f70v1.13 okoly | f71r.9 cheary,,2,f70v1.2 am | f70v1.2 dy
+ZL,Taurus,single-join-commas,grouped,30,3,19,8,0,0,0,0,4,f71v.6 alcphy,6,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 ys
+ZL,Aries,single-join-commas,constituent,30,0,22,8,0,0,0,0,5,f70v1.6 otaly | f70v1.13 okoly,,2,f70v1.2 am | f70v1.2 dy
+ZL,Taurus,single-join-commas,constituent,30,3,19,8,0,0,0,0,6,f71v.3 chfaly | f71v.4 okolar | f71v.6 alcphy | f71v.7 otaiin | f72r1.5 okalam | f72r1.17 otainy,6,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 ys
+ZL,Aries,whole-join-all,grouped,30,0,30,0,0,0,0,0,5,f70v1.6 otaly | f70v1.13 okoly | f71r.9 cheary,,2,f70v1.2 am | f70v1.2 dy
+ZL,Taurus,whole-join-all,grouped,30,3,27,0,0,0,0,0,4,f71v.6 alcphy,6,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 ys
+ZL,Aries,whole-join-all,constituent,30,0,30,0,0,0,0,0,5,f70v1.6 otaly | f70v1.13 okoly,,2,f70v1.2 am | f70v1.2 dy
+ZL,Taurus,whole-join-all,constituent,30,3,27,0,0,0,0,0,6,f71v.3 chfaly | f71v.4 okolar | f71v.6 alcphy | f71v.7 otaiin | f72r1.5 okalam | f72r1.17 otainy,6,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 ys
+IT,Aries,single-split-commas,grouped,30,0,20,10,0,0,0,0,5,f70v1.6 otyly | f70v1.13 okoly | f71r.9 chsary,,3,f70v1.2 am | f70v1.2 dy | f70v1.16 ar
+IT,Taurus,single-split-commas,grouped,30,0,18,12,0,0,0,0,4,f71v.6 olcphy,,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 as
+IT,Aries,single-split-commas,constituent,30,0,20,10,0,0,0,0,5,f70v1.6 otyly | f70v1.13 okoly,,3,f70v1.2 am | f70v1.2 dy | f70v1.16 ar
+IT,Taurus,single-split-commas,constituent,30,0,18,12,0,0,0,0,6,f71v.3 chfaly | f71v.4 okolar | f71v.6 olcphy | f71v.7 otaiin | f72r1.5 okalam | f72r1.17 otainy,,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 as
+IT,Aries,single-join-commas,grouped,30,0,20,10,0,0,0,0,5,f70v1.6 otyly | f70v1.13 okoly | f71r.9 chsary,,3,f70v1.2 am | f70v1.2 dy | f70v1.16 ar
+IT,Taurus,single-join-commas,grouped,30,0,18,12,0,0,0,0,4,f71v.6 olcphy,,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 as
+IT,Aries,single-join-commas,constituent,30,0,20,10,0,0,0,0,5,f70v1.6 otyly | f70v1.13 okoly,,3,f70v1.2 am | f70v1.2 dy | f70v1.16 ar
+IT,Taurus,single-join-commas,constituent,30,0,18,12,0,0,0,0,6,f71v.3 chfaly | f71v.4 okolar | f71v.6 olcphy | f71v.7 otaiin | f72r1.5 okalam | f72r1.17 otainy,,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 as
+IT,Aries,whole-join-all,grouped,30,0,30,0,0,0,0,0,5,f70v1.6 otyly | f70v1.13 okoly | f71r.9 chsary,,3,f70v1.2 am | f70v1.2 dy | f70v1.16 ar
+IT,Taurus,whole-join-all,grouped,30,0,30,0,0,0,0,0,4,f71v.6 olcphy,,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 as
+IT,Aries,whole-join-all,constituent,30,0,30,0,0,0,0,0,5,f70v1.6 otyly | f70v1.13 okoly,,3,f70v1.2 am | f70v1.2 dy | f70v1.16 ar
+IT,Taurus,whole-join-all,constituent,30,0,30,0,0,0,0,0,6,f71v.3 chfaly | f71v.4 okolar | f71v.6 olcphy | f71v.7 otaiin | f72r1.5 okalam | f72r1.17 otainy,,5,f71v.9 ar | f71v.10 am | f71v.11 ar | f72r1.4 ar | f72r1.10 as

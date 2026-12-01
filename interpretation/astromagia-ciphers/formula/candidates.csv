@@ -1,0 +1,55 @@
+mode,units,span,panel,locus_slots,words,forward_outer_pattern,forward_strict,reverse_outer_pattern,reverse_strict
+IT split,constituent,within line,f3r,f3r.20:1 | f3r.20:2 | f3r.20:3,chol odaiin chol,0,0,0,0
+IT split,grouped,within line,f37v,f37v.4:0 | f37v.4:1 | f37v.4:2,dshor dytory dshor,0,0,0,0
+IT split,grouped,within line,f43v,f43v.6:3 | f43v.6:4 | f43v.6:5,shedy okedal shedy,0,0,0,0
+IT split,constituent,across two lines,f51v,f51v.2:7 | f51v.3:0 | f51v.3:1,cthy tchody cthy,0,0,0,0
+IT split,grouped,within line,f75r,f75r.40:1 | f75r.40:2 | f75r.40:3,shedy qokain shedy,0,0,0,0
+IT split,constituent,within line,f76r,f76r.25:10 | f76r.25:11 | f76r.25:12,chey lchedy chey,0,0,0,0
+IT split,grouped,within line,f76v,f76v.41:2 | f76v.41:3 | f76v.41:4,chedy qokedy chedy,0,0,0,0
+IT split,grouped,within line,f79v,f79v.6:3 | f79v.6:4 | f79v.6:5,chedy qokain chedy,0,0,0,0
+IT split,grouped,within line,f83v,f83v.2:1 | f83v.2:2 | f83v.2:3,shedy qokedy shedy,0,0,0,0
+IT split,grouped,within line,f84r,f84r.18:2 | f84r.18:3 | f84r.18:4,shedy qokedy shedy,0,0,0,0
+IT split,grouped,within line,f84v,f84v.28:1 | f84v.28:2 | f84v.28:3,shedy qokedy shedy,0,0,0,0
+IT split,constituent,within line,f103r,f103r.9:4 | f103r.9:5 | f103r.9:6,shey lkaiin shey,0,0,0,0
+IT split,grouped,within line,f103r,f103r.10:7 | f103r.10:8 | f103r.10:9,shedy otaiin shedy,0,0,0,0
+IT split,grouped,within line,f104r,f104r.37:3 | f104r.37:4 | f104r.37:5,okar oraiin okar,0,0,0,0
+IT split,constituent,within line,f104r,f104r.37:3 | f104r.37:4 | f104r.37:5,okar oraiin okar,0,0,0,0
+IT split,constituent,within line,f104v,f104v.27:9 | f104v.27:10 | f104v.27:11,aiin chpchs aiin,0,0,0,0
+IT split,constituent,within line,f105v,f105v.16:5 | f105v.16:6 | f105v.16:7,aiin cpheor aiin,0,0,0,0
+IT split,constituent,within line,f107v,f107v.16:1 | f107v.16:2 | f107v.16:3,okal opchol okal,0,0,0,0
+IT split,grouped,across two lines,f108r,f108r.24:11 | f108r.25:0 | f108r.25:1,aiin ycheeor aiin,0,0,0,0
+IT split,constituent,within line,f111v,f111v.31:5 | f111v.31:6 | f111v.31:7,chey qokain chey,0,0,0,0
+ZL split,constituent,within line,f3r,f3r.20:1 | f3r.20:2 | f3r.20:3,chol odaiin chol,0,0,0,0
+ZL split,grouped,within line,f37v,f37v.4:0 | f37v.4:1 | f37v.4:2,dshor dytory dshor,0,0,0,0
+ZL split,grouped,within line,f43v,f43v.6:3 | f43v.6:4 | f43v.6:5,shedy okedal shedy,0,0,0,0
+ZL split,constituent,across two lines,f51v,f51v.2:7 | f51v.3:0 | f51v.3:1,cthy tchody cthy,0,0,0,0
+ZL split,grouped,within line,f75r,f75r.40:1 | f75r.40:2 | f75r.40:3,shedy qokain shedy,0,0,0,0
+ZL split,grouped,within line,f76v,f76v.41:2 | f76v.41:3 | f76v.41:4,chedy qokedy chedy,0,0,0,0
+ZL split,grouped,within line,f79v,f79v.6:3 | f79v.6:4 | f79v.6:5,chedy qokain chedy,0,0,0,0
+ZL split,grouped,within line,f83v,f83v.2:1 | f83v.2:2 | f83v.2:3,shedy qokedy shedy,0,0,0,0
+ZL split,grouped,within line,f84v,f84v.28:1 | f84v.28:2 | f84v.28:3,shedy qokedy shedy,0,0,0,0
+ZL split,constituent,within line,f103r,f103r.9:4 | f103r.9:5 | f103r.9:6,shey lkaiin shey,0,0,0,0
+ZL split,grouped,within line,f103r,f103r.10:7 | f103r.10:8 | f103r.10:9,shedy otaiin shedy,0,0,0,0
+ZL split,grouped,within line,f104r,f104r.37:3 | f104r.37:4 | f104r.37:5,okar oraiin okar,0,0,0,0
+ZL split,constituent,within line,f104r,f104r.37:3 | f104r.37:4 | f104r.37:5,okar oraiin okar,0,0,0,0
+ZL split,constituent,within line,f104v,f104v.27:9 | f104v.27:10 | f104v.27:11,aiin chpchs aiin,0,0,0,0
+ZL split,constituent,within line,f105v,f105v.16:5 | f105v.16:6 | f105v.16:7,aiin cpheor aiin,0,0,0,0
+ZL split,constituent,within line,f107v,f107v.16:1 | f107v.16:2 | f107v.16:3,okal opchol okal,0,0,0,0
+ZL split,constituent,within line,f111v,f111v.31:5 | f111v.31:6 | f111v.31:7,chey qokain chey,0,0,0,0
+ZL joined,constituent,within line,f3r,f3r.20:1 | f3r.20:2 | f3r.20:3,chol odaiin chol,0,0,0,0
+ZL joined,grouped,within line,f37v,f37v.4:0 | f37v.4:1 | f37v.4:2,dshor dytory dshor,0,0,0,0
+ZL joined,grouped,within line,f43v,f43v.6:3 | f43v.6:4 | f43v.6:5,shedy okedal shedy,0,0,0,0
+ZL joined,constituent,across two lines,f51v,f51v.2:7 | f51v.3:0 | f51v.3:1,cthy tchody cthy,0,0,0,0
+ZL joined,grouped,within line,f75r,f75r.40:1 | f75r.40:2 | f75r.40:3,shedy qokain shedy,0,0,0,0
+ZL joined,grouped,within line,f76v,f76v.41:2 | f76v.41:3 | f76v.41:4,chedy qokedy chedy,0,0,0,0
+ZL joined,grouped,within line,f79v,f79v.6:3 | f79v.6:4 | f79v.6:5,chedy qokain chedy,0,0,0,0
+ZL joined,grouped,within line,f83v,f83v.2:1 | f83v.2:2 | f83v.2:3,shedy qokedy shedy,0,0,0,0
+ZL joined,grouped,within line,f84v,f84v.28:1 | f84v.28:2 | f84v.28:3,shedy qokedy shedy,0,0,0,0
+ZL joined,constituent,within line,f103r,f103r.9:4 | f103r.9:5 | f103r.9:6,shey lkaiin shey,0,0,0,0
+ZL joined,grouped,within line,f103r,f103r.10:7 | f103r.10:8 | f103r.10:9,shedy otaiin shedy,0,0,0,0
+ZL joined,grouped,within line,f104r,f104r.37:3 | f104r.37:4 | f104r.37:5,okar oraiin okar,0,0,0,0
+ZL joined,constituent,within line,f104r,f104r.37:3 | f104r.37:4 | f104r.37:5,okar oraiin okar,0,0,0,0
+ZL joined,constituent,within line,f104v,f104v.27:9 | f104v.27:10 | f104v.27:11,aiin chpchs aiin,0,0,0,0
+ZL joined,constituent,within line,f105v,f105v.16:5 | f105v.16:6 | f105v.16:7,aiin cpheor aiin,0,0,0,0
+ZL joined,constituent,within line,f107v,f107v.16:1 | f107v.16:2 | f107v.16:3,okal opchol okal,0,0,0,0
+ZL joined,constituent,within line,f111v,f111v.31:5 | f111v.31:6 | f111v.31:7,chey qokain chey,0,0,0,0

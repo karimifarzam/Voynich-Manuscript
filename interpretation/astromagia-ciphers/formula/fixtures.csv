@@ -1,0 +1,12 @@
+fixture,words,forward_hit,reverse_hit
+historical Hebrew shift,כוזו במוכסז כוזו,1,0
+synthetic repeated outer words only,abcd qwerty abcd,0,0
+synthetic forward,okyk adkoiy okyk,1,0
+synthetic cross-word failure,okyk adkioy okyk,0,0
+synthetic reverse,kyko yiokda kyko,0,1
+pipeline within a line,"<f1r.1,@P0> <%>okyk.adkoiy.okyk<$>",1,
+pipeline across two lines,"<f1r.1,@P0> <%>okyk.adkoiy / <f1r.2,+P0> okyk<$>",1,
+pipeline joined comma,"<f1r.1,@P0> <%>o,kyk.adkoiy.okyk<$>",1,
+pipeline retained uncertain gap,"<f1r.1,@P0> <%>o,kyk.adkoiy.okyk<$>",0,
+pipeline drawing interruption,"<f1r.1,@P0> <%>okyk.adkoiy<->okyk<$>",0,
+pipeline paragraph division,"<f1r.1,@P0> <%>okyk.adkoiy<$> / <f1r.2,@P0> <%>okyk<$>",0,

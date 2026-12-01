@@ -1,0 +1,9 @@
+edition,section,units,source_tokens,distinct_eligible_leaf_triples,leaves_f22v,leaves_f26v,leaves_f27r,fontana,voynich_low,voynich_median,voynich_high,draws_below,draws_equal,draws_above,draws
+IT,biological,grouped EVA,87,720,10,10,10,0.042636,0.179765,0.228014,0.286421,0,0,4999,4999
+ZL,biological,grouped EVA,87,720,10,10,10,0.042636,0.186047,0.23336,0.29297,0,0,4999,4999
+IT,biological,constituent EVA,87,720,10,10,10,0.042636,0.160385,0.201818,0.253007,0,0,4999,4999
+ZL,biological,constituent EVA,87,720,10,10,10,0.042636,0.163058,0.20703,0.256482,0,0,4999,4999
+IT,herbal,grouped EVA,87,155000,51,64,50,0.042636,0.098369,0.139936,0.189922,0,0,4999,4999
+ZL,herbal,grouped EVA,87,123586,46,63,45,0.042636,0.099305,0.142876,0.19567,0,0,4999,4999
+IT,herbal,constituent EVA,87,184673,59,62,53,0.042636,0.101043,0.142475,0.19567,0,0,4999,4999
+ZL,herbal,constituent EVA,87,191274,60,62,54,0.042636,0.102245,0.143678,0.195536,0,0,4999,4999
