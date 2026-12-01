@@ -93,3 +93,28 @@ binary labels are independent within each face, conditional on the observed
 margins in the given direct bin. Convolve the per-face hypergeometric laws.
 Publish its expectation and 95% count range, including point-mass cases
 that carry no information about pairing. This does not override the MI gate.
+
+## Exploratory addition after direct-band coverage was known
+
+The frozen bins retained 0, 23 and 31 positions. At that point we added one
+continuous analysis, before computing its scores or slopes. Keep the full
+registered cohort, main mask and original 32 edge-and-width generator replicas.
+Reuse the existing IT even-quire scoring function in `boundaries/line-width`
+and its exact training junctions. It gives an ending/opening pair the smoothed
+log2 ratio of its training count to the expected count under independent edge
+margins. Training uses the pooled eligible junctions without splitting on
+width. Evaluate observed pairs and each original free-running replica on the
+same 54 ink-measured positions. No direct width enters generation or fitting.
+
+Use one slope in bits per local line pitch. Center gaps and scores separately
+within each writing line. Pool the sums of the within-line cross-products and
+squared gap deviations before dividing. A negative slope means that pairings
+with greater training enrichment occur at smaller ink gaps on that line.
+Report each line, the full cohort and measurement-validation faces alone.
+Include between-replica percentiles and a paired bootstrap that resamples all
+lines of a face together, recomputes the pooled slope and its real-minus-model
+difference, and reports its 2.5th and 97.5th percentiles (1,999 fixed-seed
+resamples). With few faces these intervals describe leverage and variation.
+Keep any singleton line in the coverage count but give it no slope weight.
+This exploratory result supplements the frozen direct-bin analysis. Do not
+select alternative scores, slopes, masks or cutoffs on these data.

@@ -1,0 +1,3 @@
+edition,known_even_types,training_paragraph_tokens,training_paragraph_singletons,target_novelty_rate,odd_paragraph_tokens,odd_novel_types
+ZL,4364,17097,2857,0.16710534,16179,2160
+IT,4645,17284,3143,0.18184448,16487,2355

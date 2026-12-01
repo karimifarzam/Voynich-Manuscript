@@ -1,0 +1,99 @@
+edition,model,metric,historical_value,replicas,mean,p025,p975
+ZL,unchanged,distinct paragraph types,3644,32,3021.1875,2991.975,3060.0
+ZL,unchanged,distinct novel types,2160,32,0.0,0.0,0.0
+ZL,unchanged,share of types occurring once,0.66300768,32,0.40349853,0.39286415,0.41542147
+ZL,unchanged,share of tokens unseen in training,0.15940417,32,0.0,0.0,0.0
+ZL,unchanged,edge information: up to 3 px,0.35899957,32,0.36105611,0.33496894,0.38832435
+ZL,unchanged,edge information: 6–9 px,0.13354385,32,0.14173376,0.12406746,0.16464981
+ZL,unchanged,edge information: 12–30 px,0.05533863,32,0.12766284,0.09285951,0.15588482
+ZL,unchanged,successive line starts: same / shuffled,0.46665423,32,0.81969714,0.72662899,0.91233116
+ZL,unchanged,eligible productive slots,,32,7030.90625,6862.2,7181.0
+ZL,unchanged,rewritten slots,,32,0.0,0.0,0.0
+ZL,shared unit,distinct paragraph types,3644,32,3922.8125,3865.375,3986.8
+ZL,shared unit,distinct novel types,2160,32,1315.6875,1281.55,1353.125
+ZL,shared unit,share of types occurring once,0.66300768,32,0.53751499,0.52506479,0.54854486
+ZL,shared unit,share of tokens unseen in training,0.15940417,32,0.16713023,0.16713023,0.16713023
+ZL,shared unit,novel types with all padded trigrams attested,0.78796296,32,0.85702913,0.84302524,0.87219402
+ZL,shared unit,edge information: up to 3 px,0.35899957,32,0.36105611,0.33496894,0.38832435
+ZL,shared unit,edge information: 6–9 px,0.13354385,32,0.14173376,0.12406746,0.16464981
+ZL,shared unit,edge information: 12–30 px,0.05533863,32,0.12766284,0.09285951,0.15588482
+ZL,shared unit,successive line starts: same / shuffled,0.46665423,32,0.81969714,0.72662899,0.91233116
+ZL,shared unit,eligible productive slots,,32,7030.90625,6862.2,7181.0
+ZL,shared unit,rewritten slots,,32,2704.0,2704.0,2704.0
+ZL,shared unit,equal-budget distinct proposals,,32,500.0,500.0,500.0
+ZL,shared unit,equal-budget type precision,,32,0.1203125,0.1013,0.1385
+ZL,shared unit,hits in full novel inventory,,32,132.75,122.55,149.225
+ZL,shared unit,full novel type precision,,32,0.10092184,0.09251583,0.11177103
+ZL,shared unit,full novel type recall,,32,0.06145833,0.05673611,0.06908565
+ZL,shared unit,exact novel slot matches,,32,0.09375,0.0,1.0
+ZL,shared unit,expected exact novel slot matches after local reassignment,,32,0.06819744,0.03010196,0.15591869
+ZL,shared unit,exact novel matches minus local expectation,,32,0.02555256,-0.15591869,0.95543183
+ZL,unrestricted,distinct paragraph types,3644,32,4189.21875,4127.8,4249.35
+ZL,unrestricted,distinct novel types,2160,32,1582.09375,1540.1,1625.8
+ZL,unrestricted,share of types occurring once,0.66300768,32,0.5752421,0.56415807,0.58573079
+ZL,unrestricted,share of tokens unseen in training,0.15940417,32,0.16713023,0.16713023,0.16713023
+ZL,unrestricted,novel types with all padded trigrams attested,0.78796296,32,0.54865319,0.53777479,0.5644664
+ZL,unrestricted,edge information: up to 3 px,0.35899957,32,0.36105611,0.33496894,0.38832435
+ZL,unrestricted,edge information: 6–9 px,0.13354385,32,0.14173376,0.12406746,0.16464981
+ZL,unrestricted,edge information: 12–30 px,0.05533863,32,0.12766284,0.09285951,0.15588482
+ZL,unrestricted,successive line starts: same / shuffled,0.46665423,32,0.81969714,0.72662899,0.91233116
+ZL,unrestricted,eligible productive slots,,32,7030.90625,6862.2,7181.0
+ZL,unrestricted,rewritten slots,,32,2704.0,2704.0,2704.0
+ZL,unrestricted,equal-budget distinct proposals,,32,500.0,500.0,500.0
+ZL,unrestricted,equal-budget type precision,,32,0.0788125,0.064,0.11045
+ZL,unrestricted,hits in full novel inventory,,32,104.21875,94.775,117.45
+ZL,unrestricted,full novel type precision,,32,0.06589829,0.05903991,0.07468643
+ZL,unrestricted,full novel type recall,,32,0.04824942,0.04387731,0.054375
+ZL,unrestricted,exact novel slot matches,,32,0.03125,0.0,0.225
+ZL,unrestricted,expected exact novel slot matches after local reassignment,,32,0.03013141,0.00321524,0.10099255
+ZL,unrestricted,exact novel matches minus local expectation,,32,0.00111859,-0.10099255,0.21314689
+ZL,shared minus unrestricted,equal-budget type precision,,32,0.0415,0.0191,0.062
+IT,unchanged,distinct paragraph types,3928,32,3239.6875,3189.325,3296.25
+IT,unchanged,distinct novel types,2355,32,0.0,0.0,0.0
+IT,unchanged,share of types occurring once,0.67617108,32,0.40718248,0.39732172,0.42273534
+IT,unchanged,share of tokens unseen in training,0.16879966,32,0.0,0.0,0.0
+IT,unchanged,edge information: up to 3 px,0.35495363,32,0.36216941,0.33865672,0.38115171
+IT,unchanged,edge information: 6–9 px,0.12352622,32,0.12211383,0.11313438,0.13770935
+IT,unchanged,edge information: 12–30 px,0.04996396,32,0.13060549,0.11108033,0.15257051
+IT,unchanged,successive line starts: same / shuffled,0.46778546,32,0.835001,0.72585586,0.91746615
+IT,unchanged,eligible productive slots,,32,7894.59375,7776.975,7981.225
+IT,unchanged,rewritten slots,,32,0.0,0.0,0.0
+IT,shared unit,distinct paragraph types,3928,32,4257.40625,4181.75,4329.125
+IT,shared unit,distinct novel types,2355,32,1470.75,1424.775,1517.825
+IT,shared unit,share of types occurring once,0.67617108,32,0.54633316,0.53620727,0.5591193
+IT,shared unit,share of tokens unseen in training,0.16879966,32,0.18184024,0.18184024,0.18184024
+IT,shared unit,novel types with all padded trigrams attested,0.77664544,32,0.84824049,0.83609943,0.86102965
+IT,shared unit,edge information: up to 3 px,0.35495363,32,0.36216941,0.33865672,0.38115171
+IT,shared unit,edge information: 6–9 px,0.12352622,32,0.12211383,0.11313438,0.13770935
+IT,shared unit,edge information: 12–30 px,0.04996396,32,0.13060549,0.11108033,0.15257051
+IT,shared unit,successive line starts: same / shuffled,0.46778546,32,0.835001,0.72585586,0.91746615
+IT,shared unit,eligible productive slots,,32,7894.59375,7776.975,7981.225
+IT,shared unit,rewritten slots,,32,2998.0,2998.0,2998.0
+IT,shared unit,equal-budget distinct proposals,,32,500.0,500.0,500.0
+IT,shared unit,equal-budget type precision,,32,0.1139375,0.10085,0.132
+IT,shared unit,hits in full novel inventory,,32,140.0625,121.325,151.35
+IT,shared unit,full novel type precision,,32,0.09522191,0.08487584,0.10366257
+IT,shared unit,full novel type recall,,32,0.05947452,0.05151805,0.06426752
+IT,shared unit,exact novel slot matches,,32,0.0625,0.0,1.0
+IT,shared unit,expected exact novel slot matches after local reassignment,,32,0.06342127,0.0146615,0.15172829
+IT,shared unit,exact novel matches minus local expectation,,32,-0.00092127,-0.15172829,0.87059728
+IT,unrestricted,distinct paragraph types,3928,32,4576.125,4497.65,4661.025
+IT,unrestricted,distinct novel types,2355,32,1789.46875,1746.55,1842.0
+IT,unrestricted,share of types occurring once,0.67617108,32,0.58402464,0.57490338,0.59637105
+IT,unrestricted,share of tokens unseen in training,0.16879966,32,0.18184024,0.18184024,0.18184024
+IT,unrestricted,novel types with all padded trigrams attested,0.77664544,32,0.54290752,0.52301599,0.55752415
+IT,unrestricted,edge information: up to 3 px,0.35495363,32,0.36216941,0.33865672,0.38115171
+IT,unrestricted,edge information: 6–9 px,0.12352622,32,0.12211383,0.11313438,0.13770935
+IT,unrestricted,edge information: 12–30 px,0.04996396,32,0.13060549,0.11108033,0.15257051
+IT,unrestricted,successive line starts: same / shuffled,0.46778546,32,0.835001,0.72585586,0.91746615
+IT,unrestricted,eligible productive slots,,32,7894.59375,7776.975,7981.225
+IT,unrestricted,rewritten slots,,32,2998.0,2998.0,2998.0
+IT,unrestricted,equal-budget distinct proposals,,32,500.0,500.0,500.0
+IT,unrestricted,equal-budget type precision,,32,0.073375,0.0611,0.084
+IT,unrestricted,hits in full novel inventory,,32,108.28125,95.1,120.8
+IT,unrestricted,full novel type precision,,32,0.06051346,0.05304347,0.06811277
+IT,unrestricted,full novel type recall,,32,0.0459793,0.04038217,0.05129512
+IT,unrestricted,exact novel slot matches,,32,0.0,0.0,0.0
+IT,unrestricted,expected exact novel slot matches after local reassignment,,32,0.0298641,0.00224638,0.10469154
+IT,unrestricted,exact novel matches minus local expectation,,32,-0.0298641,-0.10469154,-0.00224638
+IT,shared minus unrestricted,equal-budget type precision,,32,0.0405625,0.02575,0.0589

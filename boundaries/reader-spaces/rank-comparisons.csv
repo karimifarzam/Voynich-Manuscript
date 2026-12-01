@@ -1,0 +1,7 @@
+scope,x,y,items,leaves,rank_r,low,high,valid_bootstraps
+all,ink_px,box_gap,31,20,0.61605,0.28404,0.84250,4000
+all,ink_px,reader_two_share,31,20,0.80984,0.57771,0.92886,4000
+all,box_gap,reader_two_share,31,20,0.56645,0.12842,0.86213,4000
+odd quires,ink_px,box_gap,16,9,0.83160,0.66069,0.93541,4000
+odd quires,ink_px,reader_two_share,16,9,0.96176,0.85795,0.99750,4000
+odd quires,box_gap,reader_two_share,16,9,0.89397,0.75452,0.93675,4000

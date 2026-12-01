@@ -1,8 +1,10 @@
 # Research handoff
 
+**Current continuation from `25bbf0c`.** The [new results](SPACING.md) include a two-reader examination of fresh scan lines, externally hand-measured spacing, the same-line width test, the wide-gap model control, productive spellings, the shuffled-message experiment and a held-out caption check. [Illustrated report](../spacing-study.pdf)
+
 The follow-up starts from `06cc8c2`, which added the boundary study, the word rectangles and a historical audit. The earlier tagged deposit ends at `1aacd86`. Both Zandbergen–Landini and Takahashi transcribe the same historical object. The modern fixture is a different object with a verifiable plaintext.
 
-**Start with [the results and source tables](MECHANISMS.md).** The observations below distinguish properties that a modern procedure can reproduce from those that still need explaining. The research question remains open at the level of words, sounds and messages.
+**Earlier baseline.** The [previous results and source tables](MECHANISMS.md) document the models these follow-ups tested. The observations below distinguish properties that a modern procedure can reproduce from those that still need explaining. The research question remains open at the level of words, sounds and messages.
 
 ## Where the previous leads stand
 
@@ -17,7 +19,9 @@ The follow-up starts from `06cc8c2`, which added the boundary study, the word re
 | Fit copying to the ending result | The explicit local-copy model improves next-word scores but explains little of the forward ending-specific association. The reverse split is inconclusive. [Fits, controls and limitations](../boundaries/copying-notes.md) |
 | Test the eo spelling confound | The eo rate alone gives 96.8% balanced accuracy, while all four leaves of the only mixed quire receive the same prediction. [Within-quire check](../corpus/section-spelling.md) |
 
-## The next discriminating experiments
+## Leads recorded before the latest follow-up
+
+The four proposals below describe the earlier research plan. The [current results and remaining experiments](SPACING.md) record what happened when they were tested.
 
 1. **Verify the wide-gap discrepancy on the ink.** At 12–30 pixels between word rectangles, the new generator predicts much more dependence than appears in the real text. Check the [image pilot](../boundaries/ink/) and its coverage before choosing additional pages. Sample multiple hands, define scale in local line-height units, hide the glyph-pair identity while measuring and reserve whole folios for checking. A 2,000-example quota balanced across all three originally suggested groups is infeasible for the two specified avoided pairs: the IT inventory contains only 327 such candidates before registration. Widening that class would change the question.
 2. **Separate vocabulary invention from label attachment.** The generator can draw only words seen during training. A next model can introduce new forms from training sign sequences and compare the resulting counts of rare words and rare labels. Predict a label’s placement separately against other objects on the same page. Inventing plausible new spellings and correctly attaching one to an object are distinct achievements.

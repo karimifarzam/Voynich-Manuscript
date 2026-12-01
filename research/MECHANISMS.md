@@ -1,5 +1,7 @@
 # What the page patterns can tell us about a message
 
+**Continued in [Spacing, spelling and word order](SPACING.md).**
+
 **1 December 2026 · Continuation of revision `06cc8c2`.** The earlier study established that the opening of a Voynich word depends on the preceding ending at nearby positions. This follow-up asks which writing procedures can produce the pattern, where their predictions fail, and how directly it can be seen in the ink. [Illustrated report](../mechanism-study.pdf) · [Dated experimental designs](protocols/)
 
 ## One book with a recoverable message

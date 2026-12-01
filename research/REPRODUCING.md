@@ -1,6 +1,6 @@
 # Reproducing the analyses
 
-The pinned environment is Python 3.12 with NumPy and lxml at the versions in [requirements.txt](../requirements.txt). The earlier boundary release was also verified on Python 3.13 with NumPy 2.5. The quick check uses only the standard library. The primary scan, both IVTFF editions, normalized Latin controls, word rectangles and the published Voynichizer fixture are included. The replay reads local files. The new fixed-seed simulation runs can take several minutes.
+The pinned environment is Python 3.12 with NumPy and lxml at the versions in [requirements.txt](../requirements.txt). The earlier boundary release was also verified on Python 3.13 with NumPy 2.5. The quick check uses only the standard library. The primary scan, both IVTFF editions, normalized Latin controls, word rectangles the human reader survey’s aggregate item file and the published Voynichizer fixture are included. The replay reads local files. The new fixed-seed simulation runs can take several minutes.
 
 ```sh
 python3 scripts/reproduce.py quick
@@ -14,6 +14,9 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 
 | Command after `python scripts/reproduce.py` | What it checks |
 |---|---|
+| `line-width`, `reader-spaces` | Paired gaps on the same line and a crosswalk to independently hand-measured spaces. |
+| `ink-width`, `width-model` | Two-reader space measurements from frozen audit inputs and the generator predictions at the very same positions. |
+| `productive-spellings`, `mixed-quire`, `message-controls` | Spelling proposals, identifiable objects and controlled changes to a modern book with known plaintext. |
 | `quick` | Gallows counts, the 17-place ring and the simultaneous zodiac-name search. |
 | `q`, `endings`, `objects` | Word-boundary effects, held-out spelling families and the masked botanical judgments. |
 | `calendar`, `names`, `ring-order`, `body-column`, `outer-column` | Separate hypotheses about readable names, ordinal positions and manuscript layout. |
@@ -46,3 +49,5 @@ python decipherment/objects/make_blind_sheets.py facsimile/Voynich_Manuscript.pd
 ```
 
 The [PDF build](../publication/README.md) has a separate command. The repository keeps the published PDFs alongside their editable sources so reading the reports requires no setup.
+
+For an independent pixel rebuild and a new visual reading, use the [full-line ink audit](../boundaries/ink-width/README.md). The primary offline runner replays the archived measurements and reader decisions. For independent recovery of the modern message from all ten perturbed or original files, use the [separate upstream decoder instructions](../boundaries/message-controls/README.md). The main runner checks the perturbations and their edge statistics without requiring the upstream decoder.
