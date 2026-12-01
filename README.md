@@ -2,9 +2,9 @@
 
 This project tests what can be learned from the layout, pictures and writing of Yale’s Beinecke MS 408. No word of the manuscript has a demonstrated translation, here or anywhere else. The repository holds the 209-scan facsimile, two transcriptions, a sourced knowledge base current to **1 December 2026**, and the evidence and code behind eight illustrated reports.
 
-**[Open the new visual field guide](visual-guide.pdf).** Fourteen illustrated pages trace a glyph from the original ink to a test, place five types of historical comparisons beside dated works, and show which predictions held up. In the latest experiment two readers located both stroke endpoints at 12 of 14 disputed divisions. Appearance still gives no dependable word reading. [Accessible guide, results and next experiments](research/VISUAL-GUIDE.md) · [Medieval images and credits](research/visual-sources/README.md)
+**[Open the visual guide](visual-guide.pdf).** Twenty-two illustrated pages explain what the manuscript is and what it contains. They cover the object and its history, the seven kinds of illustrated page, the script and its word patterns, a century of proposed readings, and current measurements of the spaces between words. New in this edition: where the two transcriptions disagree about a word division, the space is narrower than agreed spaces between the same two glyphs on the same page. Of the raw contrast, 82% survives that matching, across 772 disputes. [Notes, page guide and next experiments](research/VISUAL-GUIDE.md) · [Matched-glyph analysis](boundaries/matched-pairs/README.md) · [Medieval images and credits](research/visual-sources/README.md)
 
-[![A page from the visual guide comparing two readers’ stroke measurements with agreed and disputed boundaries](research/visual-sources/guide-preview.jpg)](visual-guide.pdf)
+[![The guide’s map of the book: all 209 facsimile images coloured by section, above seven section thumbnails](research/visual-sources/guide-preview.jpg)](visual-guide.pdf)
 
 The [spacing and word-order study](spacing-study.pdf) matched a human reader survey to the manuscript and tested a modern book with a known message. [Full findings](research/SPACING.md)
 
