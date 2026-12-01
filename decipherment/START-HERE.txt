@@ -1,5 +1,5 @@
 TESTING READINGS OF THE VOYNICH MANUSCRIPT
-November 30, 2026
+November 30, 2026, revised December 1, 2026
 
 Start with decipherment-study.pdf. The seven pages give the reasoning,
 historical precedents, original folio comparisons and principal findings.
@@ -17,30 +17,22 @@ the row-matched controls and the larger standalone plant comparison plate.
 
 REPRODUCTION
 
-The archive includes the original normalized IVTFF text files ZL3b-n.txt
-(Zandbergen–Landini) and IT2a-n.txt (Takahashi) under transcriptions/.
-See https://www.voynich.nu/transcr.html for attribution, notation and versions.
-The shared reader corpus/analyze.py checks their SHA-256 values and can fetch
-identical versions if needed. Shared modules are included in the required
-relative paths. The two editions must always be analyzed separately.
+Both transliterations are in transcriptions/ and the facsimile is in facsimile/.
+Run every experiment in this folder from the repository root with
 
-From the extracted package root use Python 3.10 or later. Install NumPy for
-the q and ring-order analyses. Rendering fresh masked sheets also requires
-Pillow and PyMuPDF. Full shuffles may take several minutes.
+    python scripts/reproduce.py all
 
-mkdir -p replay/names replay/calendar replay/nulls replay/paradigms replay/ring
-python decipherment/names/test_names.py --inputs transcriptions --output replay/names
-python decipherment/calendar/positions.py --output replay/calendar
-python decipherment/nulls/q-prefix.py --inputs transcriptions --output replay/nulls
-python decipherment/paradigms/ending_test.py --inputs transcriptions --output replay/paradigms
-python decipherment/ring/ring.py --inputs transcriptions --output replay/ring
-python decipherment/ring/compare_order.py --inputs transcriptions --output replay/ring
-python decipherment/ring/f66-rows.py
-python decipherment/ring/f66-left.py
-python decipherment/objects/test_object_scores.py decipherment/objects transcriptions
+or one at a time with the names q, endings, objects, calendar, names, ring,
+ring-order, body-column and outer-column. The runner checks the input hashes
+and compares every table with the stored version. research/REPRODUCING.md
+gives the details. The two editions must always be analyzed separately.
 
-The last three commands regenerate tables alongside the supplied inputs. The
-original 209-image PDF is required only to recrop the botanical drawings.
-Download it from the user's linked archive and follow objects/README.md.
-Exact image coordinates for the marginal-line test are in f66-rows-register.csv.
+LATER RESULT
+
+The q experiment in nulls/ was extended on December 1, 2026. The dependence on
+the preceding word holds only between words written close together. It is
+absent across a drawing and across a line break, and it predicts q on quires
+held out of fitting. The ending result in paradigms/ stops at the line break
+in the same way. See boundaries/README.md and boundary-study.pdf.
+
 The full manuscript scan is held at Yale. https://collections.library.yale.edu/catalog/2002046

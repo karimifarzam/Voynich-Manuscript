@@ -116,3 +116,13 @@ use local ZL3b-n.txt and IT2a-n.txt. The shared corpus helper verifies their
 SHA-256 hashes. Permutation and stem partition seeds/rules are fixed.
 https://www.voynich.nu/transcr.html
 https://www.voynich.nu/software/ivtt/IVTFF_format.pdf
+
+Later result, December 1, 2026
+The right-neighbour association of -dy / -ey / -ol does not cross a line
+break. Inside a line the three endings share 0.023 bits with the next word
+(Monte Carlo p = 0.002). Between the last word of a line and the first word
+of the next they share -0.001 bits (p = 0.52). A grammatical link between
+neighbouring words would cross the line break, so the association is better
+read as the link between neighbouring word edges seen from the left. Table:
+boundaries/ending-reach.csv. The copying generator proposed in the handoff
+has not been built.

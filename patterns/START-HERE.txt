@@ -17,11 +17,15 @@ Browse the patterns subfolders for the supporting tables and scripts.
   signs      Circle versus marginal lists, and positions of EVA y and q.
   transfer   Two period cipher values compared with real Latin controls.
 
-Each subfolder contains methods and execution instructions. Keep the top-level
-corpus folder alongside patterns. Several scripts import its IVTFF reader.
-The Latin transfer program also requires lxml. Find the two checksum-verified
-EVA editions at https://www.voynich.nu/transcr.html or in the pinned backup
-listed in corpus/README.txt. Sources and available access formats are recorded
-in the PDF and within each study. The linked scan and Yale inventory use
-different page-numbering conventions. Folio references specify the leaf/panel
-and the dot suffix specifies an IVTFF text locus.
+Each subfolder contains its methods. Run every comparison from the repository
+root with "python scripts/reproduce.py all", or one at a time with the names
+plant-pairs, plant-repeats, phrases, pools, entries, labels, zodiac, signs and
+latin. Both EVA editions are in transcriptions/. research/REPRODUCING.md gives
+the details. The linked scan and Yale inventory use different page-numbering
+conventions. Folio references specify the leaf/panel and the dot suffix
+specifies an IVTFF text locus.
+
+Two corrections were made on December 1, 2026. The 1435 key in the transfer
+study is an Este key dated at Milan, which Meister files under Modena. The
+page and Latin caption once cited for St. Gallen Cod. Sang. 827 could not be
+verified and were dropped. research/KNOWLEDGE-BASE.md lists all corrections.
