@@ -112,7 +112,7 @@ def convert(text):
     return title, dek, picture(hero[1], hero[2]), '\n'.join(parts), items
 
 
-PAGE = '''<title>A Book for the Bride</title>
+PAGE = '''<title>The Voynich Manuscript</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
 <style>
@@ -197,7 +197,7 @@ td:last-child { text-align: right; padding-right: 0; white-space: nowrap; }
 </style>
 <main class="wrap">
 <article class="col">
-<div class="eyebrow">Essay · The Voynich Manuscript</div>
+<div class="eyebrow">Essay</div>
 <h1>@@TITLE@@</h1>
 <p class="dek">@@DEK@@</p>
 <p class="by">1 December 2026 · About 15 minutes</p>
