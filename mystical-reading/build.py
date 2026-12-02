@@ -186,11 +186,13 @@ def chrome(pdf, title, part, sheet, more=False):
     pdf.drawRightString(W - MARGIN, 22, str(sheet))
 
 
-def picture(pdf, path, x, top, box_w, box_h):
-    """Draw the image inside a box, anchored top-left. Returns its drawn width and height."""
+def picture(pdf, path, x, top, box_w, box_h, centre=False):
+    """Draw the image inside a box, anchored top-left or centred across. Returns its drawn width and height."""
     with Image.open(path) as image:
         w, h = image.size
     scale = min(box_w / w, box_h / h)
+    if centre:
+        x += (box_w - w * scale) / 2
     pdf.drawImage(str(path), x, top - h * scale, w * scale, h * scale)
     pdf.setStrokeColor(RULE)
     pdf.rect(x, top - h * scale, w * scale, h * scale)
@@ -203,17 +205,29 @@ def columns(x, width, count, top, bottom, gap=18):
                   topPadding=0, bottomPadding=0) for i in range(count)]
 
 
-def scan_sheets(pdf, layout, page, image, sheet):
+def scan_sheets(pdf, layout, page, image, sheet, large=None):
     """Draw one scan on as many sheets as its reading needs. Returns the next sheet number."""
     words = sum(len(t.split()) for t in page.get("units", {}).values())
     with Image.open(image) as picture_file:
         wide = picture_file.size[0] > 1.15 * picture_file.size[1]
+        squarish = picture_file.size[0] > 0.85 * picture_file.size[1]
     title, part = layout["label"], part_of(layout)
     size = 10.4 if words <= 260 else 9.8 if words <= 520 else 9.2
     s = styles(size)
     flow = story(layout, page, s)
     caption = style("caption", "Sans", 7.6, 10.2, SOFT)
     shows = Paragraph(f"Scan {layout['scan']}. On the page: " + escape(page.get("shows", "")), caption)
+    units = sum(len(p["units"]) for p in layout["panels"])
+    if words and (len(layout["panels"]) > 1 or units > 40 or squarish):
+        # foldouts and crowded diagrams: the whole page first, as large as the sheet allows
+        chrome(pdf, title, part, sheet)
+        w, h = picture(pdf, large or image, MARGIN, TOP, W - 2 * MARGIN, TOP - BOTTOM - 34, centre=True)
+        whole = Paragraph(f"Scan {layout['scan']}, the whole page. The reading follows on the next sheet. "
+                          + escape(page.get("shows", "")), caption)
+        _, used = whole.wrap(w, 40)
+        whole.drawOn(pdf, MARGIN + (W - 2 * MARGIN - w) / 2, TOP - h - 8 - used)
+        pdf.showPage()
+        sheet += 1
     chrome(pdf, title, part, sheet)
     if wide:
         w, h = picture(pdf, image, MARGIN, TOP, 430, 330)
@@ -371,7 +385,11 @@ def main():
         images[layout["scan"]] = image
     sheet = front(pdf, 1, len(ready), len(layouts), images)
     for layout, page in ready:
-        sheet = scan_sheets(pdf, layout, page, images[layout["scan"]], sheet)
+        large = small / f"scan-{layout['scan']:03d}-full.jpg"
+        if not large.exists():
+            with Image.open(WORK / "img" / f"scan-{layout['scan']:03d}.jpg") as full:
+                full.save(large, "JPEG", quality=74, optimize=True)
+        sheet = scan_sheets(pdf, layout, page, images[layout["scan"]], sheet, large)
     pdf.save()
     print(f"{args.output.name}: {sheet - 1} sheets, {len(ready)} of {len(layouts)} scans, "
           f"{args.output.stat().st_size / 1e6:.1f} MB")
