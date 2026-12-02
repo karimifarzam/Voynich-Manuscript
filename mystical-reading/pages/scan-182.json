@@ -1,7 +1,7 @@
 {
  "scan": 182,
- "shows": "Two tall banded vessels, blue and red, at the left. Beside the first, a brown stained mass over white jagged roots, a pink turnip, a ribbed drum-root and striped pods; beside the second, four many-limbed roots, one large and red.",
- "gist": "The last two compounds: a broth of roots that restores strength after sickness, and a cooling syrup for heated blood; then the gate of the compounds is shut.",
+ "shows": "Two tall banded vessels, blue and red, at the left. Next to the first: a brown stained mass over white jagged roots, a pink turnip, a ribbed drum-root, striped pods. Next to the second: four many-limbed roots, one large and red.",
+ "gist": "The last two compounds: a broth of roots that restores strength after sickness, and a cooling draught for one whose blood boils in anger; then the gate is shut.",
  "why": "The first paragraph repeats strength and companion, as of those who tend the sick. The second, the gate's last, ends on blood and strength, so it closes with the words said at a book's end.",
  "units": {
   "f102v1.L1": "Light of the Eyes: broth of strength",
@@ -10,11 +10,11 @@
   "f102v1.L4": "This, My Basket: a pink turnip, bristled crown",
   "f102v1.L5": "Fruit of the Name: a ribbed drum-root, three stalks",
   "f102v1.L6": "Awe of the Living: striped pods, tuber fan",
-  "f102v1.P1": "For one rising from long sickness, which is weakness after fever. Set the roots of this row on the fire, fresh, in spring water; a companion tends it, and here the two of one name go in together. The Assembly sends bread, and by daylight it is brought where he dwells. Barley floats upon it, in which there is the field's strength. May he live, which is the prayer here. Selah. The sick drinks and all his strength returns; the Glory watches, which rests above the sick one's head. In the Name they go from strength to strength; a companion feeds him. Upon the strength the root gives, the life of the flesh, he rises and puts on white, and his companion rejoices.",
-  "f102v1.L7": "The Rule That Suffices: syrup to cool the blood",
+  "f102v1.P1": "For one rising from long sickness, which is weakness after fever. Set the roots of this row on the fire, fresh, in spring water; a companion tends it, and here the two of one name go in together. The Assembly sends bread, and by daylight it is brought where he dwells. Barley floats upon the broth, in which there is the field's strength. May he live, which is the prayer here. Selah. The sick drinks and all his strength returns; the Glory watches, which rests above the sick one's head. In the Name they go from strength to strength; a companion feeds him. Upon the strength the root gives, the life of the flesh, he rises and puts on white, and his companion rejoices.",
+  "f102v1.L7": "The Rule That Suffices: draught to cool hot blood",
   "f102v1.L8": "Healing from the Almighty: two-legged root, white threads",
   "f102v1.L9": "For God's Light and Glory: tan root, bound stalks",
   "f102v1.L10": "The Awe That Dwells: a great red many-limbed root",
-  "f102v1.P2": "For one in the fold whose blood is heated and who may not be bled. At first light seethe the three roots of this row, the red one chief, in water from the deep well. Give a cup when it reddens like wine; thus the blood rests, and the Glory heals. It gives strength in the hot months. At this hour, here, the gate of the compounds is shut, its splendour upon the companions. Be strong, and let us be strengthened."
+  "f102v1.P2": "For one in the fold whose blood boils in anger. At first light seethe the three roots of this row, the red one chief, in water from the deep well; when he flares, his splendour darkened, give a cup; thus the blood rests. Anger drives out the Glory. He drinks it a month: who is strong? He who subdues himself. Here the gate of the compounds is shut, its splendour upon the companions. Be strong, and let us be strengthened."
  }
 }
