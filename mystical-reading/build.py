@@ -118,7 +118,8 @@ def story(layout, page, s):
         if several:
             out.append(Paragraph(escape(panel["panel"]), s["panel"]))
         if panel.get("read_on_scan"):
-            out.append(Paragraph(f"The writing on this panel is read with scan {panel['read_on_scan']}.", s["why"]))
+            out.append(Paragraph(f"The writing on {escape(panel['panel'])} runs across two scans and is read with "
+                                 f"scan {panel['read_on_scan']}.", s["why"]))
             continue
         counts = {}
         for unit in panel["units"]:
