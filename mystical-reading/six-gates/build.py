@@ -220,7 +220,8 @@ def scan_sheets(pdf, layout, page, image, sheet, large=None):
     caption = style("caption", "Sans", 7.6, 10.2, SOFT)
     shows = Paragraph(f"Scan {layout['scan']}. On the page: " + escape(page.get("shows", "")), caption)
     units = sum(len(p["units"]) for p in layout["panels"])
-    if words and (len(layout["panels"]) > 1 or units > 40 or squarish):
+    whole_shown = bool(words and (len(layout["panels"]) > 1 or units > 40 or squarish))
+    if whole_shown:
         # foldouts and crowded diagrams: the whole page first, as large as the sheet allows
         chrome(pdf, title, part, sheet)
         w, h = picture(pdf, large or image, MARGIN, TOP, W - 2 * MARGIN, TOP - BOTTOM - 34, centre=True)
@@ -231,14 +232,23 @@ def scan_sheets(pdf, layout, page, image, sheet, large=None):
         pdf.showPage()
         sheet += 1
     chrome(pdf, title, part, sheet)
-    if wide:
+    if whole_shown:
+        # the whole page is on the sheet before: a small picture to find one's place, and the reading
+        # in three columns from the top left, so that it starts where the eye starts
+        w, h = picture(pdf, image, MARGIN, TOP, 150, 200)
+        note = Paragraph(f"Scan {layout['scan']}. The whole page is on the sheet before.", caption)
+        _, used = note.wrap(w, 40)
+        note.drawOn(pdf, MARGIN, TOP - h - 6 - used)
+        right = MARGIN + w + 22
+        frames = columns(right, W - MARGIN - right, 3, TOP, BOTTOM)
+    elif wide:
         w, h = picture(pdf, image, MARGIN, TOP, 430, 330)
         _, used = shows.wrap(w, 80)
         shows.drawOn(pdf, MARGIN, TOP - h - 8 - used)
         right = MARGIN + 430 + 24
-        # as on a newspaper page: the two columns under the picture come first, then the full column beside it
-        frames = columns(MARGIN, 430, 2, TOP - h - used - 22, BOTTOM)
-        frames += columns(right, W - MARGIN - right, 1, TOP, BOTTOM)
+        # the column beside the picture first, then the two under it
+        frames = columns(right, W - MARGIN - right, 1, TOP, BOTTOM)
+        frames += columns(MARGIN, 430, 2, TOP - h - used - 22, BOTTOM)
     else:
         box_w = 452 if words <= 260 else 360 if words <= 520 else 300
         w, h = picture(pdf, image, MARGIN, TOP, box_w, 452)

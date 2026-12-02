@@ -19,7 +19,7 @@ The folder stands apart from the rest of the repository. The readings were writt
 
 | File | What it holds |
 |---|---|
-| [six-gates.pdf](six-gates.pdf) | All 209 public scans with their readings beside them, on 311 sheets. Foldouts and crowded diagrams first get a full-size sheet of the whole page. Long readings run on to continuation sheets. A contents sheet and the PDF's bookmarks lead to each part and each scan. |
+| [six-gates.pdf](six-gates.pdf) | All 209 public scans with their readings beside them, on 302 sheets. Foldouts and crowded diagrams first get a full-size sheet of the whole page, and their reading follows in columns beside a small copy. Long readings run on to continuation sheets. A contents sheet and the PDF's bookmarks lead to each part and each scan. |
 | [pages/](pages/) | One file per scan: what is drawn, what the page is taken to say, what shaped the reading, and the English for each piece. |
 | [CONVENTIONS.md](CONVENTIONS.md) | The assumed plan of the book, the label rules, the voice, the length rules and a worked example. |
 | [anchors.csv](anchors.csv) | The 136 recurring words, the Hebrew or Aramaic word each is read as, and its motif. |
