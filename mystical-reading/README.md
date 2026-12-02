@@ -22,7 +22,8 @@ The folder stands apart from the rest of the repository. The readings were writt
 | [CONVENTIONS.md](CONVENTIONS.md) | The assumed plan of the book, the label rules, the voice, the length rules and a worked example. |
 | [anchors.csv](anchors.csv) | The 136 recurring words, the Hebrew or Aramaic word each is read as, and its motif. |
 | [pages.csv](pages.csv) | All 209 scans with their panels, and how many pieces and words each has. |
-| `layout.py`, `check.py`, `build.py` | Cut the scans and layouts, check the readings against the layouts, and build the PDF. |
+| [labels.csv](labels.csv) | Every label spelling, the scans it occurs on and the name or names it was given. |
+| `layout.py`, `check.py`, `labels.py`, `build.py` | Cut the scans and layouts, check the readings against the layouts, index the label names, and build the PDF. |
 | `ivtff.py` | A copy of the transliteration reader, kept here so that the folder does not depend on other code. |
 
 ## Rebuild
@@ -30,6 +31,7 @@ The folder stands apart from the rest of the repository. The readings were writt
 ```
 python mystical-reading/layout.py
 python mystical-reading/check.py
+python mystical-reading/labels.py
 python mystical-reading/build.py
 ```
 
@@ -40,4 +42,5 @@ The scripts read the public facsimile in `facsimile/`, the Zandbergen–Landini 
 - The scans are those of the public facsimile, mostly 1,536 pixels tall. Small details were enlarged from them and cannot be sharper than the source.
 - The transliteration gives the order of labels but not their position, so a label's name is matched to a drawing by its order and the look of the page.
 - One foldout panel, f101v, is listed on two scans and is read on the first.
+- Twelve readers wrote different stretches of the book from the same conventions. A label spelling keeps one meaning wherever it occurs, though its form can vary between a Hebrew-style name ("Kalli'el, Bride of God") and its English ("The Bride"). Single signs in lists are the exception: on list pages they stand for numbers, directions or initials, so their sense depends on the list.
 - The last page, f116v, is mostly in a later hand and in ordinary letters. Its reading says so.
