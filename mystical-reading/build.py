@@ -10,6 +10,7 @@ the public facsimile.
 """
 import argparse
 import csv
+import io
 import json
 import re
 from pathlib import Path
@@ -265,8 +266,43 @@ def scan_sheets(pdf, layout, page, image, sheet, large=None):
     return sheet
 
 
-def front(pdf, sheet, done, total, thumbs):
-    """Title sheet, method sheet and the table of recurring words."""
+def contents_sheet(pdf, sheet, runs):
+    """One sheet listing each run of the book with its folios, scans and first sheet."""
+    pdf.bookmarkPage("contents")
+    pdf.addOutlineEntry("Contents", "contents", level=0)
+    chrome(pdf, "Contents", "The book in the order of its pages", sheet)
+    if runs:
+        head = style("chead", "SansBold", 7.4, 10, SOFT)
+        cell = style("cell", "Sans", 9, 12.4)
+        bold = style("cellb", "SansBold", 9, 12.4)
+        rows = [[Paragraph("PART", head), Paragraph("FOLIOS", head), Paragraph("SCANS", head), Paragraph("SHEET", head)]]
+        for run in runs:
+            folios = run["first_label"] if run["first_label"] == run["last_label"] else f"{run['first_label']} to {run['last_label']}"
+            scans = str(run["first_scan"]) if run["first_scan"] == run["last_scan"] else f"{run['first_scan']} to {run['last_scan']}"
+            rows.append([Paragraph(escape(run["part"]), bold), Paragraph(escape(folios), cell),
+                         Paragraph(scans, cell), Paragraph(str(run["sheet"]), cell)])
+        widths = [180, 200, 70, 40]
+        half = (len(rows) + 1) // 2 if len(rows) > 26 else len(rows)
+        blocks = [rows[:half], [rows[0]] + rows[half:]] if half < len(rows) else [rows]
+        for b, block in enumerate(blocks):
+            x, y = MARGIN + b * 395, TOP - 4
+            for row in block:
+                tallest = 0
+                for cell_flow, width, offset in zip(row, widths, (0, 180, 380, 450)):
+                    _, used = cell_flow.wrap(width - 8, 60)
+                    cell_flow.drawOn(pdf, x + offset * (0.8 if len(blocks) > 1 else 1), y - used)
+                    tallest = max(tallest, used)
+                y -= tallest + 4
+                pdf.setStrokeColor(RULE)
+                pdf.line(x, y + 1.5, x + (360 if len(blocks) > 1 else 490), y + 1.5)
+    pdf.showPage()
+    return sheet + 1
+
+
+def front(pdf, sheet, done, total, thumbs, runs=None):
+    """Title sheet, method sheet, contents and the table of recurring words."""
+    pdf.bookmarkPage("title")
+    pdf.addOutlineEntry("Title", "title", level=0)
     big = style("big", "SansBold", 30, 35)
     lede = style("lede", "Serif", 13, 19, SOFT)
     body = style("fbody", "Serif", 10.4, 15, spaceAfter=7)
@@ -282,8 +318,8 @@ def front(pdf, sheet, done, total, thumbs):
     ], pdf)
     pdf.setFillColor(HexColor("#fbf3ee"))
     pdf.setStrokeColor(ACCENT)
-    pdf.rect(540, 404, 265, 136, fill=1)
-    note = Frame(552, 412, 241, 118, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
+    pdf.rect(540, 430, 265, 110, fill=1)
+    note = Frame(552, 438, 241, 92, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
     fill(note, [Paragraph("This is conjecture", style("nb", "SansBold", 12, 16, ACCENT, spaceAfter=6)),
                 Paragraph("Nobody can read the script of this manuscript. The English in this book is a prediction "
                           "of what each page would say under one assumption about what the book is. It is not a "
@@ -302,6 +338,8 @@ def front(pdf, sheet, done, total, thumbs):
     pdf.showPage()
     sheet += 1
 
+    pdf.bookmarkPage("method")
+    pdf.addOutlineEntry("How the reading was made", "method", level=0)
     chrome(pdf, "How the reading was made", "Method", sheet)
     left, right = columns(MARGIN, W - 2 * MARGIN, 2, TOP, BOTTOM, gap=34)
     fill(left, [
@@ -339,8 +377,12 @@ def front(pdf, sheet, done, total, thumbs):
     pdf.showPage()
     sheet += 1
 
+    sheet = contents_sheet(pdf, sheet, runs)
+
     with (HERE / "anchors.csv").open(encoding="utf-8") as stream:
         anchors = list(csv.DictReader(stream))
+    pdf.bookmarkPage("anchors")
+    pdf.addOutlineEntry("Recurring words", "anchors", level=0)
     row = style("anchor", "Sans", 7.6, 10.2, spaceAfter=1.8)
     rows = [Paragraph(f'<font name="Mono" color="#26418f">{escape(a["eva"])}</font>&nbsp;&nbsp;'
                       f'<font color="#5b6272">{escape(a["read_as"])}</font>&nbsp;&nbsp;{escape(a["motif"])}', row)
@@ -371,9 +413,6 @@ def main():
         layouts = [l for l in layouts if args.scans[0] <= l["scan"] <= args.scans[1]]
     ready = [(l, args.pages / f"scan-{l['scan']:03d}.json") for l in layouts]
     ready = [(l, json.loads(p.read_text(encoding="utf-8"))) for l, p in ready if p.exists()]
-    pdf = canvas.Canvas(str(args.output), pagesize=(W, H), invariant=1, pageCompression=1)
-    pdf.setTitle("The Voynich Manuscript: a predicted mystical reading")
-    pdf.setSubject("A conjectural page-by-page reading of Beinecke MS 408. Not a translation.")
     images = {}
     for layout, _ in ready:
         source = WORK / "img" / f"scan-{layout['scan']:03d}.jpg"
@@ -383,14 +422,35 @@ def main():
                 full.thumbnail((args.long_side, args.long_side), Image.LANCZOS)
                 full.save(image, "JPEG", quality=72, optimize=True)
         images[layout["scan"]] = image
-    sheet = front(pdf, 1, len(ready), len(layouts), images)
-    for layout, page in ready:
         large = small / f"scan-{layout['scan']:03d}-full.jpg"
         if not large.exists():
-            with Image.open(WORK / "img" / f"scan-{layout['scan']:03d}.jpg") as full:
+            with Image.open(source) as full:
                 full.save(large, "JPEG", quality=74, optimize=True)
-        sheet = scan_sheets(pdf, layout, page, images[layout["scan"]], sheet, large)
-    pdf.save()
+
+    def render(target, runs):
+        pdf = canvas.Canvas(target, pagesize=(W, H), invariant=1, pageCompression=1)
+        pdf.setTitle("The Voynich Manuscript: a predicted mystical reading")
+        pdf.setSubject("A conjectural page-by-page reading of Beinecke MS 408. Not a translation.")
+        pdf.setAuthor("AI-assisted investigation of Beinecke MS 408")
+        sheet = front(pdf, 1, len(ready), len(layouts), images, runs)
+        found = []
+        for layout, page in ready:
+            part = part_of(layout)
+            key = f"scan{layout['scan']}"
+            pdf.bookmarkPage(key)
+            if not found or found[-1]["part"] != part:
+                found.append({"part": part, "first_label": layout["label"], "first_scan": layout["scan"], "sheet": sheet})
+                pdf.bookmarkPage(f"part{layout['scan']}")
+                pdf.addOutlineEntry(part, f"part{layout['scan']}", level=0)
+            found[-1].update(last_label=layout["label"], last_scan=layout["scan"])
+            pdf.addOutlineEntry(f"{layout['label']}  (scan {layout['scan']})", key, level=1)
+            sheet = scan_sheets(pdf, layout, page, images[layout["scan"]], sheet, small / f"scan-{layout['scan']:03d}-full.jpg")
+        pdf.showOutline()
+        pdf.save()
+        return sheet, found
+
+    _, runs = render(io.BytesIO(), [])
+    sheet, _ = render(str(args.output), runs)
     print(f"{args.output.name}: {sheet - 1} sheets, {len(ready)} of {len(layouts)} scans, "
           f"{args.output.stat().st_size / 1e6:.1f} MB")
 
