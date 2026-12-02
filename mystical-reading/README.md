@@ -42,5 +42,5 @@ The scripts read the public facsimile in `facsimile/`, the Zandbergen–Landini 
 - The scans are those of the public facsimile, mostly 1,536 pixels tall. Small details were enlarged from them and cannot be sharper than the source.
 - The transliteration gives the order of labels but not their position, so a label's name is matched to a drawing by its order and the look of the page.
 - One foldout panel, f101v, is listed on two scans and is read on the first.
-- Twelve readers wrote different stretches of the book from the same conventions. A label spelling keeps one meaning wherever it occurs, though its form can vary between a Hebrew-style name ("Kalli'el, Bride of God") and its English ("The Bride"). Single signs in lists are the exception: on list pages they stand for numbers, directions or initials, so their sense depends on the list.
+- The pages were written in separate batches from the same conventions, with an AI model looking at each scan. A label spelling keeps one meaning wherever it occurs, though its form can vary between a Hebrew-style name ("Kalli'el, Bride of God") and its English ("The Bride"). Single signs in lists are the exception: on list pages they stand for numbers, directions or initials, so their sense depends on the list.
 - The last page, f116v, is mostly in a later hand and in ordinary letters. Its reading says so.

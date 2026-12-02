@@ -264,7 +264,7 @@ def front(pdf, sheet, done, total, thumbs):
         Paragraph("What each page might say if the book were a Hebrew and Aramaic handbook of Kabbalistic teaching, "
                   "set beside the page itself.", lede), Spacer(1, 22),
         Paragraph(f"Beinecke MS 408, Yale University Library. {done} of {total} public scans read. "
-                  "Made on 1 December 2026 in an AI-assisted investigation.", style("small", "Sans", 8.5, 12, SOFT)),
+                  "Written in December 2026 by an AI model working from the scans, in an AI-assisted investigation.", style("small", "Sans", 8.5, 12, SOFT)),
     ], pdf)
     pdf.setFillColor(HexColor("#fbf3ee"))
     pdf.setStrokeColor(ACCENT)
