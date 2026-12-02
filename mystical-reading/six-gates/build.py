@@ -320,12 +320,15 @@ def front(pdf, sheet, done, total, thumbs, runs=None):
     ], pdf)
     pdf.setFillColor(HexColor("#fbf3ee"))
     pdf.setStrokeColor(ACCENT)
-    pdf.rect(540, 430, 265, 110, fill=1)
-    note = Frame(552, 438, 241, 92, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
-    fill(note, [Paragraph("This is conjecture", style("nb", "SansBold", 12, 16, ACCENT, spaceAfter=6)),
-                Paragraph("Nobody can read the script of this manuscript. The English in this book is a prediction "
-                          "of what each page would say under one assumption about what the book is. It is not a "
-                          "translation, and no test has confirmed the assumption.", box)], pdf)
+    pdf.rect(540, 412, 265, 128, fill=1)
+    note = Frame(552, 420, 241, 110, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
+    notice = [Paragraph("This is conjecture", style("nb", "SansBold", 12, 16, ACCENT, spaceAfter=6)),
+              Paragraph("Nobody can read the script of this manuscript. The English in this book is a prediction "
+                        "of what each page would say under one assumption about what the book is. It is not a "
+                        "translation, and no test has confirmed the assumption.", box)]
+    fill(note, notice, pdf)
+    if notice:
+        raise SystemExit("The notice on the title sheet does not fit its box")
     # six pages from across the book along the foot of the title sheet
     strip = [(4, "Herbs"), (123, "The heavens"), (127, "The months"), (141, "The waters"), (175, "Compounds"), (183, "The days")]
     x = MARGIN
