@@ -1,0 +1,32 @@
+[
+  {
+    "panel": "surface-1",
+    "title": "The closed book",
+    "reading": "A reader approaching the volume from this side has to open it to learn its subject. No title can be made out on the outer cover.",
+    "anchor": "Creases run across the pale cover. Attachment points are visible along the spine."
+  },
+  {
+    "panel": "surface-2",
+    "title": "A record of the gift",
+    "reading": "Here the book briefly speaks in a hand familiar to a modern reader. The Yale bookplate records the gift of Hans P. Kraus.",
+    "anchor": "A printed bookplate and the manuscript shelfmark occupy the inside front cover."
+  },
+  {
+    "panel": "surface-207",
+    "title": "The turn after the last leaf",
+    "reading": "After the writing and little sketches of f116v comes a mostly empty flyleaf. Across that turn the book changes from something to read to something one can see has been handled.",
+    "anchor": "Diagonal creases cross the flyleaf. The edges of other leaves are visible behind it."
+  },
+  {
+    "panel": "surface-208",
+    "title": "At the rear hinge",
+    "reading": "The open hinge shows how the flyleaf meets the cover. There is faint writing near the lower right whose purpose is uncertain.",
+    "anchor": "The rear flyleaf and the inside cover share the photograph."
+  },
+  {
+    "panel": "surface-209",
+    "title": "The book in the hand",
+    "reading": "The last photograph returns us to the outside. The surface has kept a record of wear, and the volume closes without a visible title.",
+    "anchor": "A narrow border follows the edge of the back cover. Dark flecks and wrinkles break up its pale surface."
+  }
+]
