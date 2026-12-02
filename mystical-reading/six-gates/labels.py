@@ -5,11 +5,12 @@ the name or names it was given. Single signs are listed but not reported, since
 on list pages they stand for numbers, directions or initials whose sense
 depends on the list.
 
-    python mystical-reading/labels.py
+    python mystical-reading/six-gates/labels.py          # add --list to show those spellings
 """
 import csv
 import json
 import re
+import sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -50,10 +51,11 @@ def main():
         writer.writerows(rows)
     print(f"{len(rows)} label spellings, {sum(r['occurrences'] for r in rows)} labels; "
           f"{len(differ)} spellings of two or more signs carry different names")
-    for spelling, uses in differ:
-        print(f"  {spelling}")
-        for scan, uid, text in uses:
-            print(f"     {scan:>3} {uid:<12} {text}")
+    if "--list" in sys.argv:
+        for spelling, uses in differ:
+            print(f"  {spelling}")
+            for scan, uid, text in uses:
+                print(f"     {scan:>3} {uid:<12} {text}")
 
 
 if __name__ == "__main__":

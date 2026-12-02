@@ -24,7 +24,7 @@ SHA256 = {
 EDITIONS = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt"}
 SECTIONS = {"T": "text", "H": "herbal", "A": "astronomical", "Z": "zodiac",
             "B": "biological", "C": "cosmological", "P": "pharmaceutical", "S": "stars"}
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_INPUTS = ROOT / "transcriptions"
 
 PAGE = re.compile(r"^<(f\w+)>\s+<!\s*(.*?)>\s*$")

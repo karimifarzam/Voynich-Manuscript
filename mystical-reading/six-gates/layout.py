@@ -5,7 +5,7 @@ label beside a drawing, one ring of writing round a wheel, one spoke. The
 units come from the Zandbergen-Landini transliteration; the scans come from
 the public facsimile. Nothing here interprets the text.
 
-    python mystical-reading/layout.py            # writes work/layout/*.json and work/img/*.jpg
+    python mystical-reading/six-gates/layout.py            # writes work/layout/*.json and work/img/*.jpg
 """
 import csv
 import io
@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import ivtff  # noqa: E402
 

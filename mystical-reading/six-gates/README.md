@@ -1,12 +1,12 @@
-# A predicted mystical reading
+# The Six Gates: a predicted mystical reading
 
-**This folder answers one question: if the Voynich Manuscript were a Hebrew and Aramaic handbook of Kabbalistic teaching, what would each page most likely say?** The answer is a PDF that sets every public scan beside a predicted English reading. [Open the PDF](mystical-reading.pdf)
+**This folder answers one question: if the Voynich Manuscript were a Hebrew and Aramaic handbook of Kabbalistic teaching, what would each page most likely say?** The answer is a PDF that sets every public scan beside a predicted English reading. [Open the PDF](six-gates.pdf)
 
 The reading has 2,076 pieces of English, about 71,500 words: running text read as running text, and labels, herb pages and starred entries read one by one.
 
 **It is conjecture, not a translation.** Nobody can read the script. The reading starts from the assumption that the book is Jewish and mystical, and asks what would follow. It does not test that assumption, and the tests elsewhere in this repository have not confirmed it.
 
-The folder stands apart from the rest of the repository. The readings were written without consulting the other studies, and nothing here changes them.
+The folder stands apart from the rest of the repository. The readings were written without consulting the other studies, and nothing here changes them. It is also separate from the two imagined readings in the [folder above](../README.md), the first edition and Astra, which another session wrote independently from the same premise. It is named for the six gates of the book it assumes.
 
 ## How a page is read
 
@@ -19,7 +19,7 @@ The folder stands apart from the rest of the repository. The readings were writt
 
 | File | What it holds |
 |---|---|
-| [mystical-reading.pdf](mystical-reading.pdf) | All 209 public scans with their readings beside them, on 311 sheets. Foldouts and crowded diagrams first get a full-size sheet of the whole page. Long readings run on to continuation sheets. A contents sheet and the PDF's bookmarks lead to each part and each scan. |
+| [six-gates.pdf](six-gates.pdf) | All 209 public scans with their readings beside them, on 311 sheets. Foldouts and crowded diagrams first get a full-size sheet of the whole page. Long readings run on to continuation sheets. A contents sheet and the PDF's bookmarks lead to each part and each scan. |
 | [pages/](pages/) | One file per scan: what is drawn, what the page is taken to say, what shaped the reading, and the English for each piece. |
 | [CONVENTIONS.md](CONVENTIONS.md) | The assumed plan of the book, the label rules, the voice, the length rules and a worked example. |
 | [anchors.csv](anchors.csv) | The 136 recurring words, the Hebrew or Aramaic word each is read as, and its motif. |
@@ -31,10 +31,10 @@ The folder stands apart from the rest of the repository. The readings were writt
 ## Rebuild
 
 ```
-python mystical-reading/layout.py
-python mystical-reading/check.py
-python mystical-reading/labels.py
-python mystical-reading/build.py
+python mystical-reading/six-gates/layout.py
+python mystical-reading/six-gates/check.py
+python mystical-reading/six-gates/labels.py
+python mystical-reading/six-gates/build.py
 ```
 
 The scripts read the public facsimile in `facsimile/`, the Zandbergen–Landini transliteration in `transcriptions/` and the scan list `scan-register.csv`. They need `pymupdf`, `Pillow`, `reportlab` and the DejaVu fonts. `layout.py` writes its images and layouts to `work/`, which is not kept in the repository.

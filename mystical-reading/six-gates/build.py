@@ -1,12 +1,12 @@
-"""Lay every scan beside its predicted reading and write mystical-reading.pdf.
+"""Lay every scan beside its predicted reading and write six-gates.pdf.
 
 Each sheet shows the manuscript page on the left and the English reading on
 the right. Long readings run on to continuation sheets that repeat the page as
 a thumbnail. Reads pages/*.json, the layouts made by layout.py, anchors.csv and
 the public facsimile.
 
-    python mystical-reading/layout.py     # once, to cut the images and layouts
-    python mystical-reading/build.py
+    python mystical-reading/six-gates/layout.py     # once, to cut the images and layouts
+    python mystical-reading/six-gates/build.py
 """
 import argparse
 import csv
@@ -49,7 +49,7 @@ def fonts():
                 pdfmetrics.registerFont(TTFont(name, str(folder / filename)))
                 break
         else:
-            raise SystemExit(f"{filename} not found. Install the DejaVu fonts or put the files in mystical-reading/fonts/.")
+            raise SystemExit(f"{filename} not found. Install the DejaVu fonts or put the files in mystical-reading/six-gates/fonts/.")
     pdfmetrics.registerFontFamily("Serif", normal="Serif", bold="SerifBold", italic="Serif", boldItalic="SerifBold")
     pdfmetrics.registerFontFamily("Sans", normal="Sans", bold="SansBold", italic="Sans", boldItalic="SansBold")
 
@@ -184,7 +184,7 @@ def chrome(pdf, title, part, sheet, more=False):
     pdf.line(MARGIN, 556, W - MARGIN, 556)
     pdf.setFillColor(SOFT)
     pdf.setFont("Sans", 7)
-    pdf.drawString(MARGIN, 22, "Beinecke MS 408: a predicted mystical reading. Words in blue echo recurring words of the page.")
+    pdf.drawString(MARGIN, 22, "Beinecke MS 408: a predicted mystical reading, Six Gates edition. Words in blue echo recurring words of the page.")
     pdf.drawRightString(W - MARGIN, 22, str(sheet))
 
 
@@ -311,6 +311,7 @@ def front(pdf, sheet, done, total, thumbs, runs=None):
     box = style("box", "Sans", 10, 14.5)
     frame = Frame(MARGIN, 60, 470, 480, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
     fill(frame, [
+        Paragraph("THE SIX GATES EDITION", style("kicker", "SansBold", 9, 12, ACCENT)), Spacer(1, 8),
         Paragraph("The Voynich Manuscript:<br/>a predicted mystical reading", big), Spacer(1, 14),
         Paragraph("What each page might say if the book were a Hebrew and Aramaic handbook of Kabbalistic teaching, "
                   "set beside the page itself.", lede), Spacer(1, 22),
@@ -369,7 +370,8 @@ def front(pdf, sheet, done, total, thumbs, runs=None):
         Paragraph("What this is not", head),
         Paragraph("The reading was written without consulting the other studies in this repository, and it does not "
                   "change them. Those studies test whether the book is Hebrew, and so far no test has confirmed it. "
-                  "This book starts from the assumption instead and asks what would follow.", body),
+                  "This book starts from the assumption instead and asks what would follow. It is also separate from "
+                  "the two imagined readings in the folder above it, which were written independently.", body),
         Paragraph("Sources of the assumed book", head),
         Paragraph("Bereshit Rabbah 10:6. Sefer Yetzirah 1:13, 2:4, 5:2. Sefer ha-Razim. Mishnah Mikvaot 1:7 and 6:7. "
                   "Keritot 6a. Zohar II 211b, III 97b to 98b and 167b. Joseph Gikatilla, Sha\u2019arei Orah. "
@@ -399,7 +401,7 @@ def front(pdf, sheet, done, total, thumbs, runs=None):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path, default=HERE / "mystical-reading.pdf")
+    parser.add_argument("--output", type=Path, default=HERE / "six-gates.pdf")
     parser.add_argument("--scans", nargs=2, type=int, metavar=("FIRST", "LAST"))
     parser.add_argument("--pages", type=Path, default=PAGES, help="folder of page readings")
     parser.add_argument("--long-side", type=int, default=1000, help="pixels on the longer side of each embedded image")
@@ -409,7 +411,7 @@ def main():
     small.mkdir(parents=True, exist_ok=True)
     layouts = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((WORK / "layout").glob("scan-*.json"))]
     if not layouts:
-        raise SystemExit("Run mystical-reading/layout.py first.")
+        raise SystemExit("Run mystical-reading/six-gates/layout.py first.")
     if args.scans:
         layouts = [l for l in layouts if args.scans[0] <= l["scan"] <= args.scans[1]]
     ready = [(l, args.pages / f"scan-{l['scan']:03d}.json") for l in layouts]
@@ -430,7 +432,7 @@ def main():
 
     def render(target, runs):
         pdf = canvas.Canvas(target, pagesize=(W, H), invariant=1, pageCompression=1)
-        pdf.setTitle("The Voynich Manuscript: a predicted mystical reading")
+        pdf.setTitle("The Voynich Manuscript: a predicted mystical reading (Six Gates edition)")
         pdf.setSubject("A conjectural page-by-page reading of Beinecke MS 408. Not a translation.")
         pdf.setAuthor("AI-assisted investigation of Beinecke MS 408")
         sheet = front(pdf, 1, len(ready), len(layouts), images, runs)
