@@ -1,11 +1,12 @@
 # The Voynich Manuscript · Imagined mystical readings
 
-Choose either illustrated PDF. Both follow the same surviving manuscript, so the same page number opens the same folio in either edition.
+Choose any of the three illustrated PDFs. The first two follow the same surviving manuscript in the same 248 pages, so the same page number opens the same folio in either edition. *The Six Gates* is paged differently.
 
 | Edition | What you’ll find | Download and browse |
 |---|---|---|
 | **An imagined mystical reading** | A folio-by-folio reconstruction of a possible handbook. The prose explores what a plant, an arrangement of vessels or a circle of figures might teach its reader. | [First edition PDF](voynich-imagined-mystical-reading.pdf) · [Folio index](page-index.csv) |
 | **The Garden and the Stars · Astra** | A mystic’s notebook for a companion. Connected drawings become scenes, plant profiles and zodiac stations stand alone, and marked sections can become a list, a saying or a longer account. | [Astra edition PDF](astra/voynich-astra.pdf) · [Reading guide](astra/README.md) · [Folio index](astra/page-index.csv) |
+| **The Six Gates** | A third reading, written independently of the other two. It sets 2,076 pieces of English beside all 209 scans on 302 sheets. It is conjecture, not a translation. | [Six Gates PDF](six-gates/six-gates.pdf) · [Method and files](six-gates/README.md) · [Scan index](six-gates/pages.csv) |
 
 **What might this book say if it were written in Hebrew or Aramaic by people working in a Kabbalistic tradition?** The English passages are original conjectures written under that premise. Each responds to the image, the placement of the writing or nearby folios. The Voynich script remains undeciphered. Names and actions supplied in the imagined text belong to this edition.
 

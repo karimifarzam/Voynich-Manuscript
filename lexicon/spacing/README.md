@@ -15,7 +15,7 @@ The 47 `r→a` widths include 20 disputed sites, 17 ordinary in both editions an
 
 The primary faces are f39v, f101r and f112r. Seventeen disputed sites and thirteen ordinary sites lack a same-face counterpart. On f39v the same disputed gap of 17.27 px is compared to 18.88 and 41.01 px. The wide second ordinary gap matters to the mean. On different faces of the same leaf the ordering can reverse. The clearest reversal here is f55v.9 at 16.12 px versus f55r.5 at 11.87. The f31v.5 variant has IT `ar.aiin` and retains `r→a`. Removing it leaves the same-face and same-leaf matches intact but changes the greedy disjoint-leaf matches. This supports a local tendency in a small selected set. Width alone does not establish an intended word division. [Measured rows](historical-matches.csv)
 
-The earlier repository analysis linked the 47 measurements to survey votes and geometry. A separate companion branch reports 772 matched comparisons using word-box distances. The present primary contrasts use measured ink at registered sites on the same face. [Previous width and vote analysis](../../boundaries/reader-spaces/README.md) · [Companion box-distance study](https://github.com/karimifarzam/Voynich-Manuscript/blob/3243f0b/boundaries/matched-pairs/README.md)
+The earlier repository analysis linked the 47 measurements to survey votes and geometry. A separate study in this repository reports 772 matched comparisons using word-box distances. The present primary contrasts use measured ink at registered sites on the same face. [Previous width and vote analysis](../../boundaries/reader-spaces/README.md) · [Matched-pair box-distance study](../../boundaries/matched-pairs/README.md)
 
 ## An independent reading of the other survey photographs
 

@@ -18,7 +18,7 @@ Zandbergen–Landini edition, 31,991 pairs of neighbouring words in paragraph te
 
 | Question | Evidence |
 |---|---|
-| How do readers decide where words divide? | [Reader survey matched to the scans](reader-spaces/README.md) · [Stroke measurements at disputed boundaries](stroke-endpoints/README.md) |
+| How do readers decide where words divide? | [Reader survey matched to the scans](reader-spaces/README.md) · [Stroke measurements at disputed boundaries](stroke-endpoints/README.md) · [Disputed spaces against agreed spaces between the same glyphs](matched-pairs/README.md) |
 | How large are the ink gaps themselves? | [Six-page pilot](ink/README.md) · [Two-reader audit on another six folios](ink-width/README.md) · [Tightest and widest spaces on the same line](line-width/README.md) |
 | Does a relation survive on new examples? | [Gap widths for held-out glyph pairs](shape-transfer/README.md) · [Word position across gatherings](placement-transfer/README.md) · [Unseen spelling combinations](productivity/README.md) |
 | Which properties can a model reproduce? | [Generator and boundary patterns](generator-notes.md) · [Predictions by gap width](width-model/README.md) · [Local copying](copying-notes.md) |
