@@ -1,6 +1,6 @@
 """Token-level reader for the two IVTFF transliterations used in this repository.
 
-The reader keeps what the earlier bag-of-words reader in corpus/analyze.py drops:
+The reader keeps what the earlier bag-of-words reader in text-analysis/corpus/analyze.py drops:
 the kind of separator in front of every token (clear space, doubtful space,
 drawing gap), the position of each token in its line, paragraph marks, the
 locator that says how a locus sits relative to the previous one, and the page
@@ -24,8 +24,8 @@ SHA256 = {
 EDITIONS = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt"}
 SECTIONS = {"T": "text", "H": "herbal", "A": "astronomical", "Z": "zodiac",
             "B": "biological", "C": "cosmological", "P": "pharmaceutical", "S": "stars"}
-ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_INPUTS = ROOT / "transcriptions"
+ROOT = Path(__file__).resolve().parents[3]
+DEFAULT_INPUTS = ROOT / "inputs/transcriptions"
 
 PAGE = re.compile(r"^<(f\w+)>\s+<!\s*(.*?)>\s*$")
 LOCUS = re.compile(r"^<(f\w+)\.(\d+),(.)([A-Z][a-z0-9])>\s*(.*)$")

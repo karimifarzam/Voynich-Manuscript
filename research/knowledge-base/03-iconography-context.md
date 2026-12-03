@@ -183,7 +183,7 @@ An Iberian arithmetic manuscript and a Mantuan cipher key show the same broad do
 
 ## Fact-check of existing studies
 
-The initial audit covered the 30 November 2026 versions of voynich-study.pdf, pp. 7–9, and paired-readings.pdf, pp. 5–8. It identified wording and attribution issues in points 1–3, 5, 7, 9 and 10. A later inspection of the digitized St. Gallen page resolved the folio reference and opening words in point 7.
+The initial audit covered the 30 November 2026 versions of publications/pdf/voynich-study.pdf, pp. 7–9, and publications/pdf/paired-readings.pdf, pp. 5–8. It identified wording and attribution issues in points 1–3, 5, 7, 9 and 10. A later inspection of the digitized St. Gallen page resolved the folio reference and opening words in point 7.
 
 1. **"1435 Milan cipher key" (paired-readings p. 6 heading; "Milanese appearance", p. 8) — imprecise.** Dated at Milan, but an Este key for the Marquis's secretary, filed by Meister under Modena. Values "4 = Q, 4o = Qua" confirmed (§9). [peer-reviewed*] https://dokumen.pub/die-anfange-der-modernen-diplomatischen-geheimschrift.html — "Übrigens ist der Schlüssel für den nach Mailand gehenden Abgesandten viel reicher ausgestaltet als die anderen Modeneser."
 2. **"Ricasoli cipher from Florence, dated 1424 … reconstruction, October 1863, made from four cipher letters" — confirmed, with additions.** It is the cipher of Florence's envoy at Urbino; the letters are of early 1425 (Florentine style 1424); the key is partial (Yale Ilardi microfilm, reel 58). The month "October" was not confirmed. [specialist blog] https://ciphers.jic.io/en/florence1429.html — "The abbé Gabbrielli rebuilt the key in 1863 from a few words he glossed on this letter and three others"

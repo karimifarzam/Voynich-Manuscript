@@ -15,8 +15,8 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT / "boundaries"))
+ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT / "text-analysis/boundaries"))
 import ivtff
 
 PDF_SHA = "4a74ebc44b92b09b93c1461974b1c432b7a62f30bd80ef89bba9517c4bf8224b"
@@ -38,11 +38,11 @@ def write(path, rows):
 def image_table():
     import pymupdf
     from PIL import Image
-    pdf = ROOT / "facsimile/Voynich_Manuscript.pdf"
+    pdf = ROOT / "inputs/facsimile/Voynich_Manuscript.pdf"
     assert hashlib.sha256(pdf.read_bytes()).hexdigest() == PDF_SHA
     result = []
     with pymupdf.open(pdf) as doc:
-        for record in read(ROOT / "scan-register.csv"):
+        for record in read(ROOT / "inputs/facsimile/scan-register.csv"):
             face = record["folio_or_panels"]
             if record["illustration_class"] != "herbal" or not re.fullmatch(r"f\d+[rv]", face):
                 continue

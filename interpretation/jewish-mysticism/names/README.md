@@ -23,7 +23,7 @@ The shuffle moves the 72 **whole Hebrew names**. It preserves each name's intern
 
 ## Why the four-label example stops
 
-The sole four-name fit in intact grouped IT aligns Hebrew names 33–36 with **f73v.27 → f73v.24**. Take the last three signs of each word and reverse them. The rows use normalized medial Hebrew letters throughout. [Sagittarius photograph and description](https://www.voynich.nu/q12/index.html#f73v) · [IT transcription](../../../transcriptions/IT2a-n.txt) · [ZL transcription](../../../transcriptions/ZL3b-n.txt)
+The sole four-name fit in intact grouped IT aligns Hebrew names 33–36 with **f73v.27 → f73v.24**. Take the last three signs of each word and reverse them. The rows use normalized medial Hebrew letters throughout. [Sagittarius photograph and description](https://www.voynich.nu/q12/index.html#f73v) · [IT transcription](../../../inputs/transcriptions/IT2a-n.txt) · [ZL transcription](../../../inputs/transcriptions/ZL3b-n.txt)
 
 | Name | Hebrew | IT locus and full reading | Three signs, in trial order |
 |---|---|---|---|

@@ -9,7 +9,7 @@ Two AI readers measured the same 49 ink intervals on six leaves without having t
 | Both editions place the cut inside a word | 6 | 6 | 0.118 | 6 |
 | Separated by a drawing | 1 | 0 | — | — |
 
-Of the eight disputed sites that one edition actually joins, seven could be measured, including three at or below a quarter pitch. The other six disputes concern an ordinary space in one edition and a doubtful one in the other; five of those could be measured. All 49 accepted intervals showed positive separation in the prescribed writing-body band. No contact was endorsed by both readers. The new sampling method reaches close strokes omitted when complete word counts must agree. Its 12 close intervals include six predetermined inside-word controls, so they cannot all be counted as interword observations for a generator. [Sampling design](../../research/protocols/stroke-endpoints.md)
+Of the eight disputed sites that one edition actually joins, seven could be measured, including three at or below a quarter pitch. The other six disputes concern an ordinary space in one edition and a doubtful one in the other; five of those could be measured. All 49 accepted intervals showed positive separation in the prescribed writing-body band. No contact was endorsed by both readers. The new sampling method reaches close strokes omitted when complete word counts must agree. Its 12 close intervals include six predetermined inside-word controls, so they cannot all be counted as interword observations for a generator. [Sampling design](../../../research/protocols/stroke-endpoints.md)
 
 ![Six enlarged original-color crops labelled with folio, glyph cut and reader outcomes](examples.png)
 
@@ -36,17 +36,17 @@ A second calculation used grayscale ink contrast and counted the clear native co
 From the checkout root, a standard-library replay verifies the complete six de-spaced IT/ZL lines, their candidate cuts and their token joins before rebuilding the three result tables. In `endpoints.csv`, `cut` is the number of characters to the left of the division in the common de-spaced EVA line. `it_left_index` and `it_right_index` are the zero-based IT token indices on the two sides; they coincide for a joined cut. A full stop denotes an ordinary space, a comma a doubtful separator and a hyphen an illustration interruption.
 
 ```sh
-python boundaries/stroke-endpoints/score.py --output /tmp/voy-stroke-score
-diff -u boundaries/stroke-endpoints/coverage.csv /tmp/voy-stroke-score/coverage.csv
-diff -u boundaries/stroke-endpoints/endpoints.csv /tmp/voy-stroke-score/endpoints.csv
-diff -u boundaries/stroke-endpoints/same-line-controls.csv /tmp/voy-stroke-score/same-line-controls.csv
+python text-analysis/boundaries/stroke-endpoints/score.py --output /tmp/voy-stroke-score
+diff -u text-analysis/boundaries/stroke-endpoints/coverage.csv /tmp/voy-stroke-score/coverage.csv
+diff -u text-analysis/boundaries/stroke-endpoints/endpoints.csv /tmp/voy-stroke-score/endpoints.csv
+diff -u text-analysis/boundaries/stroke-endpoints/same-line-controls.csv /tmp/voy-stroke-score/same-line-controls.csv
 ```
 
 Optional pixel replay requires NumPy, SciPy, Pillow and PyMuPDF. It extracts the actual embedded image, rescales the recorded survey landmarks to native coordinates, makes all 58 original and anonymous tiles, and reproduces the grayscale results and registered line image. The tested environment used Python 3.12, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0 and PyMuPDF 1.26.6. Image and numeric outputs regenerate offline. The PDFs and transcriptions remain available in the repository under their documented source terms.
 
 ```sh
-python boundaries/stroke-endpoints/crops.py --output /tmp/voy-stroke-raster --sheets /tmp/voy-stroke-images
-diff -u boundaries/stroke-endpoints/registration.csv /tmp/voy-stroke-raster/registration.csv
-python boundaries/stroke-endpoints/score.py --input /tmp/voy-stroke-raster --output /tmp/voy-stroke-raster
-python boundaries/stroke-endpoints/assets.py --sheets /tmp/voy-stroke-images --output /tmp/voy-stroke-assets
+python text-analysis/boundaries/stroke-endpoints/crops.py --output /tmp/voy-stroke-raster --sheets /tmp/voy-stroke-images
+diff -u text-analysis/boundaries/stroke-endpoints/registration.csv /tmp/voy-stroke-raster/registration.csv
+python text-analysis/boundaries/stroke-endpoints/score.py --input /tmp/voy-stroke-raster --output /tmp/voy-stroke-raster
+python text-analysis/boundaries/stroke-endpoints/assets.py --sheets /tmp/voy-stroke-images --output /tmp/voy-stroke-assets
 ```

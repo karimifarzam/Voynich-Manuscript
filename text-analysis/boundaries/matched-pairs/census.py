@@ -7,7 +7,7 @@ five levels of locality and freezes a queue of matched sets for an ink measureme
 It reads no rectangle and no width. Design: research/protocols/matched-pairs.md
 
 Run from the repository root:
-    python boundaries/matched-pairs/census.py --output build/matched-pairs
+    python text-analysis/boundaries/matched-pairs/census.py --output build/matched-pairs
 """
 import argparse
 import csv

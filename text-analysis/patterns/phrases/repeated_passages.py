@@ -1,6 +1,6 @@
 """Search for repeated contiguous EVA tokens and compare with within-line shuffles.
 
-Run as a companion to corpus/analyze.py from the supplied directory structure.
+Run as a companion to text-analysis/corpus/analyze.py from the supplied directory structure.
     python repeated_passages.py --output results
 Use --inputs DIRECTORY for offline use with the two SHA-256-verified source files.
 """

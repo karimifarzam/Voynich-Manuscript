@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE.parents[1] / "wheels/rosettes-map.jpg"
+SOURCE = HERE.parents[2] / "folios/wheels/rosettes-map.jpg"
 PAGE = Image.new("RGB", (1060, 595), "#faf7f0")
 draw = ImageDraw.Draw(PAGE)
 fonts = Path("/usr/share/fonts/truetype/dejavu")

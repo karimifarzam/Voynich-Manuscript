@@ -33,7 +33,7 @@ def manuscript():
 
 
 def read_transcription(edition):
-    contents = (ROOT / "transcriptions" / edition).read_bytes()
+    contents = (ROOT / "inputs/transcriptions" / edition).read_bytes()
     assert hashlib.sha256(contents).hexdigest() == EXPECTED[edition]
     labels = {}
     for line in contents.decode("utf8").splitlines():

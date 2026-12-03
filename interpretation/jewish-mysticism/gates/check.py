@@ -8,7 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(ROOT / "corpus"))
+sys.path.insert(0, str(ROOT / "text-analysis/corpus"))
 from analyze import LOCUS, SOURCES, read_source
 
 
@@ -104,7 +104,7 @@ def write_csv(path, rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--inputs", type=Path, default=ROOT / "transcriptions")
+    parser.add_argument("--inputs", type=Path, default=ROOT / "inputs/transcriptions")
     parser.add_argument("--output", type=Path, default=HERE)
     args = parser.parse_args()
     candidates, results = [], []

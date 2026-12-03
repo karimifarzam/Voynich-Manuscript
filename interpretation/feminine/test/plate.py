@@ -12,7 +12,7 @@ FIGURE_X = (0.335, 0.407, 0.480, 0.555, 0.620, 0.658, 0.704, 0.759, 0.811, 0.861
 
 
 def make(out):
-    source = HERE.parents[2] / "facsimile/Voynich_Manuscript.pdf"
+    source = HERE.parents[2] / "inputs/facsimile/Voynich_Manuscript.pdf"
     with tempfile.TemporaryDirectory() as temporary:
         path = Path(temporary) / "page"
         subprocess.run(

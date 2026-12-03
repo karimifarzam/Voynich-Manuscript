@@ -1,6 +1,6 @@
 # A text with a known message reproduces the line-boundary contrast
 
-Davide Caniatti’s public Voynichizer v21 includes a manuscript generated with a known key. Its plaintext was independently recovered byte for byte in this study. It provides an example of how far measures of adjacent words can take us when we already know whether a message exists. [Verifiable source and read-back](../inputs/voynichizer/NOTICE.md) · [Protocol](../research/protocols/published-generator.md)
+Davide Caniatti’s public Voynichizer v21 includes a manuscript generated with a known key. Its plaintext was independently recovered byte for byte in this study. It provides an example of how far measures of adjacent words can take us when we already know whether a message exists. [Verifiable source and read-back](../../inputs/voynichizer/NOTICE.md) · [Protocol](../../research/protocols/published-generator.md)
 
 All three texts share 204 usable panel names. The generator builds its own lines. These are comparisons across books with the same folio names, not line-by-line correspondences. The modern text encodes its message in page-level word counts while its arrangement model explicitly scores neighbouring glyphs. The author used the historical vocabulary and statistics to design it. This is an existence example on a single published fixture, not another historical source or a blind performance test on fresh training data.
 

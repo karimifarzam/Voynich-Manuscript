@@ -25,13 +25,13 @@ Zandbergen–Landini edition, 31,991 pairs of neighbouring words in paragraph te
 | What happens in a text with a known message? | [Published generator comparison](published-generator-notes.md) · [Layout and message-recovery controls](message-controls/README.md) |
 | What changes across drawings and lines? | [Spelling variants](variant-notes.md) · [Vertical position](vertical-notes.md) |
 
-The [spacing report](../spacing-study.pdf) places these experiments alongside the reader survey. For the project’s interpretations and guides, see the [research overview](../README.md).
+The [spacing report](../../publications/pdf/spacing-study.pdf) places these experiments alongside the reader survey. For the project’s interpretations and guides, see the [research overview](../../README.md).
 
 ## Prior work
 
 Currier described the dependence in 1976, Reddy and Knight measured it in 2011, and Smith and Ponzi tabulated the favoured and avoided pairs in 2019. Rozanova and Temerev found narrower word-box gaps and word-internal patterns at doubtful spaces. Their tested generators and Schwartz’s model missed the overall edge association. Caniatti and Claude reported weaker dependence across line breaks and drawings and rare `qo` on labels. Their paper identifies a possible transcription effect at drawings and their repository is private.
 
-This folder is an independent, public replication of those boundary results on the two checksum-verified editions kept here. It adds two measurements that use positions on the page images, and a prediction test on unseen quires. [Sources](../research/knowledge-base/05-word-boundaries-and-models.md)
+This folder is an independent, public replication of those boundary results on the two checksum-verified editions kept here. It adds two measurements that use positions on the page images, and a prediction test on unseen quires. [Sources](../../research/knowledge-base/05-word-boundaries-and-models.md)
 
 ## 1. The dependence fades with distance on the page
 
@@ -131,6 +131,25 @@ python scripts/reproduce.py predict-q     # held-out quires and labels
 python scripts/reproduce.py labels-q      # label lookup with the initial q ignored
 ```
 
-`ivtff.py` reads the two editions and keeps separators, line positions, paragraph marks and page variables. `common.py` holds the shuffle and resampling routines. NumPy is the only dependency. Seeds are fixed. Word rectangles are in [inputs/geometry](../inputs/geometry), with their licence and provenance.
+`ivtff.py` reads the two editions and keeps separators, line positions, paragraph marks and page variables. `common.py` holds the shuffle and resampling routines. NumPy is the only dependency. Seeds are fixed. Word rectangles are in [inputs/geometry](../../inputs/geometry), with their licence and provenance.
 
-The [mechanism study](../research/MECHANISMS.md) extends the tests with fitted models, the public read-back fixture and direct controls on layout.
+The [mechanism study](../../research/MECHANISMS.md) extends the tests with fitted models, the public read-back fixture and direct controls on layout.
+
+## Files in this folder
+
+The tables sit beside the script that writes them. Each row is one replay command.
+
+| Script | Replay name | Tables and notes |
+|---|---|---|
+| [junction.py](junction.py) | `junction` | [By kind of boundary](junction-by-boundary.csv) · [Gap-matched](junction-gap-matched.csv) · [Latin control](junction-latin-control.csv) · [Pairs](junction-pairs.csv) · [Reach of endings](ending-reach.csv) · [Layout displacement](layout-displacement.csv) |
+| [distance.py](distance.py) | `distance` | [By measured distance](junction-by-distance.csv) · [Coverage](distance-coverage.csv) · [Pair gaps](pair-gaps.csv) and [summary](pair-gap-summary.csv) · [Separator widths](separator-widths.csv) |
+| [registers.py](registers.py) | `registers` | [Openings](openings-by-context.csv) and [closings](closings-by-context.csv) by context · [Opening distances](opening-distances.csv) · [Share of `q`](q-share-by-context.csv) · [Repeats at line starts](line-start-repeats.csv) |
+| [predict_q.py](predict_q.py) | `predict-q` | [Held-out result](q-held-out.csv), [by quire](q-held-out-by-quire.csv) and [by hand](q-held-out-by-hand.csv) · [Context effects](q-context-effects.csv) · [Labels](q-labels.csv) |
+| [labels_revisited.py](labels_revisited.py) | `labels-q` | [Label lookup with `q` ignored](labels-without-q.csv) |
+| [generator.py](generator.py) | `layout-generator` | [Notes](generator-notes.md) · [Metrics](generator-metrics.csv) · [Controls](generator-controls.csv) · [Examples](generator-examples.csv) · [Quire split](generator-split.csv) |
+| [published_generator.py](published_generator.py) | `published-generator` | [Notes](published-generator-notes.md) · [Word-edge scores](published-generator-edges.csv) |
+| [copying.py](copying.py) | `copying` | [Notes](copying-notes.md) · [Rules](copying-rules.csv) · [Anchors](copying-anchors.csv) · [Passages](copying-passages.csv) · [Optimizer record](copying-optimizer.csv) |
+| [variants.py](variants.py) | `variants` | [Notes](variant-notes.md) · [Tests](variant-tests.csv) · [Examples](variant-examples.csv) |
+| [vertical.py](vertical.py) | `vertical` | [Notes](vertical-notes.md) · [Summary](vertical-summary.csv) · [Coverage](vertical-coverage.csv) · [Panels](vertical-panels.csv) · [Quires](vertical-quires.csv) |
+
+[ivtff.py](ivtff.py) and [common.py](common.py) are shared code. Scripts across the repository import the reader, so it stays at this path. The eleven sub-folders are the later spacing studies listed under [Browse the spacing studies](#browse-the-spacing-studies).

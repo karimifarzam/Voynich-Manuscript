@@ -1,6 +1,6 @@
 # Can recombining familiar spellings predict an unfamiliar one?
 
-A rule trained on even-numbered quires predicted about 57–60 real odd-quire spellings per 500 distinct proposals. A matched control predicted 37–39. The improvement came from requiring the two source spellings to share the EVA unit just before the join. The experiment found little ability to put a proposed word in its original position. [Fixed protocol](../../research/protocols/productivity.md) · [Complete results](metrics.csv)
+A rule trained on even-numbered quires predicted about 57–60 real odd-quire spellings per 500 distinct proposals. A matched control predicted 37–39. The improvement came from requiring the two source spellings to share the EVA unit just before the join. The experiment found little ability to put a proposed word in its original position. [Fixed protocol](../../../research/protocols/productivity.md) · [Complete results](metrics.csv)
 
 | Odd-quire paragraph result, mean over 32 runs | Zandbergen–Landini (ZL) | Takahashi (IT) |
 |---|---:|---:|
@@ -32,5 +32,5 @@ In ZL, the simulated base `qoky` and the donor `choly` can produce `qoly`, a wor
 From the repository root, run the following command with NumPy installed. It writes `metrics.csv`, `replicas.csv`, `examples.csv` and `split.csv`.
 
 ```sh
-python -B boundaries/productivity/productivity.py --output build/productivity
+python -B text-analysis/boundaries/productivity/productivity.py --output build/productivity
 ```

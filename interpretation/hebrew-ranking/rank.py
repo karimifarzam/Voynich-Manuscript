@@ -25,7 +25,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "boundaries"))
+sys.path.insert(0, str(ROOT / "text-analysis/boundaries"))
 import ivtff  # noqa: E402
 
 SEED = 20261201

@@ -123,7 +123,7 @@ about five times commoner in the pharmaceutical pages) and does not by itself
 show topical vocabulary.
 Labels. Labels almost never begin with q, so the verbatim fragment-label
 lookup was repeated with an initial q ignored: 16 of 164 found against 15.25
-expected (p = 0.42). See boundaries/labels-without-q.csv.
+expected (p = 0.42). See text-analysis/boundaries/labels-without-q.csv.
 Gallows. The absence of ch after a benched gallows is already implied by
 published word templates, in which benches precede benched gallows.
 research/AUDIT.md and research/KNOWLEDGE-BASE.md give sources.

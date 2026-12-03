@@ -7,7 +7,7 @@ opening (ok-, ot-, op-, of-) carries an initial q in each context, and whether
 successive lines avoid opening alike.
 
 Run from the repository root:
-    python boundaries/registers.py --output build/registers
+    python text-analysis/boundaries/registers.py --output build/registers
 """
 import argparse
 import re

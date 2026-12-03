@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 HERE = Path(__file__).resolve().parent
-PDF = HERE.parents[2] / "facsimile/Voynich_Manuscript.pdf"
+PDF = HERE.parents[2] / "inputs/facsimile/Voynich_Manuscript.pdf"
 
 
 def main():

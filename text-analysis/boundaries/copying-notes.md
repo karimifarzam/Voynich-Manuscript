@@ -1,6 +1,6 @@
 # Can local copying explain the ending-to-next-word association?
 
-A model that copies or edits either of the two preceding words improves prediction of the next word. It produces very little of the particular association between **-dy, -ey, -ol** and the following word on held-out stems and quires. In the more informative split, its expected matched score is 0.0010 bits per target against 0.0430 observed in ZL, and 0.0011 against 0.0350 in IT. These ratios (about 2% and 3%) compare scores under this model. They do not estimate the fraction of writing produced by copying. [Frozen protocol](../research/protocols/copying.md) · [Matched scores](copying-anchors.csv)
+A model that copies or edits either of the two preceding words improves prediction of the next word. It produces very little of the particular association between **-dy, -ey, -ol** and the following word on held-out stems and quires. In the more informative split, its expected matched score is 0.0010 bits per target against 0.0430 observed in ZL, and 0.0011 against 0.0350 in IT. These ratios (about 2% and 3%) compare scores under this model. They do not estimate the fraction of writing produced by copying. [Frozen protocol](../../research/protocols/copying.md) · [Matched scores](copying-anchors.csv)
 
 | Edition | Train → test quires | Matched targets / stems | Observed excess | Expected from copying | Observed minus expected, panel interval |
 |---|---|---:|---:|---:|---:|
@@ -39,7 +39,7 @@ All four primary fits reached their prescribed 200 EM updates. A separately mark
 From the repository root, with its pinned NumPy installed, run:
 
 ```sh
-OPENBLAS_NUM_THREADS=1 python boundaries/copying.py --inputs transcriptions --output build/copying
+OPENBLAS_NUM_THREADS=1 python text-analysis/boundaries/copying.py --inputs transcriptions --output build/copying
 ```
 
 The program verifies the original IVTFF input checksums and emits four CSV files. The default uses 999 conditional simulations and panel resamples and 30 free passages per edition and split. Fixed seeds and lexical tie-breaking make the run deterministic.

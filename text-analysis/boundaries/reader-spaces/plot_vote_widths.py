@@ -1,6 +1,6 @@
 """Plot reader votes for all 47 measured r·a clips and print class summaries as CSV.
 
-Run from the checkout root with: python boundaries/reader-spaces/plot_vote_widths.py
+Run from the checkout root with: python text-analysis/boundaries/reader-spaces/plot_vote_widths.py
 Requires Pillow and the DejaVu Sans regular and bold fonts for rendering.
 """
 
@@ -16,7 +16,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-ITEMS = HERE.parents[1] / "inputs/reader-spaces/items.csv"
+ITEMS = HERE.parents[2] / "inputs/reader-spaces/items.csv"
 STYLES = {
     "joined": ("Joined", "#21577e", "circle"),
     "uncertain": ("Uncertain", "#b04b17", "diamond"),

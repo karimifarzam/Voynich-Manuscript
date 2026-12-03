@@ -1,5 +1,5 @@
 """Cross-check statistics from an IVTFF transliteration file (the "own computation" bullets in 04-text-statistics.md).
-Usage: python research/knowledge-base/cross-checks.py transcriptions/ZL3b-n.txt
+Usage: python research/knowledge-base/cross-checks.py inputs/transcriptions/ZL3b-n.txt
 """
 import re, sys, collections, math
 

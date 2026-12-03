@@ -164,10 +164,10 @@ Specialists have looked for Hebrew parallels and mostly reported a negative: the
 ## 4. For each celestial panel, what counts do voynich.nu and the forum record, and do they agree with the register?
 
 ### Takeaway
-Every number in `interpretation/wheels/register.csv` agrees with voynich.nu and with both pinned transcriptions. The disagreements are between outside sources: one internal slip on voynich.nu (f68v3), a wrong "tubs" description for Cancer, three versus four crowns, and star totals for the zodiac.
+Every number in `folios/wheels/register.csv` agrees with voynich.nu and with both pinned transcriptions. The disagreements are between outside sources: one internal slip on voynich.nu (f68v3), a wrong "tubs" description for Cancer, three versus four crowns, and star totals for the zodiac.
 
 ### Cited Findings
-Loci were counted on 1 December 2026 from `transcriptions/ZL3b-n.txt` and `transcriptions/IT2a-n.txt` by IVTFF locus type (Cc circular, Ri/Ro radial in/out, Ls star label, Lz zodiac label, L0 other label, La astronomical label, P paragraph). voynich.nu figures are from the quire pages: [q08](https://www.voynich.nu/q08/index.html), [q09](https://www.voynich.nu/q09/index.html), [q10](https://www.voynich.nu/q10/index.html), [q11](https://www.voynich.nu/q11/index.html), [q12](https://www.voynich.nu/q12/index.html), [q14](https://www.voynich.nu/q14/index.html).
+Loci were counted on 1 December 2026 from `inputs/transcriptions/ZL3b-n.txt` and `inputs/transcriptions/IT2a-n.txt` by IVTFF locus type (Cc circular, Ri/Ro radial in/out, Ls star label, Lz zodiac label, L0 other label, La astronomical label, P paragraph). voynich.nu figures are from the quire pages: [q08](https://www.voynich.nu/q08/index.html), [q09](https://www.voynich.nu/q09/index.html), [q10](https://www.voynich.nu/q10/index.html), [q11](https://www.voynich.nu/q11/index.html), [q12](https://www.voynich.nu/q12/index.html), [q14](https://www.voynich.nu/q14/index.html).
 
 **Astronomical and cosmological panels**
 
@@ -246,7 +246,7 @@ Seven ideas in the literature make checkable predictions the repository has not 
 | 6 | f57v ring is 4 × 18 = 72. — [Pelling 2010](https://ciphermysteries.com/2010/07/01/astrolabes-nocturnals-and-voynich-manuscript-page-f57v) | The ornate gallows splits into two signs in all four runs. | Glyph-level inspection of the scan at the four positions. | Not tested. |
 | 7 | f57v as a calendar wheel like *Evronot*. — [Worley 2014](https://stephenbax.net/?p=1080) | Ring signs act as ordinals or numerals; four figures are four seasons. | Test whether the 17-sign order predicts sign order in other sequences (f49v, f66r, f1r column). | Partly: the f66r double-copy test failed; Bowern found no match with Marci's column. |
 
-- Local check made for this note: the label beside the Pisces central star is `otolal` in ZL and `otylal` in IT (f70v2.33). Neither whole word occurs anywhere else in its edition. `otol` alone labels a star at f68r1.25. **[local]** — `transcriptions/ZL3b-n.txt`, `transcriptions/IT2a-n.txt`
+- Local check made for this note: the label beside the Pisces central star is `otolal` in ZL and `otylal` in IT (f70v2.33). Neither whole word occurs anywhere else in its edition. `otol` alone labels a star at f68r1.25. **[local]** — `inputs/transcriptions/ZL3b-n.txt`, `inputs/transcriptions/IT2a-n.txt`
 
 ### Inferences
 These are my own suggestions built on the cited material. None is published Voynich scholarship.

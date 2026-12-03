@@ -54,7 +54,7 @@ This rules out a simple five-name list and gives no evidence for these five part
 Run from the repository root with Python 3.10 or newer. The script verifies both transcription checksums and uses only the standard library. It reads the two raw IVTFF files and the local transcription of Ptolemy’s table. The four generated CSVs also contain a deliberately planted control, identified by the `condition` column.
 
 ```sh
-python lexicon/anchors/planetary_bounds.py --output /tmp/voy-planetary-bounds
+python text-analysis/lexicon/anchors/planetary_bounds.py --output /tmp/voy-planetary-bounds
 ```
 
 The figure uses two unaltered IIIF regions placed side by side and resized to a common 280-pixel height. Pixel rectangles use the original scan origin at top left. Heidelberg region `255,172,850,515` of 1366 × 2094 was requested at width 540. The university marks the reproduction Public Domain Mark 1.0. Yale region `1385,1395,545,575` of 2979 × 3724 was requested at width 355. The Yale folio is a medieval public-domain work under the library’s open-access policy. [Heidelberg crop](https://digi.ub.uni-heidelberg.de/iiif/2/cpg291%3A016v.jpg/255,172,850,515/540,/0/default.jpg) · [Heidelberg IIIF manifest and rights](https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg291/manifest.json) · [Yale crop](https://collections.library.yale.edu/iiif/2/1006207/1385,1395,545,575/355,/0/default.jpg) · [Yale reuse policy](https://library.yale.edu/policies/reuse)

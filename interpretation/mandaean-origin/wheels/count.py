@@ -17,7 +17,7 @@ def main():
     parser.add_argument("--output", type=Path, default=HERE)
     out = parser.parse_args().output
     bands = read_csv(STUDIES / "bridal-ornaments/counts/zodiac-figures.csv")
-    groups = read_csv(STUDIES / "zodiac-sequence/results.csv")
+    groups = read_csv(STUDIES.parent / "folios/zodiac-sequence/results.csv")
     out.mkdir(parents=True, exist_ok=True)
     with (out / "calendar.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream, lineterminator="\n")

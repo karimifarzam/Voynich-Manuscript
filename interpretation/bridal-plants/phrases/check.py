@@ -38,7 +38,7 @@ def verify():
 
 def analyze(out):
     verify()
-    with (ROOT / "interpretation/baths-text/dimperio/figure-13.csv").open() as stream:
+    with (ROOT / "folios/baths-text/dimperio/figure-13.csv").open() as stream:
         bathing = {row["folio"] for row in csv.DictReader(stream)}
     assert len(bathing) == 19
     tests = targets()

@@ -1,7 +1,7 @@
 """Test literal word-initial transfer of two proposed Latin cipher values.
 Requires Python 3.10+ and lxml. Run: python test_transfer.py --output results.
 Use --inputs for local IVTFF files. --latin-cache may hold copies of downloaded
-HTML; it is populated on demand. Byte checks on EVA are in corpus/analyze.py.
+HTML; it is populated on demand. Byte checks on EVA are in text-analysis/corpus/analyze.py.
 """
 import argparse
 import hashlib

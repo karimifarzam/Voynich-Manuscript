@@ -8,7 +8,7 @@ import pymupdf
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 
 
 def main():
@@ -22,7 +22,7 @@ def main():
     title = ImageFont.truetype("DejaVuSans-Bold.ttf", 20)
     body = ImageFont.truetype("DejaVuSans.ttf", 16)
     draw.text((10, 9), "The word dor occurs on both herbal pages", font=title, fill="#182930")
-    with pymupdf.open(ROOT/"facsimile/Voynich_Manuscript.pdf") as doc:
+    with pymupdf.open(ROOT/"inputs/facsimile/Voynich_Manuscript.pdf") as doc:
         for i, name in enumerate(("f2v","f6v")):
             row = rows[name]
             page = doc[int(row["pdf_page"])-1]

@@ -1,6 +1,6 @@
 # The message survives disturbing the page
 
-Three independently seeded rearrangements of a modern manuscript erased its measured word-edge pattern. The author’s decoder still returned the same 608 bytes in each case. Each rearrangement shuffled whole words within each page of Voynichizer’s published known-message fixture. Between 34,504 and 34,567 of the book’s 34,974 token positions changed. Every page retained its word counts and every line retained its number of words. [Fixed protocol](../../research/protocols/message-controls.md) · [Per-seed changes and input hashes](message-perturbations.csv)
+Three independently seeded rearrangements of a modern manuscript erased its measured word-edge pattern. The author’s decoder still returned the same 608 bytes in each case. Each rearrangement shuffled whole words within each page of Voynichizer’s published known-message fixture. Between 34,504 and 34,567 of the book’s 34,974 token positions changed. Every page retained its word counts and every line retained its number of words. [Fixed protocol](../../../research/protocols/message-controls.md) · [Per-seed changes and input hashes](message-perturbations.csv)
 
 | Intervention | Seeds | Pages with altered word inventories | Corrected within-line edge dependence (bits) | Difference in initial q after final y (percentage points) | Exact read-back |
 |---|---|---:|---:|---:|---|
@@ -20,13 +20,13 @@ This intervention identifies a distinction in one known mechanism. The public me
 Run these commands from the investigation repository root. The first requires the deposited inputs, Python and NumPy; it has no network or upstream-code dependency. It regenerates `message-edges.csv` and `message-perturbations.csv`.
 
 ```sh
-python -B boundaries/message-controls/message_controls.py --output build/message-controls
+python -B text-analysis/boundaries/message-controls/message_controls.py --output build/message-controls
 ```
 
-The second independently reproduces `message-readback.csv`. Supply an existing local checkout of the exact upstream commit `4b1383c4320e7448e98f0d106bce4163374c4d7f` and install its decoder dependencies separately. The verifier checks each upstream file against the recorded Git blob IDs, stages only matching files under a temporary directory, invokes only the public decoder with the published test key, and compares every successful output byte for byte. Temporary manuscripts and recovered bytes are deleted when the check finishes. The original positive control must pass before the nine perturbations run. An unexpected error stops the check. The two scripts produce the same input SHA-256 for every intervention/seed. [Upstream licence and fixture provenance](../../inputs/voynichizer/NOTICE.md) · [Pinned upstream source](https://github.com/AndreottiVIII/voynichizzatore/tree/4b1383c4320e7448e98f0d106bce4163374c4d7f)
+The second independently reproduces `message-readback.csv`. Supply an existing local checkout of the exact upstream commit `4b1383c4320e7448e98f0d106bce4163374c4d7f` and install its decoder dependencies separately. The verifier checks each upstream file against the recorded Git blob IDs, stages only matching files under a temporary directory, invokes only the public decoder with the published test key, and compares every successful output byte for byte. Temporary manuscripts and recovered bytes are deleted when the check finishes. The original positive control must pass before the nine perturbations run. An unexpected error stops the check. The two scripts produce the same input SHA-256 for every intervention/seed. [Upstream licence and fixture provenance](../../../inputs/voynichizer/NOTICE.md) · [Pinned upstream source](https://github.com/AndreottiVIII/voynichizzatore/tree/4b1383c4320e7448e98f0d106bce4163374c4d7f)
 
 ```sh
-python -B boundaries/message-controls/verify_decoder.py \
+python -B text-analysis/boundaries/message-controls/verify_decoder.py \
   --upstream /path/to/pinned-voynichizzatore --output build/message-controls --jobs 3
 ```
 

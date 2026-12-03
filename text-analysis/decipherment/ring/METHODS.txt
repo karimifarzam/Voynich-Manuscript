@@ -7,7 +7,7 @@ The position check hides one whole 17-position run in turn. For each slot, count
 The photographed comparisons use the user-supplied archive PDF scans 114 and 119. The Yale image records are https://collections.library.yale.edu/catalog/2002046?child_oid=1006187 and https://collections.library.yale.edu/catalog/2002046?child_oid=1006192 . The folding and missing central leaves are described at https://voynich.nu/q08/index.html . Their placement on a single sheet matters when interpreting the concentration.
 
 Reproduce code locations and leave-one-run-out comparisons from the extracted package root:
-python decipherment/ring/ring.py --inputs transcriptions --output replay/ring
+python text-analysis/decipherment/ring/ring.py --inputs transcriptions --output replay/ring
 Separate files in this directory document the order test and spatial registration.
 
 Earlier work. Jorge Stolfi's Note 034 documents the shared parchment face,

@@ -9,4 +9,4 @@ Count the maximum number of names compatible with one shared one-to-one simple s
 Compare 499 random permutations of the names across the panels, retaining everything else in the diagrams. Separately plant every name under a synthetic substitution on its own panel and check recovery of all ten correspondences. The main tables repeat both tests in the two normalized IVTFF transcriptions. Both describe the same physical manuscript. The names experiment tests this particular model. The words could be abbreviated, inflected, multiword, differently segmented, encoded by a different system, or absent. Two-name agreements arise readily under random reassignment.
 
 Reproduce with Python 3.10+ from the extracted package root:
-python decipherment/names/test_names.py --inputs transcriptions --output replay/names
+python text-analysis/decipherment/names/test_names.py --inputs transcriptions --output replay/names

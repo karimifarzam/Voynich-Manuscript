@@ -11,11 +11,11 @@ Two visual readers located gaps on complete, unidentified writing lines from six
 | f94r | 1, 2 | Herbal, hand 3 | 18 | 17 |
 | f99r | 15, 16 | Pharmaceutical, hand 1 | 18 | 7 |
 
-The design selected the first two paragraph lines on each of six rectos using corpus metadata before inspecting their scans. The marked drawing interruptions on f75r account for two additional IT slots in the inventory. All six faces are fresh relative to the earlier quire-20 image pilot and belong to odd quires held out of generator training. The four validation faces contributed 46 accepted positions out of 70. The two format-development faces contributed eight of 31. They cover three attributed hands and four layout classes collectively. These results describe the first two paragraph lines on the selected faces, a sample that includes many paragraph openings. [Dated design](../../research/protocols/ink-width.md) · [Selection and joins](slots.csv)
+The design selected the first two paragraph lines on each of six rectos using corpus metadata before inspecting their scans. The marked drawing interruptions on f75r account for two additional IT slots in the inventory. All six faces are fresh relative to the earlier quire-20 image pilot and belong to odd quires held out of generator training. The four validation faces contributed 46 accepted positions out of 70. The two format-development faces contributed eight of 31. They cover three attributed hands and four layout classes collectively. These results describe the first two paragraph lines on the selected faces, a sample that includes many paragraph openings. [Dated design](../../../research/protocols/ink-width.md) · [Selection and joins](slots.csv)
 
 ## How each junction was located
 
-The first reader located the first three paragraph writing rows directly on each complete scan and marked points along their letter bodies. The three traces give a local row pitch at every x. The first and second lines were each straightened into a full-line strip with a 0–1000 horizontal ruler. A local contrast stretch made faint strokes more visible for inspection. No word boxes entered registration, measurement or scoring. All six original embedded bitmaps are 1,536 pixels high. Width is measured in the unstretched native image. The denominator is the vertical distance to the following writing line at the same x. This permits comparisons of writing scale but does not establish distances in millimetres. [Scan landmarks](landmarks.csv) · [Scan register and source identifiers](../../scan-register.csv)
+The first reader located the first three paragraph writing rows directly on each complete scan and marked points along their letter bodies. The three traces give a local row pitch at every x. The first and second lines were each straightened into a full-line strip with a 0–1000 horizontal ruler. A local contrast stretch made faint strokes more visible for inspection. No word boxes entered registration, measurement or scoring. All six original embedded bitmaps are 1,536 pixels high. Width is measured in the unstretched native image. The denominator is the vertical distance to the following writing line at the same x. This permits comparisons of writing scale but does not establish distances in millimetres. [Scan landmarks](landmarks.csv) · [Scan register and source identifiers](../../../inputs/facsimile/scan-register.csv)
 
 Two AI visual readings used the same strips with different, independently sealed records. There was no suggested x-coordinate, glyph label, model output or word count on the strips. Each reader recorded all apparent word divisions from left to right, including uncertainties and intervening drawings. The first reader had previously seen counts and complete pages while setting up the experiment and might have recognized a page. The second reader did not see expected counts, the page key, word boxes or the first reading. Both could see glyph shapes. Their readings test identification of boundaries on the same registered row. They do not independently verify the page-to-row landmarks. [First reading](reader-one.csv) · [Second reading](second-blind-ratings.csv) · [Second reader’s notes](second-blind-notes.md)
 
@@ -38,16 +38,16 @@ The first row, f1r.2, has no markers because the two independent visual word cou
 From the checkout root, replay the frozen visual and pixel decisions using Python's standard library. The output field `accepted` is 1 or 0, and `gap_line_heights` is populated only for accepted rows. Join the generator on `folio`, numeric IT `locus`, and the zero-based `right_index` within that locus.
 
 ```sh
-python boundaries/ink-width/score.py --output /tmp/voy-width-score
-diff -u boundaries/ink-width/widths.csv /tmp/voy-width-score/widths.csv
-diff -u boundaries/ink-width/coverage.csv /tmp/voy-width-score/coverage.csv
+python text-analysis/boundaries/ink-width/score.py --output /tmp/voy-width-score
+diff -u text-analysis/boundaries/ink-width/widths.csv /tmp/voy-width-score/widths.csv
+diff -u text-analysis/boundaries/ink-width/coverage.csv /tmp/voy-width-score/coverage.csv
 ```
 
 To reconstruct the raster calculation and anonymous inspection strips from the tracked scan, use Python 3.12 with NumPy, SciPy, Pillow and PyMuPDF. The checked environment used versions 2.3.5, 1.17.0, 13.0.0 and 1.26.6, respectively. Input checks verify the PDF and IT transcript by SHA-256. Plain unmarked strips can be regenerated by omitting `--measure`. Human-readable IT spelling and generated words are absent from the released widths.
 
 ```sh
-python boundaries/ink-width/measure.py --measure --output /tmp/voy-width-raster --sheets /tmp/voy-width-images
-diff -u boundaries/ink-width/pixels.csv /tmp/voy-width-raster/pixels.csv
-diff -u boundaries/ink-width/slots.csv /tmp/voy-width-raster/slots.csv
-python boundaries/ink-width/score.py --input /tmp/voy-width-raster --output /tmp/voy-width-raster
+python text-analysis/boundaries/ink-width/measure.py --measure --output /tmp/voy-width-raster --sheets /tmp/voy-width-images
+diff -u text-analysis/boundaries/ink-width/pixels.csv /tmp/voy-width-raster/pixels.csv
+diff -u text-analysis/boundaries/ink-width/slots.csv /tmp/voy-width-raster/slots.csv
+python text-analysis/boundaries/ink-width/score.py --input /tmp/voy-width-raster --output /tmp/voy-width-raster
 ```

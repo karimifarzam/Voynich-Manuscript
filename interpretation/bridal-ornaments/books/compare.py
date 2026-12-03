@@ -34,7 +34,7 @@ def write_rows(path, rows):
 
 def read_captions(filename):
     records = []
-    for line in (ROOT / "transcriptions" / filename).read_text().splitlines():
+    for line in (ROOT / "inputs/transcriptions" / filename).read_text().splitlines():
         if match := CAPTION.fullmatch(line):
             records.append((int(match[1]), match[2]))
     assert [n for n, _ in records] == list(range(7, 31))

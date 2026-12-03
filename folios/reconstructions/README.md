@@ -19,7 +19,7 @@ The case for each gap and the conjectured conjugate leaf are documented separate
 
 ## Where the writing comes from
 
-The gallery contains **1,810 positions in 347 lines or individual labels**. At 1,782 positions it samples a surviving Zandbergen–Landini (ZL 3b) occurrence. At 28 positions it supplies a different invented spelling, one per side. EVA records graphic forms using Latin characters. A word selected for the picture of a goat supplies no reading for “goat.” [Normalized ZL and Takahashi transcriptions](../../transcriptions/) · [Transcription catalogue](https://www.voynich.nu/transcr.html) · [IVTFF format](https://www.voynich.nu/software/ivtt/IVTFF_format.pdf)
+The gallery contains **1,810 positions in 347 lines or individual labels**. At 1,782 positions it samples a surviving Zandbergen–Landini (ZL 3b) occurrence. At 28 positions it supplies a different invented spelling, one per side. EVA records graphic forms using Latin characters. A word selected for the picture of a goat supplies no reading for “goat.” [Normalized ZL and Takahashi transcriptions](../../inputs/transcriptions/) · [Transcription catalogue](https://www.voynich.nu/transcr.html) · [IVTFF format](https://www.voynich.nu/software/ivtt/IVTFF_format.pdf)
 
 For example, the first fictional line on f12r reads **or chol daiin ykydy ckhy oeees**. Its fourth form, **ykydy**, takes **yky** from *ykychy* at f11r.3, slot 4, then **dy** from *dydy* at f14v.7, slot 4. The matching internal unit is **y**. All five other forms in the line have individual source addresses. The English caption on that side describes the picture of a fruiting stem. [Line transcriptions](transcripts.tsv) · [Token-by-token origins](word-sources.tsv)
 
@@ -28,7 +28,7 @@ For example, the first fictional line on f12r reads **or chol daiin ykydy ckhy o
 3. The pseudorandom seed is the first eight bytes of the SHA-256 digest of the UTF-8 string formed by joining “MS408-lost-sides-v1|” and the side name, interpreted as an unsigned big-endian integer. Processing follows the order in the design table. Each side receives one constructed form. The algorithm joins two donors at a common internal unit, keeps the first donor through that unit and takes the second donor after it. It accepts three to ten units if they re-segment identically in the project reader. The EVA groups ch, sh, cth, ckh, cph and cfh count as single units here.
 4. Each new spelling must be absent from all normalized first readings in both complete input files and from the previously generated examples. Each multiword line must differ from every *complete* recorded locus in both input files. Shorter sequences and ordinary single labels can recur in the surviving book. Other readings, transcriptions and editorial segmentations may change measures of novelty.
 
-Output slots and line numbers begin at 1. Donor slots and unit indices begin at 0. A locus such as f72r2.24 refers to the transcription’s panel and locus numbering. The typeface input column records capitalization needed for joined digital forms. [Sampler](sample.py) · [Corpus reader](../../boundaries/ivtff.py)
+Output slots and line numbers begin at 1. Donor slots and unit indices begin at 0. A locus such as f72r2.24 refers to the transcription’s panel and locus numbering. The typeface input column records capitalization needed for joined digital forms. [Sampler](sample.py) · [Corpus reader](../../text-analysis/boundaries/ivtff.py)
 
 ## Pictures and type
 
@@ -43,9 +43,9 @@ Output slots and line numbers begin at 1. Donor slots and unit indices begin at 
 From the repository root, the first command builds the PDF, contact sheet and both transcript tables offline. The second independently checks the listed donor addresses, windows, registers, spelling joins, novelty against both editions, correspondence of lines and token slots, artwork hashes, 28 side titles and 56 Yale links. The final command verifies the release files against the recorded SHA-256 digests. The digests identify file contents and carry no assertion of historical authenticity.
 
 ~~~sh
-python -B interpretation/reconstructions/build.py
-python -B interpretation/reconstructions/verify.py
-(cd interpretation/reconstructions && sha256sum -c checksums.sha256)
+python -B folios/reconstructions/build.py
+python -B folios/reconstructions/verify.py
+(cd folios/reconstructions && sha256sum -c checksums.sha256)
 ~~~
 
 The release build used Python 3.12.14, ReportLab 4.4.9, Pillow 13.0.0 and PyMuPDF 1.26.6. Running the release build twice in that environment reproduced identical PDF, image and transcript bytes. For alternate PDF or contact-sheet output locations, pass the paths via `--output` and `--contact`. The sample tables are regenerated in this folder. [Renderer](build.py) · [Validation](verify.py) · [All file checksums](checksums.sha256)

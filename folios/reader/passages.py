@@ -71,7 +71,7 @@ def build(out):
               "The text index follows the ZL ordering. Paragraph divisions are editorial. "
               "In the index, bold numbers count token slots including uncertain readings. "
               "Repeated spellings use clean tokens with doubtful spaces split. A dash means no clean spelling repeats in that unit.",
-              "", "[Full guide](../../README.md) · [Look up a spelling](../../../lexicon/README.md) · [Passage data for both editions](../passages.csv.gz)", "",
+              "", "[Full guide](../../../interpretation/README.md) · [Look up a spelling](../../../text-analysis/lexicon/README.md) · [Passage data for both editions](../passages.csv.gz)", "",
               " · ".join(f"[{p}](#{p.lower()})" for p in panels), ""]
         for p in panels:
             md.extend([f"## {p}", ""])

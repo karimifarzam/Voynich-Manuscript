@@ -1,10 +1,10 @@
 """Build the scrolling web guide from the result tables and the facsimile.
 
-Writes visual-guide/index.html (a complete page for a browser or GitHub Pages),
-visual-guide/img/ (three details of the manuscript) and build/web/guide-body.html
+Writes publications/web-guide/index.html (a complete page for a browser or GitHub Pages),
+publications/web-guide/img/ (three details of the manuscript) and build/web/guide-body.html
 (the same page without the document wrapper, for hosts that add their own).
 
-Run from the repository root:  python publication/web_guide.py
+Run from the repository root:  python publications/source/web_guide.py
 """
 import csv
 import io
@@ -15,8 +15,8 @@ from pathlib import Path
 import pymupdf
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "visual-guide"
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "publications/web-guide"
 IMG = OUT / "img"
 BODY = ROOT / "build" / "web" / "guide-body.html"
 TEMPLATE = Path(__file__).with_name("web_guide.html")
@@ -32,7 +32,7 @@ DETAILS = {
 
 
 def table(name, **where):
-    with (ROOT / "boundaries" / name).open(encoding="utf-8") as stream:
+    with (ROOT / "text-analysis/boundaries" / name).open(encoding="utf-8") as stream:
         return [r for r in csv.DictReader(stream) if all(r[k] == v for k, v in where.items())]
 
 
@@ -40,7 +40,7 @@ def images():
     if IMG.exists():
         shutil.rmtree(IMG)
     IMG.mkdir(parents=True)
-    with pymupdf.open(ROOT / "facsimile" / "Voynich_Manuscript.pdf") as scan:
+    with pymupdf.open(ROOT / "inputs/facsimile" / "Voynich_Manuscript.pdf") as scan:
         for name, (page, box, width) in CROPS.items():
             data = scan.extract_image(scan[page - 1].get_images()[0][0])["image"]
             image = Image.open(io.BytesIO(data)).convert("RGB")
@@ -85,7 +85,7 @@ def main():
         shutil.rmtree(BODY.parent / "img")
     shutil.copytree(IMG, BODY.parent / "img")
     size = sum(f.stat().st_size for f in IMG.iterdir())
-    print(f"visual-guide/index.html {len(full):,} bytes; {len(list(IMG.iterdir()))} images, {size:,} bytes")
+    print(f"publications/web-guide/index.html {len(full):,} bytes; {len(list(IMG.iterdir()))} images, {size:,} bytes")
 
 
 if __name__ == "__main__":

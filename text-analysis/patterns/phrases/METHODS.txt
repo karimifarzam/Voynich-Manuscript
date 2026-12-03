@@ -88,7 +88,7 @@ and their selection-adjusted check.
 To reproduce, use Python 3.10+ with the supplied directory structure. From
 this folder run "python repeated_passages.py --output results". Add
 "--inputs source_directory" for offline use with copies of the two original
-files. The companion corpus/analyze.py verifies the source SHA-256 digests.
+files. The companion text-analysis/corpus/analyze.py verifies the source SHA-256 digests.
 Transcription catalogue: https://www.voynich.nu/transcr.html
 Format reference: https://www.voynich.nu/software/ivtt/IVTFF_format.pdf
 Yale digital manuscript: https://collections.library.yale.edu/catalog/2002046

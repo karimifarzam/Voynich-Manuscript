@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[2]))
+sys.path.insert(0, str(HERE.parents[2] / "text-analysis"))
 from boundaries import ivtff
 
 LEV = "https://raw.githubusercontent.com/openscriptures/morphhb/2408955b1f3a1ea8acfdf5f51155674917e491b0/wlc/Lev.xml"

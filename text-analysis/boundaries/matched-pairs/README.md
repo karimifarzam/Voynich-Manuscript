@@ -1,6 +1,6 @@
 # Disputed spaces between the same two glyphs
 
-Where the two editions disagree about a word division, the space is narrower than an agreed space between **the same two glyphs on the same page**. Across 772 measurable disputes on 144 pages, the editorial rectangles put a dispute **4.74 grid pixels** closer than the mean of its exact-pair controls (95% page-bootstrap interval 4.44–5.03). 92.2% of disputes are narrower than their controls. Comparing all same-page agreed spaces regardless of glyphs gives 5.76 pixels. **82.4%** of that shape-blind contrast survives exact matching (78.7–85.9%), so the flanking shapes explain under a fifth of it. [Design, fixed before any width was read](../../research/protocols/matched-pairs.md) · [Every measured set](rectangle-sets.csv) · [Summary table](rectangle-test.csv)
+Where the two editions disagree about a word division, the space is narrower than an agreed space between **the same two glyphs on the same page**. Across 772 measurable disputes on 144 pages, the editorial rectangles put a dispute **4.74 grid pixels** closer than the mean of its exact-pair controls (95% page-bootstrap interval 4.44–5.03). 92.2% of disputes are narrower than their controls. Comparing all same-page agreed spaces regardless of glyphs gives 5.76 pixels. **82.4%** of that shape-blind contrast survives exact matching (78.7–85.9%), so the flanking shapes explain under a fifth of it. [Design, fixed before any width was read](../../../research/protocols/matched-pairs.md) · [Every measured set](rectangle-sets.csv) · [Summary table](rectangle-test.csv)
 
 This answers the shape confound left open by the [six-line stroke study](../stroke-endpoints/README.md#what-the-contrast-supports): none of its twelve disputed cuts had an agreed space with the same two flanking units on its line. It holds in each half of a fixed leaf split and in each of the three main hands.
 
@@ -45,7 +45,7 @@ Koen Gheuens measured the ink between `r` and `a` in 47 clips for his reader sur
 Standard library only, from the repository root. The census needs the two transcriptions; the width stage also reads `inputs/geometry/word-boxes.csv` and the reader-space crosswalk.
 
 ```sh
-python boundaries/matched-pairs/census.py --output /tmp/voy-matched
-python boundaries/matched-pairs/widths.py --output /tmp/voy-matched
-diff -u boundaries/matched-pairs/rectangle-test.csv /tmp/voy-matched/rectangle-test.csv
+python text-analysis/boundaries/matched-pairs/census.py --output /tmp/voy-matched
+python text-analysis/boundaries/matched-pairs/widths.py --output /tmp/voy-matched
+diff -u text-analysis/boundaries/matched-pairs/rectangle-test.csv /tmp/voy-matched/rectangle-test.csv
 ```

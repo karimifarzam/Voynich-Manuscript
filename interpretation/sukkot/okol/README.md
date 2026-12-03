@@ -1,6 +1,6 @@
 # The four short captions that read `okol`
 
-**The same four-sign spelling is visible beside two figures and in two rows of plant fragments.** Both transcriptions read each entire caption as EVA `okol`. On the Sagittarius page it accompanies one of the surrounding figures. Its position gives no reason to call it the name of the central archer. [Sign-by-sign comparison results](../connections/) · [ZL transcription](../../../transcriptions/ZL3b-n.txt) · [IT transcription](../../../transcriptions/IT2a-n.txt)
+**The same four-sign spelling is visible beside two figures and in two rows of plant fragments.** Both transcriptions read each entire caption as EVA `okol`. On the Sagittarius page it accompanies one of the surrounding figures. Its position gives no reason to call it the name of the central archer. [Sign-by-sign comparison results](../connections/) · [ZL transcription](../../../inputs/transcriptions/ZL3b-n.txt) · [IT transcription](../../../inputs/transcriptions/IT2a-n.txt)
 
 ![Four marked details show the same written form alongside the upper-left zodiac figure, near the mended tear of the pool page, and between green plant fragments on two folios.](four-captions.jpg)
 
@@ -23,11 +23,11 @@ In the plant rows the words float in the available space. The photographs establ
 | Tokens in conventional paragraphs (P0) | 61 | 67 |
 | Tokens in any label, including multiword labels | 7 | 5 |
 
-The agreed additional plant-label occurrence **f89r2.10** reads **`okol.shol.dy`** in both editions. It was correctly left out of the whole-single-word-caption comparison. ZL also has exact label tokens at f67v1.5 and f102v2.7. A further ZL prose reading on f78v.22 is uncertain (`[o:y]kol`) and excluded from these counts. Across the concordance’s eight broad section types, both editions have at least one occurrence in each. These numbers describe two readings of the same manuscript. The glyphs do not give a pronunciation. [Folio 89 foldout, left-hand plant panel](https://collections.library.yale.edu/catalog/2002046?child_oid=1006233) · [Concordance and occurrence definitions](../../../lexicon/INDEX.md)
+The agreed additional plant-label occurrence **f89r2.10** reads **`okol.shol.dy`** in both editions. It was correctly left out of the whole-single-word-caption comparison. ZL also has exact label tokens at f67v1.5 and f102v2.7. A further ZL prose reading on f78v.22 is uncertain (`[o:y]kol`) and excluded from these counts. Across the concordance’s eight broad section types, both editions have at least one occurrence in each. These numbers describe two readings of the same manuscript. The glyphs do not give a pronunciation. [Folio 89 foldout, left-hand plant panel](https://collections.library.yale.edu/catalog/2002046?child_oid=1006233) · [Concordance and occurrence definitions](../../../text-analysis/lexicon/INDEX.md)
 
 One test of a **visual descriptor** would specify just one visible property in advance, mask the writing, and ask independent readers to score every eligible figure and plant fragment for that property. Commit to how labels are assigned to the adjacent objects, how ties are handled, and what counts as a miss. Compare the prediction on reserved folios against other labels matched for frequency and section. Discovery of the four labels has already used these four pages, so they cannot serve as independent confirmations. The prose occurrences would require a separate grammatical or contextual test. Their distribution leaves open ordinary vocabulary, a category or attribute, and spellings that served more than one purpose.
 
-From the repository root, `python lexicon/query.py --help` describes the concordance interface. In Python, the frequency and scope totals can also be checked directly.
+From the repository root, `python text-analysis/lexicon/query.py --help` describes the concordance interface. In Python, the frequency and scope totals can also be checked directly.
 
 ~~~python
 from lexicon.index import connect

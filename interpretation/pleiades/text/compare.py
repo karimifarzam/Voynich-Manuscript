@@ -10,7 +10,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "text-analysis"))
 from lexicon.index import connect
 
 SOURCE = "f68r3"

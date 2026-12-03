@@ -12,7 +12,7 @@ A Mandaean prayer gives a good reason to look for repeated language, but the pro
 
 ## Voynich experiment
 
-We counted exact tokens, including the single **i** in the proposed `dain`. Takahashi (IT) and Zandbergen–Landini (ZL) transcribed the same manuscript. ZL records uncertain spaces. Counting them both ways checks whether the conclusion depends on that editorial choice. “Whole book” includes all transcribed layouts. The position test uses only continuous, explicitly opened and closed ordinary prose paragraphs. A flagged or illegible token keeps its physical slot and is excluded from the count of readable positions. Hence 696 spans can yield 650 clean starts. [Design](design.md) · [Transcription reader](../../../boundaries/ivtff.py)
+We counted exact tokens, including the single **i** in the proposed `dain`. Takahashi (IT) and Zandbergen–Landini (ZL) transcribed the same manuscript. ZL records uncertain spaces. Counting them both ways checks whether the conclusion depends on that editorial choice. “Whole book” includes all transcribed layouts. The position test uses only continuous, explicitly opened and closed ordinary prose paragraphs. A flagged or illegible token keeps its physical slot and is excluded from the count of readable positions. Hence 696 spans can yield 650 clean starts. [Design](design.md) · [Transcription reader](../../../text-analysis/boundaries/ivtff.py)
 
 | Reading of `dain` | Whole book, hits / clean tokens | Complete prose, hits / clean tokens | At start / clean starts | At end / clean ends | First three / last three, hits |
 |---|---:|---:|---:|---:|---:|

@@ -1,6 +1,6 @@
 # Patterns in the writing and drawings
 
-Start with the [illustrated report on paired readings](../paired-readings.pdf). Each study below identifies where a pattern occurs, then checks how often a comparable pattern appears elsewhere. For example, two plant captions recur on f88r and f99v. The comparison plate shows the four drawings and the shuffle test asks how often two leaves would share as many captions. [Plant study and plate](plant/README.md)
+Start with the [illustrated report on paired readings](../../publications/pdf/paired-readings.pdf). Each study below identifies where a pattern occurs, then checks how often a comparable pattern appears elsewhere. For example, two plant captions recur on f88r and f99v. The comparison plate shows the four drawings and the shuffle test asks how often two leaves would share as many captions. [Plant study and plate](plant/README.md)
 
 | Question | Evidence |
 |---|---|
@@ -13,4 +13,4 @@ Start with the [illustrated report on paired readings](../paired-readings.pdf). 
 | How are isolated signs arranged? | [Ring and margin inventories](signs/README.txt) · [Sign positions](signs/sign-positions.csv) |
 | Can a value suggested by a medieval cipher predict Voynich word openings? | [Letter-value test against Latin](transfer/METHODS.txt) · [Catalogue of historical comparisons](historical-comparanda.csv) |
 
-The [word atlas](../lexicon/README.md) locates a spelling throughout the manuscript. The [decipherment experiments](../decipherment/README.md) test readings that make predictions about signs or words. [Research overview](../README.md) · [Reproduction guide](../research/REPRODUCING.md)
+The [word atlas](../lexicon/README.md) locates a spelling throughout the manuscript. The [decipherment experiments](../decipherment/README.md) test readings that make predictions about signs or words. [Research overview](../../README.md) · [Reproduction guide](../../research/REPRODUCING.md)

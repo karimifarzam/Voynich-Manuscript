@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[2]))
+sys.path.insert(0, str(HERE.parents[2] / "text-analysis"))
 from boundaries import ivtff
 
 PANELS = {"f70v1": "Aries", "f71r": "Aries", "f71v": "Taurus", "f72r1": "Taurus"}

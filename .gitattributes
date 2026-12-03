@@ -2,20 +2,20 @@
 *.pdf binary
 *.png binary
 *.jpg binary
-transcriptions/*.txt -text
+inputs/transcriptions/*.txt -text
 inputs/latin/sections.jsonl -text
 inputs/geometry/word-boxes.csv -text
 inputs/voynichizer/*.txt -text
 inputs/reader-spaces/items.csv -text
-boundaries/ink-width/reader-one.csv -text whitespace=trailing-space,cr-at-eol
-boundaries/ink-width/second-blind-ratings.csv -text
-boundaries/stroke-endpoints/reader-one.csv -text whitespace=trailing-space,cr-at-eol
-boundaries/stroke-endpoints/reader-two.csv -text
-lexicon/spacing/reader-one.csv -text whitespace=trailing-space,cr-at-eol
-lexicon/spacing/reader-two.csv -text
-lexicon/spacing/reader-one-extra.csv -text
-lexicon/spacing/reader-two-extra.csv -text
+text-analysis/boundaries/ink-width/reader-one.csv -text whitespace=trailing-space,cr-at-eol
+text-analysis/boundaries/ink-width/second-blind-ratings.csv -text
+text-analysis/boundaries/stroke-endpoints/reader-one.csv -text whitespace=trailing-space,cr-at-eol
+text-analysis/boundaries/stroke-endpoints/reader-two.csv -text
+text-analysis/lexicon/spacing/reader-one.csv -text whitespace=trailing-space,cr-at-eol
+text-analysis/lexicon/spacing/reader-two.csv -text
+text-analysis/lexicon/spacing/reader-one-extra.csv -text
+text-analysis/lexicon/spacing/reader-two-extra.csv -text
 
 # Preserve the original font licence; empty final TSV fields are data.
-interpretation/reconstructions/fonts/OFL.txt -text whitespace=-blank-at-eol,cr-at-eol
-interpretation/reconstructions/word-sources.tsv whitespace=-blank-at-eol
+folios/reconstructions/fonts/OFL.txt -text whitespace=-blank-at-eol,cr-at-eol
+folios/reconstructions/word-sources.tsv whitespace=-blank-at-eol

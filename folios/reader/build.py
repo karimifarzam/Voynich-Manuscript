@@ -9,7 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 STUDY = HERE.parent
 ROOT = STUDY.parent
-INDEX = ROOT / "lexicon/index-data"
+INDEX = ROOT / "text-analysis/lexicon/index-data"
 
 # In each row the edition supplies the physical relationship. The last field is
 # a research question a reader can actually test, rather than a supplied gloss.
@@ -102,7 +102,7 @@ def build(out):
             by_scan[s["pdf_page"]].append(f)
     exterior = {r["pdf_page"]: r for r in physical}
     scan_guide = []
-    for s in read(ROOT / "scan-register.csv"):
+    for s in read(ROOT / "inputs/facsimile/scan-register.csv"):
         page = s["pdf_page"]
         panels_here = by_scan.get(page, [])
         if bool(panels_here) == (page in exterior):

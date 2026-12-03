@@ -41,7 +41,7 @@ checks one boundary dependence and does not test the manuscript’s purpose.
 https://bootloops.ai/voynich.pdf
 
 Later result, December 1, 2026
-The same question was taken further in boundaries/. With the kind of boundary
+The same question was taken further in text-analysis/boundaries/. With the kind of boundary
 kept apart, a word opens with q 29.6% of the time after a neighbour ending in
 y and 8.2% otherwise at clear spaces, 4.1% and 2.5% across a drawing, and
 16.2% and 14.4% across a line break. Measured on the page, the dependence
@@ -49,5 +49,5 @@ fades as the gap widens and is gone at about two character widths. Holding
 out each quire in turn, the left neighbour and the layout remove 0.100 of
 0.922 bits per word. Caniatti and Claude reported the stop at line breaks and
 drawings in an October 2026 preprint; the study here replicates it in public
-and adds the measured distances. See boundaries/README.md.
+and adds the measured distances. See text-analysis/boundaries/README.md.
 https://voynichizer.com/research/Caniatti_Claude_2026_Voynich_writing_system_v1.pdf

@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[1] / "boundaries"))
+sys.path.insert(0, str(HERE.parents[1] / "text-analysis/boundaries"))
 import ivtff
 
 # René Zandbergen's per-folio descriptions, linked in each output row.

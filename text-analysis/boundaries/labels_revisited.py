@@ -8,7 +8,7 @@ before o from every word, using the same shuffle of paragraph vocabularies among
 panels of one leaf.
 
 Run from the repository root:
-    python boundaries/labels_revisited.py --output build/labels
+    python text-analysis/boundaries/labels_revisited.py --output build/labels
 """
 import argparse
 import itertools

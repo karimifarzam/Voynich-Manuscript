@@ -5,8 +5,8 @@ the right. Long readings run on to continuation sheets that repeat the page as
 a thumbnail. Reads pages/*.json, the layouts made by layout.py, anchors.csv and
 the public facsimile.
 
-    python mystical-reading/six-gates/layout.py     # once, to cut the images and layouts
-    python mystical-reading/six-gates/build.py
+    python publications/mystical-reading/six-gates/layout.py     # once, to cut the images and layouts
+    python publications/mystical-reading/six-gates/build.py
 """
 import argparse
 import csv
@@ -49,7 +49,7 @@ def fonts():
                 pdfmetrics.registerFont(TTFont(name, str(folder / filename)))
                 break
         else:
-            raise SystemExit(f"{filename} not found. Install the DejaVu fonts or put the files in mystical-reading/six-gates/fonts/.")
+            raise SystemExit(f"{filename} not found. Install the DejaVu fonts or put the files in publications/mystical-reading/six-gates/fonts/.")
     pdfmetrics.registerFontFamily("Serif", normal="Serif", bold="SerifBold", italic="Serif", boldItalic="SerifBold")
     pdfmetrics.registerFontFamily("Sans", normal="Sans", bold="SansBold", italic="Sans", boldItalic="SansBold")
 
@@ -424,7 +424,7 @@ def main():
     small.mkdir(parents=True, exist_ok=True)
     layouts = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((WORK / "layout").glob("scan-*.json"))]
     if not layouts:
-        raise SystemExit("Run mystical-reading/six-gates/layout.py first.")
+        raise SystemExit("Run publications/mystical-reading/six-gates/layout.py first.")
     if args.scans:
         layouts = [l for l in layouts if args.scans[0] <= l["scan"] <= args.scans[1]]
     ready = [(l, args.pages / f"scan-{l['scan']:03d}.json") for l in layouts]

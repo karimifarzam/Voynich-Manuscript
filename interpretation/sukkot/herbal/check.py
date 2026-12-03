@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(ROOT / "interpretation/botany"))
+sys.path.insert(0, str(ROOT / "folios/botany"))
 from render_guide import EXPECTED_PDF, SPREADS
 
 # Fractions of the individual image shown in the botanical contact sheets.
@@ -29,7 +29,7 @@ def read(path):
 
 
 def summary(rows, out):
-    reference = read(ROOT / "interpretation/botany/panels.csv")
+    reference = read(ROOT / "folios/botany/panels.csv")
     expected = [r["folio"] for r in reference if r["section"] == "herbal"]
     assert [r["folio"] for r in rows] == expected
     assert len(expected) == len(set(expected)) == 129
@@ -72,7 +72,7 @@ def plate(rows, out):
     import fitz
     from PIL import Image, ImageDraw, ImageFont
 
-    source = ROOT / "facsimile/Voynich_Manuscript.pdf"
+    source = ROOT / "inputs/facsimile/Voynich_Manuscript.pdf"
     assert hashlib.sha256(source.read_bytes()).hexdigest() == EXPECTED_PDF
     lookup = {r["folio"]: r for r in rows}
     cw, ch = 460, 435

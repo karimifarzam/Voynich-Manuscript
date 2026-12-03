@@ -1,6 +1,6 @@
 # Historical images in the visual field guide
 
-[![The visual guide’s map of the book, colouring all 209 facsimile images by section](guide-preview.jpg)](../../visual-guide.pdf)
+[![The visual guide’s map of the book, colouring all 209 facsimile images by section](guide-preview.jpg)](../../publications/pdf/visual-guide.pdf)
 
 Each folder identifies the manuscript, its repository, date and attributed place, the exact illustration and image source, and the observation that can survive comparison. The subjects and source locations were selected for resemblance. They are a way to generate and constrain hypotheses; they cannot establish a regional distribution or prove transmission.
 
@@ -12,4 +12,4 @@ Each folder identifies the manuscript, its repository, date and attributed place
 | [Double-loop sign, f75r.2](script/README.md) | Penn LJS 462, f1r, Spain, first half of the 14th century; Mantuan diplomatic key, 1401 | A double-lobed sign in a numeral sequence and among the alternatives for plaintext *o* | The handwriting in the original key differs from the 1902 printed rendering. The corresponding Voynich mark is called EVA *d*. Three contexts give no common phonetic value. |
 | [Divided centre, f68v3](cosmos/README.md) | BnF Français 565, f23r, Paris, c. 1410 | A divided centre, stars, and a cloud-like border occur together | The Paris globe depicts land and water; the Voynich has text and winding arms. The guide uses an original schematic. The BnF provides the full miniature. |
 
-Photographic credits and reuse terms belong to individual files. The St. Gallen image is linked at its institution. For the Paris painting, the guide shows a schematic of the composition with a link to the original. [Visual guide](../../visual-guide.pdf) · [Accessible guide and research handoff](../VISUAL-GUIDE.md)
+Photographic credits and reuse terms belong to individual files. The St. Gallen image is linked at its institution. For the Paris painting, the guide shows a schematic of the composition with a link to the original. [Visual guide](../../publications/pdf/visual-guide.pdf) · [Accessible guide and research handoff](../VISUAL-GUIDE.md)

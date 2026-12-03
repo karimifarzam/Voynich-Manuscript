@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw
 from scipy import ndimage
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import ivtff
 
@@ -187,7 +187,7 @@ def main():
     args.output.mkdir(exist_ok=True,parents=True)
     if args.sheets:
         args.sheets.mkdir(exist_ok=True,parents=True)
-    source=ROOT/"facsimile/Voynich_Manuscript.pdf"
+    source=ROOT/"inputs/facsimile/Voynich_Manuscript.pdf"
     with source.open("rb") as stream:
         if hashlib.file_digest(stream,"sha256").hexdigest()!=PDF_DIGEST:
             raise ValueError("Tracked facsimile differs")

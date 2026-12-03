@@ -1,6 +1,6 @@
 """Build a two-edition concordance with auditable IVTFF positions and glyph sequences.
 
-Run from the repository root: python lexicon/index.py --output lexicon/index-data
+Run from the repository root: python text-analysis/lexicon/index.py --output text-analysis/lexicon/index-data
 Read the bundled SQLite database: from lexicon.index import connect
 """
 
@@ -21,8 +21,8 @@ from contextlib import contextmanager
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
-sys.path.insert(0, str(ROOT / "boundaries"))
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "text-analysis/boundaries"))
 import ivtff
 
 OUTPUT = HERE / "index-data"
@@ -551,6 +551,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--inputs", type=Path, default=ivtff.DEFAULT_INPUTS)
     parser.add_argument("--output", type=Path, default=OUTPUT)
-    parser.add_argument("--scan-register", type=Path, default=ROOT / "scan-register.csv")
+    parser.add_argument("--scan-register", type=Path, default=ROOT / "inputs/facsimile/scan-register.csv")
     args = parser.parse_args()
     build(args.inputs, args.output, args.scan_register)

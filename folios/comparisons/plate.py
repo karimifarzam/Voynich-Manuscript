@@ -44,7 +44,7 @@ def render(out):
         validated(path)
         with Image.open(path) as im:
             images[label] = im.convert("RGB")
-    pdf = ROOT / "facsimile/Voynich_Manuscript.pdf"
+    pdf = ROOT / "inputs/facsimile/Voynich_Manuscript.pdf"
     validated(pdf)
     with pymupdf.open(pdf) as doc:
         for number, labels in [(141, ["f78r"]), (140, ["f77v upper", "f77v middle"])]:

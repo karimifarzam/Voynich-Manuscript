@@ -15,7 +15,7 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 ## Which checks bear on the hypothesis?
 
 - For a proposed Hebrew reading, use `hannig-prefix` for Hannig's grammar, `cipher-formula` for a fixed Hebrew inscription or `bridal-plant-phrases` for quotations about a flower and a well. Hauer and Kondrak's published language-ranking experiment uses different inputs and methods. [Hebrew evidence](hypothesis/hebrew-and-labels.md)
-- For rare labels, run `label-census` for the shares of all words and label spellings in the README. Use `purpose-local` for same-panel reuse of plant, figure and star labels. The [concordance](../lexicon/INDEX.md) gives manuscript-wide occurrences of specific spellings.
+- For rare labels, run `label-census` for the shares of all words and label spellings in the README. Use `purpose-local` for same-panel reuse of plant, figure and star labels. The [concordance](../text-analysis/lexicon/INDEX.md) gives manuscript-wide occurrences of specific spellings.
 - For zodiac and ritual identifications, `kabbalah-zodiac` compares named signs, `kabbalah-rose` tests the rose correspondence and `feminine-labels` checks proposed names at the pools. Historical arguments about motives for concealment depend on dated documents and provenance. [Historical case](hypothesis/concealment.md)
 
 - For Mandaean comparisons, three registered commands below reproduce seven tables. Run `python interpretation/mandaean-origin/pole/check.py` for the two star readings and the four inner labels on f57v. The [19-face visual record](../interpretation/mandaean-origin/scenes/faces.csv) preserves the judgments for another reader to score.
@@ -52,15 +52,15 @@ On Windows, activate the environment with `.venv\Scripts\activate`, or call the 
 | `junction`, `distance`, `registers`, `predict-q`, `labels-q` | The boundary study: the link between neighbouring words by kind of boundary and by measured gap, openings by context, prediction of `q` on held-out quires, and the label lookup with `q` ignored. |
 | `published-generator`, `layout-generator`, `copying` | Public known-message fixture, conditions for reproducing edge dependence and a fitted copying control. |
 | `variants`, `vertical`, `section-spelling` | Variation across a drawing, coordinate-aligned words across lines, and the eo spelling confound. |
-| `ink-pilot` | Score all 111 image candidates using the archived measurements and masked judgments. Optional image re-extraction is documented in [the pilot method](../boundaries/ink/README.md). |
+| `ink-pilot` | Score all 111 image candidates using the archived measurements and masked judgments. Optional image re-extraction is documented in [the pilot method](../text-analysis/boundaries/ink/README.md). |
 | `all` | All registered numerical analyses. The output names for each program are listed in the expected table inventory. |
 
-The runner verifies the source-input hashes, executes each original analysis in a fresh temporary directory, verifies the names of the output tables, and compares every CSV row and cell with the reference version. It tolerates platform line endings. A mismatch exits with a failing status. To keep intermediate files or alter a parameter, run the experiment’s original script with its documented arguments. The original CSVs remain available in Git. [Input hashes](input-sha256.txt) · [Expected tables per analysis](expected-tables.csv)
+The runner verifies the source-input hashes, executes each original analysis in a fresh temporary directory, verifies the names of the output tables, and compares every CSV row and cell with the reference version. It tolerates platform line endings. A mismatch exits with a failing status. To keep intermediate files or alter a parameter, run the experiment’s original script with its documented arguments. The original CSVs remain available in Git. [Input hashes](../scripts/input-sha256.txt) · [Expected tables per analysis](../scripts/expected-tables.csv)
 
 ### Inspect one published result
 
 ```sh
-python decipherment/nulls/q-prefix.py --inputs transcriptions --output build/q
+python text-analysis/decipherment/nulls/q-prefix.py --inputs transcriptions --output build/q
 ```
 
 Open `build/q/matched-tests.csv` for the randomization results and `build/q/character-counts.csv` for the counts by edge character. Start with the ZL split-spaces rows that match the same base, position and paragraph-opening status. Compare the IT rows separately.
@@ -69,18 +69,18 @@ Open `build/q/matched-tests.csv` for the randomization results and `build/q/char
 
 The word rectangles used by `distance` are a semi-automated reading of the page images by the voynichese.com project. They are an input, like the transliterations. [Licence and limits](../inputs/geometry/NOTICE.md)
 
-The 209 scan notes, the folio crosswalk, caption-to-object assignments, masked ratings and marked positions of the f66r columns are human- or AI-interpreted inputs. Recalculating a statistic checks the analysis conditional on those inputs. It does not recreate the historical act of writing or yield a second independent set of image judgments. The [blank image sheets and scoring criteria](../decipherment/objects) let a fresh reader score the images before opening the key.
+The 209 scan notes, the folio crosswalk, caption-to-object assignments, masked ratings and marked positions of the f66r columns are human- or AI-interpreted inputs. Recalculating a statistic checks the analysis conditional on those inputs. It does not recreate the historical act of writing or yield a second independent set of image judgments. The [blank image sheets and scoring criteria](../text-analysis/decipherment/objects) let a fresh reader score the images before opening the key.
 
 To regenerate those sheets in a new directory with the optional image dependencies installed:
 
 ```sh
-python decipherment/objects/make_blind_sheets.py facsimile/Voynich_Manuscript.pdf build/blind
+python text-analysis/decipherment/objects/make_blind_sheets.py inputs/facsimile/Voynich_Manuscript.pdf build/blind
 ```
 
-The [PDF build](../publication/README.md) has a separate command. The repository keeps the published PDFs alongside their editable sources so reading the reports requires no setup.
+The [PDF build](../publications/README.md) has a separate command. The repository keeps the published PDFs alongside their editable sources so reading the reports requires no setup.
 
-For an independent pixel rebuild and a new visual reading, use the [full-line ink audit](../boundaries/ink-width/README.md). The primary offline runner replays the archived measurements and reader decisions. For independent recovery of the modern message from all ten perturbed or original files, use the [separate upstream decoder instructions](../boundaries/message-controls/README.md). The main runner checks the perturbations and their edge statistics without requiring the upstream decoder.
+For an independent pixel rebuild and a new visual reading, use the [full-line ink audit](../text-analysis/boundaries/ink-width/README.md). The primary offline runner replays the archived measurements and reader decisions. For independent recovery of the modern message from all ten perturbed or original files, use the [separate upstream decoder instructions](../text-analysis/boundaries/message-controls/README.md). The main runner checks the perturbations and their edge statistics without requiring the upstream decoder.
 
 ## Word atlas and vector database
 
-Run `python lexicon/verify.py` to rebuild the concordance exports from the pinned transcriptions, rebuild and numerically check the four sparse vector indexes, and regenerate the offline explorer. Run `python scripts/reproduce.py all` for the registered experiments. The optional `python lexicon/plot_atlas.py` rebuilds the frequent-word panel list and the section-frequency plot with Matplotlib. Study-specific instructions cover recounting native image pixels and reconstructing the spacing specimens. [Word atlas](../lexicon/README.md) · [Corpus and SQL](../lexicon/INDEX.md) · [Vector queries](../lexicon/VECTORS.md)
+Run `python text-analysis/lexicon/verify.py` to rebuild the concordance exports from the pinned transcriptions, rebuild and numerically check the four sparse vector indexes, and regenerate the offline explorer. Run `python scripts/reproduce.py all` for the registered experiments. The optional `python text-analysis/lexicon/plot_atlas.py` rebuilds the frequent-word panel list and the section-frequency plot with Matplotlib. Study-specific instructions cover recounting native image pixels and reconstructing the spacing specimens. [Word atlas](../text-analysis/lexicon/README.md) · [Corpus and SQL](../text-analysis/lexicon/INDEX.md) · [Vector queries](../text-analysis/lexicon/VECTORS.md)

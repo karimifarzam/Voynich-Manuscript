@@ -29,6 +29,6 @@ The two editions also agreed exactly on the three neighbors of `shedy` when test
 The analysis runs offline with Python and NumPy, using the repository’s two checksum-pinned transcriptions and the included image measurements. Recounting the original JPEG raster in the pinned facsimile also requires Pillow and PyMuPDF. The two example counts were independently verified pixel by pixel. Values are rounded at twelve decimal places before assigning rank ties so equivalent averages from different addition orders receive equal ranks. [Analysis script](transfer.py) · [Image comparison script](draw_examples.py)
 
 ```sh
-python -B lexicon/transfer/transfer.py --output /tmp/word-context-transfer --recount-images
-python -B lexicon/transfer/draw_examples.py --output /tmp/word-context-transfer/dor-faces.jpg
+python -B text-analysis/lexicon/transfer/transfer.py --output /tmp/word-context-transfer --recount-images
+python -B text-analysis/lexicon/transfer/draw_examples.py --output /tmp/word-context-transfer/dor-faces.jpg
 ```

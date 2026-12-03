@@ -2,9 +2,9 @@
 
 Which written forms recur, what comes before and after them, and can those patterns identify a meaning? The atlas indexes each surviving transcribed position in two editions, attaches its original line and scan, and lets you compare different sources of resemblance. The historical tests below show how far those links have taken us.
 
-**[Download the offline word explorer](https://github.com/karimifarzam/Voynich-Manuscript/raw/refs/heads/main/lexicon/explorer/word-explorer.zip)** and open the HTML file inside the ZIP in a browser. Enter `daiin`, `qokedy` or any EVA spelling. Select an edition to see the count, glyph order, every folio panel, words on either side and all original positions. Open a Yale link to examine the manuscript. The explorer searches locally. The [vector query](VECTORS.md) adds exact cosine similarity, named feature weights and JSON export. [Concordance and SQL](INDEX.md) · [Research plan and historical precedents](METHODS.md)
+**[Download the offline word explorer](https://github.com/karimifarzam/Voynich-Manuscript/raw/refs/heads/main/text-analysis/lexicon/explorer/word-explorer.zip)** and open the HTML file inside the ZIP in a browser. Enter `daiin`, `qokedy` or any EVA spelling. Select an edition to see the count, glyph order, every folio panel, words on either side and all original positions. Open a Yale link to examine the manuscript. The explorer searches locally. The [vector query](VECTORS.md) adds exact cosine similarity, named feature weights and JSON export. [Concordance and SQL](INDEX.md) · [Research plan and historical precedents](METHODS.md)
 
-For the current Hebrew and Kabbalah investigation, see the [language-ranking evidence](../research/hypothesis/hebrew-and-labels.md#1-does-the-language-ranking-identify-hebrew), the [label and plant-word counts](../research/hypothesis/hebrew-and-labels.md#3-how-much-of-the-text-is-a-one-off-label) and the [complete census by edition](../corpus/label-census.csv).
+For the current Hebrew and Kabbalah investigation, see the [language-ranking evidence](../../research/hypothesis/hebrew-and-labels.md#1-does-the-language-ranking-identify-hebrew), the [label and plant-word counts](../../research/hypothesis/hebrew-and-labels.md#3-how-much-of-the-text-is-a-one-off-label) and the [complete census by edition](../corpus/label-census.csv).
 
 ## How many forms repeat?
 
@@ -54,4 +54,4 @@ A recurring sequence can support a prediction about order today. A lexical readi
 
 For the next independent test, select a second, readable medieval illustrated corpus, identify a set of object or quantity labels from its images alone, and require the association procedure to recover those known labels on unseen leaves before applying it to Voynich figures. Freeze the proposed correspondence, its tolerance for spelling variants, the admissible alternatives and the held-out diagrams. Publish each attempted reading and each counterexample. The present cross-author Latin and zodiac trials show where this plan can fail.
 
-To check the released data, run `python lexicon/verify.py` and `python scripts/reproduce.py all` from the repository root. The [reproduction guide](../research/REPRODUCING.md) describes dependencies and optional image remeasurement.
+To check the released data, run `python text-analysis/lexicon/verify.py` and `python scripts/reproduce.py all` from the repository root. The [reproduction guide](../../research/REPRODUCING.md) describes dependencies and optional image remeasurement.

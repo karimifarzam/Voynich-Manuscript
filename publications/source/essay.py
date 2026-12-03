@@ -5,7 +5,7 @@ a self-contained page fragment (title, styles and content, without an outer <htm
 wrapper) and copies the pictures it uses beside it.
 
 Run from the repository root:
-    python publication/essay.py
+    python publications/source/essay.py
 The page is written to build/essay/a-book-for-the-bride.html with its images in build/essay/img/.
 """
 import html
@@ -16,7 +16,7 @@ from pathlib import Path
 
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'research' / 'hypothesis' / 'essay.md'
 OUT = ROOT / 'build' / 'essay'
 REPO = 'https://github.com/karimifarzam/Voynich-Manuscript/blob/main/'

@@ -17,7 +17,7 @@ Source transcriptions ZL3b-n.txt and IT2a-n.txt are normalized, single-transcrib
 Considering all paragraph subtypes, preserve uncertain token positions without interpreting them, split at dot, comma and IVTFF special spaces, discard readings beyond unambiguous a–z EVA. Suffix nulls permute paragraph-end labels within each folio side or each folio-side/line-length stratum, with fixed marginal totals. Strata with no comparable non-end and end lines are removed. Convolution of per-stratum hypergeometric probabilities gives an exact one-sided tail under the exchangeability assumption. Token-count line length is a proxy for physical line width. Exact phrase counts are descriptive. The two copies of the same artifact corroborate transcription robustness, not independent historical replication.
 
 Run from the unzipped project preserving the corpus and patterns directories:
-python patterns/entries/entries.py --output patterns/entries
+python text-analysis/patterns/entries/entries.py --output text-analysis/patterns/entries
 To use previously downloaded checksummed files, add --inputs DIRECTORY.
 
 star-sequences.csv gives one D/P/? sequence per side in current folio order, with D=dotted, P=plain and ?=excluded.

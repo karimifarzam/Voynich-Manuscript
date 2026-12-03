@@ -29,7 +29,7 @@ def build():
  import pymupdf
  thumbs = BUILD / 'thumbs'
  thumbs.mkdir(exist_ok=True)
- with (ROOT / 'scan-register.csv').open() as f:
+ with (ROOT / 'inputs/facsimile/scan-register.csv').open() as f:
   rows = list(csv.DictReader(f))
  with pymupdf.open(SCAN) as scan:
   assert len(rows) == len(scan) == 209

@@ -12,9 +12,9 @@ SITES = (16, 17, 18, 19, 21, 23, 25, 37, 40, 43, 44, 48, 24, 38, 42)
 
 
 def render(out):
-    with (ROOT / "decipherment/ring/f66-rows-register.csv").open() as f:
+    with (ROOT / "text-analysis/decipherment/ring/f66-rows-register.csv").open() as f:
         reg = {int(r["f66r_locus"]): r for r in csv.DictReader(f) if r["column"] == "single_sign"}
-    source = ROOT / "facsimile/Voynich_Manuscript.pdf"
+    source = ROOT / "inputs/facsimile/Voynich_Manuscript.pdf"
     with source.open("rb") as f:
         if (
             hashlib.file_digest(f, "sha256").hexdigest()

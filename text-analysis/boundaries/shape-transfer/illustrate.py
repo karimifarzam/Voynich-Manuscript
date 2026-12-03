@@ -10,7 +10,7 @@ import pymupdf
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 DIGEST = "4a74ebc44b92b09b93c1461974b1c432b7a62f30bd80ef89bba9517c4bf8224b"
 
 
@@ -22,9 +22,9 @@ def guide(out, tables):
     with (tables / "shape-loci.csv").open() as stream:
         example = next(row for row in csv.DictReader(stream) if row["edition"] == "IT")
     assert example["locus"] == "f1r.1"
-    with (ROOT / "boundaries/ink-width/landmarks.csv").open() as stream:
+    with (ROOT / "text-analysis/boundaries/ink-width/landmarks.csv").open() as stream:
         landmarks = next(row for row in csv.DictReader(stream) if row["folio"] == "f1r")
-    source = ROOT / "facsimile/Voynich_Manuscript.pdf"
+    source = ROOT / "inputs/facsimile/Voynich_Manuscript.pdf"
     with source.open("rb") as stream:
         assert hashlib.file_digest(stream, "sha256").hexdigest() == DIGEST
     with pymupdf.open(source) as doc:

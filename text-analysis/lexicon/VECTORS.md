@@ -1,11 +1,11 @@
 # Find similar written forms
 
-Open the [offline word explorer](explorer/word-explorer.html) for exact word, panel and occurrence lookup, or use the command below for full sparse-vector retrieval. Both read from the [released concordance](index-data/). For the browser version, download the [zipped HTML file](https://github.com/karimifarzam/Voynich-Manuscript/raw/refs/heads/main/lexicon/explorer/word-explorer.zip) and open the saved copy in a modern browser. Its search data are embedded in the file. No service, language model or internet connection is needed to search. The external folio links open scans online.
+Open the [offline word explorer](explorer/word-explorer.html) for exact word, panel and occurrence lookup, or use the command below for full sparse-vector retrieval. Both read from the [released concordance](index-data/). For the browser version, download the [zipped HTML file](https://github.com/karimifarzam/Voynich-Manuscript/raw/refs/heads/main/text-analysis/lexicon/explorer/word-explorer.zip) and open the saved copy in a modern browser. Its search data are embedded in the file. No service, language model or internet connection is needed to search. The external folio links open scans online.
 
 ```sh
-python -B lexicon/query.py qokedy --edition ZL
-python -B lexicon/query.py qokedy --features context --occurrences all --format json
-python -B lexicon/query.py '@169;' --edition ZL --scope all --features shape --vector all
+python -B text-analysis/lexicon/query.py qokedy --edition ZL
+python -B text-analysis/lexicon/query.py qokedy --features context --occurrences all --format json
+python -B text-analysis/lexicon/query.py '@169;' --edition ZL --scope all --features shape --vector all
 ```
 
 The default reports each edition separately. The query gives the count, all panels with counts, the ordered units, unit multiplicities, five exact occurrences, observed immediate neighbors and eight forms with the highest cosine similarity. Use `--occurrences all` for every locus and `--format json` for zero-based token slots and positions, source-file line numbers, separators, raw token spellings, linked scans and full per-family contributions. Use `--neighbors 0` for exact lookup alone. The query treats `@169;` as a single extended sign in the broader view. The ZL edition has one standalone occurrence at f66r.24, slot 0. With spelling features alone, `@169;v` shares this first unit. The IT edition has a different reading there.
@@ -40,10 +40,10 @@ For example, ZL has 275 clean occurrences of `qokedy`. With all features, its ne
 ## Reproduce and check
 
 ```sh
-python -B lexicon/vectors.py --output build/vector-data
-python -B lexicon/vectors.py --check --output build/vector-data
-python -B lexicon/query.py qokedy --vector-dir build/vector-data
-python -B lexicon/explorer/build.py --output build/word-explorer.html
+python -B text-analysis/lexicon/vectors.py --output build/vector-data
+python -B text-analysis/lexicon/vectors.py --check --output build/vector-data
+python -B text-analysis/lexicon/query.py qokedy --vector-dir build/vector-data
+python -B text-analysis/lexicon/explorer/build.py --output build/word-explorer.html
 ```
 
 The check compares every vocabulary entry against SQLite, verifies every vector’s norm, and calculates the leading context cosine independently by looping over every candidate using scalar arithmetic. It also verifies that the shared contributions add to the retrieved score. Each vector file contains its source edition’s transcription checksum. The query checks that against the concordance. Building all four files took approximately four seconds in the development environment. A cold exact lookup with three vector neighbors took about 0.3 seconds in one edition.

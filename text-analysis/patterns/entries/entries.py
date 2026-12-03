@@ -1,7 +1,7 @@
 """Stars and framing in Quire 20. Run with Python 3.10+, no packages required.
 
 python entries.py --inputs DIRECTORY --output DIRECTORY
-If --inputs is omitted, use the checksummed corpus/analyze.py download.
+If --inputs is omitted, use the checksummed text-analysis/corpus/analyze.py download.
 Both input transcriptions: https://www.voynich.nu/data/
 """
 import argparse

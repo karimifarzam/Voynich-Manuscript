@@ -8,8 +8,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(ROOT / "patterns" / "zodiac"))
+sys.path.insert(0, str(ROOT / "text-analysis"))
+sys.path.insert(0, str(ROOT / "text-analysis/patterns" / "zodiac"))
 from boundaries import ivtff
 from compare_wheels import SIGNS, extract
 

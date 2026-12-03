@@ -23,7 +23,7 @@ def write(path, rows):
 
 def source_leaves():
     sides = defaultdict(set)
-    for r in table(ROOT / "lexicon/index-data/folios.csv"):
+    for r in table(ROOT / "text-analysis/lexicon/index-data/folios.csv"):
         m = re.fullmatch(r"f(\d+)([rv])\d*", r["folio"])
         if r["edition"] == "ZL" and m and int(m[1]) not in (85,86):
             sides[int(m[1]),m[2]].add(r["section"])

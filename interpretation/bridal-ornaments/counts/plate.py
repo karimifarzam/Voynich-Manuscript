@@ -25,7 +25,7 @@ def run(out):
                 "3100",
                 "-png",
                 "-singlefile",
-                str(HERE.parents[2] / "facsimile/Voynich_Manuscript.pdf"),
+                str(HERE.parents[2] / "inputs/facsimile/Voynich_Manuscript.pdf"),
                 str(prefix),
             ],
             check=True,

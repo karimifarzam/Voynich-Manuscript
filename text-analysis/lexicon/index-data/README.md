@@ -8,4 +8,4 @@ Use [the schema and SQL examples](../INDEX.md) to query the [compressed SQLite d
 | Every occurrence with its edition, page, line and token slot | [Occurrences](occurrences.csv.gz) · [Raw loci](loci.csv.gz) · [Folio–scan map](folio-scans.csv) |
 | Pages containing each written form | [Word–page counts](word-pages.csv.gz) |
 | How editorial uncertainty changes counts | [Reading counts](reading-counts.csv.gz) · [Joined doubtful spaces](comma-joined.csv.gz) · [Exclusions](source-exclusions.csv) |
-| The part of the text in picture captions | [Label census](../../corpus/label-census.csv) · [Definitions and interpretation](../../research/hypothesis/hebrew-and-labels.md#3-how-much-of-the-text-is-a-one-off-label) |
+| The part of the text in picture captions | [Label census](../../corpus/label-census.csv) · [Definitions and interpretation](../../../research/hypothesis/hebrew-and-labels.md#3-how-much-of-the-text-is-a-one-off-label) |

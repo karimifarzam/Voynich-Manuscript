@@ -99,7 +99,7 @@ that carry no information about pairing. This does not override the MI gate.
 The frozen bins retained 0, 23 and 31 positions. At that point we added one
 continuous analysis, before computing its scores or slopes. Keep the full
 registered cohort, main mask and original 32 edge-and-width generator replicas.
-Reuse the existing IT even-quire scoring function in `boundaries/line-width`
+Reuse the existing IT even-quire scoring function in `text-analysis/boundaries/line-width`
 and its exact training junctions. It gives an ending/opening pair the smoothed
 log2 ratio of its training count to the expected count under independent edge
 margins. Training uses the pooled eligible junctions without splitting on

@@ -14,7 +14,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(ROOT / "corpus"))
+sys.path.insert(0, str(ROOT / "text-analysis/corpus"))
 from analyze import LOCUS, PAGE, SOURCES, read_source  # noqa: E402
 
 FINALS = str.maketrans("ךםןףץ", "כמנפצ")
@@ -251,7 +251,7 @@ def main():
     summary, examples, controls, inventory, damaged = [], [], [], [], []
     for filename in SOURCES:
         edition = filename.split("-")[0]
-        caps = inputs(read_source(filename, ROOT / "transcriptions"))
+        caps = inputs(read_source(filename, ROOT / "inputs/transcriptions"))
         control_hits = set()
         for policy in SIGNS:
             parsed = [sign_options(c.raw, policy) for c in caps]

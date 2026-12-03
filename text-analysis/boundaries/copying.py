@@ -11,8 +11,8 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "decipherment" / "paradigms"))
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "text-analysis/decipherment" / "paradigms"))
 import ending_test as prior
 
 SEED = 20261201
@@ -352,7 +352,7 @@ def write(path,rows):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--inputs",type=Path,default=ROOT/"transcriptions")
+    parser.add_argument("--inputs",type=Path,default=ROOT/"inputs/transcriptions")
     parser.add_argument("--output",type=Path,default=Path(__file__).parent)
     parser.add_argument("--passages",type=int,default=30)
     parser.add_argument("--draws",type=int,default=999)

@@ -11,8 +11,8 @@ from pathlib import Path
 from statistics import correlation, mean
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT / "boundaries"))
+ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT / "text-analysis/boundaries"))
 import ivtff
 
 
@@ -74,7 +74,7 @@ def permutation_summary(design, groups, ds, ss, pairs, universe):
 
 
 def historical(loci):
-    h = read(ROOT/"boundaries/reader-spaces/crosswalk.csv")
+    h = read(ROOT/"text-analysis/boundaries/reader-spaces/crosswalk.csv")
     for r in h:
         p,line=loci["IT"][r["folio"],int(r["line"])]
         r.update(group=classify(r["zl_class"],r["it_reading"]), width=Fraction(r["ink_px"]),

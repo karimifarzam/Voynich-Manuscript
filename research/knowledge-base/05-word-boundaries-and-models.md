@@ -1,6 +1,6 @@
 # 05 — Word boundaries, layout and models of how the text was produced
 
-Compiled 2026-12-01. Every URL was retrieved through Exa in this session. Quotes are copied from the retrieved text and kept short. Grades: [peer-reviewed], [proceedings], [preprint], [specialist blog], [institutional], [news]. Several 2026 items are unreviewed preprints written with AI assistance; they are graded [preprint] whatever their length. Numbers marked **this repository** come from [boundaries](../../boundaries/README.md).
+Compiled 2026-12-01. Every URL was retrieved through Exa in this session. Quotes are copied from the retrieved text and kept short. Grades: [peer-reviewed], [proceedings], [preprint], [specialist blog], [institutional], [news]. Several 2026 items are unreviewed preprints written with AI assistance; they are graded [preprint] whatever their length. Numbers marked **this repository** come from [boundaries](../../text-analysis/boundaries/README.md).
 
 ## 1. The link between neighbouring words
 
@@ -22,7 +22,7 @@ Compiled 2026-12-01. Every URL was retrieved through Exa in this session. Quotes
 - The two glyphs flanking a position predict whether a space stands there (held-out AUC 0.980). Same source — "The raw flanking pair alone also predicts space presence out of quire: held-out AUC is 0.980"
 - Caniatti and Claude (October 2026) describe the text as a chain of glyphs with weak spaces: re-cutting it yields attested words half the time, against 6.5% in languages. [preprint] https://voynichizer.com/research/Caniatti_Claude_2026_Voynich_writing_system_v1.pdf — "half of the wrongly cut pieces are nevertheless words that exist in the Voynich (50%), against 6.5% in languages"
 - The rectangle data are Apache-licensed. [specialist blog] https://github.com/voynichese/voynichese/blob/wiki/DataSets.md — "available for download as a collection of XML files, under the Apache License 2.0"
-- **This repository:** Word rectangles give mean gaps of 0.3 pixels at doubtful spaces, 6.0 at clear spaces and 63 at drawings. For Takahashi the overall association decreases from 0.45 excess bits at a box gap of zero to −0.005 at 15–18 pixels. In that wider bin, the specific difference in `q` rates after `y` versus other endings remains 4.4 percentage points (95% page-bootstrap interval 0.6–8.8). [Gap results](../../boundaries/junction-by-distance.csv)
+- **This repository:** Word rectangles give mean gaps of 0.3 pixels at doubtful spaces, 6.0 at clear spaces and 63 at drawings. For Takahashi the overall association decreases from 0.45 excess bits at a box gap of zero to −0.005 at 15–18 pixels. In that wider bin, the specific difference in `q` rates after `y` versus other endings remains 4.4 percentage points (95% page-bootstrap interval 0.6–8.8). [Gap results](../../text-analysis/boundaries/junction-by-distance.csv)
 
 ## 3. Line breaks and drawings
 
@@ -78,11 +78,11 @@ The tested models reproduce several word-level statistics. The cited comparisons
 
 ## Direct comparison added on 1 December
 
-Voynichizer v21 was published on 4 October 2026. Its arrangement step explicitly scores adjacent-word features. A fresh read-back in this investigation recovered the public 608-byte message, and the released fixture has 0.189 bits of page-shuffle-corrected edge dependence within lines and 0.003 across a line break. This is direct evidence that the aggregate edge/line contrast can coexist with a count-based message channel. The fixture supplies no drawing or gap widths. Comparisons of more specific geometry or claims about the historical book require different evidence. [Measured comparison](../../boundaries/published-generator-notes.md) · [Dated upstream version](https://github.com/AndreottiVIII/voynichizzatore/commit/4b1383c4320e7448e98f0d106bce4163374c4d7f)
+Voynichizer v21 was published on 4 October 2026. Its arrangement step explicitly scores adjacent-word features. A fresh read-back in this investigation recovered the public 608-byte message, and the released fixture has 0.189 bits of page-shuffle-corrected edge dependence within lines and 0.003 across a line break. This is direct evidence that the aggregate edge/line contrast can coexist with a count-based message channel. The fixture supplies no drawing or gap widths. Comparisons of more specific geometry or claims about the historical book require different evidence. [Measured comparison](../../text-analysis/boundaries/published-generator-notes.md) · [Dated upstream version](https://github.com/AndreottiVIII/voynichizzatore/commit/4b1383c4320e7448e98f0d106bce4163374c4d7f)
 
 
 ### Direct ink, modern readers and an order intervention, 1 December 2026
 
 Gheuens’s survey released a sourced comparison of ink width and modern word-break judgments. Its 47 manually measured or·aiin cases gave 31 matches to pairs of consecutive editorial boxes. The crosswalk and two complete-line visual readings further qualify the earlier pixel-scale claims. The generator's wide-rectangle failure remains unresolved on ink measurements. [New measurements, matched cases and limits](../SPACING.md) · [Source, release and attribution](../../inputs/reader-spaces/NOTICE.md)
 
-In the modern fixture, three within-page shuffles destroyed the measurable end-to-start pattern and preserved all 608 plaintext bytes. Three whole-book shuffles changed every page's word counts and led the decoder to reject the files. This verifies the result in the specific construction used as a control. [Interventions and independent decoder check](../../boundaries/message-controls/README.md)
+In the modern fixture, three within-page shuffles destroyed the measurable end-to-start pattern and preserved all 608 plaintext bytes. Three whole-book shuffles changed every page's word counts and led the decoder to reject the files. This verifies the result in the specific construction used as a control. [Interventions and independent decoder check](../../text-analysis/boundaries/message-controls/README.md)

@@ -15,7 +15,7 @@ import csv
 from paths import ART, BUILD, FONT_DIR, ROOT, SCAN
 R = ART
 V = ROOT
-P = ROOT / 'decipherment'
+P = ROOT / 'text-analysis/decipherment'
 W,H=A4; X=43; CW=W-X*2
 for name,f in [('S','DejaVuSans'),('B','DejaVuSans-Bold'),('T','DejaVuSerif'),('M','DejaVuSansMono')]:
  pdfmetrics.registerFont(TTFont(name,str(FONT_DIR / (f + '.ttf'))))
@@ -23,7 +23,7 @@ ink='#232F32';green='#245D53';light='#D6DFD9';soft='#566663'
 c=canvas.Canvas(str(BUILD/'decipherment-study.pdf'),pagesize=A4,pageCompression=1)
 c.setTitle('Testing readings of the Voynich Manuscript')
 folio=fitz.open(SCAN)
-register=list(csv.DictReader((V/'scan-register.csv').open())); y=0;pg=0
+register=list(csv.DictReader((V/'inputs/facsimile/scan-register.csv').open())); y=0;pg=0
 def rule(yy):
  c.setStrokeColor(HexColor(light));c.setLineWidth(.7);c.line(X,yy,W-X,yy)
 def p(txt,xx,top,w=CW,fs=10.2,lead=15.1,font='S',color=ink):

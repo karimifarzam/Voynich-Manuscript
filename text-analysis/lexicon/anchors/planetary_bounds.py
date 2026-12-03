@@ -191,7 +191,7 @@ def analyze(edition, condition, slots, rulertable):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--inputs",type=Path,default=HERE.parents[1]/"transcriptions")
+    parser.add_argument("--inputs",type=Path,default=HERE.parents[2]/"inputs/transcriptions")
     parser.add_argument("--output",type=Path,default=HERE)
     args = parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)

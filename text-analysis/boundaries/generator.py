@@ -1,6 +1,6 @@
 """Generate blank odd-quire pages using a word inventory fitted on even quires.
 
-Run from the repository root: python boundaries/generator.py --output build/generator
+Run from the repository root: python text-analysis/boundaries/generator.py --output build/generator
 The four CSVs use deterministic seeds. See research/protocols/generator.md.
 """
 

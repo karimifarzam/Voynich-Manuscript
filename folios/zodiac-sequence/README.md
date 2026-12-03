@@ -4,7 +4,7 @@
 
 **Verify an identification**
 
-[All covered-emblem trials](results.csv) · [Code for reproducing the trials](check.py) · [Bologna Gemini and Lake Constance Sagittarius photographs](../../research/visual-sources/zodiac/README.md) · [The Hebrew month-length comparison](../sukkot/calendar.md)
+[All covered-emblem trials](results.csv) · [Code for reproducing the trials](check.py) · [Bologna Gemini and Lake Constance Sagittarius photographs](../../research/visual-sources/zodiac/README.md) · [The Hebrew month-length comparison](../../interpretation/sukkot/calendar.md)
 
 ## Independent source and traversal
 
@@ -38,6 +38,6 @@ The script removes the target identity from the information available to the pre
 Run from the repository root with Python 3 and its standard library. The script writes the checked-in CSV by default. To reproduce it in a comparison file, use:
 
 ```sh
-python3 interpretation/zodiac-sequence/check.py --output /tmp/voynich-zodiac-sequence.csv
-diff -u interpretation/zodiac-sequence/results.csv /tmp/voynich-zodiac-sequence.csv
+python3 folios/zodiac-sequence/check.py --output /tmp/voynich-zodiac-sequence.csv
+diff -u folios/zodiac-sequence/results.csv /tmp/voynich-zodiac-sequence.csv
 ```

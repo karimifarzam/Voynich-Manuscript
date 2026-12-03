@@ -2,7 +2,7 @@
 
 Fixed on 1 December 2026 before computing the new scores. The earlier classifier result and Zandbergen’s published section differences are known. This is an internal prospectively specified follow-up, not independent preregistration. The section labels and allocation of leaves to quires were inspected to establish feasibility.
 
-Use the original corpus reader and all its eligible paragraph tokens from Currier A, Davis hand 1. Aggregate panels to numbered leaves exactly as in corpus/analyze.py. Keep the equal-prior, equally leaf-weighted cosine-to-centroid classifier. Run the original split and joined doubtful spaces in ZL and the recorded spacing in Takahashi. Hold out each quire in turn for the primary comparison and repeat with individual leaves held out for comparability.
+Use the original corpus reader and all its eligible paragraph tokens from Currier A, Davis hand 1. Aggregate panels to numbered leaves exactly as in text-analysis/corpus/analyze.py. Keep the equal-prior, equally leaf-weighted cosine-to-centroid classifier. Run the original split and joined doubtful spaces in ZL and the recorded spacing in Takahashi. Hold out each quire in turn for the primary comparison and repeat with individual leaves held out for comparability.
 
 Compare three prespecified representations. (1) All whole word forms, reproducing the saved predictions exactly. (2) Remove every token whose spelling contains the literal EVA substring eo; leave the other identities intact. (3) Use only a leaf’s fraction of tokens containing eo, predicting the nearest class’s unweighted mean fraction on training leaves, with herbal as the tie break. Show per-leaf predictions and each class’s correct fraction as well as balanced accuracy (mean of the two recalls).
 

@@ -31,13 +31,13 @@ The folder stands apart from the rest of the repository. The readings were writt
 ## Rebuild
 
 ```
-python mystical-reading/six-gates/layout.py
-python mystical-reading/six-gates/check.py
-python mystical-reading/six-gates/labels.py
-python mystical-reading/six-gates/build.py
+python publications/mystical-reading/six-gates/layout.py
+python publications/mystical-reading/six-gates/check.py
+python publications/mystical-reading/six-gates/labels.py
+python publications/mystical-reading/six-gates/build.py
 ```
 
-The scripts read the public facsimile in `facsimile/`, the Zandbergen–Landini transliteration in `transcriptions/` and the scan list `scan-register.csv`. They need `pymupdf`, `Pillow`, `reportlab` and the DejaVu fonts. `layout.py` writes its images and layouts to `work/`, which is not kept in the repository.
+The scripts read the public facsimile in `inputs/facsimile/`, the Zandbergen–Landini transliteration in `inputs/transcriptions/` and the scan list `inputs/facsimile/scan-register.csv`. They need `pymupdf`, `Pillow`, `reportlab` and the DejaVu fonts. `layout.py` writes its images and layouts to `work/`, which is not kept in the repository.
 
 ## Limits
 

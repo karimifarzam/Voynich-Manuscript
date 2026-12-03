@@ -10,7 +10,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT / "boundaries"))
+sys.path.insert(0, str(ROOT / "text-analysis/boundaries"))
 import ivtff  # noqa: E402
 
 

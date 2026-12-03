@@ -1,6 +1,6 @@
 """Evaluate free-running models on paired ink and editorial width measurements.
 
-From the repository root: python boundaries/width-model/compare.py --output build/width-model
+From the repository root: python text-analysis/boundaries/width-model/compare.py --output build/width-model
 For the rectangle-only diagnosis, add --editorial-only (no direct data are then used).
 """
 

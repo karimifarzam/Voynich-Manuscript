@@ -51,7 +51,7 @@ def build(output,fetch):
         yale=im.convert("RGB")
     with Image.open(HERE / SOURCES[1][0]) as im:
         arab=im.convert("RGB")
-    with pymupdf.open(ROOT/"facsimile/Voynich_Manuscript.pdf") as pdf:
+    with pymupdf.open(ROOT/"inputs/facsimile/Voynich_Manuscript.pdf") as pdf:
         frame=pdf[122]
         with Image.open(io.BytesIO(pdf.extract_image(frame.get_images()[0][0])["image"])) as im:
             context=im.convert("RGB")

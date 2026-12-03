@@ -11,7 +11,7 @@ This program aligns those rectangles with the transliterations and measures
      written closer together than the shapes of the two units would predict.
 
 Run from the repository root:
-    python boundaries/distance.py --output build/distance
+    python text-analysis/boundaries/distance.py --output build/distance
 """
 import argparse
 import csv
@@ -25,7 +25,7 @@ import numpy as np
 import ivtff
 from common import SEED, Counter, coupling, defaultdict, fmt, rate_contrast, write_csv
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 BOXES = ROOT / "inputs" / "geometry" / "word-boxes.csv"
 BOXES_SHA256 = "9998da2aafefc8e4c7688bbe10bd5c30f9305b05c353954acebd28e38d00c71a"
 # Coordinates sit on a 3-pixel grid in a layout about 600 pixels wide.

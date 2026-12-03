@@ -7,7 +7,7 @@ from pathlib import Path
 from re import fullmatch, sub
 
 ROOT = Path(__file__).resolve().parents[3]
-DATA = ROOT / "lexicon" / "index-data"
+DATA = ROOT / "text-analysis/lexicon" / "index-data"
 
 
 def read_index(name):

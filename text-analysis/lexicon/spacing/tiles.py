@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw
 from scipy import ndimage
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 COMMIT = "895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf"
 
 

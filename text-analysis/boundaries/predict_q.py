@@ -12,7 +12,7 @@ models are fitted on all other quires and scored on the held-out one.
   +line above adds how the previous line of the paragraph opened
 
 Run from the repository root:
-    python boundaries/predict_q.py --output build/q
+    python text-analysis/boundaries/predict_q.py --output build/q
 """
 import argparse
 import math

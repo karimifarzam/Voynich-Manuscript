@@ -1,6 +1,6 @@
 """Independently audit the surviving manuscript reader and its conjectural missing sides offline.
 
-Run python interpretation/verify.py. Add --pdf to check both navigable PDFs (PyMuPDF)
+Run python folios/verify.py. Add --pdf to check both navigable PDFs (PyMuPDF)
 and --rebuild to regenerate the machine-derived interpretation tables in a temporary directory.
 Use --docs-only to check local Markdown links across the repository with the standard library.
 """
@@ -19,8 +19,9 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
-STUDY = ROOT / "interpretation"
-INDEX = ROOT / "lexicon/index-data"
+STUDY = ROOT / "folios"
+TESTS = ROOT / "interpretation"
+INDEX = ROOT / "text-analysis/lexicon/index-data"
 EDITIONS = {
     "IT": ("IT2a-n.txt", "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5", 225, 5214),
     "ZL": ("ZL3b-n.txt", "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc", 227, 5385),
@@ -58,7 +59,7 @@ def web(url):
 def read_sources():
     headers, loci = {}, {}
     for ed, (filename, digest, panel_total, locus_total) in EDITIONS.items():
-        data = (ROOT / "transcriptions" / filename).read_bytes()
+        data = (ROOT / "inputs/transcriptions" / filename).read_bytes()
         require(hashlib.sha256(data).hexdigest() == digest, f"{ed} source digest")
         panels, exclusions = [], []
         for line_no, line in enumerate(data.decode("utf-8-sig").splitlines(), 1):
@@ -83,7 +84,7 @@ def read_sources():
 
 
 def scan_coverage(headers, loci):
-    source = list(rows(ROOT / "scan-register.csv"))
+    source = list(rows(ROOT / "inputs/facsimile/scan-register.csv"))
     guide = list(rows(STUDY / "reader/scans.csv"))
     require(len(source) == len(guide) == 209, "scan register length")
     image = {r["pdf_page"]: r["yale_image_record"] for r in source}
@@ -369,6 +370,11 @@ def pdf_labels(loss, designs, invented, image):
         require(entry_count >= len(image) and set(image.values()) <= urls, "atlas bookmarks do not link all 209 scan photographs")
 
 
+def home(rel):
+    """The star-cluster generators live with the tests of proposals; the rest are in the folio reference."""
+    return (TESTS if Path(rel).parts[0] == "pleiades" else STUDY) / rel
+
+
 def artifact_bytes(path):
     data = path.read_bytes()
     return gzip.decompress(data) if path.suffix == ".gz" else data
@@ -389,7 +395,7 @@ def rebuild():
         for script, arg in jobs:
             output = dest / arg
             output.parent.mkdir(parents=True, exist_ok=True)
-            result = subprocess.run([sys.executable, "-B", str(STUDY / script), "--output", str(output)], cwd=ROOT,
+            result = subprocess.run([sys.executable, "-B", str(home(script)), "--output", str(output)], cwd=ROOT,
                                     env={**os.environ, "PYTHONHASHSEED": "0", "PYTHONDONTWRITEBYTECODE": "1"},
                                     capture_output=True, text=True)
             require(result.returncode == 0, f"generator {script}: {(result.stderr or result.stdout).strip()}")
@@ -408,7 +414,7 @@ def rebuild():
         require({str(p.relative_to(dest)) for p in files} == expected, "regenerated artifact manifest")
         for path in files:
             rel = path.relative_to(dest)
-            require(artifact_bytes(path) == artifact_bytes(STUDY / rel), f"rebuild differs: {rel}")
+            require(artifact_bytes(path) == artifact_bytes(home(rel)), f"rebuild differs: {rel}")
         return len(files)
 
 
@@ -431,7 +437,7 @@ def main():
         signs(loci, photos, image)
         loss, designs, new = missing(slots, photos)
         source_tables()
-        links = markdown_links()
+        links = markdown_links(STUDY) + markdown_links(TESTS)
         extras = []
         if args.pdf:
             pdf_labels(loss, designs, new, image)

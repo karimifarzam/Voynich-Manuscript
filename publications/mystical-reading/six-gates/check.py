@@ -1,7 +1,7 @@
 """Check the page readings against the layout: every unit present, lengths in range, fields filled.
 
-    python mystical-reading/six-gates/check.py            # every scan
-    python mystical-reading/six-gates/check.py 127 134    # a range of scans
+    python publications/mystical-reading/six-gates/check.py            # every scan
+    python publications/mystical-reading/six-gates/check.py 127 134    # a range of scans
 """
 import json
 import re

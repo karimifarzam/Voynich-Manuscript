@@ -1,6 +1,6 @@
 # Do words resemble the word directly above them?
 
-A word directly above another has no detectable advantage over its two flanking neighbours on that same preceding line. In Takahashi, the primary comparison finds 21 near-matches in 358 aligned pairs (5.87%) and 40 in 716 flanking pairs (5.59%). The difference is +0.28 percentage points. A gathering-level 95% bootstrap interval runs from −2.10 to +2.58 points. The aligned and comparison source words all have the same EVA-unit length. The much larger sample without that length requirement yields +0.01 points. [Results](vertical-summary.csv) · [Protocol frozen before computation](../research/protocols/vertical.md)
+A word directly above another has no detectable advantage over its two flanking neighbours on that same preceding line. In Takahashi, the primary comparison finds 21 near-matches in 358 aligned pairs (5.87%) and 40 in 716 flanking pairs (5.59%). The difference is +0.28 percentage points. A gathering-level 95% bootstrap interval runs from −2.10 to +2.58 points. The aligned and comparison source words all have the same EVA-unit length. The much larger sample without that length requirement yields +0.01 points. [Results](vertical-summary.csv) · [Protocol frozen before computation](../../research/protocols/vertical.md)
 
 | Comparison | IT targets | IT aligned minus control, percentage points (95% quire interval) | ZL targets | ZL aligned minus control, percentage points (95% quire interval) |
 |---|---:|---:|---:|---:|
@@ -18,7 +18,7 @@ The control still permits a nonlinear relation between spelling and reading-orde
 
 ## Coverage and uncertainty
 
-Across the 223 panels with rectangles, the shared exact-run aligner registers 36,792/37,495 IT tokens (98.1%) and 32,049/38,042 ZL tokens (84.2%), including all locus types. The geometry file was based on a Takahashi-derived transcription. Both editions use the same boxes and shared sequences can align more readily. After excluding unsuitable transitions, 2,584 IT and 2,595 ZL pairs of adjacent lines are eligible before word-level requirements. Every geometry-bearing panel, including those contributing no tests, has a coverage row. Coordinates are semi-automatically attached word rectangles on a three-pixel grid, not traced ink or independent observations of how the writer worked. [Coverage by panel](vertical-coverage.csv) · [Rectangle provenance and licence](../inputs/geometry/NOTICE.md)
+Across the 223 panels with rectangles, the shared exact-run aligner registers 36,792/37,495 IT tokens (98.1%) and 32,049/38,042 ZL tokens (84.2%), including all locus types. The geometry file was based on a Takahashi-derived transcription. Both editions use the same boxes and shared sequences can align more readily. After excluding unsuitable transitions, 2,584 IT and 2,595 ZL pairs of adjacent lines are eligible before word-level requirements. Every geometry-bearing panel, including those contributing no tests, has a coverage row. Coordinates are semi-automatically attached word rectangles on a three-pixel grid, not traced ink or independent observations of how the writer worked. [Coverage by panel](vertical-coverage.csv) · [Rectangle provenance and licence](../../inputs/geometry/NOTICE.md)
 
 For the IT primary comparison, 17 panels have a positive difference, 23 negative and 59 tied. Six quires are positive, five negative and four tied. Quire T supplies 153 of the 358 targets and M supplies 86. Omitting one quire at a time gives −0.14 to +0.72 points. The analogous ZL range is −0.44 to +0.56. The primary 95% interval resamples whole quires with replacement. A supplementary sensitivity interval resamples whole panels and gives −2.47 to +2.98 points for IT, −3.26 to +3.91 for ZL. The estimates weight each eligible target equally, allowing a large quire to contribute more. Neither resampling procedure corrects transcription or box-placement error. [Panel counts and differences](vertical-panels.csv) · [Quire counts and differences](vertical-quires.csv)
 
@@ -31,7 +31,7 @@ The published preprint asks whether a word or a near-relative occurs *anywhere* 
 From the repository root, run the command below. The script verifies the rectangle and transcription inputs through the existing loaders. Only NumPy and the Python standard library are needed beyond the supplied files.
 
 ```sh
-python boundaries/vertical.py --output build/vertical
+python text-analysis/boundaries/vertical.py --output build/vertical
 ```
 
 The four CSVs are named `vertical-summary.csv`, `vertical-panels.csv`, `vertical-quires.csv` and `vertical-coverage.csv`. The bootstrap uses 5,000 draws and reports percentage points. The mean of the two flanking scores can yield a half hit. For the exact-lag check, each matched stratum's control rate is weighted by its number of aligned pairs.

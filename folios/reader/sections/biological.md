@@ -2,7 +2,7 @@
 
 19 panels in ZL transcription order. Each entry gives the photographed evidence, a proposed use and an alternative. The text index follows the ZL ordering. Paragraph divisions are editorial. In the index, bold numbers count token slots including uncertain readings. Repeated spellings use clean tokens with doubtful spaces split. A dash means no clean spelling repeats in that unit.
 
-[Full guide](../../README.md) · [Look up a spelling](../../../lexicon/README.md) · [Passage data for both editions](../passages.csv.gz)
+[Full guide](../../../interpretation/README.md) · [Look up a spelling](../../../text-analysis/lexicon/README.md) · [Passage data for both editions](../passages.csv.gz)
 
 [f75r](#f75r) · [f75v](#f75v) · [f76v](#f76v) · [f77r](#f77r) · [f77v](#f77v) · [f78r](#f78r) · [f78v](#f78v) · [f79r](#f79r) · [f79v](#f79v) · [f80r](#f80r) · [f80v](#f80v) · [f81r](#f81r) · [f81v](#f81v) · [f82r](#f82r) · [f82v](#f82v) · [f83r](#f83r) · [f83v](#f83v) · [f84r](#f84r) · [f84v](#f84v)
 

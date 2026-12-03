@@ -117,7 +117,7 @@ title('A message can survive the Voynich line pattern', 'A comparison with known
 line('A publicly released modern book that imitates Voynich writing shows a marked dependence between neighbouring word edges inside a line and almost none across a line break. Its 608-byte test message can be read back exactly. This makes it possible to ask what the same observation can establish about the historical manuscript.')
 heading('An independent read-back')
 line('We pinned Davide Caniatti’s Voynichizer v21 to its 4 October 2026 release, used the public test key to decode the bundled specimen, and compared the recovered file with the published plaintext. All 594 Unicode characters matched, including the opening sentence “This is the test text of the Voynichizer.” The count-based encoding and the later arrangement of the words have distinct jobs in this modern program.')
-external = rows('boundaries/published-generator-edges.csv')
+external = rows('text-analysis/boundaries/published-generator-edges.csv')
 def edge(text, context):
     return next(r for r in external if r['edition']==text and r['boundary']==context)
 series=['Voynichizer v21 fixture','ZL','IT']
@@ -131,12 +131,12 @@ line('A procedure that deliberately arranges words by their neighbours can repro
 link('Source, test file and release commit', 'https://github.com/AndreottiVIII/voynichizzatore/tree/4b1383c4320e7448e98f0d106bce4163374c4d7f')
 link('Creator’s description of the writing procedure','https://voynichizer.com/how.html')
 repo = 'https://github.com/karimifarzam/Voynich-Manuscript/blob/main/'
-link('Full comparison table and methods', repo + 'boundaries/published-generator-notes.md')
+link('Full comparison table and methods', repo + 'text-analysis/boundaries/published-generator-notes.md')
 
 title('Where an explicit writing rule breaks down', 'Training and held-out quires')
 line('A separate model learned its inventory from even-numbered quires. On 134 odd-quire panels per edition, it wrote one training word at a time using the ending of its own previous word. We supplied the blank page structure and the gap-width categories where rectangles could be aligned. Test spellings, lengths and subjects were withheld from generation.')
 heading('Distance between successive words')
-g=rows('boundaries/generator-metrics.csv')
+g=rows('text-analysis/boundaries/generator-metrics.csv')
 vals=[]
 for k,label in [('up to 3 px','Up to 3 pixels'),('6–9 px','6–9 pixels'),('12–30 px','12–30 pixels')]:
     row=next(r for r in g if r['edition']=='ZL' and r['model']=='edge and width' and r['statistic']=='edge information: '+k)
@@ -147,14 +147,14 @@ heading('Failures that suggest the next model')
 line('Successive ZL lines in the historical sample repeated their opening 0.467 times as often as shuffled openings. The model gave 0.820. In held-out running text, 66.3% of distinct real forms appeared only once, compared with 40.3% of generated forms. The model can reorder its training vocabulary, but it cannot invent a new spelling.')
 heading('A separate test of copying')
 line('On the earlier unseen-stem comparison, a fitted copier explained approximately 0.001 bits of the forward ending effect, against 0.043 observed in ZL and 0.035 in IT. This result uses the actual preceding contexts. Fully generated passages reach fewer eligible forms and give a broader range. Reversing the quire split leaves too few matched cases for a clear result.')
-link('Page-generation results, controls and worked examples', repo + 'boundaries/generator-notes.md')
-link('Copying test and checks', repo + 'boundaries/copying-notes.md')
+link('Page-generation results, controls and worked examples', repo + 'text-analysis/boundaries/generator-notes.md')
+link('Copying test and checks', repo + 'text-analysis/boundaries/copying-notes.md')
 
 title('Three apparent clues tested against controls', 'Spatial position, spelling and subject')
 heading('Directly above a word')
 line('On 358 matched Takahashi comparisons, 5.87% of directly aligned word pairs differed by at most one EVA unit, compared with 5.59% of flanking pairs on the same preceding line. The difference is +0.28 percentage points, with a 95% interval of −2.10 to +2.58 after resampling quires. A stricter test matching exact reading-order distance had only 162 aligned cases. Looking elsewhere on the preceding line remains a possible copying practice.')
 heading('Repeating a spelling choice')
-variant=rows('boundaries/variant-tests.csv')
+variant=rows('text-analysis/boundaries/variant-tests.csv')
 table(['Adjacent choice','ZL excess agreement','IT excess agreement'],[
     [family,*[f"{float(next(r for r in variant if r['edition']==e and r['lag']=='1' and r['test']=='clear' and r['family']==family)['excess_pp']):+.2f} points" for e in ('ZL','IT')]]
     for family in sorted({r['family'] for r in variant})],[160,175,CW-335])
@@ -162,13 +162,13 @@ line('The ordinary-space tests compare with the preferences of the base spelling
 heading('A single feature that predicts the wrong distinction')
 line('The sequence eo occurs in 4.93% of tokens on 43 early herbal leaves, 25.06% on the four late herbal leaves and 25.18% on six pharmaceutical leaves, using ZL split spaces. Used by itself, that spelling predicts the illustration group with 96.8% balanced accuracy across held-out quires. Yet it calls all four leaves in the one mixed quire pharmaceutical, including its two herbal leaves.')
 line('Removing every eo-bearing word left 78.0% balanced accuracy in ZL split spacing, against 79.1% using the whole vocabulary. Other spelling or production differences remain plausible. The high overall score cannot identify the topic of an individual passage.')
-link('Vertically aligned pairs and flanking controls', repo + 'boundaries/vertical-notes.md')
-link('Spelling variants across spaces and drawings', repo + 'boundaries/variant-notes.md')
-link('Herbal and pharmaceutical results by leaf', repo + 'corpus/section-spelling.md')
+link('Vertically aligned pairs and flanking controls', repo + 'text-analysis/boundaries/vertical-notes.md')
+link('Spelling variants across spaces and drawings', repo + 'text-analysis/boundaries/variant-notes.md')
+link('Herbal and pharmaceutical results by leaf', repo + 'text-analysis/corpus/section-spelling.md')
 
 title('Measuring the space between ink strokes', 'Image pilot on three physical leaves')
 line('Word rectangles helped locate candidate spaces. The distance measurement used the scan itself: blank columns between strokes in a horizontal band through the bodies of two neighbouring words. A single AI reviewer examined the crops with the pair labels hidden. Glyph shapes remained visible to the reviewer.')
-plate = ROOT / 'boundaries' / 'ink' / 'review-examples.png'
+plate = ROOT / 'text-analysis/boundaries' / 'ink' / 'review-examples.png'
 with Image.open(plate) as im:
     scale = min(CW / im.width, 242 / im.height)
     w, h = im.width * scale, im.height * scale
@@ -179,7 +179,7 @@ heading('What survived the location check')
 line('The sample contained 37 favoured, 37 avoided and 37 near-neutral candidates across six faces in quire 20. Of 111 reviewed junctions, 72 passed image review. At the principal threshold the median space was 13.5 normalized pixels for favoured pairs, 16 for avoided pairs and 16 for neutral ones. The scale is equivalent to a 1,536-pixel page height. Pooling raw pixels across the two scan sizes reverses the order (11, 10, 10).')
 line('A separate line-and-word registration check was the limiting step. Only f103r and f104v passed both high-confidence checks. They supplied 16 retained cases: 7 favoured, 5 avoided and 4 neutral, with median widths of 13, 15 and 15.5. The direction is compatible with tighter spacing at favoured pairs. The sample is too small and too local to validate the manuscript-wide rectangle result.')
 line('Of 13 candidates where the rectangles met or overlapped, eight showed separated word bodies at the examined band and five were unscorable. None established ink contact. Body-band gaps, full-stroke distances and word rectangles measure different things.')
-link('Review decisions, measurements and instructions for checking the scans', repo + 'boundaries/ink/README.md')
+link('Review decisions, measurements and instructions for checking the scans', repo + 'text-analysis/boundaries/ink/README.md')
 
 finish()
 c.showPage()

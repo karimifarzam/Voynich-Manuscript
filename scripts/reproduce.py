@@ -10,7 +10,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
-TRANSCRIPTIONS = ROOT / 'transcriptions'
+TRANSCRIPTIONS = ROOT / 'inputs/transcriptions'
 # Describe each original analysis program’s command-line interface.
 ANALYSES = {
     'mandaean-calendar': ('interpretation/mandaean-origin/wheels/count.py', 'output-only'),
@@ -47,58 +47,58 @@ ANALYSES = {
     'razim-bands': ('interpretation/sefer-ha-razim/text/bands.py', 'output-only'),
     'cluster-text': ('interpretation/pleiades/text/compare.py', 'output-only'),
     'cluster-shape': ('interpretation/pleiades/geometry/compare.py', 'output-only'),
-    'lost-sections': ('interpretation/calibration/check.py', 'output-only'),
-    'passage-register': ('interpretation/reader/passages.py', 'output-only'),
-    'page-register': ('interpretation/reader/build.py', 'output-only'),
-    'exact-spacing': ('lexicon/spacing/analyze.py', 'output-only'),
-    'word-order': ('lexicon/order/compare.py', 'flags'),
-    'lexical-roles': ('lexicon/role/probe.py', 'flags'),
-    'planetary-bounds': ('lexicon/anchors/planetary_bounds.py', 'flags'),
-    'visual-transfer': ('lexicon/transfer/transfer.py', 'output-only'),
-    'inventory': ('corpus/analyze.py', 'flags'),
-    'label-census': ('corpus/label_census.py', 'output-only'),
-    'gallows': ('corpus/gallows.py', 'flags'),
-    'plant-cribs': ('cribs/check_plant_labels.py', 'stdout'),
-    'entries': ('patterns/entries/entries.py', 'flags'),
-    'labels': ('patterns/labels/compare-labels.py', 'flags'),
-    'phrases': ('patterns/phrases/repeated_passages.py', 'flags'),
-    'plant-pairs': ('patterns/plant/test_plant_prose.py', 'positional'),
-    'plant-repeats': ('patterns/plant/repeated_fragment_captions.py', 'positional'),
-    'pools': ('patterns/pools/compare_pools.py', 'flags'),
-    'signs': ('patterns/signs/compare_signs.py', 'positional'),
-    'latin': ('patterns/transfer/test_transfer.py', 'latin'),
-    'zodiac': ('patterns/zodiac/compare_wheels.py', 'flags'),
-    'calendar': ('decipherment/calendar/positions.py', 'output-only'),
-    'names': ('decipherment/names/test_names.py', 'flags'),
-    'q': ('decipherment/nulls/q-prefix.py', 'flags'),
-    'endings': ('decipherment/paradigms/ending_test.py', 'flags'),
-    'ring': ('decipherment/ring/ring.py', 'flags'),
-    'ring-order': ('decipherment/ring/compare_order.py', 'flags'),
-    'body-column': ('decipherment/ring/f66-rows.py', 'column'),
-    'outer-column': ('decipherment/ring/f66-left.py', 'column'),
-    'objects': ('decipherment/objects/test_object_scores.py', 'objects'),
-    'section-spelling': ('corpus/section_spelling.py', 'flags'),
-    'published-generator': ('boundaries/published_generator.py', 'flags'),
-    'layout-generator': ('boundaries/generator.py', 'flags'),
-    'copying': ('boundaries/copying.py', 'flags'),
-    'variants': ('boundaries/variants.py', 'flags'),
-    'stroke-endpoints': ('boundaries/stroke-endpoints/score.py', 'output-only'),
-    'shape-transfer': ('boundaries/shape-transfer/compare.py', 'flags'),
-    'placement-transfer': ('boundaries/placement-transfer/compare.py', 'flags'),
-    'line-width': ('boundaries/line-width/compare.py', 'flags'),
-    'reader-spaces': ('boundaries/reader-spaces/compare.py', 'flags'),
-    'message-controls': ('boundaries/message-controls/message_controls.py', 'output-only'),
-    'productive-spellings': ('boundaries/productivity/productivity.py', 'flags'),
-    'mixed-quire': ('corpus/mixed-quire/analyze.py', 'flags'),
-    'ink-width': ('boundaries/ink-width/score.py', 'output-only'),
-    'width-model': ('boundaries/width-model/compare.py', 'flags'),
-    'ink-pilot': ('boundaries/ink/score.py', 'output-only'),
-    'vertical': ('boundaries/vertical.py', 'flags'),
-    'junction': ('boundaries/junction.py', 'flags'),
-    'distance': ('boundaries/distance.py', 'flags'),
-    'registers': ('boundaries/registers.py', 'flags'),
-    'predict-q': ('boundaries/predict_q.py', 'flags'),
-    'labels-q': ('boundaries/labels_revisited.py', 'flags'),
+    'lost-sections': ('folios/calibration/check.py', 'output-only'),
+    'passage-register': ('folios/reader/passages.py', 'output-only'),
+    'page-register': ('folios/reader/build.py', 'output-only'),
+    'exact-spacing': ('text-analysis/lexicon/spacing/analyze.py', 'output-only'),
+    'word-order': ('text-analysis/lexicon/order/compare.py', 'flags'),
+    'lexical-roles': ('text-analysis/lexicon/role/probe.py', 'flags'),
+    'planetary-bounds': ('text-analysis/lexicon/anchors/planetary_bounds.py', 'flags'),
+    'visual-transfer': ('text-analysis/lexicon/transfer/transfer.py', 'output-only'),
+    'inventory': ('text-analysis/corpus/analyze.py', 'flags'),
+    'label-census': ('text-analysis/corpus/label_census.py', 'output-only'),
+    'gallows': ('text-analysis/corpus/gallows.py', 'flags'),
+    'plant-cribs': ('text-analysis/cribs/check_plant_labels.py', 'stdout'),
+    'entries': ('text-analysis/patterns/entries/entries.py', 'flags'),
+    'labels': ('text-analysis/patterns/labels/compare-labels.py', 'flags'),
+    'phrases': ('text-analysis/patterns/phrases/repeated_passages.py', 'flags'),
+    'plant-pairs': ('text-analysis/patterns/plant/test_plant_prose.py', 'positional'),
+    'plant-repeats': ('text-analysis/patterns/plant/repeated_fragment_captions.py', 'positional'),
+    'pools': ('text-analysis/patterns/pools/compare_pools.py', 'flags'),
+    'signs': ('text-analysis/patterns/signs/compare_signs.py', 'positional'),
+    'latin': ('text-analysis/patterns/transfer/test_transfer.py', 'latin'),
+    'zodiac': ('text-analysis/patterns/zodiac/compare_wheels.py', 'flags'),
+    'calendar': ('text-analysis/decipherment/calendar/positions.py', 'output-only'),
+    'names': ('text-analysis/decipherment/names/test_names.py', 'flags'),
+    'q': ('text-analysis/decipherment/nulls/q-prefix.py', 'flags'),
+    'endings': ('text-analysis/decipherment/paradigms/ending_test.py', 'flags'),
+    'ring': ('text-analysis/decipherment/ring/ring.py', 'flags'),
+    'ring-order': ('text-analysis/decipherment/ring/compare_order.py', 'flags'),
+    'body-column': ('text-analysis/decipherment/ring/f66-rows.py', 'column'),
+    'outer-column': ('text-analysis/decipherment/ring/f66-left.py', 'column'),
+    'objects': ('text-analysis/decipherment/objects/test_object_scores.py', 'objects'),
+    'section-spelling': ('text-analysis/corpus/section_spelling.py', 'flags'),
+    'published-generator': ('text-analysis/boundaries/published_generator.py', 'flags'),
+    'layout-generator': ('text-analysis/boundaries/generator.py', 'flags'),
+    'copying': ('text-analysis/boundaries/copying.py', 'flags'),
+    'variants': ('text-analysis/boundaries/variants.py', 'flags'),
+    'stroke-endpoints': ('text-analysis/boundaries/stroke-endpoints/score.py', 'output-only'),
+    'shape-transfer': ('text-analysis/boundaries/shape-transfer/compare.py', 'flags'),
+    'placement-transfer': ('text-analysis/boundaries/placement-transfer/compare.py', 'flags'),
+    'line-width': ('text-analysis/boundaries/line-width/compare.py', 'flags'),
+    'reader-spaces': ('text-analysis/boundaries/reader-spaces/compare.py', 'flags'),
+    'message-controls': ('text-analysis/boundaries/message-controls/message_controls.py', 'output-only'),
+    'productive-spellings': ('text-analysis/boundaries/productivity/productivity.py', 'flags'),
+    'mixed-quire': ('text-analysis/corpus/mixed-quire/analyze.py', 'flags'),
+    'ink-width': ('text-analysis/boundaries/ink-width/score.py', 'output-only'),
+    'width-model': ('text-analysis/boundaries/width-model/compare.py', 'flags'),
+    'ink-pilot': ('text-analysis/boundaries/ink/score.py', 'output-only'),
+    'vertical': ('text-analysis/boundaries/vertical.py', 'flags'),
+    'junction': ('text-analysis/boundaries/junction.py', 'flags'),
+    'distance': ('text-analysis/boundaries/distance.py', 'flags'),
+    'registers': ('text-analysis/boundaries/registers.py', 'flags'),
+    'predict-q': ('text-analysis/boundaries/predict_q.py', 'flags'),
+    'labels-q': ('text-analysis/boundaries/labels_revisited.py', 'flags'),
 }
 FIXTURES = {
     'body-column': ['f66-rows-register.csv'],
@@ -108,7 +108,7 @@ FIXTURES = {
 
 
 def verify_inputs():
-    for line in (ROOT / 'research/input-sha256.txt').read_text().splitlines():
+    for line in (ROOT / 'scripts/input-sha256.txt').read_text().splitlines():
         expected, name = line.split('  ', 1)
         with (ROOT / name).open('rb') as stream:
             digest = hashlib.sha256()
@@ -151,7 +151,7 @@ def run(name, scratch):
         subprocess.run(command, check=True)
     files = sorted(p for p in out.iterdir()
                    if p.name.endswith(('.csv', '.csv.gz')) and p.name not in fixtures)
-    with (ROOT / 'research/expected-tables.csv').open(newline='') as stream:
+    with (ROOT / 'scripts/expected-tables.csv').open(newline='') as stream:
         expected = {row['table'] for row in csv.DictReader(stream) if row['analysis'] == name}
     if {p.name for p in files} != expected:
         raise SystemExit(f'Unexpected output set for {name}: {[p.name for p in files]}')

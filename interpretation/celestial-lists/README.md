@@ -1,6 +1,6 @@
 # Do Jewish name lists fit the order of labels on the wheels?
 
-**No list fits better than chance, and the test would have seen one that did.** Across 100 comparisons of a wheel with a list, three reached p ≤ 0.05 where five are expected. Every list was detected in 100 of 100 trials when planted under a secret one-to-one substitution. The closest fit is the Hebrew zodiac names on the twelve rim labels of f67v1. [All comparisons](results.csv) · [Planted-list check](planted-check.csv) · [Lists and sources](lists.csv) · [What each wheel shows](../wheels/README.md)
+**No list fits better than chance, and the test would have seen one that did.** Across 100 comparisons of a wheel with a list, three reached p ≤ 0.05 where five are expected. Every list was detected in 100 of 100 trials when planted under a secret one-to-one substitution. The closest fit is the Hebrew zodiac names on the twelve rim labels of f67v1. [All comparisons](results.csv) · [Planted-list check](planted-check.csv) · [Lists and sources](lists.csv) · [What each wheel shows](../../folios/wheels/README.md)
 
 ## The idea
 
@@ -28,7 +28,7 @@ Jewish lists reached p ≤ 0.05 in 2 of 58 comparisons and Latin lists in 1 of 4
 
 ## Limits
 
-The test covers one-to-one substitution of full names. It says nothing about abbreviations, lists not tried, or a cipher in which one letter has several signs. Starting points and directions are searched, and the shuffles receive the same search. Abraham bar Ḥiyya's mansion names come from Sela's edition. The *Sefer ha-Razim* list comes from an online transcription that has not been collated with the critical edition. [Research notes on the lists](../../research_notes/Voynich%20Jewish%20handbook%20new%20evidence/claim6_name_lists.md)
+The test covers one-to-one substitution of full names. It says nothing about abbreviations, lists not tried, or a cipher in which one letter has several signs. Starting points and directions are searched, and the shuffles receive the same search. Abraham bar Ḥiyya's mansion names come from Sela's edition. The *Sefer ha-Razim* list comes from an online transcription that has not been collated with the critical edition. [Research notes on the lists](../../research/notes/jewish-handbook-new-evidence/claim6_name_lists.md)
 
 ## Reproduce
 

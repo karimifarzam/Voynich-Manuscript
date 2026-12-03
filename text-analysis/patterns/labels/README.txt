@@ -25,4 +25,4 @@ f67r2 https://collections.library.yale.edu/catalog/2002046?child_oid=1006194 and
 f77v https://collections.library.yale.edu/catalog/2002046?child_oid=1006213 and https://voynich.nu/q13/index.html#f77v
 Zodiac pair https://collections.library.yale.edu/catalog/2002046?child_oid=1006203 and https://voynich.nu/q11/index.html#f72r1
 
-Run python compare-labels.py for online use, or supply --inputs DIRECTORY containing ZL3b-n.txt and IT2a-n.txt. The script uses the main corpus/analyze.py reader. Repeated runs use the same random seed. In doubletons.csv (a doubleton is a form occurring twice) visual notes refer only to images checked for this comparison.
+Run python compare-labels.py for online use, or supply --inputs DIRECTORY containing ZL3b-n.txt and IT2a-n.txt. The script uses the main text-analysis/corpus/analyze.py reader. Repeated runs use the same random seed. In doubletons.csv (a doubleton is a form occurring twice) visual notes refer only to images checked for this comparison.

@@ -1,7 +1,7 @@
 TESTING READINGS OF THE VOYNICH MANUSCRIPT
 November 30, 2026, revised December 1, 2026
 
-Start with decipherment-study.pdf. The seven pages give the reasoning,
+Start with publications/pdf/decipherment-study.pdf. The seven pages give the reasoning,
 historical precedents, original folio comparisons and principal findings.
 Notes under historical/ give longer accounts with links to primary documents.
 
@@ -17,7 +17,7 @@ the row-matched controls and the larger standalone plant comparison plate.
 
 REPRODUCTION
 
-Both transliterations are in transcriptions/ and the facsimile is in facsimile/.
+Both transliterations are in inputs/transcriptions/ and the facsimile is in inputs/facsimile/.
 Run every experiment in this folder from the repository root with
 
     python scripts/reproduce.py all
@@ -33,6 +33,6 @@ The q experiment in nulls/ was extended on December 1, 2026. The dependence on
 the preceding word holds only between words written close together. It is
 absent across a drawing and across a line break, and it predicts q on quires
 held out of fitting. The ending result in paradigms/ stops at the line break
-in the same way. See boundaries/README.md and boundary-study.pdf.
+in the same way. See text-analysis/boundaries/README.md and publications/pdf/boundary-study.pdf.
 
 The full manuscript scan is held at Yale. https://collections.library.yale.edu/catalog/2002046

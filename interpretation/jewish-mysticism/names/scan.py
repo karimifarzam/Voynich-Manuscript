@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "text-analysis"))
 sys.path.insert(0, str(ROOT / "interpretation/sefer-ha-razim/text"))
 from boundaries import ivtff
 from bands import layout

@@ -12,7 +12,7 @@ Across the five faces where both favoured and avoided gaps survived review, the 
 
 ## What was measured
 
-The pinned [design](../../research/protocols/ink.md) precedes the class comparison. Starting at f103r, the pilot takes six consecutive faces, f103r/v, f104r/v and f105r/v. IT paragraph types P0 and P1 supply clean, ordinary-space neighbours with consecutive matching word inventory records. The two avoided types occur only 327 times among *all* eligible items across the manuscript (235 r → q and 92 y → a). An exactly balanced three-way study using them could contain at most 981 items. Separate local balance can reduce that ceiling further. The sample uses hash order within each page and class, capped at the size of the smallest class on that page. [Eligible counts](eligible.csv)
+The pinned [design](../../../research/protocols/ink.md) precedes the class comparison. Starting at f103r, the pilot takes six consecutive faces, f103r/v, f104r/v and f105r/v. IT paragraph types P0 and P1 supply clean, ordinary-space neighbours with consecutive matching word inventory records. The two avoided types occur only 327 times among *all* eligible items across the manuscript (235 r → q and 92 y → a). An exactly balanced three-way study using them could contain at most 981 items. Separate local balance can reduce that ceiling further. The sample uses hash order within each page and class, capped at the size of the smallest class on that page. [Eligible counts](eligible.csv)
 
 Four points per face were identified by inspecting the raster at the first and last transcribed paragraph lines, marking the horizontal endpoints of the first and last words and the approximate vertical writing body. No measured gap, class or word spelling was displayed to place these landmarks. A least-squares affine transform maps the corresponding inventory landmarks to native scan coordinates. The estimated midpoint of two box edges only locates a small search window. The gap measurement uses raster intensity. **Registration still depends on the boxes for the estimated word ordinal and starting position.** It is independent of their recorded numeric spacing only in the measurement of the final endpoints. [Calibration landmarks](registration.csv)
 
@@ -33,16 +33,16 @@ To check indexing away from the calibration rows, two interior line strips per f
 From the checkout root, replay the archived blinded decisions and measured pixels offline using Python's standard library.
 
 ```sh
-python boundaries/ink/score.py --output /tmp/voy-ink-score
-diff -u boundaries/ink/summary.csv /tmp/voy-ink-score/summary.csv
-diff -u boundaries/ink/registration-checks.csv /tmp/voy-ink-score/registration-checks.csv
+python text-analysis/boundaries/ink/score.py --output /tmp/voy-ink-score
+diff -u text-analysis/boundaries/ink/summary.csv /tmp/voy-ink-score/summary.csv
+diff -u text-analysis/boundaries/ink/registration-checks.csv /tmp/voy-ink-score/registration-checks.csv
 ```
 
 To independently reconstruct pixel widths, candidate sampling and visual inspection sheets from the tracked scan, run the following. The tested environment used Python 3.12, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0 and PyMuPDF 1.26.6. The full six-face pass took about 12 seconds. The program checks the SHA-256 digests of the scan, word inventory and IT input. The score replay preserves the archived visual annotations. A new reader can rerate the optional cropped sheets independently.
 
 ```sh
-python boundaries/ink/rebuild.py --output /tmp/voy-ink-raster --sheets /tmp/voy-ink-plates
-diff -u boundaries/ink/measurements.csv /tmp/voy-ink-raster/measurements.csv
-diff -u boundaries/ink/eligible.csv /tmp/voy-ink-raster/eligible.csv
-python boundaries/ink/score.py --input /tmp/voy-ink-raster --output /tmp/voy-ink-raster
+python text-analysis/boundaries/ink/rebuild.py --output /tmp/voy-ink-raster --sheets /tmp/voy-ink-plates
+diff -u text-analysis/boundaries/ink/measurements.csv /tmp/voy-ink-raster/measurements.csv
+diff -u text-analysis/boundaries/ink/eligible.csv /tmp/voy-ink-raster/eligible.csv
+python text-analysis/boundaries/ink/score.py --input /tmp/voy-ink-raster --output /tmp/voy-ink-raster
 ```

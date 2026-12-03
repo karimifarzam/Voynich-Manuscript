@@ -64,7 +64,7 @@ def render(output):
     label((770, 144), "Voynich manuscript, Rosettes foldout", 28, "DejaVuSans-Bold")
     label((770, 189), "Beinecke MS 408, six panels opened together", 19)
 
-    pdf_path = HERE.parents[2] / "facsimile" / "Voynich_Manuscript.pdf"
+    pdf_path = HERE.parents[2] / "inputs/facsimile" / "Voynich_Manuscript.pdf"
     with pymupdf.open(pdf_path) as doc:
         leaf = doc[157]
         original = doc.extract_image(leaf.get_images()[0][0])["image"]

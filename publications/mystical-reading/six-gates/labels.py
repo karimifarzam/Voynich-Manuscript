@@ -5,7 +5,7 @@ the name or names it was given. Single signs are listed but not reported, since
 on list pages they stand for numbers, directions or initials whose sense
 depends on the list.
 
-    python mystical-reading/six-gates/labels.py          # add --list to show those spellings
+    python publications/mystical-reading/six-gates/labels.py          # add --list to show those spellings
 """
 import csv
 import json

@@ -4,7 +4,7 @@ The artist drew ten upper-and-lower pairs of inscriptions under a blue canopy be
 
 ![Facsimile detail showing ten pairs of short inscriptions above and beside the figures, columns numbered left to right.](f75v-columns.jpg)
 
-The numbers above the photograph identify columns of **writing**. A reader can group each upper and lower inscription even where the drawn figure is offset to the side. The geometry alone does not establish whether either inscription names a person, describes a state, or labels a part of the surrounding structure. The annotations in both editions put the twenty figure-associated loci in precisely these positions. [IT transcription](../../../transcriptions/IT2a-n.txt) · [ZL transcription and layout notes](../../../transcriptions/ZL3b-n.txt) · [Indexed table of all twenty loci](columns.csv)
+The numbers above the photograph identify columns of **writing**. A reader can group each upper and lower inscription even where the drawn figure is offset to the side. The geometry alone does not establish whether either inscription names a person, describes a state, or labels a part of the surrounding structure. The annotations in both editions put the twenty figure-associated loci in precisely these positions. [IT transcription](../../../inputs/transcriptions/IT2a-n.txt) · [ZL transcription and layout notes](../../../inputs/transcriptions/ZL3b-n.txt) · [Indexed table of all twenty loci](columns.csv)
 
 ## The two candidate names
 
@@ -27,6 +27,6 @@ Ten drawn columns provide at most ten pairs, and the two editions transcribe the
 
 ## Reproduce
 
-Run `python interpretation/feminine/test/columns.py --output /tmp/voy-feminine` from the repository root with Python 3.10 or later. It verifies the bundled sources against the repository’s pinned checksums, checks a positive substitution and counterexamples, and writes `columns.csv`, `cross-pairs.csv` and `summary.csv`. The assignment distributions use exact integer scores. [Analysis script](columns.py) · [Shared reader and source checksums](../../../boundaries/ivtff.py)
+Run `python interpretation/feminine/test/columns.py --output /tmp/voy-feminine` from the repository root with Python 3.10 or later. It verifies the bundled sources against the repository’s pinned checksums, checks a positive substitution and counterexamples, and writes `columns.csv`, `cross-pairs.csv` and `summary.csv`. The assignment distributions use exact integer scores. [Analysis script](columns.py) · [Shared reader and source checksums](../../../text-analysis/boundaries/ivtff.py)
 
 Run `python interpretation/feminine/test/plate.py --output /tmp/voy-feminine` to regenerate the photograph with its numbered guide. It uses the included archive facsimile PDF, Poppler’s `pdftoppm`, Pillow and DejaVu Sans. The detail comes from PDF page 136, corresponding to Beinecke MS 408, f75v. [Plate script](plate.py) · [Original facsimile, scan 136](https://dn721207.ca.archive.org/0/items/TheVoynichManuscript/Voynich_Manuscript.pdf#page=136)

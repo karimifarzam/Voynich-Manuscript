@@ -65,7 +65,7 @@ def main():
     args = p.parse_args()
     if not 1 <= args.jobs <= 3:
         p.error("--jobs must be 1, 2 or 3")
-    published = HERE.parents[1]/"inputs"/"voynichizer"/"testo_di_prova.txt"
+    published = HERE.parents[2]/"inputs"/"voynichizer"/"testo_di_prova.txt"
     raw = published.read_bytes()
     if digest(raw) != PLAINTEXT_SHA:
         raise ValueError("Unexpected published plaintext")

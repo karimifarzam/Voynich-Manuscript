@@ -10,7 +10,7 @@ A sourced summary of what is known about Beinecke MS 408 as of **1 December 2026
 | [04 Text statistics](knowledge-base/04-text-statistics.md) | Transliterations, counts, entropy, word structure, Currier's languages, line effects, labels |
 | [05 Word boundaries and models](knowledge-base/05-word-boundaries-and-models.md) | The link between neighbouring words, spaces, line breaks and drawings, generators and ciphers, the 2026 preprints |
 
-For the six-claim investigation, use the [project overview](../README.md). The [original source catalogue](../source-guide.csv) and [later folio comparisons](../interpretation/README.md) retain their own dates, methods and references.
+For the six-claim investigation, use the [project overview](../README.md). The [original source catalogue](source-guide.csv) and [later folio comparisons](../interpretation/README.md) retain their own dates, methods and references.
 
 ## Established
 
@@ -32,7 +32,7 @@ For the six-claim investigation, use the [project overview](../README.md). The [
 
 ## What changed in 2026
 
-Three preprints moved attention from words to the joints between them. The last glyph of a word predicts the first glyph of the next more strongly than in ordinary prose. In the manuscript editions, the aggregate association weakens sharply at line breaks and draws near the shuffle baseline across drawings. A published modern generator reproduces the broad line-break contrast; in its known-message example within-page shuffling erases the contrast while preserving the message. This repository tests these effects using page coordinates and direct stroke measurements. [Boundary study](../boundaries/README.md)
+Three preprints moved attention from words to the joints between them. The last glyph of a word predicts the first glyph of the next more strongly than in ordinary prose. In the manuscript editions, the aggregate association weakens sharply at line breaks and draws near the shuffle baseline across drawings. A published modern generator reproduces the broad line-break contrast; in its known-message example within-page shuffling erases the contrast while preserving the message. This repository tests these effects using page coordinates and direct stroke measurements. [Boundary study](../text-analysis/boundaries/README.md)
 
 ## Corrections to this repository's earlier survey
 
@@ -57,4 +57,4 @@ The fact-checks at the end of each section found no fabricated source. They foun
 
 ## Missing from the earlier source list
 
-Caniatti and Claude (October 2026), Schwartz (October 2026), Smith and Ponzi (2019), Steckley and Steckley (2024), Amador García (September 2026), Lindemann and Bowern's entropy survey (2020), Zattera's slot grammar (2022) and the McCrone ink report (2009). They are now in the [source catalogue](../source-guide.csv).
+Caniatti and Claude (October 2026), Schwartz (October 2026), Smith and Ponzi (2019), Steckley and Steckley (2024), Amador García (September 2026), Lindemann and Bowern's entropy survey (2020), Zattera's slot grammar (2022) and the McCrone ink report (2009). They are now in the [source catalogue](source-guide.csv).

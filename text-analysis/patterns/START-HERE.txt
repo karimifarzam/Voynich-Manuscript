@@ -1,6 +1,6 @@
 PAIRED READINGS OF THE VOYNICH MANUSCRIPT
 
-Read paired-readings.pdf in the top folder. Its eight sections use all 227
+Read publications/pdf/paired-readings.pdf. Its eight sections use all 227
 transcribed panels for the global phrase search and explicitly selected pages
 for close comparisons. Four further pages illustrate the roots and the pools.
 historical-comparanda.csv lists 15 documentary and research records for the
@@ -20,7 +20,7 @@ Browse the patterns subfolders for the supporting tables and scripts.
 Each subfolder contains its methods. Run every comparison from the repository
 root with "python scripts/reproduce.py all", or one at a time with the names
 plant-pairs, plant-repeats, phrases, pools, entries, labels, zodiac, signs and
-latin. Both EVA editions are in transcriptions/. research/REPRODUCING.md gives
+latin. Both EVA editions are in inputs/transcriptions/. research/REPRODUCING.md gives
 the details. The linked scan and Yale inventory use different page-numbering
 conventions. Folio references specify the leaf/panel and the dot suffix
 specifies an IVTFF text locus.

@@ -37,17 +37,17 @@ On f78v, IT joins the disputed site. On f81v, IT splits it. The first comparison
 Numerical replay uses Python 3.10 or newer with the standard library. It reads the repository’s pinned transcriptions, the reader survey, the earlier 47-site crosswalk and the frozen endpoint and pitch tables. It writes five CSVs: `historical-matches.csv`, `historical-summary.csv`, `fresh-sites.csv`, `fresh-matches.csv` and `checks.csv`.
 
 ```sh
-python lexicon/spacing/analyze.py --output /tmp/spacing-replay
+python text-analysis/lexicon/spacing/analyze.py --output /tmp/spacing-replay
 ```
 
 For optional image audit, fetch the 28 original unannotated JPEGs at the pinned source commit and verify each against its SHA-256. Rebuilding the image sheets and local scales then runs offline with Pillow, NumPy and SciPy. Inspect the original unmarked c54 and c55 photographs for registration. The index gives native image coordinates and exact zero-based transcript indices are in `fresh-sites.csv`. Each anonymous 0–100 ruler spans the 281-pixel image displayed between x=20 and x=300. A recorded endpoint unit is (native crop width − 1)/100 clip pixels. The mean ink-flank span minus one clip pixel estimates blank columns. Local row pitch is half the distance between the neighbouring projection peaks above and below, passing the symmetry and strength checks implemented in `tiles.py`. The human survey pixel unit comes from a different rendering. [Image checksums and crop origins](image-index.csv) · [Supplementary image coordinates](extra-index.csv)
 
 ```sh
-python lexicon/spacing/fetch.py --output /tmp/spacing-input/clips.zip
-python lexicon/spacing/tiles.py --images /tmp/spacing-input/clips.zip --output /tmp/spacing-tiles
-python lexicon/spacing/tiles.py --images /tmp/spacing-input/clips.zip --output /tmp/spacing-extra --extras
-cmp /tmp/spacing-tiles/image-index.csv lexicon/spacing/image-index.csv
-cmp /tmp/spacing-extra/image-index.csv lexicon/spacing/extra-index.csv
+python text-analysis/lexicon/spacing/fetch.py --output /tmp/spacing-input/clips.zip
+python text-analysis/lexicon/spacing/tiles.py --images /tmp/spacing-input/clips.zip --output /tmp/spacing-tiles
+python text-analysis/lexicon/spacing/tiles.py --images /tmp/spacing-input/clips.zip --output /tmp/spacing-extra --extras
+cmp /tmp/spacing-tiles/image-index.csv text-analysis/lexicon/spacing/image-index.csv
+cmp /tmp/spacing-extra/image-index.csv text-analysis/lexicon/spacing/extra-index.csv
 ```
 
-Koen Gheuens (Voynich Talk) published the item data and methods under CC BY 4.0 in the results directory of commit `895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf`. He identifies the source images as details of Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University. The survey clip JPEGs sit separately in `docs/clips/`. This study’s distribution contains endpoint numbers, crop instructions and checksums; the optional fetch obtains the original photographs directly from the pinned host. [Dataset attribution and license](../../inputs/reader-spaces/NOTICE.md) · [Pinned photographs](https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/docs/clips) · [Yale manuscript record](https://collections.library.yale.edu/catalog/2002046)
+Koen Gheuens (Voynich Talk) published the item data and methods under CC BY 4.0 in the results directory of commit `895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf`. He identifies the source images as details of Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University. The survey clip JPEGs sit separately in `docs/clips/`. This study’s distribution contains endpoint numbers, crop instructions and checksums; the optional fetch obtains the original photographs directly from the pinned host. [Dataset attribution and license](../../../inputs/reader-spaces/NOTICE.md) · [Pinned photographs](https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/docs/clips) · [Yale manuscript record](https://collections.library.yale.edu/catalog/2002046)

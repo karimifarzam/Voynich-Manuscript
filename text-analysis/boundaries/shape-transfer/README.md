@@ -13,7 +13,7 @@ Half the physical quires supplied training text. Each comparison in the remainin
 
 ![The first line of f1r. Both shory and sholdy begin with sh. The first junction has a 9-pixel rectangle gap, the second 6 pixels. The separate-sign model predicts the difference almost exactly.](f1r-example.png)
 
-The baseline estimated additive contributions for the left ending, right opening, position on the line, word lengths and dimensions of the two editorial rectangles. Subtracting each even-quire line's mean in training removes its common spacing level. An extra term estimated how the particular combination departed from this baseline. Its fit uses 90 combinations in IT and 79 in ZL; each appeared at least ten times in the training lines. Both predictions for an odd-quire line compare its later junction with its earlier one. Neither prediction saw the two observed widths. [Design, controls and selection rules](../../research/protocols/shape-transfer.md) · [Training and test coverage](shape-support.csv)
+The baseline estimated additive contributions for the left ending, right opening, position on the line, word lengths and dimensions of the two editorial rectangles. Subtracting each even-quire line's mean in training removes its common spacing level. An extra term estimated how the particular combination departed from this baseline. Its fit uses 90 combinations in IT and 79 in ZL; each appeared at least ten times in the training lines. Both predictions for an odd-quire line compare its later junction with its earlier one. Neither prediction saw the two observed widths. [Design, controls and selection rules](../../../research/protocols/shape-transfer.md) · [Training and test coverage](shape-support.csv)
 
 Quire 13 contributed 730 IT and 656 ZL lines, and gained 1.105 and 0.764 px² respectively. Averaging the eight other quires' lines gives a gain of 0.111 and 0.180 px². Quires 1 and 19 lost accuracy in both editions. Whole-quire two-sided sign-exchange probabilities for the primary estimate were 0.285 and 0.164. The editions overlap in both manuscript and rectangle inventory. [Each quire and matching stratum](shape-effects.csv)
 
@@ -23,13 +23,13 @@ In all 199 controls per edition we shuffled the unexplained training gaps within
 
 One simulated additive-only manuscript per edition yielded −0.029 and −0.068 px². Adding a fixed +3 or −3 px offset for each known combination to the same synthetic noise gave gains of +12.384 and +12.866 px², recovering the planted pattern in all nine quires in both editions. The historical effect is much smaller. [Synthetic checks](shape-effects.csv)
 
-EVA identifies conventional sign classes. The rectangles cover whole words on a three-pixel grid and may absorb optical or transcription effects. Positions on one line share a local setting, but individual stroke contours, local pitch and overlap still vary. This experiment cannot determine what the words mean or whether the manuscript's writer intentionally marked these combinations. [Word-rectangle source and units](../../inputs/geometry/NOTICE.md)
+EVA identifies conventional sign classes. The rectangles cover whole words on a three-pixel grid and may absorb optical or transcription effects. Positions on one line share a local setting, but individual stroke contours, local pitch and overlap still vary. This experiment cannot determine what the words mean or whether the manuscript's writer intentionally marked these combinations. [Word-rectangle source and units](../../../inputs/geometry/NOTICE.md)
 
 ## Reproduction
 
 From the repository root run the two commands below. The model uses the repository's Python and NumPy dependencies. Rendering the optional guide uses the publication dependencies and DejaVu Sans fonts.
 
 ```sh
-python boundaries/shape-transfer/compare.py --inputs transcriptions --output build/shape-transfer
-python boundaries/shape-transfer/illustrate.py --tables build/shape-transfer --output build/shape-transfer/f1r-example.png
+python text-analysis/boundaries/shape-transfer/compare.py --inputs transcriptions --output build/shape-transfer
+python text-analysis/boundaries/shape-transfer/illustrate.py --tables build/shape-transfer --output build/shape-transfer/f1r-example.png
 ```

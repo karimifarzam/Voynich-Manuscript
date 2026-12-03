@@ -12,7 +12,7 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "text-analysis"))
 from boundaries import ivtff
 
 # Genesis 1:1–3, consonants, ending at the third occurrence of Elohim.
@@ -21,7 +21,7 @@ MARKER = "אלהים"
 
 
 def polar_rows():
-    with Image.open(ROOT / "interpretation/wheels/rosettes-map.jpg") as img:
+    with Image.open(ROOT / "folios/wheels/rosettes-map.jpg") as img:
         assert img.size == (900, 826)
         for name, centre in (("R4", (499, 147)), ("R6", (480, 671))):
             for radius in (28, 29, 30, 31):

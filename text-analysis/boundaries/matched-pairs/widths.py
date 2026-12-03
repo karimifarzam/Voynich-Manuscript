@@ -6,7 +6,7 @@ IT-based reading, so only disputes that IT writes as a space can be measured her
 A separate check uses the ink gaps that Koen Gheuens measured on one fixed pair, r–a.
 
 Run from the repository root:
-    python boundaries/matched-pairs/widths.py --output build/matched-pairs
+    python text-analysis/boundaries/matched-pairs/widths.py --output build/matched-pairs
 """
 import argparse
 import csv

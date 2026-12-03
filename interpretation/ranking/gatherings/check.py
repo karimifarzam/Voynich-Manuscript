@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 HERE = Path(__file__).resolve().parent
-PANELS = HERE.parents[2] / 'interpretation' / 'reader' / 'panels.csv'
+PANELS = HERE.parents[2] / 'folios' / 'reader' / 'panels.csv'
 
 
 def leaf_joins():

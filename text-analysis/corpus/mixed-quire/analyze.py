@@ -9,8 +9,8 @@ from itertools import combinations
 from math import comb
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "boundaries"))
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "text-analysis/boundaries"))
 import ivtff  # noqa: E402 (sibling repository reader)
 
 HERE = Path(__file__).resolve().parent
@@ -27,7 +27,7 @@ def write_table(out, name, rows):
 
 def image_records():
     records = defaultdict(list)
-    with (ROOT / "scan-register.csv").open() as source:
+    with (ROOT / "inputs/facsimile/scan-register.csv").open() as source:
         for row in csv.DictReader(source):
             for folio in row["folio_or_panels"].split(" / "):
                 if row["yale_image_record"] not in records[folio]:

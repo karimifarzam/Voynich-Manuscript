@@ -176,7 +176,7 @@ Compiled 2026-12-01. Each bullet ends with the URL retrieved for it and a verbat
 - A blog quotes the 2016 chapter as counting "11 foldouts" (catalogue: 10); not checked against the book.
 - Forum thread on the July paper has an author replying "No, the book was bound once according to the conservator at Yale" (https://www.voynich.ninja/thread-5896.html); poster name not captured.
 
-## 9. Fact-check of existing survey (voynich-study.pdf as of 30 November 2026)
+## 9. Fact-check of existing survey (publications/pdf/voynich-study.pdf as of 30 November 2026)
 
 No outright factual error found on these topics. Confirmed as stated: leaf size, 102 of 116 leaves, the list of gaps, quires 16 and 18 lost; samples from ff8/26/47/68 and 1404–1438 at 95.4%; calfskin; parchment-not-writing caveat; May and July 2026 papers; Guardian 6 October; Rodríguez Morales 27 October; Malta 9 December; ten multispectral pages imaged 2014, released 2024; three f1r columns attributed to Marci; "mars" on Pisces; Pelling's January 2026 f17r reading.
 

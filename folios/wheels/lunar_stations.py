@@ -30,8 +30,8 @@ def main():
     parser.add_argument('--output',type=Path,default=HERE/'lunar-stations.csv')
     args = parser.parse_args()
     assert len(set(NAMES)) == 28
-    zl = spokes(args.root/'transcriptions/ZL3b-n.txt')
-    it = spokes(args.root/'transcriptions/IT2a-n.txt')
+    zl = spokes(args.root/'inputs/transcriptions/ZL3b-n.txt')
+    it = spokes(args.root/'inputs/transcriptions/IT2a-n.txt')
     with args.output.open('w', newline='') as stream:
         writer = csv.writer(stream,lineterminator='\n')
         writer.writerow(('slot','locus','ZL','Takahashi','Oxford_standard_name_if_ascending_fixed_origin'))

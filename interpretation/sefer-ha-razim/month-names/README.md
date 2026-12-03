@@ -6,7 +6,7 @@
 
 In the fifth heaven twelve enthroned rulers face the four directions in groups of three. Each governs a month. Their list runs from Nisan to Adar. Morgan’s Hebrew appendix, printed as a continuous sequence, confirms the row-by-row order of his English edition’s three-by-four table. The spellings are an edited source. Individual manuscripts can differ. [Morgan, pp. 73–74](https://dn710109.ca.archive.org/0/items/solomonic-cycle-magic/Sepher%20ha-Razim.pdf#page=83) · [Hebrew appendix, p. 90](https://dn710109.ca.archive.org/0/items/solomonic-cycle-magic/Sepher%20ha-Razim.pdf#page=100) · [Twelve spellings](names.csv)
 
-Folio 67r2 has twelve divisions, each with a small face-like emblem, a few lines of text and a heading in red. We chose the series of twelve shorter *inner* captions, f67r2.52–63, classified as Ls in both transcriptions. The red headings are a separate series. IVTFF’s label classification gives a reproducible address. It supplies no identification of the things labelled. [Folio description](https://www.voynich.nu/q09/index.html#f67r2) · [ZL transcription](../../../transcriptions/ZL3b-n.txt) · [IT transcription](../../../transcriptions/IT2a-n.txt)
+Folio 67r2 has twelve divisions, each with a small face-like emblem, a few lines of text and a heading in red. We chose the series of twelve shorter *inner* captions, f67r2.52–63, classified as Ls in both transcriptions. The red headings are a separate series. IVTFF’s label classification gives a reproducible address. It supplies no identification of the things labelled. [Folio description](https://www.voynich.nu/q09/index.html#f67r2) · [ZL transcription](../../../inputs/transcriptions/ZL3b-n.txt) · [IT transcription](../../../inputs/transcriptions/IT2a-n.txt)
 
 ## What the result excludes
 

@@ -1,5 +1,5 @@
 """Compare aligned spellings across neighbouring lines. Run from the repository root:
-python boundaries/vertical.py --output build/vertical
+python text-analysis/boundaries/vertical.py --output build/vertical
 """
 import argparse
 from collections import Counter, defaultdict

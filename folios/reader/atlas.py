@@ -24,15 +24,15 @@ from reportlab.platypus import Paragraph
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT / "boundaries"))
+sys.path.insert(0, str(ROOT / "text-analysis/boundaries"))
 import ivtff
 
 W, H = landscape(A4)
 MARGIN, MID, RIGHT = 35, 377, W - 35
 IMAGE_TOP, IMAGE_FLOOR, TEXT_FLOOR = H - 67, 70, 53
 DARK, GREEN, MUTED, RULE = "#232c2a", "#245c54", "#4d605c", "#b9c7c2"
-PAPER = ROOT / "facsimile" / "Voynich_Manuscript.pdf"
-ART = ROOT / "publication" / "art"
+PAPER = ROOT / "inputs/facsimile" / "Voynich_Manuscript.pdf"
+ART = ROOT / "publications/source" / "art"
 BASE_URL = "https://dn721207.ca.archive.org/0/items/TheVoynichManuscript/Voynich_Manuscript.pdf"
 YALE = "https://collections.library.yale.edu/catalog/2002046"
 F101V_LEFT = YALE + "?child_oid=1006250"

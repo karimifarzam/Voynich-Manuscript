@@ -5,7 +5,7 @@ following token for five kinds of boundary: a doubtful space, a clear space, a d
 that interrupts the line, a line break inside a paragraph, and a paragraph break.
 
 Run from the repository root:
-    python boundaries/junction.py --output build/junction
+    python text-analysis/boundaries/junction.py --output build/junction
 Add --inputs DIRECTORY for other copies of ZL3b-n.txt and IT2a-n.txt (hashes are checked).
 """
 import argparse
@@ -18,7 +18,7 @@ import ivtff
 from common import (CLASSES, SEED, Counter, adjacent, coupling, defaultdict, edge_rows,
                     excess_interval, fmt, language_filter, rate_contrast, write_csv)
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 LATIN = ROOT / "inputs" / "latin" / "sections.jsonl"
 
 

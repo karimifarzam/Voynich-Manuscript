@@ -1,7 +1,7 @@
 """Discover graphic ending families in separate quires; test line use on novel stems.
 Run: python ending_test.py --output results [--inputs directory]
-Requires Python 3.10+ and the supplied corpus/analyze.py and
-patterns/phrases/repeated_passages.py (verified IVTFF and parsing rules).
+Requires Python 3.10+ and the supplied text-analysis/corpus/analyze.py and
+text-analysis/patterns/phrases/repeated_passages.py (verified IVTFF and parsing rules).
 """
 import argparse
 import hashlib
@@ -15,8 +15,8 @@ from dataclasses import dataclass, replace
 from functools import lru_cache
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "patterns" / "phrases"))
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "text-analysis/patterns" / "phrases"))
 from repeated_passages import BARRIER, SOURCES, read_loci, read_source, write_csv
 
 

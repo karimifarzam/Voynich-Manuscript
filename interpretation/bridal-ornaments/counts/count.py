@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "text-analysis"))
 from boundaries import ivtff
 
 
@@ -27,7 +27,7 @@ def write(path, rows):
 
 def run(out):
     out.mkdir(parents=True, exist_ok=True)
-    figures = read(ROOT / "interpretation/baths-text/dimperio/figure-13.csv")
+    figures = read(ROOT / "folios/baths-text/dimperio/figure-13.csv")
     figure_by_face = {r["folio"]: r for r in figures}
     source_faces = {
         r["folio"]

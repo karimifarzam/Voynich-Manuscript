@@ -2,11 +2,11 @@
 
 Compiled 2026-12-01. Scope: the classic, replicated observations any theory must explain. The 2019–2026 work on word-boundary coupling, self-citation, Naibbe and the 2026 preprints by Rozanova & Temerev, Schwartz, Zhang & Sheng and Kinnison is only mentioned in passing (covered elsewhere).
 
-**Conventions.** Every bullet carries the URL that was actually retrieved, a verbatim quote (<30 words; table rows are quoted as retrieved) and an evidence grade: [peer-reviewed], [institutional], [proceedings], [preprint], [specialist blog] (this grade also covers specialist research sites such as voynich.nu, Stolfi's pages and list archives). Glyphs are in EVA. Caveat on fetching: voynich.nu pages render glyphs as font images, which the fetch tool dropped; where a quote would contain a stripped glyph, the glyph identity is taken from a second source and said so. Bowern & Lindemann 2021 (DOI 10.1146/annurev-linguistics-011619-030613) was read in the full-text copy at info-quest.org. Bullets tagged **[own computation]** are cross-checks I ran on the repo's own files (`transcriptions/ZL3b-n.txt`, `IT2a-n.txt`) with [cross-checks.py](cross-checks.py); they are not literature claims.
+**Conventions.** Every bullet carries the URL that was actually retrieved, a verbatim quote (<30 words; table rows are quoted as retrieved) and an evidence grade: [peer-reviewed], [institutional], [proceedings], [preprint], [specialist blog] (this grade also covers specialist research sites such as voynich.nu, Stolfi's pages and list archives). Glyphs are in EVA. Caveat on fetching: voynich.nu pages render glyphs as font images, which the fetch tool dropped; where a quote would contain a stripped glyph, the glyph identity is taken from a second source and said so. Bowern & Lindemann 2021 (DOI 10.1146/annurev-linguistics-011619-030613) was read in the full-text copy at info-quest.org. Bullets tagged **[own computation]** are cross-checks I ran on the repo's own files (`inputs/transcriptions/ZL3b-n.txt`, `IT2a-n.txt`) with [cross-checks.py](cross-checks.py); they are not literature claims.
 
 ---
 
-**Which word count is used in this project?** The historical cross-check below accepts a first editorial reading and flattens ligatures when the resulting spelling contains only letters. With doubtful spaces split it gives 38,622 ZL tokens and 5,521 singleton spellings. The stricter concordance excludes any token flagged as an alternative, ligature, special sign or unreadable. On the same split that gives 37,608 tokens and 5,056 singleton spellings. The label census on the front page uses this second convention so that its numerator and denominator come from the same selection. [Parser and definitions](../../lexicon/INDEX.md) · [Label census](../../corpus/label-census.csv)
+**Which word count is used in this project?** The historical cross-check below accepts a first editorial reading and flattens ligatures when the resulting spelling contains only letters. With doubtful spaces split it gives 38,622 ZL tokens and 5,521 singleton spellings. The stricter concordance excludes any token flagged as an alternative, ligature, special sign or unreadable. On the same split that gives 37,608 tokens and 5,056 singleton spellings. The label census on the front page uses this second convention so that its numerator and denominator come from the same selection. [Parser and definitions](../../text-analysis/lexicon/INDEX.md) · [Label census](../../text-analysis/corpus/label-census.csv)
 
 ## 1. Transcription systems and alphabets
 
@@ -197,7 +197,7 @@ Compiled 2026-12-01. Scope: the classic, replicated observations any theory must
 
 ## Fact-check of existing survey
 
-Checked: the survey (voynich-study.pdf as of 30 November 2026), mainly its pages 4–6, plus the text-statistics claims on pages 1, 7 and 9–11. Page numbers are those printed in the survey's footers. No statement checked was flatly false; the problems are of precision, attribution and unstated conventions.
+Checked: the survey (publications/pdf/voynich-study.pdf as of 30 November 2026), mainly its pages 4–6, plus the text-statistics claims on pages 1, 7 and 9–11. Page numbers are those printed in the survey's footers. No statement checked was flatly false; the problems are of precision, attribution and unstated conventions.
 
 **Confirmed**
 - Tiltman's positional constraints; Currier's A/B and line-boundary findings (p. 4). Sources as in sections 5–7.

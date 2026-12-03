@@ -6,7 +6,7 @@ is cropped from the tracked facsimile; every chart reads its numbers from a tabl
 repository or computes them from the transcriptions.
 
 Run from the repository root:
-    python publication/visual_guide.py
+    python publications/source/visual_guide.py
 
 Set VOYNICH_CHROME to a Chrome or Chromium executable if one is not found automatically.
 """
@@ -34,7 +34,7 @@ IMG = OUT / 'img'
 VS = ROOT / 'research' / 'visual-sources'
 REPO = 'https://github.com/karimifarzam/Voynich-Manuscript/blob/main/'
 YALE = 'https://collections.library.yale.edu/catalog/2002046'
-sys.path.insert(0, str(ROOT / 'boundaries'))
+sys.path.insert(0, str(ROOT / 'text-analysis/boundaries'))
 import ivtff  # noqa: E402
 
 E = html.escape
@@ -111,7 +111,7 @@ class Pictures:
 # ---------------------------------------------------------------- data
 
 def register():
-    rows = read_csv('scan-register.csv')
+    rows = read_csv('inputs/facsimile/scan-register.csv')
     for r in rows:
         r['n'] = int(r['pdf_page'])
         r['kind'] = r['illustration_class'].split(';')[0].strip()
@@ -295,7 +295,7 @@ def hypothesis(g, pics, rows, counts_by):
       {links(('The hypothesis and its four evidence reviews', REPO + 'research/hypothesis/README.md'), ('Plants, stars and women in the sources', REPO + 'interpretation/sukkot/README.md'))}'''))
 
     # Six lines of evidence -------------------------------------------------
-    census = {(r['edition'], r['doubtful_spaces'], r['subset']): r for r in read_csv('corpus/label-census.csv')}
+    census = {(r['edition'], r['doubtful_spaces'], r['subset']): r for r in read_csv('text-analysis/corpus/label-census.csv')}
     al, lab, herb = (census['ZL', 'split', k] for k in ('all', 'labels', 'herbal_paragraphs'))
     once_all = int(al['singletons_in_subset']) / int(al['distinct_types'])
     once_lab = int(lab['singletons_in_subset']) / int(lab['distinct_types'])
@@ -394,7 +394,7 @@ def hypothesis(g, pics, rows, counts_by):
         </div>
       </div>
       {stands(f'The rarity is measured, and it is what a book of names would produce. But labels hold only {int(lab["clean_tokens"]) / int(al["clean_tokens"]):.0%} of the words, so they cannot explain the unread paragraphs. And a word written once cannot confirm any proposed plant name.')}
-      {links(('The label census, both transcriptions', REPO + 'research/hypothesis/hebrew-and-labels.md'), ('Counts', REPO + 'corpus/label-census.csv'))}'''))
+      {links(('The label census, both transcriptions', REPO + 'research/hypothesis/hebrew-and-labels.md'), ('Counts', REPO + 'text-analysis/corpus/label-census.csv'))}'''))
 
     # 4 Zodiac --------------------------------------------------------------
     tiles = ''
@@ -484,7 +484,7 @@ def hypothesis(g, pics, rows, counts_by):
         </div>
       </div>
       {stands(f'{spell(with_channel).capitalize()} of the five two-pool pages show the single channel. But the law concerns the water, with nobody in the pools. Ritual baths built at the time were single pools entered alone, and ordinary bathhouses had adjoining pools too.')}
-      {links(('Mishnah Mikvaot 6:8', 'https://www.sefaria.org/Mishnah_Mikvaot.6.8'), ('The five pages, one by one', REPO + 'research/visual-sources/hypothesis/two-pools.csv'), ('Pools, immersion and the 1437 text', REPO + 'reports/Voynich%20Jewish%20handbook%20new%20evidence.md'))}'''))
+      {links(('Mishnah Mikvaot 6:8', 'https://www.sefaria.org/Mishnah_Mikvaot.6.8'), ('The five pages, one by one', REPO + 'research/visual-sources/hypothesis/two-pools.csv'), ('Pools, immersion and the 1437 text', REPO + 'research/reports/jewish-handbook-new-evidence.md'))}'''))
 
     # The story, as the Zohar tells it --------------------------------------
     scenes = [('The vigil', 'On the night the Bride is joined to her Husband, Rabbi Shimon and his companions stay awake and study.', 'Zohar 1:8a'),
@@ -554,7 +554,7 @@ def hypothesis(g, pics, rows, counts_by):
         </div>
       </div>
       {stands('This gives a mystical book a reason to hold a garden, and to keep it locked. It names no plant, and any plant can be read this way. Kabbalah’s own books carry diagrams, not plant portraits. Herbals with strange roots and invented plants were being made in northern Italy at this date, as books of remedies.')}
-      {links(('Mayse, Gardens of the Spirit', 'https://shc.stanford.edu/arcade/publications/dibur/unusual-gardens-towards-poetics-cultivated-earth/gardens-spirit-land-text'), ('Sources on plants in Kabbalah', REPO + 'research_notes/Voynich%20plants%20as%20a%20Kabbalistic%20garden/kabbalah_plants_and_sefirot.md'), ('What kind of plant the theology predicts', REPO + 'interpretation/sukkot/plant-growth.md'))}'''))
+      {links(('Mayse, Gardens of the Spirit', 'https://shc.stanford.edu/arcade/publications/dibur/unusual-gardens-towards-poetics-cultivated-earth/gardens-spirit-land-text'), ('Sources on plants in Kabbalah', REPO + 'research/notes/plants-as-kabbalistic-garden/kabbalah_plants_and_sefirot.md'), ('What kind of plant the theology predicts', REPO + 'interpretation/sukkot/plant-growth.md'))}'''))
 
     # The ten powers drawn as the usual tree, coloured by the plant each group is given.
     node = {'Keter': (150, 34), 'Hokhmah': (240, 86), 'Binah': (60, 86), 'Hesed': (240, 186), 'Gevurah': (60, 186),
@@ -599,7 +599,7 @@ def hypothesis(g, pics, rows, counts_by):
         </div>
       </div>
       {stands(f'Leads, not identifications. Most of the plants the texts name are trees. The manuscript draws {herbal["Herbal panels screened"]} plants, and they look like herbs. No botanist has proposed citron, palm or myrtle for any of them, and f30r has been read as bogbean. Jewish art shows the four species as a cut bundle with a fruit, and no page does.')}
-      {links(('All 129 herbal pages screened', REPO + 'interpretation/sukkot/herbal/README.md'), ('The four names tested', REPO + 'interpretation/sukkot/names/README.md'), ('Every named plant, with its source', REPO + 'research_notes/Voynich%20plants%20as%20a%20Kabbalistic%20garden/kabbalah_plants_and_sefirot.md'))}'''))
+      {links(('All 129 herbal pages screened', REPO + 'interpretation/sukkot/herbal/README.md'), ('The four names tested', REPO + 'interpretation/sukkot/names/README.md'), ('Every named plant, with its source', REPO + 'research/notes/plants-as-kabbalistic-garden/kabbalah_plants_and_sefirot.md'))}'''))
 
     # The tests -------------------------------------------------------------
     score = [('The zodiac is an ordered cycle of the signs', 'seen', None),
@@ -702,7 +702,7 @@ def build():
       <div class="map-label">All 209 images of the facsimile, cover to cover, coloured by what they show</div>
       <div class="map-strip">{strip}{ticks}</div>
       <div class="sec-grid">{section_cards}</div>
-      {links(('All 209 scans with folio names', REPO + 'scan-register.csv'), ('Illustrated folio atlas', REPO + 'folio-atlas.pdf'))}'''))
+      {links(('All 209 scans with folio names', REPO + 'inputs/facsimile/scan-register.csv'), ('Illustrated folio atlas', REPO + 'publications/pdf/folio-atlas.pdf'))}'''))
 
     # 5 History -------------------------------------------------------------
     events = [
@@ -758,7 +758,7 @@ def build():
          (pics.scan(14, (.22, .32, .84, .78), 'herbal-d2', 700), 'Star-shaped leaves, f6v'),
          (pics.scan(36, (.28, .7, .99, .96), 'herbal-d3', 700), 'A bristled root, f18v')],
         [(str(counts_by['herbal']), 'scans'), ('113', 'species, per Yale'), ('f1–f66', 'and f87–f96')],
-        [('Every herbal page in the atlas', REPO + 'folio-atlas.pdf')]))
+        [('Every herbal page in the atlas', REPO + 'publications/pdf/folio-atlas.pdf')]))
 
     out.append(section_page(
         'astro', 'astronomical', 'Suns, moons and stars',
@@ -769,18 +769,18 @@ def build():
          (pics.scan(123, (.66, .12, .99, .86), 'astro-d2', 700), 'A sun in a field of stars, f68r'),
          (pics.scan(125, (.15, .3, .9, .9), 'astro-d3', 700), 'A wheel of sectors, f69r')],
         [('f67–f69', 'folios'), ('0', 'recognisable constellations')],
-        [('Astronomical pages in the atlas', REPO + 'folio-atlas.pdf')], 'landscape'))
+        [('Astronomical pages in the atlas', REPO + 'publications/pdf/folio-atlas.pdf')], 'landscape'))
 
     out.append(section_page(
         'zodiac', 'zodiac', 'The zodiac wheels',
         'Ten signs, beginning with Pisces. Each sits in rings of about thirty small figures holding stars — perhaps one for each degree of the sign.',
         'Capricorn and Aquarius were probably lost with a missing leaf. A later hand wrote month names beside the centres — <i>mars, aberil, may</i> — in a dialect still disputed between northern French and Occitan.',
-        (pics.file(ROOT / 'publication/art/unfolded.jpg', None, 'zodiac-main', 2300), 'The zodiac foldout opened out: Taurus twice, Gemini and Cancer, f71v–f72r3. Yale image'),
-        [(pics.file(ROOT / 'publication/art/unfolded-detail.jpg', None, 'zodiac-d1', 700), 'Two crustaceans for Cancer, f72r3'),
+        (pics.file(ROOT / 'publications/source/art/unfolded.jpg', None, 'zodiac-main', 2300), 'The zodiac foldout opened out: Taurus twice, Gemini and Cancer, f71v–f72r3. Yale image'),
+        [(pics.file(ROOT / 'publications/source/art/unfolded-detail.jpg', None, 'zodiac-d1', 700), 'Two crustaceans for Cancer, f72r3'),
          (pics.file(VS / 'zodiac/voynich-sagittarius.jpg', None, 'zodiac-d2', 700), 'A crossbowman for Sagittarius, f73v'),
          (pics.file(VS / 'zodiac/voynich-gemini.jpg', None, 'zodiac-d3', 700), 'A clothed couple for Gemini, f72r2')],
         [('10', 'signs'), ('299', 'labels'), ('f70v2–f73v', 'folios')],
-        [('The zodiac foldout plate', REPO + 'foldout-supplement.pdf')], 'landscape'))
+        [('The zodiac foldout plate', REPO + 'publications/pdf/foldout-supplement.pdf')], 'landscape'))
 
     out.append(section_page(
         'baths', 'biological', 'Pools, pipes and figures',
@@ -791,7 +791,7 @@ def build():
          (pics.scan(141, (.02, .0, .76, .16), 'baths-d2', 800), 'Branching pipes, f78r'),
          (pics.scan(135, (.55, .6, .85, .84), 'baths-d3', 700), 'Figures in a pool, f75r')],
         [(str(counts_by['biological']), 'scans'), ('1', 'gathering, quire 13'), ('f75–f84', 'folios')],
-        [('The joined watercourse', REPO + 'paired-readings.pdf')]))
+        [('The joined watercourse', REPO + 'publications/pdf/paired-readings.pdf')]))
 
     out.append(section_page(
         'rosettes', 'cosmological', 'The Rosettes foldout',
@@ -802,7 +802,7 @@ def build():
          (pics.scan(158, (.39, .32, .71, .66), 'rosettes-d2', 800), 'The central rosette'),
          (pics.scan(158, (.43, .68, .69, .92), 'rosettes-d3', 700), 'Bottom centre')],
         [('9', 'rosettes'), ('≈ 45 cm', 'square'), ('f85–f86', 'folios')],
-        [('Rosettes in the atlas', REPO + 'folio-atlas.pdf')], 'square'))
+        [('Rosettes in the atlas', REPO + 'publications/pdf/folio-atlas.pdf')], 'square'))
 
     out.append(section_page(
         'pharma', 'pharmaceutical', 'Jars and plant parts',
@@ -813,7 +813,7 @@ def build():
          (pics.scan(176, (.38, .0, .98, .3), 'pharma-d2', 800), 'Labelled roots, f99v'),
          (pics.scan(182, (.18, .05, .44, .3), 'pharma-d3', 700), 'A banded jar, f102v')],
         [(str(counts_by['pharmaceutical']), 'scans'), ('234', 'labels'), ('f88–f102', 'folios')],
-        [('Paired captions and fragments', REPO + 'paired-readings.pdf')]))
+        [('Paired captions and fragments', REPO + 'publications/pdf/paired-readings.pdf')]))
 
     out.append(section_page(
         'stars', 'stars', 'Starred paragraphs',
@@ -824,7 +824,7 @@ def build():
          (pics.scan(115, (.05, .27, .37, .52), 'stars-d2', 800), 'Stars on f58r, amid the herbal'),
          (pics.scan(203, (.04, .04, .5, .16), 'stars-d3', 800), 'Dark initials, f115r')],
         [(str(counts_by['stars']), 'scans'), ('1', 'gathering, quire 20'), ('f103–f116', 'and f58')],
-        [('The starred pages in the atlas', REPO + 'folio-atlas.pdf')]))
+        [('The starred pages in the atlas', REPO + 'publications/pdf/folio-atlas.pdf')]))
 
     # 13 A line of writing --------------------------------------------------
     box = (70, 72, 960, 262)  # native pixels on scan 65, f33r
@@ -937,7 +937,7 @@ def build():
           <p class="small">No model yet reproduces the whole statistical profile.</p>
         </div>
       </div>
-      {links(('Every claim and its objection', REPO + 'research/knowledge-base/02-provenance-claims.md'), ('Decipherment study', REPO + 'decipherment-study.pdf'))}'''))
+      {links(('Every claim and its objection', REPO + 'research/knowledge-base/02-provenance-claims.md'), ('Decipherment study', REPO + 'publications/pdf/decipherment-study.pdf'))}'''))
 
     # 17 Readings put to the test -------------------------------------------
     tests = [
@@ -955,7 +955,7 @@ def build():
     out.append(g.add('tested', 'reading', 'Readings put to the test', f'''
       {head('Attempts at reading', 'Readings put to the test', 'This project turned four tempting ideas into predictions that could fail, then checked them against the page and against chance. All four failed.')}
       <div class="tests">{test_cards}</div>
-      {links(('Decipherment study', REPO + 'decipherment-study.pdf'), ('Paired readings', REPO + 'paired-readings.pdf'), ('Checks to run before proposing a reading', REPO + 'research/HANDOFF.md'))}'''))
+      {links(('Decipherment study', REPO + 'publications/pdf/decipherment-study.pdf'), ('Paired readings', REPO + 'publications/pdf/paired-readings.pdf'), ('Checks to run before proposing a reading', REPO + 'research/HANDOFF.md'))}'''))
 
     # 18 Dated parallels: plants and baths ----------------------------------
     def pair(a, b, a_cap, b_cap, title, text):
@@ -1003,7 +1003,7 @@ def build():
       {links(('Getty calendar', 'https://www.getty.edu/art/collection/object/105T1H'), ('St. Gallen, Cod. Sang. 827, p. 18', 'https://www.e-codices.ch/en/csg/0827/18'), ('Glyph sources and crops', REPO + 'research/visual-sources/script/README.md'))}'''))
 
     # 20 Where words meet ---------------------------------------------------
-    edges = {(r['edition'], r['boundary']): float(r['mi_excess']) for r in read_csv('boundaries/published-generator-edges.csv')}
+    edges = {(r['edition'], r['boundary']): float(r['mi_excess']) for r in read_csv('text-analysis/boundaries/published-generator-edges.csv')}
     groups = [('Zandbergen–Landini', 'ZL'), ('Takahashi', 'IT'), ('Modern imitation', 'Voynichizer v21 fixture')]
     bars = []
     for i, (label, key) in enumerate(groups):
@@ -1033,12 +1033,12 @@ def build():
           <p>The pattern can come from the way text is written down, with or without a message. It cannot by itself show what the manuscript says.</p>
         </div>
       </div>
-      {links(('Mechanism study', REPO + 'mechanism-study.pdf'), ('Line-break measurements', REPO + 'boundaries/published-generator-notes.md'))}'''))
+      {links(('Mechanism study', REPO + 'publications/pdf/mechanism-study.pdf'), ('Line-break measurements', REPO + 'text-analysis/boundaries/published-generator-notes.md'))}'''))
 
     # 21 Measuring the spaces -----------------------------------------------
-    ink = {r['group']: r for r in read_csv('boundaries/matched-pairs/ink-check.csv')}
-    test = {r['scope']: r for r in read_csv('boundaries/matched-pairs/rectangle-test.csv')}
-    stroke = {r['scope']: r for r in read_csv('boundaries/stroke-endpoints/coverage.csv')}
+    ink = {r['group']: r for r in read_csv('text-analysis/boundaries/matched-pairs/ink-check.csv')}
+    test = {r['scope']: r for r in read_csv('text-analysis/boundaries/matched-pairs/rectangle-test.csv')}
+    stroke = {r['scope']: r for r in read_csv('text-analysis/boundaries/stroke-endpoints/coverage.csv')}
     allm = test['all measurable']
     dots = []
     scale = lambda v: 150 + v / 46 * 390  # noqa: E731
@@ -1056,7 +1056,7 @@ def build():
     dots.append(f'<text x="{scale(20):.1f}" y="170" text-anchor="middle" class="tick">ink gap between r and a, scan pixels</text>')
     dot_chart = svg(560, 176, ''.join(dots))
     surv = round(float(allm['share_surviving_exact_match']) * 100)
-    face = {r['design']: r for r in read_csv('lexicon/spacing/historical-summary.csv')}['folio']
+    face = {r['design']: r for r in read_csv('text-analysis/lexicon/spacing/historical-summary.csv')}['folio']
     cmp = []
     for i, (label, mean, lo, hi, color) in enumerate([
             ('Any agreed space', allm['mean_shape_blind_difference'], allm['blind_low'], allm['blind_high'], '#c7c7cc'),
@@ -1092,7 +1092,7 @@ def build():
           <p class="small">The shapes of the neighbouring letters explain under a fifth of the difference. On the {spell(face['strata'])} pages where hand-measured ink allows the same test, the disputed gap was the narrower one in {spell(face['lower'])} of {spell(face['pairs'])} comparisons. None of this shows where the scribe meant a word to end.</p>
         </div>
       </div>
-      {links(('The matched-letter analysis', REPO + 'boundaries/matched-pairs/README.md'), ('Same-page ink comparison', REPO + 'lexicon/spacing/README.md'), ('Stroke measurements', REPO + 'boundaries/stroke-endpoints/README.md'), ('Gheuens’s survey data', 'https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/results'))}'''))
+      {links(('The matched-letter analysis', REPO + 'text-analysis/boundaries/matched-pairs/README.md'), ('Same-page ink comparison', REPO + 'text-analysis/lexicon/spacing/README.md'), ('Stroke measurements', REPO + 'text-analysis/boundaries/stroke-endpoints/README.md'), ('Gheuens’s survey data', 'https://github.com/voynichtalk/spaces/tree/895307e3c8d5fbb5ccb3fe18e0bfc1f73174afbf/results'))}'''))
 
     # The hypothesis chapter ------------------------------------------------
     out += hypothesis(g, pics, rows, counts_by)
@@ -1105,11 +1105,11 @@ def build():
               ('Before Prague?', 'No record places the book anywhere before the early seventeenth century.'),
               ('Which plants?', 'Few identifications command agreement.')]
     oq = ''.join(f'<div class="oq"><h4>{E(a)}</h4><p>{E(b)}</p></div>' for a, b in open_q)
-    explore = [('Illustrated folio atlas', 'Every scan, described', REPO + 'folio-atlas.pdf'),
-               ('Word atlas', 'Every word, located on its folio', REPO + 'lexicon/README.md'),
+    explore = [('Illustrated folio atlas', 'Every scan, described', REPO + 'publications/pdf/folio-atlas.pdf'),
+               ('Word atlas', 'Every word, located on its folio', REPO + 'text-analysis/lexicon/README.md'),
                ('Yale’s digital facsimile', 'The original photographs', YALE),
                ('Knowledge base', 'Nearly 600 sourced claims', REPO + 'research/KNOWLEDGE-BASE.md'),
-               ('Spacing study', 'Ink, readers and word order', REPO + 'spacing-study.pdf'),
+               ('Spacing study', 'Ink, readers and word order', REPO + 'publications/pdf/spacing-study.pdf'),
                ('Research handoff', 'The next experiments', REPO + 'research/VISUAL-GUIDE.md')]
     ex = ''.join(f'<a class="ex" href="{u}"><b>{E(a)}</b><span>{E(b)}</span></a>' for a, b, u in explore)
     out.append(g.add('open', '', 'What is still open', f'''
@@ -1118,7 +1118,7 @@ def build():
       <div class="colophon">Manuscript images: Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University, from the Internet Archive facsimile; the unfolded zodiac sheet and the details in the hypothesis chapter are Yale’s own photographs. Comparison images are credited beside them. Set in Inter and JetBrains Mono. An AI-assisted research notebook; every figure traces to a table in the repository.</div>'''))
 
     thumbs = {
-        'book': pics.file(ROOT / 'publication/art/unfolded.jpg', (.0, .02, .5, .98), 'toc-book', 700),
+        'book': pics.file(ROOT / 'publications/source/art/unfolded.jpg', (.0, .02, .5, .98), 'toc-book', 700),
         'inside': pics.scan(20, (.38, .12, .98, .62), 'toc-inside', 700),
         'writing': pics.scan(65, (.06, .04, .47, .22), 'toc-writing', 900),
         'reading': pics.file(VS / 'zodiac/voynich-gemini.jpg', None, 'toc-reading', 700),
@@ -1565,7 +1565,7 @@ def render(pages, guide):
         if len(pdf) != len(guide.pages):
             raise ValueError(f'Expected {len(guide.pages)} pages, Chromium produced {len(pdf)}: a page overflowed.')
         pdf.set_metadata({'title': 'The Voynich Manuscript: a visual guide', 'author': 'Voynich Manuscript research notebook',
-                          'subject': 'An illustrated guide to Beinecke MS 408', 'creator': 'publication/visual_guide.py',
+                          'subject': 'An illustrated guide to Beinecke MS 408', 'creator': 'publications/source/visual_guide.py',
                           'producer': 'Chromium and PyMuPDF', 'creationDate': '', 'modDate': ''})
         toc, current = [], None
         names = dict((c[0], c[1]) for c in CHAPTERS)

@@ -9,7 +9,7 @@ from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[2]))
+sys.path.insert(0, str(HERE.parents[2] / "text-analysis"))
 from lexicon.index import connect
 
 GC_DIGEST = "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f"

@@ -48,7 +48,7 @@ def guide(rows, output):
 def contacts(all_rows, path):
     import pymupdf
     from PIL import Image
-    source = ROOT / "facsimile/Voynich_Manuscript.pdf"
+    source = ROOT / "inputs/facsimile/Voynich_Manuscript.pdf"
     if hashlib.sha256(source.read_bytes()).hexdigest() != EXPECTED_PDF:
         raise ValueError("Unexpected facsimile checksum")
     with pymupdf.open(source) as book, pymupdf.open() as dest:

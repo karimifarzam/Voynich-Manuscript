@@ -19,8 +19,8 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfgen import canvas
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
-sys.path.insert(0, str(ROOT / "interpretation/reader"))
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "folios/reader"))
 import atlas
 
 W, H = 864, 612
@@ -63,7 +63,7 @@ def load_entries(folder):
                     raise ValueError(f"Missing {key} on {panel}")
             writings[panel] = entry
 
-    reader = ROOT / "interpretation/reader"
+    reader = ROOT / "folios/reader"
     scans = atlas.read(reader / "scans.csv")
     panels = {r["panel"]: r for r in atlas.read(reader / "panels.csv")}
     entries = []

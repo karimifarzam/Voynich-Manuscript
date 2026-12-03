@@ -7,8 +7,8 @@ import random
 import sys
 
 sys.dont_write_bytecode = True
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "boundaries"))
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "text-analysis/boundaries"))
 from common import edge_rows, write_csv
 from ivtff import first_unit, last_unit, load
 from published_generator import DIGEST, FIXTURE, LINE, summarize

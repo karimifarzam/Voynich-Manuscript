@@ -13,7 +13,7 @@ import pymupdf
 from scipy import ndimage
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import distance
 import ivtff
@@ -35,13 +35,13 @@ def write(path, rows):
 
 
 def native_images(names):
-    source = ROOT / "facsimile/Voynich_Manuscript.pdf"
+    source = ROOT / "inputs/facsimile/Voynich_Manuscript.pdf"
     with source.open("rb") as stream:
         if hashlib.file_digest(stream, "sha256").hexdigest() != EXPECTED_PDF:
             raise ValueError("The registered facsimile differs")
     images = {}
     with pymupdf.open(source) as pdf:
-        for scan in read(ROOT / "scan-register.csv"):
+        for scan in read(ROOT / "inputs/facsimile/scan-register.csv"):
             name = scan["folio_or_panels"]
             if name in names:
                 page = pdf[int(scan["pdf_page"]) - 1]

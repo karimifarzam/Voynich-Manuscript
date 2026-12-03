@@ -1,6 +1,6 @@
 # The Jewish mystical handbook hypothesis
 
-**[Read the essay: The Voynich Manuscript](essay.md)** · [See the argument as slides, pages 22–35](../../visual-guide.pdf) · [Research report with the evidence for and against](../../reports/Voynich%20Jewish%20mystical%20handbook%20evidence.md) · [Report on new tests and further support](../../reports/Voynich%20Jewish%20handbook%20new%20evidence.md)
+**[Read the essay: The Voynich Manuscript](essay.md)** · [See the argument as slides, pages 22–35](../../publications/pdf/visual-guide.pdf) · [Research report with the evidence for and against](../reports/jewish-mystical-handbook-evidence.md) · [Report on new tests and further support](../reports/jewish-handbook-new-evidence.md)
 
 The hypothesis attributes a language, an audience and a purpose to the book. Its makers are proposed to have written Hebrew for restricted readers and to have taught relationships among the heavens, plants and ritual purification. Evidence for any one part need not settle the others. The [six-claim summary](../../README.md#six-claims-and-what-supports-them) gives the current judgments.
 
@@ -11,7 +11,7 @@ The hypothesis attributes a language, an audience and a purpose to the book. Its
 | [Zodiac and mystical signs](stars-and-symbols.md) | The order of zodiac emblems, the Brescia diagram, the *Zohar*’s rose and the celestial names in *Sefer ha-Razim*. | Whether the drawing, its sequence and its captions independently point to the same source or calendar. |
 | [Purification and the Shekhinah](ritual-and-purpose.md) | The prepared bridal spring in the *Zohar*, the sprig and medical basins in the Talmud, and the Voynich bathing figures. | Whether the actions identify a divine bride and her attendants or fit other documented uses of plants and water. |
 
-**A later round of research looked for further support for each claim.** It added two tests: a rerun of the Hebrew language ranking on the whole text with control texts, and a test of ordered Jewish name lists against the wheel labels. [Report with new points, their strength and what stands against them](../../reports/Voynich%20Jewish%20handbook%20new%20evidence.md) · [Hebrew ranking across the whole text](../../interpretation/hebrew-ranking/README.md) · [Name lists on the wheels](../../interpretation/celestial-lists/README.md) · [Research notes behind the report](../../research_notes/Voynich%20Jewish%20handbook%20new%20evidence/)
+**A later round of research looked for further support for each claim.** It added two tests: a rerun of the Hebrew language ranking on the whole text with control texts, and a test of ordered Jewish name lists against the wheel labels. [Report with new points, their strength and what stands against them](../reports/jewish-handbook-new-evidence.md) · [Hebrew ranking across the whole text](../../interpretation/hebrew-ranking/README.md) · [Name lists on the wheels](../../interpretation/celestial-lists/README.md) · [Research notes behind the report](../notes/jewish-handbook-new-evidence/)
 
 ## What could connect the four findings?
 

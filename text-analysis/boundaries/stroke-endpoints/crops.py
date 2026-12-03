@@ -11,7 +11,7 @@ from PIL import Image,ImageDraw
 from scipy import ndimage
 
 HERE=Path(__file__).resolve().parent
-ROOT=HERE.parents[1]
+ROOT=HERE.parents[2]
 
 
 def read(path):
@@ -60,7 +60,7 @@ def build(dest,sheets):
     dest.mkdir(exist_ok=True,parents=True)
     for d in ("blind","native"):
         (sheets/d).mkdir(exist_ok=True,parents=True)
-    source=ROOT/"facsimile/Voynich_Manuscript.pdf"
+    source=ROOT/"inputs/facsimile/Voynich_Manuscript.pdf"
     with source.open("rb") as stream:
         if hashlib.file_digest(stream,"sha256").hexdigest()!="4a74ebc44b92b09b93c1461974b1c432b7a62f30bd80ef89bba9517c4bf8224b":
             raise ValueError("Unexpected facsimile")

@@ -1,4 +1,4 @@
-"""Typeset the boundary study from the result tables in boundaries/."""
+"""Typeset the boundary study from the result tables in text-analysis/boundaries/."""
 import csv
 import math
 from io import BytesIO
@@ -17,7 +17,7 @@ from reportlab.platypus import Paragraph
 
 from paths import BUILD, FONT_DIR, ROOT, SCAN
 
-DATA = ROOT / 'boundaries'
+DATA = ROOT / 'text-analysis/boundaries'
 W, H = A4
 X = 43
 CW = W - X * 2
@@ -30,7 +30,7 @@ c = canvas.Canvas(str(BUILD / 'boundary-study.pdf'), pagesize=A4, pageCompressio
 c.setTitle('Where neighbouring words depend on each other in the Voynich Manuscript')
 c.setAuthor('Codex research analysis')
 folio = fitz.open(SCAN)
-register = list(csv.DictReader((ROOT / 'scan-register.csv').open()))
+register = list(csv.DictReader((ROOT / 'inputs/facsimile/scan-register.csv').open()))
 y = 0
 pg = 0
 
@@ -381,6 +381,6 @@ body('Drawing gaps are few, and three quarters lie in the herbal pages of Currie
      'undocumented. Two editions of one manuscript test sensitivity to transcription. They are not independent witnesses. '
      'The analysis was designed after seeing the data. The held-out quires and the displacement test are the parts least '
      'exposed to that.')
-links(('Methods, tables and limits', 'https://github.com/karimifarzam/Voynich-Manuscript/blob/main/boundaries/README.md'),
+links(('Methods, tables and limits', 'https://github.com/karimifarzam/Voynich-Manuscript/blob/main/text-analysis/boundaries/README.md'),
       ('Knowledge base', 'https://github.com/karimifarzam/Voynich-Manuscript/blob/main/research/KNOWLEDGE-BASE.md'))
 finish(); c.showPage(); c.save()

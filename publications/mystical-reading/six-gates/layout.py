@@ -5,7 +5,7 @@ label beside a drawing, one ring of writing round a wheel, one spoke. The
 units come from the Zandbergen-Landini transliteration; the scans come from
 the public facsimile. Nothing here interprets the text.
 
-    python mystical-reading/six-gates/layout.py            # writes work/layout/*.json and work/img/*.jpg
+    python publications/mystical-reading/six-gates/layout.py            # writes work/layout/*.json and work/img/*.jpg
 """
 import csv
 import io
@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 import ivtff  # noqa: E402
 
@@ -114,18 +114,18 @@ def units_of(page):
 
 
 def register():
-    with (ROOT / "scan-register.csv").open(encoding="utf-8") as stream:
+    with (ROOT / "inputs/facsimile/scan-register.csv").open(encoding="utf-8") as stream:
         return list(csv.DictReader(stream))
 
 
 def main():
     import pymupdf
     from PIL import Image
-    pages = {p.name: p for p in ivtff.load("ZL", ROOT / "transcriptions")}
+    pages = {p.name: p for p in ivtff.load("ZL", ROOT / "inputs/transcriptions")}
     (WORK / "layout").mkdir(parents=True, exist_ok=True)
     (WORK / "img").mkdir(parents=True, exist_ok=True)
     rows, shown, entry = [], {}, 0
-    with pymupdf.open(ROOT / "facsimile" / "Voynich_Manuscript.pdf") as scan:
+    with pymupdf.open(ROOT / "inputs/facsimile" / "Voynich_Manuscript.pdf") as scan:
         for row in register():
             number = int(row["pdf_page"])
             names = [n.strip() for n in row["folio_or_panels"].split("/")]
