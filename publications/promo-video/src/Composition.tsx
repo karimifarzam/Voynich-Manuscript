@@ -1,8 +1,9 @@
 import { AbsoluteFill, Composition, Sequence } from "remotion";
+import { Garden } from "./Garden";
 import { DURATION, FPS, HEIGHT, SCENES, WIDTH } from "./timing";
 
-// Scaffold: the frame, the length and the scene boundaries are final;
-// each scene is a labelled vellum card until its layers are built.
+// The frame, the length and the scene boundaries are set in timing.ts.
+// A scene that is not built yet shows as a labelled vellum card.
 export const MyComposition = () => {
   return (
     <Composition
@@ -26,17 +27,21 @@ const Promo: React.FC = () => {
           durationInFrames={scene.to - scene.from}
           name={scene.title}
         >
-          <AbsoluteFill
-            style={{
-              alignItems: "center",
-              justifyContent: "center",
-              fontFamily: "Georgia, serif",
-              fontSize: 72,
-              color: "#4a3520",
-            }}
-          >
-            {scene.title}
-          </AbsoluteFill>
+          {scene.id === "garden" ? (
+            <Garden />
+          ) : (
+            <AbsoluteFill
+              style={{
+                alignItems: "center",
+                justifyContent: "center",
+                fontFamily: "Georgia, serif",
+                fontSize: 72,
+                color: "#4a3520",
+              }}
+            >
+              {scene.title}
+            </AbsoluteFill>
+          )}
         </Sequence>
       ))}
     </AbsoluteFill>

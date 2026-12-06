@@ -11,3 +11,6 @@ assets/source/
 # and generated sound effects may not be distributed on their own.
 assets/audio/
 public/audio/
+
+# Layers cut from the scans are rebuilt by the scripts.
+public/layers/

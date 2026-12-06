@@ -8,16 +8,18 @@ second, for X.
 The panels are rough placements made from small copies of the scans. They fix
 what is in each shot, in what order and for how long. They are not finished
 frames: the plants in panels 2 and 3 are quick cut-outs that have lost their
-stems and roots, and only panel 5 shows the bathers after retouching.
+stems and roots, and only panel 5 shows the bathers after retouching. The
+garden (shots 1 to 4) has since been built as a first pass, and the table
+below describes it as built; panels 1 to 4 still show the earlier sketch.
 
 ## Shots
 
 | # | Time | Frames | Shot | What moves | Pages | Sound |
 |---|---|---|---|---|---|---|
-| 1 | 0:00 – 0:01 | 0 – 30 | The page | The film opens already pushing toward a plant page. The plant starts to lift off the vellum. | f9v | Music from the first frame |
-| 2 | 0:01 – 0:05 | 30 – 150 | The garden | Ten plants stand up as paper cut-outs in two rows and sway. The camera pushes in between them. | f2v, f9v, f16v, f25v, f56r in front; f3r, f11v, f33v, f35v, f93r behind | Soft paper rustle |
-| 3 | 0:05 – 0:09 | 150 – 270 | Into the garden | Deeper in. Near leaves pass the lens out of focus, flowers nod, a root wriggles. | The same plants at three depths | |
-| 4 | 0:09 – 0:10 | 270 – 300 | Leaf wipe | The great round leaf swings across the frame and uncovers the pool. | f2v leaf, f78r | Leaf swish, first water |
+| 1 | 0:00 – 0:01 | 0 – 30 | The page | The film opens already pushing toward a plant page, writing and all. The plant lifts off the vellum and starts to sway. | f9v | Music from the first frame |
+| 2 | 0:01 – 0:05 | 30 – 150 | The garden | Cut to bare vellum. Seventeen plants stand up as paper cut-outs along an avenue, nearest first, and sway. The camera travels down the avenue. | f46v, f34v, f16v, f6v, f9v, f56r, f17r, f93r, f33r, f25v, f35v, f33v, f3r, f40v (two plants), f11v, f2v | Soft paper rustle |
+| 3 | 0:05 – 0:09 | 150 – 268 | Into the garden | Deeper in. Near plants pass the lens out of focus. The camera slows in front of the plant with the great round leaf. | The same plants | |
+| 4 | 0:09 – 0:10 | 268 – 300 | Leaf wipe | The great round leaf swings up and fills the frame with green, which becomes the green water of the pool. | f2v leaf, f78r | Leaf swish, first water |
 | 5 | 0:10 – 0:12 | 300 – 360 | Bath 1: the pool | Seven bathers bob in the green water and tilt their heads. | f78r | Laughter starts; water |
 | 6 | 0:12 – 0:14 | 360 – 420 | Bath 2: the slide | Bathers slip down the green chute one after another and drop into the pool. | f75r | Splash on each landing |
 | 7 | 0:14 – 0:16 | 420 – 480 | Bath 3: the chain | Seven hold hands; a wave runs down the line and back. | f81r | Laughter |

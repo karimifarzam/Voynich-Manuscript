@@ -1,0 +1,20 @@
+{
+  "vellum": {
+    "file": "layers/plate/vellum.jpg",
+    "box": [
+      330,
+      1100,
+      2630,
+      2394
+    ]
+  },
+  "page_f9v": {
+    "file": "layers/plate/page_f9v.jpg",
+    "box": [
+      320,
+      420,
+      2720,
+      1770
+    ]
+  }
+}
