@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""Build the five bath shots as short runs of poses.
+"""Build the five bath shots: the bathers as cut-outs, and the water they sit in.
 
-Each shot is one stretch of a bath page. Two things are done to it:
+Each shot is one stretch of a bath page. Three things are done to it:
 
 1. The small ink marks on the chests are painted out with the surrounding
    vellum. Nothing is added.
-2. The stretch is bent a little, pose by pose, so that the figures move: a
-   bather bobs or tilts her head, a wave runs down a line of them, the
-   painted water shimmers. Every pose is the page itself, gently pushed. No
-   figure is cut out and nothing is redrawn.
+2. Each bather is cut out along her own outline, so that the film can let her
+   drift a little, like a paper figure laid on the page. The place she leaves
+   is filled from the water or the vellum next to it.
+3. The page without the bathers is written out as a short run of poses in
+   which the painted water ripples slightly. Nothing else on the page moves.
 
-A shot is two seconds long and holds each pose for three frames, so it has
-twenty poses.
+A bather's outline is found from the page itself: the pen lines and the paint
+divide the vellum into closed cells, and the cells along the line from her
+head to her body, with the small cells that touch them (arms, hair), are her.
+Where the pen is too faint to close the outline, it is traced by hand.
 
 Usage:
     python3 scripts/fetch_sources.py f78r f75r f81r f75v f84r
@@ -19,19 +22,17 @@ Usage:
     python3 scripts/build_baths.py chain row    # only these
     python3 scripts/build_baths.py --check      # also write check sheets to out/baths/
 
-Writes the poses to public/layers/baths/<shot>/ (git-ignored) and
-src/baths.manifest.json, which tells the film which stretch of the scan each
-shot covers. All coordinates are pixels in the full-size Yale scans.
+Writes the cut-outs and the water poses to public/layers/baths/<shot>/
+(git-ignored) and src/baths.manifest.json, which tells the film where each
+piece belongs. All coordinates are pixels in the full-size Yale scans.
 Images: Beinecke Rare Book and Manuscript Library, Yale University.
 """
 from __future__ import annotations
 
 import json
-import math
 import sys
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Callable
 
 import cv2
 import numpy as np
@@ -41,8 +42,8 @@ SOURCE = PROJECT / "assets" / "source"
 LAYERS = PROJECT / "public" / "layers" / "baths"
 MANIFEST = PROJECT / "src" / "baths.manifest.json"
 CHECK = PROJECT / "out" / "baths"
-POSES = 20
-STEP = 4  # the bend is worked out on every fourth pixel; it is smooth
+POSES = 23      # water poses in a shot; the film holds each for three frames
+RIPPLE = 1.6    # how far the painted water wanders, in pixels
 
 Point = tuple[float, float]
 Box = tuple[int, int, int, int]
@@ -140,135 +141,29 @@ def paint_out(scan: np.ndarray, boxes: list[Box]) -> np.ndarray:
 class Figure:
     head: Point
     body: Point
-
-    @property
-    def neck(self) -> Point:
-        return (self.head[0] + 0.3 * (self.body[0] - self.head[0]), self.head[1] + 0.3 * (self.body[1] - self.head[1]))
-
-    @property
-    def middle(self) -> Point:
-        return ((self.head[0] + self.body[0]) / 2, (self.head[1] + self.body[1]) / 2)
-
-
-@dataclass(frozen=True)
-class Push:
-    """One soft push on the page. Everything near `at` is moved by `move` and
-    turned by `turn` degrees about `pivot`; the push fades out over `reach`."""
-
-    at: Point
-    reach: Point
-    move: Point = (0.0, 0.0)
-    turn: float = 0.0
-    pivot: Point | None = None
-
-
-Moves = Callable[[float, list[Figure]], list[Push]]
+    # Traced by hand where the pen is too faint to close the outline. It only
+    # has to be right where the figure meets bare vellum: water is left out.
+    outline: tuple[Point, ...] = ()
 
 
 @dataclass(frozen=True)
 class Shot:
     scan: str
-    view: Box                # the stretch of the page the poses cover
+    view: Box                # the stretch of the page the shot covers
     marks: list[Box]         # chest marks to paint out
     figures: list[Figure]
-    moves: Moves
-    shimmer: float = 1.6     # how far the painted water wanders, in pixels
+    leave: tuple[Box, ...] = ()                  # stretches of the page that belong to no figure
+    together: tuple[tuple[int, int], ...] = ()   # (a, b): figure b is cut as part of figure a
 
 
-# ---------------------------------------------------------------------------
-# What each shot does. `time` runs from 0 to 1 over the shot.
-# ---------------------------------------------------------------------------
-
-HEAD = (40.0, 40.0)
-BODY = (72.0, 92.0)
-WHOLE = (78.0, 135.0)
-
-
-def wave(turns: float) -> float:
-    return math.sin(2 * math.pi * turns)
-
-
-def bob(figure: Figure, down: float) -> list[Push]:
-    return [Push(figure.body, BODY, (0.0, down)), Push(figure.head, HEAD, (0.0, down))]
-
-
-def tilt(figure: Figure, degrees: float, down: float = 0.0) -> Push:
-    return Push(figure.head, HEAD, (0.0, down), degrees, figure.neck)
-
-
-def pool(time: float, figures: list[Figure]) -> list[Push]:
-    """Seven bathers bob in the water and tilt their heads."""
-    pushes = []
-    for index, figure in enumerate(figures):
-        down = 5.5 * wave(1.5 * time + 0.37 * index)
-        pushes += [Push(figure.body, BODY, (0.0, down)), tilt(figure, 6.5 * wave(time + 0.61 * index), down)]
-    return pushes
-
-
-def slide(time: float, figures: list[Figure]) -> list[Push]:
-    """The five in the chute slip down it, the lowest first; the one at its
-    foot plunges into the pool."""
-    chute, diver, others = figures[:5], figures[5], figures[6:]
-    pushes = []
-    for index, figure in enumerate(chute):
-        start = 0.04 + (len(chute) - 1 - index) * 0.12
-        along = min(max((time - start) / 0.34, 0.0), 1.0)
-        slip = 48 * (along * along * (3 - 2 * along) - 0.5)
-        wobble = 6 * wave(2.0 * (time - start)) * math.sin(math.pi * along)
-        pushes += [Push(figure.middle, WHOLE, (0.0, slip)), tilt(figure, wobble, slip)]
-    plunge = 54 * (time * time - 0.3)
-    pushes.append(Push(diver.middle, (110.0, 110.0), (0.55 * plunge, 0.83 * plunge), 5 * time))
-    for index, figure in enumerate(others):
-        down = 4 * wave(1.5 * time + 0.4 * index)
-        pushes += [Push(figure.body, BODY, (0.0, down)), tilt(figure, 6 * wave(1.5 * time + 0.3 + 0.4 * index), down)]
-    return pushes
-
-
-def chain(time: float, figures: list[Figure]) -> list[Push]:
-    """A wave runs down the line of joined hands and back."""
-    first, last = figures[0].head[0] - 160, figures[-1].head[0] + 160
-    crest = first + (last - first) * (0.5 - 0.5 * math.cos(2 * math.pi * time))
-    heading = 1.0 if time < 0.5 else -1.0
-    pushes = []
-    for figure in figures:
-        lift = math.exp(-0.5 * ((figure.middle[0] - crest) / 185) ** 2)
-        pushes += [Push(figure.middle, WHOLE, (0.0, -17 * lift)), tilt(figure, 7 * lift * heading, -17 * lift)]
-    return pushes
-
-
-def row(time: float, figures: list[Figure]) -> list[Push]:
-    """Ten heads duck and come up in turn, left to right."""
-    pushes = []
-    for index, figure in enumerate(figures):
-        along = (time - 0.03 - 0.078 * index) / 0.24
-        if 0 <= along <= 1:
-            depth = math.sin(math.pi * along) ** 1.2
-        elif 1 < along < 1.5:
-            depth = -0.16 * math.sin(2 * math.pi * (along - 1))
-        else:
-            depth = 0.0
-        pushes += [Push(figure.body, BODY, (0.0, 9 * depth)), Push(figure.head, (46.0, 46.0), (0.0, 36 * depth))]
-    return pushes
-
-
-# Raised hands on f84r: hand, and the elbow it swings from.
-ARCADE_HANDS = [((392, 580), (374, 622)), ((1240, 566), (1238, 650))]
-
-
-def arcade(time: float, figures: list[Figure]) -> list[Push]:
-    """Everyone splashes at once."""
-    pushes = []
-    for index, figure in enumerate(figures):
-        late = 0.05 * ((index * 7) % 4)
-        down = 8.5 * wave(2.5 * time + late)
-        pushes += [Push(figure.body, BODY, (0.0, down)), tilt(figure, 7 * wave(2.5 * time + late + 0.3), 0.7 * down)]
-    for index, (hand, elbow) in enumerate(ARCADE_HANDS):
-        pushes.append(Push(hand, (34.0, 40.0), (0.0, 0.0), 15 * wave(4 * time + 0.3 * index), elbow))
-    return pushes
-
-
-def upright(heads: list[Point], drop: float = 135.0) -> list[Figure]:
-    return [Figure(head, (head[0] + 8, head[1] + drop)) for head in heads]
+def upright(heads: list[Point], drop: float, outlines: dict[int, tuple[Point, ...]] | None = None) -> list[Figure]:
+    """Figures standing in the water: the body is straight below the head.
+    `outlines` gives a hand-traced outline for some of them, by number from 1."""
+    outlines = outlines or {}
+    return [
+        Figure(head, (head[0] + 8, head[1] + drop), outlines.get(number, ()))
+        for number, head in enumerate(heads, start=1)
+    ]
 
 
 SHOTS: dict[str, Shot] = {
@@ -285,7 +180,7 @@ SHOTS: dict[str, Shot] = {
             Figure((1747, 1704), (1855, 1755)),
             Figure((1421, 1778), (1468, 1840)),
         ],
-        moves=pool,
+        leave=((1560, 1260, 1605, 1314),),   # the rim of the pool above the second head
     ),
     "slide": Shot(
         scan="f75r_1006208.png",
@@ -307,11 +202,16 @@ SHOTS: dict[str, Shot] = {
             Figure((1262, 1045), (1280, 1120)),
             Figure((1270, 1195), (1290, 1270)),
             Figure((1265, 1425), (1350, 1560)),   # the one plunging in
-            Figure((1765, 1255), (1775, 1350)),   # seated on the rim
+            Figure(                               # seated on the rim
+                (1765, 1255), (1775, 1350),
+                ((1712, 1236), (1724, 1220), (1748, 1211), (1778, 1212), (1798, 1226), (1810, 1256), (1812, 1278),
+                 (1836, 1306), (1856, 1338), (1866, 1362), (1860, 1382), (1846, 1396), (1836, 1412), (1822, 1436),
+                 (1812, 1462), (1770, 1468), (1740, 1462), (1716, 1494), (1678, 1500), (1670, 1482), (1700, 1446),
+                 (1724, 1416), (1742, 1398), (1738, 1372), (1742, 1352), (1734, 1340), (1746, 1318), (1752, 1306),
+                 (1738, 1296), (1728, 1280), (1730, 1262), (1716, 1252)),
+            ),
             Figure((1665, 1860), (1670, 1960)),   # in the basin below
         ],
-        moves=slide,
-        shimmer=2.0,
     ),
     "chain": Shot(
         scan="f81r_1006220.png",
@@ -337,7 +237,6 @@ SHOTS: dict[str, Shot] = {
             Figure((1621, 382), (1679, 557)),
             Figure((1825, 398), (1892, 565)),
         ],
-        moves=chain,
     ),
     "row": Shot(
         scan="f75v_1006209.png",
@@ -366,7 +265,6 @@ SHOTS: dict[str, Shot] = {
              (1470, 1665), (1600, 1695), (1765, 1705), (1910, 1725), (2120, 1750)],
             drop=150.0,
         ),
-        moves=row,
     ),
     "arcade": Shot(
         scan="f84r_1006226.png",
@@ -390,32 +288,189 @@ SHOTS: dict[str, Shot] = {
             [(327, 548), (466, 513), (583, 507), (751, 519), (868, 536), (1036, 548),
              (1147, 560), (1385, 554), (1507, 548), (1711, 548), (2001, 542), (2275, 530)],
             drop=125.0,
+            outlines={
+                5: ((800, 602), (804, 572), (820, 536), (848, 506), (884, 489), (904, 500), (903, 530), (899, 560),
+                    (893, 586), (906, 596), (940, 592), (974, 593), (986, 606), (976, 620), (940, 620), (906, 624),
+                    (886, 634), (872, 662), (870, 700), (852, 738), (834, 732), (844, 690), (850, 650), (846, 616),
+                    (832, 602)),
+                10: ((1670, 510), (1698, 493), (1744, 497), (1776, 524), (1784, 564), (1772, 596), (1800, 594),
+                     (1802, 624), (1778, 640), (1792, 690), (1786, 732), (1760, 754), (1700, 762), (1654, 750),
+                     (1652, 700), (1684, 642), (1690, 606), (1680, 586), (1668, 552)),
+                11: ((1966, 502), (1998, 484), (2060, 490), (2092, 528), (2092, 584), (2108, 600), (2112, 640),
+                     (2106, 700), (2116, 746), (2060, 772), (2010, 752), (1992, 700), (1988, 640), (1976, 602),
+                     (1964, 560)),
+                12: ((2242, 494), (2288, 482), (2328, 506), (2346, 548), (2340, 578), (2330, 590), (2352, 612),
+                     (2362, 660), (2360, 716), (2340, 752), (2300, 762), (2262, 756), (2236, 744), (2228, 700),
+                     (2238, 650), (2232, 612), (2246, 588), (2238, 552), (2240, 512)),
+            },
         ),
-        moves=arcade,
-        shimmer=2.6,
+        leave=((1568, 470, 1640, 665),),   # the post beside the ninth figure
+        together=((4, 5),),                # the fifth leans on the fourth; no line parts them
     ),
 }
 
 
 # ---------------------------------------------------------------------------
-# Bending the page
+# Cutting the bathers out
 # ---------------------------------------------------------------------------
 
+BODY_MAX = 45000   # a closed cell larger than this is not a body: the outline has leaked
+SMALL_MAX = 7000   # arms, hair and the like: cells this small join the body they touch
+REACH = 105        # ... if they lie within this distance of the line from head to body
+HAT = 62           # hair and head-dress are looked for this far round the head
 
-def shift(pushes: list[Push], across: np.ndarray, down: np.ndarray) -> np.ndarray:
-    """How far the pushes carry each point of the page, in pixels."""
-    total = np.zeros(across.shape + (2,), np.float32)
-    weights = np.zeros(across.shape, np.float32)
-    for push in pushes:
-        weight = np.exp(-0.5 * (((across - push.at[0]) / push.reach[0]) ** 2 + ((down - push.at[1]) / push.reach[1]) ** 2))
-        pivot = push.pivot or push.at
-        from_x, from_y = across - pivot[0], down - pivot[1]
-        cos, sin = math.cos(math.radians(push.turn)), math.sin(math.radians(push.turn))
-        total[..., 0] += weight * (cos * from_x - sin * from_y - from_x + push.move[0])
-        total[..., 1] += weight * (sin * from_x + cos * from_y - from_y + push.move[1])
-        weights += weight
-    # Where pushes overlap they are averaged, not added up.
-    return total / np.maximum(weights, 1.0)[..., None]
+
+def round_brush(size: int) -> np.ndarray:
+    return cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (size, size))
+
+
+def read_page(view: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Where the page carries water (green or blue paint) and where it carries pen."""
+    lab = cv2.cvtColor(view, cv2.COLOR_BGR2LAB).astype(np.float32)
+    bare = lab[..., 0] > np.percentile(lab[..., 0], 60)
+    green = lab[..., 1] - np.median(lab[..., 1][bare]) < -5
+    blue = lab[..., 2] - np.median(lab[..., 2][bare]) < -9
+    water = cv2.morphologyEx((green | blue).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    pen = (luminance(view) < luminance(cv2.medianBlur(view, 31)) - 13).astype(np.uint8)
+    return water, pen
+
+
+def away_from(across: np.ndarray, down: np.ndarray, figure: Figure) -> np.ndarray:
+    """Distance of each point from the line that runs from head to body."""
+    along_x, along_y = figure.body[0] - figure.head[0], figure.body[1] - figure.head[1]
+    share = ((across - figure.head[0]) * along_x + (down - figure.head[1]) * along_y) / (along_x**2 + along_y**2)
+    share = np.clip(share, 0, 1)
+    return np.hypot(across - figure.head[0] - share * along_x, down - figure.head[1] - share * along_y)
+
+
+def cut_out(view: np.ndarray, origin: tuple[int, int], shot: Shot) -> list[np.ndarray]:
+    """One mask for each figure: 1 where the page belongs to her. A figure
+    that is cut together with another has an empty mask of her own."""
+    left, top = origin
+    figures = shot.figures
+    height, width = view.shape[:2]
+    water, pen = read_page(view)
+    open_water = cv2.morphologyEx(water, cv2.MORPH_OPEN, round_brush(9))
+    walls = cv2.dilate(np.maximum(water, pen), np.ones((3, 3), np.uint8))
+    count, cells, stats, centres = cv2.connectedComponentsWithStats((walls == 0).astype(np.uint8), connectivity=4)
+    area = stats[:, cv2.CC_STAT_AREA]
+    traced = [bool(figure.outline) for figure in figures]
+
+    # The cells along each figure's line from head to body are hers.
+    owner = np.full(count, -1)
+    for number, figure in enumerate(figures):
+        if traced[number]:
+            continue
+        for share in np.linspace(0, 1, 9):
+            x = int(round(figure.head[0] + share * (figure.body[0] - figure.head[0]) - left))
+            y = int(round(figure.head[1] + share * (figure.body[1] - figure.head[1]) - top))
+            cell = cells[y, x]
+            if cell and area[cell] <= BODY_MAX and owner[cell] < 0:
+                owner[cell] = number
+
+    # Small cells that touch a figure join her, if she is the nearest.
+    distance = np.stack(
+        [away_from(centres[:, 0] + left, centres[:, 1] + top, figure) for figure in figures], axis=1
+    )
+    distance[:, traced] = np.inf
+    nearest = distance.argmin(axis=1)
+    for _ in range(4):
+        grew = False
+        for number in range(len(figures)):
+            if traced[number]:
+                continue
+            around = cv2.dilate((owner[cells] == number).astype(np.uint8), round_brush(13))
+            for cell in np.unique(cells[(around > 0) & (cells > 0)]):
+                if owner[cell] < 0 and area[cell] <= SMALL_MAX and nearest[cell] == number and distance[cell, number] <= REACH:
+                    owner[cell] = number
+                    grew = True
+        if not grew:
+            break
+
+    down, across = np.mgrid[0:height, 0:width]
+    hatching = cv2.GaussianBlur(pen.astype(np.float32), (0, 0), 4) > 0.2
+    masks: list[np.ndarray] = []
+    for number, figure in enumerate(figures):
+        if traced[number]:
+            masks.append(np.zeros((height, width), np.uint8))
+            continue
+        hers = (owner[cells] == number).astype(np.uint8)
+        # Hair and head-dress are drawn with close strokes that leave no cells
+        # of their own: take the hatched patches round the head that touch her.
+        near_head = np.hypot(across + left - figure.head[0], down + top - figure.head[1]) < HAT
+        patches, patch = cv2.connectedComponents((hatching & near_head & (water == 0)).astype(np.uint8))
+        touching = np.unique(patch[(cv2.dilate(hers, round_brush(7)) > 0) & (patch > 0)])
+        hers |= np.isin(patch, touching).astype(np.uint8)
+        hers = cv2.morphologyEx(hers, cv2.MORPH_CLOSE, round_brush(9))
+        outlines, _ = cv2.findContours(hers, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+        whole = np.zeros_like(hers)
+        cv2.drawContours(whole, outlines, -1, 1, -1)
+        whole[(open_water > 0) & (hers == 0)] = 0   # water seen through the crook of an arm stays water
+        masks.append(cv2.dilate(whole, round_brush(7)))  # out to the far side of her outline
+
+    taken = np.zeros((height, width), np.uint8)
+    for mask in masks:
+        taken |= mask
+    for number, figure in enumerate(figures):
+        if not traced[number]:
+            continue
+        points = np.array([[x - left, y - top] for x, y in figure.outline], np.int32)
+        whole = np.zeros((height, width), np.uint8)
+        cv2.fillPoly(whole, [points], 1)
+        whole[(open_water > 0) | (taken > 0)] = 0
+        whole = cv2.morphologyEx(whole, cv2.MORPH_OPEN, round_brush(5))
+        masks[number] = whole
+        taken |= whole
+
+    for first, second in shot.together:
+        masks[first - 1] |= masks[second - 1]
+        masks[second - 1][:] = 0
+    for mask in masks:
+        for x0, y0, x1, y1 in shot.leave:
+            mask[y0 - top : y1 - top, x0 - left : x1 - left] = 0
+        # One piece of paper each: stray specks are dropped.
+        count, parts, stats, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
+        if count > 2:
+            mask[parts != 1 + stats[1:, cv2.CC_STAT_AREA].argmax()] = 0
+    return masks
+
+
+def without(view: np.ndarray, masks: list[np.ndarray]) -> np.ndarray:
+    """The page with the figures lifted off: where they were is filled from
+    the water or vellum next to them."""
+    gone = np.zeros(view.shape[:2], np.uint8)
+    for mask in masks:
+        gone |= mask
+    gone = cv2.dilate(gone, round_brush(5))
+    # The fill is read from water and vellum only, not from pen lines.
+    pen = cv2.dilate(read_page(view)[1], np.ones((5, 5), np.uint8))
+    kept = ((gone == 0) & (pen == 0)).astype(np.float32)
+    colour = view.astype(np.float32)
+    total = np.zeros_like(colour)
+    seen = np.full(view.shape[:2], 1e-7, np.float32)
+    for step, sigma in enumerate((3, 9, 30, 100)):
+        share = 0.02**step
+        total += share * cv2.GaussianBlur(colour * kept[..., None], (0, 0), sigma)
+        seen += share * cv2.GaussianBlur(kept, (0, 0), sigma)
+    filled = total / seen[..., None]
+    soft = cv2.GaussianBlur(gone.astype(np.float32), (0, 0), 1.0)[..., None]
+    return np.clip(colour * (1 - soft) + filled * soft, 0, 255).astype(np.uint8)
+
+
+def piece(view: np.ndarray, mask: np.ndarray) -> tuple[np.ndarray, Box]:
+    """A figure as a picture with a soft edge, and where it sits in the view."""
+    rows, columns = np.nonzero(mask)
+    pad = 6
+    x0, y0 = max(columns.min() - pad, 0), max(rows.min() - pad, 0)
+    x1, y1 = min(columns.max() + pad + 1, mask.shape[1]), min(rows.max() + pad + 1, mask.shape[0])
+    alpha = cv2.GaussianBlur(mask[y0:y1, x0:x1].astype(np.float32), (0, 0), 1.0)
+    cut = np.dstack([view[y0:y1, x0:x1], np.clip(alpha * 255, 0, 255).astype(np.uint8)])
+    return cut, (int(x0), int(y0), int(x1), int(y1))
+
+
+# ---------------------------------------------------------------------------
+# The water
+# ---------------------------------------------------------------------------
 
 
 def painted(view: np.ndarray) -> np.ndarray:
@@ -427,35 +482,18 @@ def painted(view: np.ndarray) -> np.ndarray:
     return cv2.GaussianBlur(paint.astype(np.float32), (0, 0), 3)
 
 
-def bend(view: np.ndarray, origin: tuple[int, int], pushes: list[Push], water: np.ndarray) -> np.ndarray:
-    """The view with the pushes applied, and the paint moved by `water`."""
-    height, width = view.shape[:2]
-    rows, columns = height // STEP + 1, width // STEP + 1
-    down, across = np.mgrid[0:rows, 0:columns].astype(np.float32) * STEP
-    across += origin[0]
-    down += origin[1]
-    # Each pixel of the pose is fetched from where the page was before the
-    # push. One correction step makes the larger pushes land where they should.
-    moved = shift(pushes, across, down)
-    moved = shift(pushes, across - moved[..., 0], down - moved[..., 1])
-    moved = cv2.resize(moved, (columns * STEP, rows * STEP), interpolation=cv2.INTER_CUBIC)[:height, :width]
-    moved = moved + water
-    pick_down, pick_across = np.mgrid[0:height, 0:width].astype(np.float32)
-    return cv2.remap(
-        view, pick_across - moved[..., 0], pick_down - moved[..., 1], cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT
-    )
-
-
-def shimmer(paint: np.ndarray, strength: float, random: np.random.Generator) -> np.ndarray:
-    """A slow random drift, different in every pose, felt only by the paint."""
+def ripple(view: np.ndarray, paint: np.ndarray, random: np.random.Generator) -> np.ndarray:
+    """The view with its paint moved by a slow random drift, different in
+    every pose. Bare vellum and the writing do not move."""
     height, width = paint.shape
-    small = (width // 8 + 1, height // 8 + 1)
+    small = (height // 8 + 1, width // 8 + 1)
     drift = np.zeros((height, width, 2), np.float32)
     for axis in range(2):
-        noise = cv2.GaussianBlur(random.standard_normal(small[::-1]).astype(np.float32), (0, 0), 2.2)
-        noise *= strength / float(noise.std())
-        drift[..., axis] = cv2.resize(noise, (width, height), interpolation=cv2.INTER_CUBIC)
-    return drift * paint[..., None]
+        noise = cv2.GaussianBlur(random.standard_normal(small).astype(np.float32), (0, 0), 2.2)
+        noise *= RIPPLE / float(noise.std())
+        drift[..., axis] = cv2.resize(noise, (width, height), interpolation=cv2.INTER_CUBIC) * paint
+    down, across = np.mgrid[0:height, 0:width].astype(np.float32)
+    return cv2.remap(view, across - drift[..., 0], down - drift[..., 1], cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
 
 
 # ---------------------------------------------------------------------------
@@ -463,19 +501,21 @@ def shimmer(paint: np.ndarray, strength: float, random: np.random.Generator) -> 
 # ---------------------------------------------------------------------------
 
 
-def check_sheets(name: str, shot: Shot, before: np.ndarray, after: np.ndarray, poses: list[np.ndarray]) -> None:
+def check_sheets(name: str, shot: Shot, before: np.ndarray, after: np.ndarray, masks: list[np.ndarray], plate: np.ndarray) -> None:
     CHECK.mkdir(parents=True, exist_ok=True)
     left, top = shot.view[0], shot.view[1]
 
+    # Each figure's cut, tinted, with its number.
     marked = after.copy()
-    for index, figure in enumerate(shot.figures):
-        head = (int(figure.head[0] - left), int(figure.head[1] - top))
-        body = (int(figure.body[0] - left), int(figure.body[1] - top))
-        cv2.circle(marked, head, 40, (0, 0, 255), 2)
-        cv2.line(marked, head, body, (255, 0, 0), 2)
-        cv2.drawMarker(marked, body, (255, 0, 0), cv2.MARKER_CROSS, 30, 2)
-        cv2.putText(marked, str(index + 1), (head[0] - 12, head[1] - 48), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 255), 2)
+    tints = np.random.default_rng(3).integers(0, 255, (len(masks), 3))
+    for number, (figure, mask) in enumerate(zip(shot.figures, masks)):
+        marked[mask > 0] = (0.55 * marked[mask > 0] + 0.45 * tints[number]).astype(np.uint8)
+        outlines, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+        cv2.drawContours(marked, outlines, -1, (0, 0, 255), 2)
+        where = (int(figure.head[0] - left) - 12, int(figure.head[1] - top) - 50)
+        cv2.putText(marked, str(number + 1), where, cv2.FONT_HERSHEY_SIMPLEX, 1.0, (255, 0, 0), 3)
     cv2.imwrite(str(CHECK / f"{name}_figures.jpg"), marked, [cv2.IMWRITE_JPEG_QUALITY, 88])
+    cv2.imwrite(str(CHECK / f"{name}_plate.jpg"), plate, [cv2.IMWRITE_JPEG_QUALITY, 88])
 
     # The retouch, mark by mark: before above, after below, three times size.
     pairs = []
@@ -492,9 +532,6 @@ def check_sheets(name: str, shot: Shot, before: np.ndarray, after: np.ndarray, p
         sheet = np.vstack([np.hstack(pairs[start : start + per_row]) for start in range(0, len(pairs), per_row)])
         cv2.imwrite(str(CHECK / f"{name}_retouch.jpg"), sheet, [cv2.IMWRITE_JPEG_QUALITY, 88])
 
-    strip = [cv2.resize(poses[index], None, fx=0.5, fy=0.5, interpolation=cv2.INTER_AREA) for index in (0, 5, 10, 15)]
-    cv2.imwrite(str(CHECK / f"{name}_poses.jpg"), np.vstack([np.hstack(strip[:2]), np.hstack(strip[2:])]), [cv2.IMWRITE_JPEG_QUALITY, 85])
-
 
 # ---------------------------------------------------------------------------
 
@@ -506,23 +543,42 @@ def build(name: str, shot: Shot, check: bool) -> dict:
     left, top, right, bottom = shot.view
     before = scan[top:bottom, left:right]
     after = paint_out(scan, shot.marks)[top:bottom, left:right]
-    paint = painted(after)
-    random = np.random.default_rng(408)
+    masks = cut_out(after, (left, top), shot)
+    plate = without(after, masks)
 
     folder = LAYERS / name
     folder.mkdir(parents=True, exist_ok=True)
-    files, poses = [], []
+    for stale in folder.glob("*"):
+        stale.unlink()
+
+    figures = []
+    cut_with_another = {second for _, second in shot.together}
+    for number, (figure, mask) in enumerate(zip(shot.figures, masks), start=1):
+        if number in cut_with_another:
+            continue
+        if not mask.any():
+            sys.exit(f"{name}: nothing was cut for figure {number}")
+        cut, (x0, y0, x1, y1) = piece(after, mask)
+        file = folder / f"figure_{number:02d}.png"
+        cv2.imwrite(str(file), cut)
+        figures.append({
+            "file": f"layers/baths/{name}/{file.name}",
+            "box": [left + x0, top + y0, left + x1, top + y1],
+            "pivot": [round(figure.body[0]), round(figure.body[1])],
+        })
+
+    paint = painted(plate)
+    random = np.random.default_rng(408)
+    water = []
     for index in range(POSES):
-        pushes = shot.moves(index / POSES, shot.figures)
-        pose = bend(after, (left, top), pushes, shimmer(paint, shot.shimmer, random))
-        file = folder / f"{index:02d}.jpg"
-        cv2.imwrite(str(file), pose, [cv2.IMWRITE_JPEG_QUALITY, 90])
-        files.append(f"layers/baths/{name}/{file.name}")
-        poses.append(pose)
+        file = folder / f"water_{index:02d}.jpg"
+        cv2.imwrite(str(file), ripple(plate, paint, random), [cv2.IMWRITE_JPEG_QUALITY, 90])
+        water.append(f"layers/baths/{name}/{file.name}")
+
     if check:
-        check_sheets(name, shot, before, after, poses)
-    print(f"{name}: {POSES} poses, {right - left}x{bottom - top}")
-    return {"files": files, "box": [left, top, right, bottom]}
+        check_sheets(name, shot, before, after, masks, plate)
+    print(f"{name}: {len(figures)} figures, {POSES} water poses, {right - left}x{bottom - top}")
+    return {"box": [left, top, right, bottom], "water": water, "figures": figures}
 
 
 def main() -> int:

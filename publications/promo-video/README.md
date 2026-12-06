@@ -36,15 +36,17 @@ python3 scripts/build_sky.py
 The four Python scripts make the layers the film is built from out of the
 scans. Run them in that order, once after fetching and again whenever a cut
 changes. `build_baths.py --check` also writes sheets to `out/baths/` that show
-where each figure is marked, each retouch before and after, and the poses.
+which piece each bather is cut as, the page with the bathers taken away, and
+each retouch before and after.
 
 ```bash
 npm run dev
 ```
 
-To make the film, render the picture, then put the sound on it. The music
-file is not in the repository; put it at
-`assets/audio/music/gentle-wind-chimes.mp3` first.
+To make the film, render the picture, then put the sound on it. The sound is
+not in the repository: put the music at
+`assets/audio/music/gentle-wind-chimes.mp3` first and, for the version with
+laughter, the laughter takes in `assets/audio/auditions/`.
 
 ```bash
 npx remotion render Promo out/film/picture.mp4 --image-format=png --color-space=bt709 --license-key=free-license
@@ -54,13 +56,22 @@ npx remotion render Promo out/film/picture.mp4 --image-format=png --color-space=
 python3 scripts/mix_film.py
 ```
 
-The film is written to `out/film/shekhinah-promo.mp4`.
+```bash
+python3 scripts/mix_film.py --laughter
+```
+
+The film is made in two versions. The first command writes
+`out/film/shekhinah-promo.mp4`, with music only. The second writes
+`out/film/shekhinah-promo-laughter.mp4`, with four short bursts of laughter
+laid quietly over the bath shots as well. They sit 12 LU under the music;
+`--under 9` brings them up and `--under 15` takes them down. Which takes are
+used, and where, is listed at the top of `scripts/mix_film.py`.
 
 ## What is where
 
 | Path | Holds |
 |---|---|
-| `storyboard.md` | The twelve shots, their timings and source pages |
+| `storyboard.md` | The shots, their timings and source pages |
 | `src/timing.ts` | Frame size, frame rate and scene boundaries |
 | `src/Composition.tsx` | The film: the scenes in order |
 | `src/Garden.tsx` | The garden scene |
@@ -70,12 +81,12 @@ The film is written to `out/film/shekhinah-promo.mp4`.
 | `scripts/fetch_sources.py` | Downloads the full-size scans from Yale into `assets/source/` |
 | `scripts/cut_garden.py` | Cuts the garden's plants out of their pages into `public/layers/garden/` |
 | `scripts/make_plate.py` | Makes the bare vellum and the opening page into `public/layers/plate/` |
-| `scripts/build_baths.py` | Retouches the bath pages and makes the poses of each shot into `public/layers/baths/` |
+| `scripts/build_baths.py` | Retouches the bath pages, cuts out each bather and makes the rippling water of each shot into `public/layers/baths/` |
 | `scripts/build_sky.py` | Makes the star chart, the pipes page and the round pieces into `public/layers/sky/` |
-| `scripts/mix_film.py` | Puts the music on the rendered picture and writes the film |
+| `scripts/mix_film.py` | Puts the music, and the laughter if asked, on the rendered picture and writes the film |
 | `scripts/bath_look_test.py` | Test frames of the pool with the figures made modest |
 | `scripts/sky_look_test.py` | Test frames of the sky in night blue and on bare vellum, and of the title in candidate fonts |
-| `scripts/audio-prompts.md` | The prompts used for generated sound |
+| `scripts/audio-prompts.md` | The prompts used for generated sound, and which takes the film uses |
 
 ## What is not in the repository
 
@@ -93,9 +104,11 @@ painted out with the tone and grain of the vellum next to them. Nothing is
 added to them. (An earlier test laid leaves over their hips; the owner chose
 to go without.)
 
-The bathers are not cut out. Each bath shot is a stretch of its page, bent a
-little from pose to pose so that the figures bob, slip, duck and wave where
-they stand, with a slight drift in the paint so the water seems to move.
+The bathers are cut out along their own outlines, each as one flat piece,
+and laid back on their pages, where they drift a few pixels and turn by less
+than a degree. Two who overlap in the arcade are cut as one piece. The place
+each bather leaves is filled from the water or the vellum next to it. The
+pages themselves stay still, except that the painted water ripples slightly.
 
 The plants are cut out along their own outlines and the writing round them is
 left behind. Where a petal or stem is drawn in pen with little or no paint,

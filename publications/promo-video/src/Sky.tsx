@@ -20,8 +20,8 @@ import { HEIGHT, WIDTH } from "./timing";
 //            star chart is drawn down over the page like a fresh sheet.
 //  60 - 210  The sky: the face, the sun and the moon are laid on the chart,
 //            then the twelve medallions one by one, in a ring that turns.
-// 210 - 300  The title: the middle clears and the title is written on. The
-//            last second holds.
+// 210 - 315  The title: the middle clears and the title is written on. The
+//            last second and a half holds.
 // `titleFrom` is the frame the title part starts on (210 in the cut above).
 const CHART_ARRIVES = 60;
 const FONT = "IM Fell English";
@@ -88,7 +88,7 @@ const Chart: React.FC<{ frame: number; clear: number }> = ({
     ...CLAMP,
     easing: Easing.out(Easing.cubic),
   });
-  const push = interpolate(frame, [CHART_ARRIVES, 300], [1, 1.05], CLAMP);
+  const push = interpolate(frame, [CHART_ARRIVES, 315], [1, 1.05], CLAMP);
   const middle =
     "radial-gradient(ellipse 760px 330px at 50% 50%, black 50%, transparent 100%)";
   return (

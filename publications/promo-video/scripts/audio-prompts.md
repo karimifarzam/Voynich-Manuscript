@@ -48,6 +48,24 @@ and the takes are separated by 0.8 seconds of silence. Start times are in
 individual files, which are untouched downloads (MP3, 44.1 kHz, 128 kbps;
 sound effects in stereo, speech in mono).
 
+## Used in the film
+
+The version of the film with laughter uses four pieces of these takes, laid
+over the bath shots (0:08 to 0:19.5) by `scripts/mix_film.py`:
+
+| Take | From | Length | At, in the film |
+|---|---|---|---|
+| `sfx-group-splash-1` | 0.2 s | 2.6 s | 0:08.7 |
+| `sfx-dry-giggle-3` | 0.1 s | 1.5 s | 0:12.6 |
+| `sfx-group-splash-2` | 0.7 s | 2.8 s | 0:15.2 |
+| `sfx-dry-giggle-1` | 0.4 s | 1.2 s | 0:18.4 |
+
+Each piece fades in over a quarter of a second and out over 0.6 seconds, is
+brought to 12 LU under the music, and rings on for a second and a half in a
+room made from decaying noise, 7 LU under the piece itself. The pieces were
+chosen from the takes' loudness over time (where the laughing is, and how
+long each burst lasts), not by ear.
+
 ## Notes
 
 - The sound-effects prompting guidance asks for one clear sound per

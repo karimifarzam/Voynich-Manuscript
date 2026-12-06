@@ -12,14 +12,17 @@ import plates from "./plate.manifest.json";
 import { FPS, HEIGHT, WIDTH } from "./timing";
 
 // The garden, in three shots. Frames count from the start of the scene.
-//   0 -  30  The page: a real page; its plant lifts off the vellum.
-//  30 - 268  The avenue: plants stand up as cut-outs and the camera travels
-//            down the row between them.
-// 268 - 300  The leaf: the great round leaf at the end of the row swings up
+//   0 -  78  The page: a real page; its plant lifts slowly off the vellum.
+//            Over the last second the page dissolves into the garden.
+//  50 - 198  The avenue: the camera drifts down a row of plants, which stand
+//            up as cut-outs one after another as it comes.
+// 198 - 240  The leaf: the great round leaf at the end of the row swings up
 //            and fills the frame.
-const PAGE_ENDS = 30;
-const LEAF_STARTS = 268;
-export const GARDEN_ENDS = 300;
+const PAGE_FADES = 50;
+const PAGE_ENDS = 78;
+const AVENUE_STARTS = PAGE_FADES;
+const LEAF_STARTS = 198;
+export const GARDEN_ENDS = 240;
 
 const CLAMP = {
   extrapolateLeft: "clamp",
@@ -74,10 +77,10 @@ const Page: React.FC<{ frame: number }> = ({ frame }) => {
   const footDown =
     (whole.box[3] - close.box[1]) / (close.box[3] - close.box[1]);
 
-  const push = interpolate(frame, [0, PAGE_ENDS], [1, 1.09]);
-  const lift = interpolate(frame, [5, 24], [0, 1], {
+  const push = interpolate(frame, [0, PAGE_ENDS], [1, 1.08]);
+  const lift = interpolate(frame, [12, 52], [0, 1], {
     ...CLAMP,
-    easing: Easing.out(Easing.cubic),
+    easing: Easing.inOut(Easing.cubic),
   });
   const sway =
     lift * 0.9 * Math.sin((onTwos(frame) / FPS) * Math.PI * 1.6 + 0.4);
@@ -127,32 +130,40 @@ type Standing = {
 const FOCAL = 1100; // a plant this far from the camera shows at its own size
 const HORIZON = 440; // where the ground runs out, in pixels from the top
 const EYE = 400; // how high the camera is above the ground
-const TRAVEL = 2700; // how far the camera goes down the path
+const SETS_OUT = 1650; // where on the path the camera starts
+const ARRIVES = 2700; // and where it comes to rest, in front of the last plant
+
+// Plants stand up one after another: first the one at the end of the row,
+// which the camera is making for, then the others from the nearest on.
+const FIRST_RISES = 2; // frames after the avenue starts
+const BETWEEN_RISES = 9;
+const RISE = 32; // frames a plant takes to stand up
 
 const AVENUE: Standing[] = [
-  { name: "f46v", x: -620, z: 950, height: 520, sway: 1.1, phase: 0.5 },
-  { name: "f34v", x: 680, z: 1050, height: 520, sway: 0.9, phase: 3.7 },
-  { name: "f16v", x: -340, z: 1500, height: 700, sway: 1.7, phase: 2.2 },
-  { name: "f6v", x: 400, z: 1650, height: 720, sway: 1.5, phase: 5.1 },
-  { name: "f9v", x: -800, z: 1950, height: 760, sway: 2.0, phase: 0.8 },
-  { name: "f56r", x: 820, z: 2100, height: 700, sway: 1.6, phase: 4.3 },
-  { name: "f17r", x: -400, z: 2400, height: 700, sway: 1.8, phase: 1.5 },
-  { name: "f93r", x: 360, z: 2550, height: 720, sway: 1.3, phase: 3.1 },
-  { name: "f33r", x: -900, z: 2850, height: 680, sway: 1.2, phase: 5.8 },
-  { name: "f25v", x: 800, z: 2950, height: 700, sway: 1.4, phase: 1.3 },
-  { name: "f35v", x: -1300, z: 3300, height: 700, sway: 1.2, phase: 0.3 },
-  { name: "f33v", x: 1250, z: 3350, height: 720, sway: 1.0, phase: 4.4 },
+  { name: "f46v", x: -640, z: 2650, height: 520, sway: 1.1, phase: 0.5 },
+  { name: "f34v", x: 700, z: 2730, height: 520, sway: 0.9, phase: 3.7 },
+  { name: "f16v", x: -540, z: 2880, height: 700, sway: 1.7, phase: 2.2 },
+  { name: "f6v", x: 560, z: 2960, height: 720, sway: 1.5, phase: 5.1 },
+  { name: "f9v", x: -860, z: 3150, height: 760, sway: 2.0, phase: 0.8 },
+  { name: "f56r", x: 880, z: 3230, height: 700, sway: 1.6, phase: 4.3 },
   { name: "f3r", x: -460, z: 3450, height: 640, sway: 1.5, phase: 5.2 },
   { name: "f40v", x: 480, z: 3500, height: 700, sway: 1.2, phase: 2.7 },
+  { name: "f17r", x: -1180, z: 3560, height: 700, sway: 1.8, phase: 1.5 },
+  { name: "f93r", x: 1200, z: 3620, height: 720, sway: 1.3, phase: 3.1 },
   { name: "f2v", x: 20, z: 3700, height: 900, sway: 1.1, phase: 4.0 },
+  { name: "f33r", x: -900, z: 3950, height: 680, sway: 1.2, phase: 5.8 },
   { name: "f40v_b", x: 760, z: 4000, height: 420, sway: 1.6, phase: 0.9 },
+  { name: "f25v", x: 1000, z: 4080, height: 700, sway: 1.4, phase: 1.3 },
   { name: "f11v", x: -700, z: 4100, height: 560, sway: 0.8, phase: 1.9 },
 ];
 
 // Farthest first, so nearer plants are drawn over farther ones.
 const FAR_TO_NEAR = [...AVENUE].sort((a, b) => b.z - a.z);
-const NEAR_TO_FAR = [...AVENUE].sort((a, b) => a.z - b.z);
 const END_OF_ROW = AVENUE.find((plant) => plant.name === "f2v") as Standing;
+const RISING = [
+  END_OF_ROW,
+  ...AVENUE.filter((plant) => plant !== END_OF_ROW).sort((a, b) => a.z - b.z),
+];
 
 // Where a plant shows in the frame for a given camera position.
 const place = (plant: Standing, cameraX: number, cameraZ: number) => {
@@ -193,17 +204,17 @@ const swayOf = (plant: Standing, frame: number) =>
   Math.sin((onTwos(frame) / FPS) * Math.PI * 0.7 + plant.phase) * plant.sway;
 
 const Avenue: React.FC<{ frame: number }> = ({ frame }) => {
-  const length = GARDEN_ENDS - PAGE_ENDS;
+  const length = GARDEN_ENDS - AVENUE_STARTS;
   const along = interpolate(frame, [0, length - 1], [0, 1], {
     ...CLAMP,
     easing: steadyThenSlow,
   });
-  const cameraZ = TRAVEL * along;
-  const cameraX = 46 * Math.sin(along * Math.PI * 1.5);
+  const cameraZ = SETS_OUT + (ARRIVES - SETS_OUT) * along;
+  const cameraX = 30 * Math.sin(along * Math.PI * 1.5);
 
   const leaf = interpolate(
     frame,
-    [LEAF_STARTS - PAGE_ENDS, GARDEN_ENDS - PAGE_ENDS - 3],
+    [LEAF_STARTS - AVENUE_STARTS, GARDEN_ENDS - AVENUE_STARTS - 3],
     [0, 1],
     { ...CLAMP, easing: Easing.in(Easing.quad) },
   );
@@ -222,17 +233,23 @@ const Avenue: React.FC<{ frame: number }> = ({ frame }) => {
           return null;
         }
 
-        // Plants stand up one after another, nearest first.
-        const turn = NEAR_TO_FAR.indexOf(plant);
-        const rises = -9 + turn * 1.8;
+        // Plants stand up one after another while the camera drifts on
+        // toward them.
+        const turn = RISING.indexOf(plant);
+        const rises = FIRST_RISES + turn * BETWEEN_RISES;
         if (frame < rises) {
           return null;
         }
-        const stand = interpolate(frame, [rises, rises + 15], [86, 0], {
+        const stand = interpolate(frame, [rises, rises + RISE], [88, 0], {
           ...CLAMP,
-          easing: Easing.out(Easing.back(1.7)),
+          easing: Easing.out(Easing.back(1.25)),
         });
-        const settled = interpolate(frame, [rises, rises + 10], [0, 1], CLAMP);
+        const settled = interpolate(
+          frame,
+          [rises + 4, rises + RISE - 6],
+          [0, 1],
+          CLAMP,
+        );
 
         const still = plant === END_OF_ROW ? 1 - leaf : 1;
         const sway = swayOf(plant, frame) * still;
@@ -353,13 +370,21 @@ const GreatLeaf: React.FC<{
 
 export const Garden: React.FC = () => {
   const frame = useCurrentFrame();
-  if (frame < PAGE_ENDS) {
-    return (
-      <AbsoluteFill style={{ backgroundColor: "#d6c7b2" }}>
-        <Page frame={frame} />
-        <Vignette />
-      </AbsoluteFill>
-    );
-  }
-  return <Avenue frame={frame - PAGE_ENDS} />;
+  // The page dissolves into the garden: its writing fades from the vellum
+  // while the first plants are already standing up behind it.
+  const page = interpolate(frame, [PAGE_FADES, PAGE_ENDS], [1, 0], {
+    ...CLAMP,
+    easing: Easing.inOut(Easing.quad),
+  });
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#d6c7b2" }}>
+      {frame >= AVENUE_STARTS ? <Avenue frame={frame - AVENUE_STARTS} /> : null}
+      {page > 0 ? (
+        <AbsoluteFill style={{ opacity: page }}>
+          <Page frame={frame} />
+          <Vignette />
+        </AbsoluteFill>
+      ) : null}
+    </AbsoluteFill>
+  );
 };
