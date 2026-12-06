@@ -25,16 +25,36 @@ python3 scripts/cut_garden.py
 python3 scripts/make_plate.py
 ```
 
-The two Python scripts cut the layers the film is made of out of the scans.
-Run them in that order, once after fetching and again whenever a cut changes.
+```bash
+python3 scripts/build_baths.py
+```
+
+```bash
+python3 scripts/build_sky.py
+```
+
+The four Python scripts make the layers the film is built from out of the
+scans. Run them in that order, once after fetching and again whenever a cut
+changes. `build_baths.py --check` also writes sheets to `out/baths/` that show
+where each figure is marked, each retouch before and after, and the poses.
 
 ```bash
 npm run dev
 ```
 
+To make the film, render the picture, then put the sound on it. The music
+file is not in the repository; put it at
+`assets/audio/music/gentle-wind-chimes.mp3` first.
+
 ```bash
-npx remotion render Promo out/promo.mp4 --image-format=png --color-space=bt709 --license-key=free-license
+npx remotion render Promo out/film/picture.mp4 --image-format=png --color-space=bt709 --license-key=free-license
 ```
+
+```bash
+python3 scripts/mix_film.py
+```
+
+The film is written to `out/film/shekhinah-promo.mp4`.
 
 ## What is where
 
@@ -44,10 +64,15 @@ npx remotion render Promo out/promo.mp4 --image-format=png --color-space=bt709 -
 | `src/timing.ts` | Frame size, frame rate and scene boundaries |
 | `src/Composition.tsx` | The film: the scenes in order |
 | `src/Garden.tsx` | The garden scene |
-| `src/garden.manifest.json`, `src/plate.manifest.json` | Size and place of each cut layer, written by the scripts |
+| `src/Baths.tsx` | The five bath shots |
+| `src/Sky.tsx` | The rise up the pipes, the sky and the title |
+| `src/*.manifest.json` | Size and place of each layer, written by the scripts |
 | `scripts/fetch_sources.py` | Downloads the full-size scans from Yale into `assets/source/` |
 | `scripts/cut_garden.py` | Cuts the garden's plants out of their pages into `public/layers/garden/` |
 | `scripts/make_plate.py` | Makes the bare vellum and the opening page into `public/layers/plate/` |
+| `scripts/build_baths.py` | Retouches the bath pages and makes the poses of each shot into `public/layers/baths/` |
+| `scripts/build_sky.py` | Makes the star chart, the pipes page and the round pieces into `public/layers/sky/` |
+| `scripts/mix_film.py` | Puts the music on the rendered picture and writes the film |
 | `scripts/bath_look_test.py` | Test frames of the pool with the figures made modest |
 | `scripts/sky_look_test.py` | Test frames of the sky in night blue and on bare vellum, and of the title in candidate fonts |
 | `scripts/audio-prompts.md` | The prompts used for generated sound |
@@ -64,8 +89,13 @@ npx remotion render Promo out/promo.mp4 --image-format=png --color-space=bt709 -
 ## Changes made to the pictures
 
 The bathing figures are adapted: the small ink marks on their chests are
-painted out with the surrounding vellum, and leaves cut from the manuscript's
-own plant on f40v are laid over their hips.
+painted out with the tone and grain of the vellum next to them. Nothing is
+added to them. (An earlier test laid leaves over their hips; the owner chose
+to go without.)
+
+The bathers are not cut out. Each bath shot is a stretch of its page, bent a
+little from pose to pose so that the figures bob, slip, duck and wave where
+they stand, with a slight drift in the paint so the water seems to move.
 
 The plants are cut out along their own outlines and the writing round them is
 left behind. Where a petal or stem is drawn in pen with little or no paint,
@@ -73,9 +103,18 @@ the vellum inside its outline is kept with it. On the page that opens the
 film, the place the plant lifts from is filled with bare vellum made from the
 same page's colour and grain. The backdrop of the garden is made the same way.
 
+The sky is the star chart of f68r. Its sun and moon are lifted out and the
+places they leave are filled with bare vellum, so that they can be laid back
+on as paper pieces beside the face from the star wheel of the same foldout.
+The twelve zodiac medallions are cut out as discs. Under the title, the stars
+in the middle of the chart are faded to bare vellum.
+
 Nothing is redrawn, and no picture is made by an AI model.
 
 ## Credit
 
 Images: Beinecke Rare Book and Manuscript Library, Yale University
 (Beinecke MS 408).
+
+Title lettering: IM Fell English, by Igino Marini, under the SIL Open Font
+License.

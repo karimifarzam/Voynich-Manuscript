@@ -1,0 +1,152 @@
+{
+  "pool": {
+    "files": [
+      "layers/baths/pool/00.jpg",
+      "layers/baths/pool/01.jpg",
+      "layers/baths/pool/02.jpg",
+      "layers/baths/pool/03.jpg",
+      "layers/baths/pool/04.jpg",
+      "layers/baths/pool/05.jpg",
+      "layers/baths/pool/06.jpg",
+      "layers/baths/pool/07.jpg",
+      "layers/baths/pool/08.jpg",
+      "layers/baths/pool/09.jpg",
+      "layers/baths/pool/10.jpg",
+      "layers/baths/pool/11.jpg",
+      "layers/baths/pool/12.jpg",
+      "layers/baths/pool/13.jpg",
+      "layers/baths/pool/14.jpg",
+      "layers/baths/pool/15.jpg",
+      "layers/baths/pool/16.jpg",
+      "layers/baths/pool/17.jpg",
+      "layers/baths/pool/18.jpg",
+      "layers/baths/pool/19.jpg"
+    ],
+    "box": [
+      900,
+      1150,
+      2560,
+      2110
+    ]
+  },
+  "slide": {
+    "files": [
+      "layers/baths/slide/00.jpg",
+      "layers/baths/slide/01.jpg",
+      "layers/baths/slide/02.jpg",
+      "layers/baths/slide/03.jpg",
+      "layers/baths/slide/04.jpg",
+      "layers/baths/slide/05.jpg",
+      "layers/baths/slide/06.jpg",
+      "layers/baths/slide/07.jpg",
+      "layers/baths/slide/08.jpg",
+      "layers/baths/slide/09.jpg",
+      "layers/baths/slide/10.jpg",
+      "layers/baths/slide/11.jpg",
+      "layers/baths/slide/12.jpg",
+      "layers/baths/slide/13.jpg",
+      "layers/baths/slide/14.jpg",
+      "layers/baths/slide/15.jpg",
+      "layers/baths/slide/16.jpg",
+      "layers/baths/slide/17.jpg",
+      "layers/baths/slide/18.jpg",
+      "layers/baths/slide/19.jpg"
+    ],
+    "box": [
+      430,
+      140,
+      2130,
+      2030
+    ]
+  },
+  "chain": {
+    "files": [
+      "layers/baths/chain/00.jpg",
+      "layers/baths/chain/01.jpg",
+      "layers/baths/chain/02.jpg",
+      "layers/baths/chain/03.jpg",
+      "layers/baths/chain/04.jpg",
+      "layers/baths/chain/05.jpg",
+      "layers/baths/chain/06.jpg",
+      "layers/baths/chain/07.jpg",
+      "layers/baths/chain/08.jpg",
+      "layers/baths/chain/09.jpg",
+      "layers/baths/chain/10.jpg",
+      "layers/baths/chain/11.jpg",
+      "layers/baths/chain/12.jpg",
+      "layers/baths/chain/13.jpg",
+      "layers/baths/chain/14.jpg",
+      "layers/baths/chain/15.jpg",
+      "layers/baths/chain/16.jpg",
+      "layers/baths/chain/17.jpg",
+      "layers/baths/chain/18.jpg",
+      "layers/baths/chain/19.jpg"
+    ],
+    "box": [
+      380,
+      130,
+      2060,
+      910
+    ]
+  },
+  "row": {
+    "files": [
+      "layers/baths/row/00.jpg",
+      "layers/baths/row/01.jpg",
+      "layers/baths/row/02.jpg",
+      "layers/baths/row/03.jpg",
+      "layers/baths/row/04.jpg",
+      "layers/baths/row/05.jpg",
+      "layers/baths/row/06.jpg",
+      "layers/baths/row/07.jpg",
+      "layers/baths/row/08.jpg",
+      "layers/baths/row/09.jpg",
+      "layers/baths/row/10.jpg",
+      "layers/baths/row/11.jpg",
+      "layers/baths/row/12.jpg",
+      "layers/baths/row/13.jpg",
+      "layers/baths/row/14.jpg",
+      "layers/baths/row/15.jpg",
+      "layers/baths/row/16.jpg",
+      "layers/baths/row/17.jpg",
+      "layers/baths/row/18.jpg",
+      "layers/baths/row/19.jpg"
+    ],
+    "box": [
+      330,
+      1030,
+      2340,
+      2020
+    ]
+  },
+  "arcade": {
+    "files": [
+      "layers/baths/arcade/00.jpg",
+      "layers/baths/arcade/01.jpg",
+      "layers/baths/arcade/02.jpg",
+      "layers/baths/arcade/03.jpg",
+      "layers/baths/arcade/04.jpg",
+      "layers/baths/arcade/05.jpg",
+      "layers/baths/arcade/06.jpg",
+      "layers/baths/arcade/07.jpg",
+      "layers/baths/arcade/08.jpg",
+      "layers/baths/arcade/09.jpg",
+      "layers/baths/arcade/10.jpg",
+      "layers/baths/arcade/11.jpg",
+      "layers/baths/arcade/12.jpg",
+      "layers/baths/arcade/13.jpg",
+      "layers/baths/arcade/14.jpg",
+      "layers/baths/arcade/15.jpg",
+      "layers/baths/arcade/16.jpg",
+      "layers/baths/arcade/17.jpg",
+      "layers/baths/arcade/18.jpg",
+      "layers/baths/arcade/19.jpg"
+    ],
+    "box": [
+      130,
+      130,
+      2400,
+      1190
+    ]
+  }
+}

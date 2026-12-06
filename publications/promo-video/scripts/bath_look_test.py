@@ -30,6 +30,9 @@ from pathlib import Path
 import cv2
 import numpy as np
 
+from build_baths import POOL_MARKS as CHEST_MARKS
+from build_baths import luminance, paint_out
+
 PROJECT = Path(__file__).resolve().parent.parent
 SOURCE = PROJECT / "assets" / "source"
 OUT = PROJECT / "out" / "look"
@@ -40,20 +43,6 @@ LEAF_SCAN = "f40v_1006153.png"
 # The pool on f78r: left, top, width, height.
 POOL = (1080, 1220, 1240, 900)
 SCALE = 2  # the test frames are made at twice scan size
-
-# Chest marks to paint out: left, top, right, bottom.
-CHEST_MARKS = [
-    (1422, 1473, 1444, 1508),  # upright figure 1, arc
-    (1359, 1456, 1371, 1465),  # upright figure 1, ticks
-    (1358, 1469, 1364, 1473),
-    (1364, 1473, 1384, 1481),
-    (1594, 1463, 1617, 1496),  # upright figure 2
-    (1795, 1441, 1827, 1478),  # upright figure 3
-    (2050, 1549, 2081, 1590),  # upright figure 4
-    (1495, 1841, 1530, 1871),  # reclining figure 1
-    (1624, 1745, 1667, 1778),  # reclining figure 2
-    (1840, 1748, 1878, 1769),  # reclining figure 3
-]
 
 # Fan leaves at the foot of f40v. Each is an outline drawn loosely round one
 # leaf, and the turn (degrees, anticlockwise) that brings its stem to the top.
@@ -66,7 +55,6 @@ LEAVES = {
     ),
     "broad": ([(1317, 2050), (1862, 2050), (1862, 2817), (1317, 2817)], 90),
 }
-RANDOM = np.random.default_rng(408)  # fixed, so the test frames are repeatable
 INK = (62, 78, 104)  # the brown of the manuscript's pen lines, as blue, green, red
 
 # Leaf placements: leaf, centre x, centre y, length from stem to tip in scan
@@ -106,36 +94,6 @@ def load(name: str) -> np.ndarray:
     if image is None:
         sys.exit(f"missing {path}; run scripts/fetch_sources.py first")
     return image
-
-
-def luminance(image: np.ndarray) -> np.ndarray:
-    return image.astype(np.float32) @ np.array([0.114, 0.587, 0.299], np.float32)
-
-
-def paint_out(scan: np.ndarray, boxes: list[tuple[int, int, int, int]]) -> np.ndarray:
-    """Replace the ink inside each box with the vellum around it."""
-    result = scan.copy()
-    for left, top, right, bottom in boxes:
-        pad = 14
-        x0, y0, x1, y1 = left - pad, top - pad, right + pad, bottom + pad
-        patch = result[y0:y1, x0:x1]
-        lum = luminance(patch)
-        local = luminance(cv2.medianBlur(patch, 31))
-        ink = (lum < local - 10).astype(np.uint8)
-        inside = np.zeros_like(ink)
-        inside[pad - 2 : -(pad - 2), pad - 2 : -(pad - 2)] = 1
-        mask = cv2.dilate(ink * inside, np.ones((5, 5), np.uint8))
-        filled = cv2.inpaint(patch, mask * 255, 4, cv2.INPAINT_TELEA)
-        # Inpainting is smooth; put a matching grain back so the patch does not read as a smear.
-        clean = cv2.dilate(ink, np.ones((15, 15), np.uint8)) == 0
-        fine = lum - cv2.GaussianBlur(lum, (0, 0), 2)
-        strength = float(fine[clean].std()) if clean.sum() > 50 else 3.0
-        noise = cv2.GaussianBlur(RANDOM.standard_normal(lum.shape).astype(np.float32), (0, 0), 0.7)
-        noise *= strength / float(noise.std())
-        soft = cv2.GaussianBlur(mask.astype(np.float32), (0, 0), 1.2)[..., None]
-        textured = np.clip(filled.astype(np.float32) + noise[..., None], 0, 255)
-        patch[:] = (patch * (1 - soft) + textured * soft).astype(np.uint8)
-    return result
 
 
 def cut_leaf(scan: np.ndarray, outline: list[tuple[int, int]], turn: float) -> np.ndarray:

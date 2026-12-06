@@ -1,0 +1,30 @@
+{
+  "chart": "layers/sky/chart.jpg",
+  "bare": "layers/sky/chart_bare.jpg",
+  "pipes": {
+    "file": "layers/sky/pipes.jpg",
+    "box": [
+      480,
+      205,
+      2380,
+      1780
+    ]
+  },
+  "zodiac": [
+    "layers/sky/01_pisces.png",
+    "layers/sky/02_aries_dark.png",
+    "layers/sky/03_aries_pale.png",
+    "layers/sky/04_taurus_pale.png",
+    "layers/sky/05_taurus_red.png",
+    "layers/sky/06_gemini.png",
+    "layers/sky/07_cancer.png",
+    "layers/sky/08_leo.png",
+    "layers/sky/09_virgo.png",
+    "layers/sky/10_libra.png",
+    "layers/sky/11_scorpio.png",
+    "layers/sky/12_sagittarius.png"
+  ],
+  "face": "layers/sky/face.png",
+  "sun": "layers/sky/sun.png",
+  "moon": "layers/sky/moon.png"
+}

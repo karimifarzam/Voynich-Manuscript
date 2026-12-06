@@ -19,7 +19,7 @@ import { FPS, HEIGHT, WIDTH } from "./timing";
 //            and fills the frame.
 const PAGE_ENDS = 30;
 const LEAF_STARTS = 268;
-const GARDEN_ENDS = 300;
+export const GARDEN_ENDS = 300;
 
 const CLAMP = {
   extrapolateLeft: "clamp",
@@ -43,7 +43,7 @@ const Vellum: React.FC<{ scale: number }> = ({ scale }) => (
   </AbsoluteFill>
 );
 
-const Vignette: React.FC = () => (
+export const Vignette: React.FC = () => (
   <AbsoluteFill
     style={{
       background: `radial-gradient(ellipse at 50% 50%, rgba(${SHADOW}, 0) 55%, rgba(${SHADOW}, 0.3) 100%)`,
