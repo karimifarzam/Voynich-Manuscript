@@ -49,6 +49,7 @@ npx remotion render Promo out/promo.mp4 --image-format=png --color-space=bt709 -
 | `scripts/cut_garden.py` | Cuts the garden's plants out of their pages into `public/layers/garden/` |
 | `scripts/make_plate.py` | Makes the bare vellum and the opening page into `public/layers/plate/` |
 | `scripts/bath_look_test.py` | Test frames of the pool with the figures made modest |
+| `scripts/sky_look_test.py` | Test frames of the sky in night blue and on bare vellum, and of the title in candidate fonts |
 | `scripts/audio-prompts.md` | The prompts used for generated sound |
 
 ## What is not in the repository
