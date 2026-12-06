@@ -29,6 +29,7 @@ npx remotion render Promo out/promo.mp4 --image-format=png --color-space=bt709 -
 
 | Path | Holds |
 |---|---|
+| `storyboard.md` | The twelve shots, their timings and source pages |
 | `src/timing.ts` | Frame size, frame rate and scene boundaries |
 | `src/Composition.tsx` | The film |
 | `scripts/fetch_sources.py` | Downloads the full-size scans from Yale into `assets/source/` |
