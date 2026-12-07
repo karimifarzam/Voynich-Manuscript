@@ -51,7 +51,8 @@ sound effects in stereo, speech in mono).
 ## Used in the film
 
 The version of the film with laughter uses four pieces of these takes, laid
-over the bath shots (0:08 to 0:19.5) by `scripts/mix_film.py`:
+over the bath shots (0:06.8 to 0:19.1) by `scripts/mix_film.py`. The last
+piece dies away over the first moments of the rise to the sky:
 
 | Take | From | Length | At, in the film |
 |---|---|---|---|

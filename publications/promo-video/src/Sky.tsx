@@ -12,18 +12,22 @@ import {
   useCurrentFrame,
 } from "remotion";
 import { Vignette } from "./Garden";
+import { Shutter, SHUTTER } from "./Shutter";
 import sky from "./sky.manifest.json";
 import { HEIGHT, WIDTH } from "./timing";
 
 // The sky and the title, as one run. Frames count from the start of the sky.
-//   0 -  60  Up the pipes: the camera rises along the pipes of f78r and the
-//            star chart is drawn down over the page like a fresh sheet.
-//  60 - 210  The sky: the face, the sun and the moon are laid on the chart,
-//            then the twelve medallions one by one, in a ring that turns.
-// 210 - 315  The title: the middle clears and the title is written on. The
-//            last second and a half holds.
-// `titleFrom` is the frame the title part starts on (210 in the cut above).
-const CHART_ARRIVES = 60;
+//   0 - 130  The rise: the camera travels up from the top of the pipes page
+//            (f78r) into the star chart (f68r). The two lie on one sheet of
+//            vellum, the chart above the page, so nothing moves but the
+//            camera. It travels at one pace for two seconds, then slows and
+//            comes to rest on the chart.
+//  95 - 215  The sky: as the camera comes to rest the face is laid on the
+//            chart, the sun and the moon come out from behind it, and the
+//            twelve medallions are laid one by one in a ring that turns.
+// 226 - 326  The title: the middle clears and the title is written on. It
+//            is written by frame 284 and holds to the end.
+// `titleFrom` is the frame the title part starts on (226 in the cut above).
 const FONT = "IM Fell English";
 const INK = "rgb(58, 40, 24)";
 const SHADOW = "70, 48, 20";
@@ -32,9 +36,6 @@ const CLAMP = {
   extrapolateLeft: "clamp",
   extrapolateRight: "clamp",
 } as const;
-
-// Cut-outs hold each pose for two frames; the camera moves on every frame.
-const onTwos = (frame: number) => Math.floor(frame / 2) * 2;
 
 // The film waits for the lettering to load before any frame is drawn.
 const useLettering = () => {
@@ -48,77 +49,89 @@ const useLettering = () => {
 };
 
 // ---------------------------------------------------------------------------
-// Up the pipes
+// The rise
 // ---------------------------------------------------------------------------
 
-const Pipes: React.FC<{ frame: number }> = ({ frame }) => {
-  const { file, box } = sky.pipes;
-  const perPixel = WIDTH / (box[2] - box[0]);
-  // The top of the frame climbs from the mouth of the pool to the top of the page.
-  const top = interpolate(frame, [0, 46], [700, box[1]], {
-    ...CLAMP,
-    easing: Easing.bezier(0.3, 0, 0.3, 1),
-  });
-  return (
-    <AbsoluteFill style={{ overflow: "hidden" }}>
-      <Img
-        src={staticFile(file)}
-        style={{
-          position: "absolute",
-          left: 0,
-          top: (box[1] - top) * perPixel,
-          width: WIDTH,
-          maxWidth: "none",
-        }}
-      />
-    </AbsoluteFill>
-  );
+// The backdrop is one tall sheet, as wide as the frame. The chart fills the
+// frame at its top. The vellum runs on below it, and there the ink of the
+// pipes page is laid on, with the top of that page at PAGE_TOP.
+const PAGE_TOP = 1150;
+const TRAVEL = PAGE_TOP - 20; // the camera starts just above the page
+const CRUISE = 60; // frames at one pace
+const SLOWS = 70; // frames in which it then comes to rest
+// From the first frame to the last the camera also comes a very little nearer.
+const NEARER = 0.00015;
+
+// How far below the top of the sheet the top of the frame is. The camera's
+// pace falls away along half a cosine, so there is no jolt where it begins
+// to slow or where it stops.
+const below = (frame: number) => {
+  const slowed = Math.min(1, Math.max(0, (frame - CRUISE) / SLOWS));
+  const covered =
+    Math.min(frame, CRUISE) +
+    SLOWS * (slowed / 2 + Math.sin(Math.PI * slowed) / (2 * Math.PI));
+  return Math.max(0, TRAVEL * (1 - covered / (CRUISE + SLOWS / 2)));
 };
 
-// ---------------------------------------------------------------------------
-// The chart
-// ---------------------------------------------------------------------------
-
-const Chart: React.FC<{ frame: number; clear: number }> = ({
-  frame,
-  clear,
-}) => {
-  // Drawn down from above the frame, then a slow push in for the rest of the film.
-  const drawn = interpolate(frame, [22, CHART_ARRIVES - 2], [0, 1], {
-    ...CLAMP,
-    easing: Easing.out(Easing.cubic),
-  });
-  const push = interpolate(frame, [CHART_ARRIVES, 315], [1, 1.05], CLAMP);
+const Sheet: React.FC<{
+  frame: number;
+  top: number;
+  nearer: number;
+  clear: number;
+}> = ({ frame, top, nearer, clear }) => {
+  // What the camera passes over is smeared along the way it travels.
+  const smear = SHUTTER * (below(frame - 0.5) - below(frame + 0.5));
+  const smeared = smear > 0.2;
   const middle =
     "radial-gradient(ellipse 760px 330px at 50% 50%, black 50%, transparent 100%)";
   return (
-    <AbsoluteFill
-      style={{
-        transform: `translateY(${(drawn - 1) * (HEIGHT + 80)}px)`,
-        boxShadow: `0 22px 50px rgba(${SHADOW}, 0.55)`,
-      }}
-    >
-      <AbsoluteFill style={{ overflow: "hidden" }}>
-        <AbsoluteFill style={{ transform: `scale(${push})` }}>
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      {smeared ? <Shutter across={0} down={smear} /> : null}
+      {/* The camera sees the sheet from `top` down, and comes nearer about
+          the middle of what it sees. */}
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          top: 0,
+          width: WIDTH,
+          transformOrigin: `${WIDTH / 2}px ${top + HEIGHT / 2}px`,
+          transform: `translateY(${-top}px) scale(${nearer})`,
+          filter: smeared ? "url(#shutter)" : undefined,
+        }}
+      >
+        <Img
+          src={staticFile(sky.chart)}
+          style={{ display: "block", width: WIDTH }}
+        />
+        {top + HEIGHT > PAGE_TOP ? (
           <Img
-            src={staticFile(sky.chart)}
-            style={{ width: "100%", height: "100%" }}
+            src={staticFile(sky.pipes)}
+            style={{
+              position: "absolute",
+              left: 0,
+              top: PAGE_TOP,
+              width: WIDTH,
+              mixBlendMode: "multiply",
+            }}
           />
-          {clear > 0 ? (
-            <Img
-              src={staticFile(sky.bare)}
-              style={{
-                position: "absolute",
-                width: "100%",
-                height: "100%",
-                opacity: clear,
-                maskImage: middle,
-                WebkitMaskImage: middle,
-              }}
-            />
-          ) : null}
-        </AbsoluteFill>
-      </AbsoluteFill>
+        ) : null}
+        {clear > 0 ? (
+          <Img
+            src={staticFile(sky.bare)}
+            style={{
+              position: "absolute",
+              left: 0,
+              top: 0,
+              width: WIDTH,
+              height: HEIGHT,
+              opacity: clear,
+              maskImage: middle,
+              WebkitMaskImage: middle,
+            }}
+          />
+        ) : null}
+      </div>
     </AbsoluteFill>
   );
 };
@@ -159,12 +172,14 @@ const Piece: React.FC<{
   );
 };
 
+// The face is laid on a note of the music, as the camera comes to rest.
+const LAID_FROM = 95;
 const RING = { across: 735, down: 418, disc: 196 };
-const FIRST_MEDALLION = 78;
-const BETWEEN_MEDALLIONS = 9;
+const FIRST_MEDALLION = LAID_FROM + 18;
+const BETWEEN_MEDALLIONS = 8;
 
 const Ring: React.FC<{ frame: number }> = ({ frame }) => {
-  const turn = 0.11 * Math.max(0, onTwos(frame) - CHART_ARRIVES);
+  const turn = 0.11 * Math.max(0, frame - LAID_FROM);
   return (
     <>
       {sky.zodiac.map((file, place) => {
@@ -177,12 +192,7 @@ const Ring: React.FC<{ frame: number }> = ({ frame }) => {
             x={WIDTH / 2 + RING.across * Math.cos(angle)}
             y={HEIGHT / 2 + RING.down * Math.sin(angle)}
             across={RING.disc}
-            down={interpolate(
-              onTwos(frame),
-              [start, start + 14],
-              [0, 1],
-              CLAMP,
-            )}
+            down={interpolate(frame, [start, start + 14], [0, 1], CLAMP)}
           />
         );
       })}
@@ -194,14 +204,18 @@ const Centre: React.FC<{ frame: number; titleFrom: number }> = ({
   frame,
   titleFrom,
 }) => {
-  const posed = onTwos(frame);
-  const gone = interpolate(posed, [titleFrom, titleFrom + 18], [0, 1], CLAMP);
+  const gone = interpolate(frame, [titleFrom, titleFrom + 18], [0, 1], CLAMP);
   // The sun and the moon come out from behind the face.
-  const out = interpolate(posed, [72, 94], [0, 1], {
+  const out = interpolate(frame, [LAID_FROM + 18, LAID_FROM + 40], [0, 1], {
     ...CLAMP,
     easing: Easing.out(Easing.back(1.3)),
   });
-  const beside = interpolate(posed, [72, 78], [0, 1], CLAMP);
+  const beside = interpolate(
+    frame,
+    [LAID_FROM + 18, LAID_FROM + 24],
+    [0, 1],
+    CLAMP,
+  );
   return (
     <>
       <Piece
@@ -225,7 +239,7 @@ const Centre: React.FC<{ frame: number; titleFrom: number }> = ({
         x={WIDTH / 2}
         y={HEIGHT / 2}
         across={310}
-        down={interpolate(posed, [54, 70], [0, 1], CLAMP)}
+        down={interpolate(frame, [LAID_FROM, LAID_FROM + 16], [0, 1], CLAMP)}
         gone={gone}
       />
     </>
@@ -299,6 +313,8 @@ const Title: React.FC<{ frame: number }> = ({ frame }) => (
 export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
   useLettering();
   const frame = useCurrentFrame();
+  const top = below(frame);
+  const nearer = 1 + NEARER * frame;
   const clear = interpolate(
     frame,
     [titleFrom + 4, titleFrom + 24],
@@ -307,10 +323,13 @@ export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
   );
   return (
     <AbsoluteFill>
-      {frame < CHART_ARRIVES ? <Pipes frame={frame} /> : null}
-      <Chart frame={frame} clear={clear} />
-      <Centre frame={frame} titleFrom={titleFrom} />
-      <Ring frame={frame} />
+      <Sheet frame={frame} top={top} nearer={nearer} clear={clear} />
+      {/* The pieces lie on the chart, so until the camera has come to rest
+          they travel down the frame with it. */}
+      <AbsoluteFill style={{ transform: `translateY(${-nearer * top}px)` }}>
+        <Centre frame={frame} titleFrom={titleFrom} />
+        <Ring frame={frame} />
+      </AbsoluteFill>
       {frame >= titleFrom ? <Title frame={frame - titleFrom} /> : null}
       <Vignette />
     </AbsoluteFill>

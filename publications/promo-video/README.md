@@ -36,7 +36,7 @@ python3 scripts/build_sky.py
 The four Python scripts make the layers the film is built from out of the
 scans. Run them in that order, once after fetching and again whenever a cut
 changes. `build_baths.py --check` also writes sheets to `out/baths/` that show
-which piece each bather is cut as, the page with the bathers taken away, and
+which piece each figure is cut as, the page with the figures taken away, and
 each retouch before and after.
 
 ```bash
@@ -76,13 +76,14 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 | `src/Composition.tsx` | The film: the scenes in order |
 | `src/Garden.tsx` | The garden scene |
 | `src/Baths.tsx` | The five bath shots |
-| `src/Sky.tsx` | The rise up the pipes, the sky and the title |
+| `src/Sky.tsx` | The rise from the pipes page into the sky, the sky and the title |
+| `src/Shutter.tsx` | The slight smear a travelling camera leaves on the picture |
 | `src/*.manifest.json` | Size and place of each layer, written by the scripts |
 | `scripts/fetch_sources.py` | Downloads the full-size scans from Yale into `assets/source/` |
 | `scripts/cut_garden.py` | Cuts the garden's plants out of their pages into `public/layers/garden/` |
 | `scripts/make_plate.py` | Makes the bare vellum and the opening page into `public/layers/plate/` |
-| `scripts/build_baths.py` | Retouches the bath pages, cuts out each bather and makes the rippling water of each shot into `public/layers/baths/` |
-| `scripts/build_sky.py` | Makes the star chart, the pipes page and the round pieces into `public/layers/sky/` |
+| `scripts/build_baths.py` | Retouches the bath pages, cuts out each bather and animal and makes the rippling water of each shot into `public/layers/baths/` |
+| `scripts/build_sky.py` | Makes the star chart with the vellum below it, the ink of the pipes page and the round pieces into `public/layers/sky/` |
 | `scripts/mix_film.py` | Puts the music, and the laughter if asked, on the rendered picture and writes the film |
 | `scripts/bath_look_test.py` | Test frames of the pool with the figures made modest |
 | `scripts/sky_look_test.py` | Test frames of the sky in night blue and on bare vellum, and of the title in candidate fonts |
@@ -106,9 +107,11 @@ to go without.)
 
 The bathers are cut out along their own outlines, each as one flat piece,
 and laid back on their pages, where they drift a few pixels and turn by less
-than a degree. Two who overlap in the arcade are cut as one piece. The place
-each bather leaves is filled from the water or the vellum next to it. The
-pages themselves stay still, except that the painted water ripples slightly.
+than a degree. Two who overlap in the arcade are cut as one piece. The fish
+and the four animals of f79v are cut the same way, along outlines traced
+from the page. The place each figure leaves is filled from the water or the
+vellum next to it. The pages themselves stay still, except that the painted
+water ripples slightly.
 
 The plants are cut out along their own outlines and the writing round them is
 left behind. Where a petal or stem is drawn in pen with little or no paint,
@@ -121,6 +124,18 @@ places they leave are filled with bare vellum, so that they can be laid back
 on as paper pieces beside the face from the star wheel of the same foldout.
 The twelve zodiac medallions are cut out as discs. Under the title, the stars
 in the middle of the chart are faded to bare vellum.
+
+The camera reaches the chart by rising from the top of the pipes page
+(f78r), and for that the two are put on one sheet. The vellum of the chart's
+own sheet runs on below it, and the two small faces, the stars and the labels
+drawn there are taken off it. The pen and the paint of the pipes page are
+laid on that vellum, without the page's own ground and without its folio
+number, which is in a later hand. The two pages are not next to each other
+in the manuscript.
+
+Where the camera travels across a page, the picture is smeared a little
+along the way it travels, as the open shutter of a film camera would smear
+it.
 
 Nothing is redrawn, and no picture is made by an AI model.
 

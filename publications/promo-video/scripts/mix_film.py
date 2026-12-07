@@ -39,7 +39,8 @@ LOUDNESS = -14.0        # LUFS, for the whole mix
 CEILING = -2.0          # dBFS; the limiter holds peaks under this
 STEREO = "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo"
 
-# The laughter. The bath shots run from 0:08 to 0:19.5. Each piece: the take,
+# The laughter. The bath shots run from 0:06.8 to 0:19.1, and the last piece
+# dies away over the first moments of the rise to the sky. Each piece: the take,
 # where the piece starts in the take, how long it is, and where it falls in
 # the film, all in seconds. The takes are described in scripts/audio-prompts.md.
 LAUGHTER = [

@@ -1,25 +1,26 @@
 #!/usr/bin/env python3
-"""Build the five bath shots: the bathers as cut-outs, and the water they sit in.
+"""Build the five bath shots: the figures as cut-outs, and the water they sit in.
 
 Each shot is one stretch of a bath page. Three things are done to it:
 
 1. The small ink marks on the chests are painted out with the surrounding
    vellum. Nothing is added.
-2. Each bather is cut out along her own outline, so that the film can let her
-   drift a little, like a paper figure laid on the page. The place she leaves
+2. Each figure is cut out along its own outline, so that the film can let it
+   drift a little, like a paper figure laid on the page. The place it leaves
    is filled from the water or the vellum next to it.
-3. The page without the bathers is written out as a short run of poses in
+3. The page without the figures is written out as a short run of poses in
    which the painted water ripples slightly. Nothing else on the page moves.
 
 A bather's outline is found from the page itself: the pen lines and the paint
 divide the vellum into closed cells, and the cells along the line from her
 head to her body, with the small cells that touch them (arms, hair), are her.
-Where the pen is too faint to close the outline, it is traced by hand.
+Where the pen is too faint to close the outline, it is traced by hand, and so
+are the animals of the fourth shot.
 
 Usage:
-    python3 scripts/fetch_sources.py f78r f75r f81r f75v f84r
+    python3 scripts/fetch_sources.py f78r f75r f79v f75v f84r
     python3 scripts/build_baths.py              # all five shots
-    python3 scripts/build_baths.py chain row    # only these
+    python3 scripts/build_baths.py animals row  # only these
     python3 scripts/build_baths.py --check      # also write check sheets to out/baths/
 
 Writes the cut-outs and the water poses to public/layers/baths/<shot>/
@@ -137,6 +138,87 @@ def paint_out(scan: np.ndarray, boxes: list[Box]) -> np.ndarray:
     return result
 
 
+# The pool at the foot of f79v. A woman stands in the mouth of a great fish;
+# four beasts are in the water and beside it. All five outlines are traced.
+NYMPH_IN_THE_FISH: tuple[Point, ...] = (
+    # her hair and head
+    (908, 2888), (918, 2876), (934, 2870), (952, 2871), (968, 2877), (981, 2893), (990, 2912), (993, 2932),
+    (991, 2952), (984, 2968), (982, 2986), (994, 2999), (1003, 3024), (1010, 3042),
+    # down her far arm to the hand, and up its inner side
+    (1006, 3060), (1003, 3084), (1003, 3104), (1002, 3128), (998, 3142), (984, 3146), (966, 3146), (950, 3143),
+    (943, 3130), (945, 3114), (958, 3108), (966, 3104), (971, 3084), (974, 3060), (971, 3038), (962, 3029),
+    (953, 3024), (944, 3027),
+    # down her side into the fish's mouth
+    (942, 3048), (938, 3072), (938, 3100), (934, 3122), (930, 3137), (930, 3150), (929, 3166), (925, 3178),
+    # along the fish's back to its tail
+    (920, 3191), (909, 3208), (914, 3222), (919, 3240), (911, 3254), (909, 3268), (919, 3273), (932, 3280),
+    (942, 3284), (965, 3282), (988, 3278), (1010, 3261), (1034, 3245), (1055, 3237), (1070, 3239), (1110, 3241),
+    (1134, 3245), (1180, 3249), (1205, 3245), (1219, 3234), (1231, 3222), (1246, 3203), (1262, 3184),
+    # round the tail fin
+    (1280, 3167), (1300, 3156), (1318, 3151), (1334, 3150), (1346, 3158), (1357, 3181), (1367, 3204), (1371, 3226),
+    (1366, 3236), (1380, 3250), (1378, 3262), (1368, 3272), (1344, 3280), (1318, 3284), (1280, 3281), (1257, 3284),
+    (1227, 3288), (1205, 3293), (1199, 3300), (1199, 3320), (1196, 3330),
+    # back along the belly to the head
+    (1174, 3338), (1142, 3341), (1112, 3340), (1092, 3344), (1058, 3349), (1034, 3351), (1008, 3357), (982, 3364),
+    (957, 3364), (918, 3360), (878, 3356), (875, 3318), (872, 3296), (846, 3298), (831, 3295), (820, 3292),
+    (808, 3272), (804, 3245), (794, 3244), (782, 3240), (776, 3230), (777, 3218), (787, 3214), (782, 3190),
+    (784, 3155), (797, 3116), (804, 3097), (812, 3093),
+    # up her near side, and out along the arm that reaches for the pipe
+    (826, 3090), (831, 3081), (836, 3071), (848, 3052), (851, 3038), (856, 3020), (862, 3008), (872, 2996),
+    (877, 2990), (863, 2979), (845, 2969), (822, 2966), (812, 2968), (812, 2940), (822, 2937), (842, 2942),
+    (859, 2950), (880, 2962), (885, 2958), (887, 2940), (889, 2915), (899, 2900),
+)
+FOUR_FOOTED: tuple[Point, ...] = (
+    (1198, 3378), (1212, 3384), (1210, 3400), (1200, 3425), (1182, 3448), (1176, 3470), (1186, 3490), (1202, 3500),
+    (1204, 3514), (1192, 3528), (1178, 3524), (1166, 3500), (1152, 3486), (1146, 3500), (1148, 3530), (1142, 3550),
+    (1118, 3552), (1112, 3536), (1122, 3520), (1118, 3496), (1100, 3492), (1060, 3486), (1034, 3482), (1034, 3500),
+    (1024, 3516), (1030, 3526), (1046, 3530), (1046, 3546), (1026, 3552), (1006, 3546), (1004, 3560), (988, 3562),
+    (980, 3550), (984, 3530), (988, 3506), (978, 3490), (966, 3486), (964, 3520), (958, 3536), (948, 3552),
+    (958, 3566), (944, 3572), (930, 3560), (922, 3556), (906, 3558), (896, 3548), (902, 3528), (916, 3516),
+    (932, 3506), (938, 3484), (946, 3466), (968, 3456), (990, 3452), (1010, 3440), (1040, 3431), (1080, 3428),
+    (1120, 3432), (1140, 3424), (1156, 3400), (1180, 3388),
+)
+# The pink beast is left bare in the green of the pool: its outline only has
+# to keep clear of everything else, and the water inside it is left out.
+PINK_BEAST: tuple[Point, ...] = (
+    (2208, 3108), (2262, 3092), (2300, 3078), (2328, 3066), (2362, 3066), (2400, 3084), (2424, 3110), (2430, 3160),
+    (2426, 3190), (2416, 3230), (2392, 3244), (2340, 3244), (2310, 3220), (2270, 3212), (2240, 3200), (2214, 3200),
+    (2206, 3160),
+)
+WHITE_BEAST: tuple[Point, ...] = (
+    (1975, 3387), (1989, 3394), (1993, 3418), (1998, 3421), (2005, 3419), (2010, 3411), (2017, 3407), (2016, 3399),
+    (2013, 3396), (2016, 3391), (2014, 3382), (2024, 3377), (2026, 3372), (2048, 3376), (2061, 3374), (2072, 3377),
+    (2089, 3387), (2096, 3385), (2097, 3397), (2102, 3400), (2111, 3394), (2126, 3402), (2127, 3407), (2134, 3411),
+    (2140, 3408), (2149, 3408), (2154, 3405), (2154, 3397), (2148, 3387), (2148, 3378), (2155, 3369), (2157, 3359),
+    (2165, 3355), (2164, 3350), (2171, 3346), (2179, 3353), (2190, 3348), (2192, 3342), (2210, 3327), (2213, 3311),
+    (2208, 3308), (2202, 3311), (2196, 3308), (2191, 3309), (2179, 3302), (2173, 3308), (2163, 3311), (2159, 3319),
+    (2156, 3318), (2135, 3332), (2123, 3331), (2118, 3328), (2099, 3332), (2084, 3325), (2079, 3325), (2076, 3320),
+    (2068, 3315), (2033, 3306), (2017, 3309), (2004, 3305), (1985, 3307), (1975, 3302), (1965, 3308), (1967, 3314),
+    (1981, 3320), (1976, 3324), (1976, 3328), (1985, 3334), (1975, 3357), (1990, 3362), (1990, 3367), (1981, 3374),
+    (1975, 3383),
+)
+LONG_NECKED: tuple[Point, ...] = (
+    # head, neck and back
+    (2338, 3260), (2360, 3267), (2382, 3272), (2395, 3281), (2402, 3293), (2407, 3308), (2406, 3318), (2411, 3325),
+    (2418, 3335), (2428, 3342), (2441, 3349), (2454, 3354), (2470, 3357), (2487, 3354), (2502, 3356), (2517, 3364),
+    (2529, 3376), (2538, 3388), (2544, 3401), (2546, 3413), (2544, 3425), (2540, 3436), (2538, 3446),
+    # the tail
+    (2546, 3452), (2554, 3447), (2558, 3438), (2560, 3427), (2568, 3417), (2582, 3409), (2599, 3400), (2609, 3395),
+    (2613, 3388), (2615, 3368), (2622, 3366), (2631, 3378), (2632, 3397), (2627, 3410), (2617, 3420), (2606, 3423),
+    (2591, 3424), (2579, 3430), (2573, 3437), (2571, 3448), (2565, 3460), (2552, 3470), (2537, 3474), (2522, 3470),
+    (2513, 3468),
+    # hind leg, and the two forelegs
+    (2504, 3477), (2492, 3484), (2481, 3491), (2474, 3497), (2470, 3505), (2468, 3518), (2452, 3521), (2436, 3520),
+    (2424, 3516), (2420, 3502), (2426, 3496), (2436, 3495), (2450, 3488), (2460, 3482), (2469, 3475), (2473, 3466),
+    (2471, 3459), (2454, 3463), (2440, 3468), (2434, 3475), (2424, 3472), (2412, 3468), (2402, 3462), (2399, 3450),
+    (2405, 3440), (2424, 3440), (2440, 3432), (2424, 3428), (2398, 3421), (2382, 3412), (2376, 3406), (2370, 3404),
+    (2354, 3411), (2343, 3418), (2340, 3430), (2322, 3434), (2306, 3432), (2300, 3422), (2302, 3414), (2317, 3404),
+    (2318, 3397), (2336, 3389), (2322, 3384), (2298, 3384), (2293, 3378), (2294, 3360),
+    # up the snout
+    (2298, 3350), (2299, 3338), (2302, 3322), (2308, 3300), (2316, 3280), (2326, 3266),
+)
+
+
 @dataclass(frozen=True)
 class Figure:
     head: Point
@@ -144,6 +226,10 @@ class Figure:
     # Traced by hand where the pen is too faint to close the outline. It only
     # has to be right where the figure meets bare vellum: water is left out.
     outline: tuple[Point, ...] = ()
+    # An animal that carries paint of its own (the blue on the fish and the
+    # white beast, the green on the long-necked one) is cut exactly as traced:
+    # its paint is not water.
+    painted: bool = False
 
 
 @dataclass(frozen=True)
@@ -184,7 +270,7 @@ SHOTS: dict[str, Shot] = {
     ),
     "slide": Shot(
         scan="f75r_1006208.png",
-        view=(430, 140, 2130, 2030),
+        view=(330, 140, 2230, 2030),
         marks=[
             (1299, 506, 1330, 537),
             (1275, 721, 1300, 751),
@@ -213,29 +299,16 @@ SHOTS: dict[str, Shot] = {
             Figure((1665, 1860), (1670, 1960)),   # in the basin below
         ],
     ),
-    "chain": Shot(
-        scan="f81r_1006220.png",
-        view=(380, 130, 2060, 910),
-        marks=[
-            (595, 461, 623, 503),
-            (780, 446, 797, 471),
-            (806, 446, 826, 474),
-            (1247, 425, 1273, 458),
-            (1237, 444, 1245, 452),
-            (1447, 452, 1468, 487),
-            (1425, 465, 1437, 479),
-            (1654, 458, 1679, 501),
-            (1631, 472, 1643, 485),
-            (1861, 480, 1884, 518),
-        ],
+    "animals": Shot(
+        scan="f79v_1006217.png",
+        view=(660, 2640, 2680, 3590),
+        marks=[(880, 3004, 910, 3056)],
         figures=[
-            Figure((579, 382), (642, 532)),
-            Figure((779, 373), (817, 540)),
-            Figure((988, 369), (1075, 565)),
-            Figure((1225, 373), (1271, 532)),
-            Figure((1417, 369), (1463, 540)),
-            Figure((1621, 382), (1679, 557)),
-            Figure((1825, 398), (1892, 565)),
+            Figure((935, 2925), (980, 3200), NYMPH_IN_THE_FISH, painted=True),
+            Figure((1195, 3395), (1060, 3470), FOUR_FOOTED),
+            Figure((2235, 3150), (2330, 3140), PINK_BEAST),
+            Figure((2195, 3325), (2080, 3350), WHITE_BEAST, painted=True),
+            Figure((2340, 3300), (2460, 3400), LONG_NECKED, painted=True),
         ],
     ),
     "row": Shot(
@@ -417,7 +490,9 @@ def cut_out(view: np.ndarray, origin: tuple[int, int], shot: Shot) -> list[np.nd
         points = np.array([[x - left, y - top] for x, y in figure.outline], np.int32)
         whole = np.zeros((height, width), np.uint8)
         cv2.fillPoly(whole, [points], 1)
-        whole[(open_water > 0) | (taken > 0)] = 0
+        if not figure.painted:
+            whole[open_water > 0] = 0
+        whole[taken > 0] = 0
         whole = cv2.morphologyEx(whole, cv2.MORPH_OPEN, round_brush(5))
         masks[number] = whole
         taken |= whole

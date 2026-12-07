@@ -1,15 +1,7 @@
 {
   "chart": "layers/sky/chart.jpg",
   "bare": "layers/sky/chart_bare.jpg",
-  "pipes": {
-    "file": "layers/sky/pipes.jpg",
-    "box": [
-      480,
-      205,
-      2380,
-      1780
-    ]
-  },
+  "pipes": "layers/sky/pipes.jpg",
   "zodiac": [
     "layers/sky/01_pisces.png",
     "layers/sky/02_aries_dark.png",

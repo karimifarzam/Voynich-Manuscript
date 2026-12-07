@@ -127,9 +127,9 @@
   },
   "slide": {
     "box": [
-      430,
+      330,
       140,
-      2130,
+      2230,
       2030
     ],
     "water": [
@@ -264,128 +264,102 @@
       }
     ]
   },
-  "chain": {
+  "animals": {
     "box": [
-      380,
-      130,
-      2060,
-      910
+      660,
+      2640,
+      2680,
+      3590
     ],
     "water": [
-      "layers/baths/chain/water_00.jpg",
-      "layers/baths/chain/water_01.jpg",
-      "layers/baths/chain/water_02.jpg",
-      "layers/baths/chain/water_03.jpg",
-      "layers/baths/chain/water_04.jpg",
-      "layers/baths/chain/water_05.jpg",
-      "layers/baths/chain/water_06.jpg",
-      "layers/baths/chain/water_07.jpg",
-      "layers/baths/chain/water_08.jpg",
-      "layers/baths/chain/water_09.jpg",
-      "layers/baths/chain/water_10.jpg",
-      "layers/baths/chain/water_11.jpg",
-      "layers/baths/chain/water_12.jpg",
-      "layers/baths/chain/water_13.jpg",
-      "layers/baths/chain/water_14.jpg",
-      "layers/baths/chain/water_15.jpg",
-      "layers/baths/chain/water_16.jpg",
-      "layers/baths/chain/water_17.jpg",
-      "layers/baths/chain/water_18.jpg",
-      "layers/baths/chain/water_19.jpg",
-      "layers/baths/chain/water_20.jpg",
-      "layers/baths/chain/water_21.jpg",
-      "layers/baths/chain/water_22.jpg"
+      "layers/baths/animals/water_00.jpg",
+      "layers/baths/animals/water_01.jpg",
+      "layers/baths/animals/water_02.jpg",
+      "layers/baths/animals/water_03.jpg",
+      "layers/baths/animals/water_04.jpg",
+      "layers/baths/animals/water_05.jpg",
+      "layers/baths/animals/water_06.jpg",
+      "layers/baths/animals/water_07.jpg",
+      "layers/baths/animals/water_08.jpg",
+      "layers/baths/animals/water_09.jpg",
+      "layers/baths/animals/water_10.jpg",
+      "layers/baths/animals/water_11.jpg",
+      "layers/baths/animals/water_12.jpg",
+      "layers/baths/animals/water_13.jpg",
+      "layers/baths/animals/water_14.jpg",
+      "layers/baths/animals/water_15.jpg",
+      "layers/baths/animals/water_16.jpg",
+      "layers/baths/animals/water_17.jpg",
+      "layers/baths/animals/water_18.jpg",
+      "layers/baths/animals/water_19.jpg",
+      "layers/baths/animals/water_20.jpg",
+      "layers/baths/animals/water_21.jpg",
+      "layers/baths/animals/water_22.jpg"
     ],
     "figures": [
       {
-        "file": "layers/baths/chain/figure_01.png",
+        "file": "layers/baths/animals/figure_01.png",
         "box": [
-          459,
-          312,
-          759,
-          637
+          770,
+          2864,
+          1387,
+          3371
         ],
         "pivot": [
-          642,
-          532
+          980,
+          3200
         ]
       },
       {
-        "file": "layers/baths/chain/figure_02.png",
+        "file": "layers/baths/animals/figure_02.png",
         "box": [
-          708,
-          308,
-          1026,
-          636
+          891,
+          3372,
+          1219,
+          3579
         ],
         "pivot": [
-          817,
-          540
+          1060,
+          3470
         ]
       },
       {
-        "file": "layers/baths/chain/figure_03.png",
+        "file": "layers/baths/animals/figure_03.png",
         "box": [
-          888,
-          303,
-          1187,
-          648
+          2211,
+          3069,
+          2417,
+          3228
         ],
         "pivot": [
-          1075,
-          565
+          2330,
+          3140
         ]
       },
       {
-        "file": "layers/baths/chain/figure_04.png",
+        "file": "layers/baths/animals/figure_04.png",
         "box": [
-          1168,
-          318,
-          1368,
-          613
+          1960,
+          3296,
+          2220,
+          3428
         ],
         "pivot": [
-          1271,
-          532
+          2080,
+          3350
         ]
       },
       {
-        "file": "layers/baths/chain/figure_05.png",
+        "file": "layers/baths/animals/figure_05.png",
         "box": [
-          1336,
-          291,
-          1581,
-          610
+          2287,
+          3254,
+          2639,
+          3528
         ],
         "pivot": [
-          1463,
-          540
-        ]
-      },
-      {
-        "file": "layers/baths/chain/figure_06.png",
-        "box": [
-          1563,
-          319,
-          1801,
-          594
-        ],
-        "pivot": [
-          1679,
-          557
-        ]
-      },
-      {
-        "file": "layers/baths/chain/figure_07.png",
-        "box": [
-          1768,
-          327,
-          1991,
-          594
-        ],
-        "pivot": [
-          1892,
-          565
+          2460,
+          3400
         ]
       }
     ]
