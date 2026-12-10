@@ -24,14 +24,16 @@ REGISTER = REPO / "inputs" / "facsimile" / "scan-register.csv"
 OUT = PROJECT / "assets" / "source"
 URL = "https://collections.library.yale.edu/iiif/2/{oid}/full/full/0/default.png"
 
-# Folios the storyboard draws on. Extend as scenes are built.
+# The scans the film is built from. Extend as scenes are built.
 SHORTLIST = [
     # garden
     "f2v", "f9v", "f93r", "f33v", "f16v", "f6v", "f25v", "f40v", "f3r",
-    "f11v", "f56r", "f34v", "f35v", "f33r", "f17r", "f46v",
+    "f11v", "f56r", "f34v", "f35v", "f33r", "f17r", "f46v", "f13r", "f14v",
+    "f31v", "f38v", "f39r", "f47v", "f55v", "f56v", "f87v", "f96r",
     # baths
-    "f78r", "f75r", "f81r", "f84r", "f75v", "f80r", "f82v", "f83r",
-    # sky and title (image numbers, because several panels share one scan)
+    "f78r", "f75r", "f82r", "f84r",
+    # sky and title, and the Rosettes foldout, which is the last of them
+    # (image numbers, because several panels share one scan)
     "1006200", "1006201", "1006202", "1006203", "1006204", "1006205",
     "1006206", "1006207", "1006196", "1006197", "1006199", "1006229",
     "1006231",

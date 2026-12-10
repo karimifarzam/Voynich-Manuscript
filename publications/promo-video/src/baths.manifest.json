@@ -123,7 +123,8 @@
           1840
         ]
       }
-    ]
+    ],
+    "turning": []
   },
   "slide": {
     "box": [
@@ -262,269 +263,211 @@
           1960
         ]
       }
-    ]
+    ],
+    "turning": []
   },
-  "animals": {
+  "crowns": {
     "box": [
-      660,
-      2640,
-      2680,
-      3590
+      90,
+      2500,
+      2240,
+      3570
     ],
     "water": [
-      "layers/baths/animals/water_00.jpg",
-      "layers/baths/animals/water_01.jpg",
-      "layers/baths/animals/water_02.jpg",
-      "layers/baths/animals/water_03.jpg",
-      "layers/baths/animals/water_04.jpg",
-      "layers/baths/animals/water_05.jpg",
-      "layers/baths/animals/water_06.jpg",
-      "layers/baths/animals/water_07.jpg",
-      "layers/baths/animals/water_08.jpg",
-      "layers/baths/animals/water_09.jpg",
-      "layers/baths/animals/water_10.jpg",
-      "layers/baths/animals/water_11.jpg",
-      "layers/baths/animals/water_12.jpg",
-      "layers/baths/animals/water_13.jpg",
-      "layers/baths/animals/water_14.jpg",
-      "layers/baths/animals/water_15.jpg",
-      "layers/baths/animals/water_16.jpg",
-      "layers/baths/animals/water_17.jpg",
-      "layers/baths/animals/water_18.jpg",
-      "layers/baths/animals/water_19.jpg",
-      "layers/baths/animals/water_20.jpg",
-      "layers/baths/animals/water_21.jpg",
-      "layers/baths/animals/water_22.jpg"
+      "layers/baths/crowns/water_00.jpg",
+      "layers/baths/crowns/water_01.jpg",
+      "layers/baths/crowns/water_02.jpg",
+      "layers/baths/crowns/water_03.jpg",
+      "layers/baths/crowns/water_04.jpg",
+      "layers/baths/crowns/water_05.jpg",
+      "layers/baths/crowns/water_06.jpg",
+      "layers/baths/crowns/water_07.jpg",
+      "layers/baths/crowns/water_08.jpg",
+      "layers/baths/crowns/water_09.jpg",
+      "layers/baths/crowns/water_10.jpg",
+      "layers/baths/crowns/water_11.jpg",
+      "layers/baths/crowns/water_12.jpg",
+      "layers/baths/crowns/water_13.jpg",
+      "layers/baths/crowns/water_14.jpg",
+      "layers/baths/crowns/water_15.jpg",
+      "layers/baths/crowns/water_16.jpg",
+      "layers/baths/crowns/water_17.jpg",
+      "layers/baths/crowns/water_18.jpg",
+      "layers/baths/crowns/water_19.jpg",
+      "layers/baths/crowns/water_20.jpg",
+      "layers/baths/crowns/water_21.jpg",
+      "layers/baths/crowns/water_22.jpg"
     ],
     "figures": [
       {
-        "file": "layers/baths/animals/figure_01.png",
+        "file": "layers/baths/crowns/figure_01.png",
         "box": [
-          770,
-          2864,
-          1387,
-          3371
+          125,
+          2620,
+          467,
+          3007
         ],
         "pivot": [
-          980,
-          3200
+          285,
+          2900
         ]
       },
       {
-        "file": "layers/baths/animals/figure_02.png",
+        "file": "layers/baths/crowns/figure_02.png",
         "box": [
-          891,
-          3372,
-          1219,
-          3579
+          860,
+          2602,
+          1101,
+          2991
         ],
         "pivot": [
-          1060,
-          3470
+          950,
+          2900
         ]
       },
       {
-        "file": "layers/baths/animals/figure_03.png",
+        "file": "layers/baths/crowns/figure_03.png",
         "box": [
-          2211,
-          3069,
-          2417,
-          3228
+          1263,
+          2694,
+          1479,
+          3069
         ],
         "pivot": [
-          2330,
-          3140
+          1330,
+          2950
         ]
       },
       {
-        "file": "layers/baths/animals/figure_04.png",
+        "file": "layers/baths/crowns/figure_04.png",
         "box": [
-          1960,
-          3296,
-          2220,
-          3428
+          1725,
+          2726,
+          2035,
+          3148
         ],
         "pivot": [
-          2080,
-          3350
+          1890,
+          2980
         ]
       },
       {
-        "file": "layers/baths/animals/figure_05.png",
+        "file": "layers/baths/crowns/figure_05.png",
         "box": [
-          2287,
-          3254,
-          2639,
-          3528
+          260,
+          3227,
+          449,
+          3469
         ],
         "pivot": [
-          2460,
+          330,
           3400
         ]
+      },
+      {
+        "file": "layers/baths/crowns/figure_06.png",
+        "box": [
+          368,
+          3034,
+          624,
+          3460
+        ],
+        "pivot": [
+          490,
+          3330
+        ]
+      },
+      {
+        "file": "layers/baths/crowns/figure_07.png",
+        "box": [
+          775,
+          3232,
+          847,
+          3333
+        ],
+        "pivot": [
+          815,
+          3300
+        ]
+      },
+      {
+        "file": "layers/baths/crowns/figure_08.png",
+        "box": [
+          850,
+          3060,
+          1088,
+          3399
+        ],
+        "pivot": [
+          985,
+          3320
+        ]
+      },
+      {
+        "file": "layers/baths/crowns/figure_09.png",
+        "box": [
+          1257,
+          3189,
+          1358,
+          3301
+        ],
+        "pivot": [
+          1312,
+          3270
+        ]
+      },
+      {
+        "file": "layers/baths/crowns/figure_10.png",
+        "box": [
+          1440,
+          3174,
+          1556,
+          3309
+        ],
+        "pivot": [
+          1490,
+          3270
+        ]
+      },
+      {
+        "file": "layers/baths/crowns/figure_11.png",
+        "box": [
+          1624,
+          3157,
+          1725,
+          3299
+        ],
+        "pivot": [
+          1672,
+          3262
+        ]
       }
-    ]
+    ],
+    "turning": []
   },
-  "row": {
+  "rose": {
     "box": [
-      330,
-      1030,
-      2340,
-      2020
+      2280,
+      260,
+      6640,
+      2740
     ],
     "water": [
-      "layers/baths/row/water_00.jpg",
-      "layers/baths/row/water_01.jpg",
-      "layers/baths/row/water_02.jpg",
-      "layers/baths/row/water_03.jpg",
-      "layers/baths/row/water_04.jpg",
-      "layers/baths/row/water_05.jpg",
-      "layers/baths/row/water_06.jpg",
-      "layers/baths/row/water_07.jpg",
-      "layers/baths/row/water_08.jpg",
-      "layers/baths/row/water_09.jpg",
-      "layers/baths/row/water_10.jpg",
-      "layers/baths/row/water_11.jpg",
-      "layers/baths/row/water_12.jpg",
-      "layers/baths/row/water_13.jpg",
-      "layers/baths/row/water_14.jpg",
-      "layers/baths/row/water_15.jpg",
-      "layers/baths/row/water_16.jpg",
-      "layers/baths/row/water_17.jpg",
-      "layers/baths/row/water_18.jpg",
-      "layers/baths/row/water_19.jpg",
-      "layers/baths/row/water_20.jpg",
-      "layers/baths/row/water_21.jpg",
-      "layers/baths/row/water_22.jpg"
+      "layers/baths/rose/water_00.jpg"
     ],
-    "figures": [
+    "figures": [],
+    "turning": [
       {
-        "file": "layers/baths/row/figure_01.png",
+        "file": "layers/baths/rose/star.png",
         "box": [
-          390,
-          1467,
-          649,
-          1832
+          3913,
+          822,
+          4851,
+          1811
         ],
         "pivot": [
-          553,
-          1710
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_02.png",
-        "box": [
-          605,
-          1495,
-          862,
-          1858
-        ],
-        "pivot": [
-          773,
-          1720
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_03.png",
-        "box": [
-          806,
-          1515,
-          1066,
-          1860
-        ],
-        "pivot": [
-          953,
-          1735
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_04.png",
-        "box": [
-          995,
-          1540,
-          1265,
-          1880
-        ],
-        "pivot": [
-          1153,
-          1760
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_05.png",
-        "box": [
-          1198,
-          1569,
-          1415,
-          1891
-        ],
-        "pivot": [
-          1343,
-          1800
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_06.png",
-        "box": [
-          1378,
-          1596,
-          1554,
-          1921
-        ],
-        "pivot": [
-          1478,
-          1815
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_07.png",
-        "box": [
-          1514,
-          1627,
-          1700,
-          1953
-        ],
-        "pivot": [
-          1608,
-          1845
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_08.png",
-        "box": [
-          1666,
-          1635,
-          1899,
-          1971
-        ],
-        "pivot": [
-          1773,
-          1855
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_09.png",
-        "box": [
-          1852,
-          1657,
-          2073,
-          1972
-        ],
-        "pivot": [
-          1918,
-          1875
-        ]
-      },
-      {
-        "file": "layers/baths/row/figure_10.png",
-        "box": [
-          2037,
-          1647,
-          2243,
-          1996
-        ],
-        "pivot": [
-          2128,
-          1900
+          4407,
+          1275
         ]
       }
     ]
@@ -705,6 +648,7 @@
           655
         ]
       }
-    ]
+    ],
+    "turning": []
   }
 }

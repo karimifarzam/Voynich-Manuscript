@@ -15,29 +15,38 @@ import { FPS, HEIGHT, WIDTH } from "./timing";
 
 // The baths: five shots, cut one after another on notes of the music. Frames
 // count from the start of the scene.
-//   0 -  70  The pool (f78r): the camera comes in through the leaf and settles.
-//  70 - 163  The slide (f75r): the camera follows the chute down to the pool.
-// 163 - 242  The beasts (f79v): along the pool, from the woman in the fish's
-//            mouth to the animals in the water and beside it.
-// 242 - 305  The row (f75v)
-// 305 - 369  The arcade (f84r)
+//   0 -  84  The pool (f78r): the camera comes in through the leaf and settles.
+//  84 - 172  The slide (f75r): the camera follows the chute down to the pool.
+// 172 - 260  The crowns (f82r): along the green pool and the crowned women
+//            in it and round it.
+// 260 - 324  The rose (Rosettes foldout): the camera closes on the roundel
+//            with thirteen blue rays, whose star turns slowly.
+// 324 - 394  The arcade (f84r)
 //
 // scripts/build_baths.py cuts each figure out of its page. Here it lies on
 // the page again as a paper figure and drifts a very little. The page under
 // it does not move, except that the painted water ripples: the script writes
 // the page as a run of poses, each held for three frames.
+type Piece = { file: string; box: number[]; pivot: number[] };
+type Layers = {
+  box: number[];
+  water: string[];
+  figures: Piece[];
+  turning: Piece[];
+};
 type ShotName = keyof typeof baths;
+const LAYERS: Record<ShotName, Layers> = baths;
 
 const SHOTS: { name: ShotName; length: number }[] = [
-  { name: "pool", length: 70 },
-  { name: "slide", length: 93 },
-  { name: "animals", length: 79 },
-  { name: "row", length: 63 },
-  { name: "arcade", length: 64 },
+  { name: "pool", length: 84 },
+  { name: "slide", length: 88 },
+  { name: "crowns", length: 88 },
+  { name: "rose", length: 64 },
+  { name: "arcade", length: 70 },
 ];
 
 const HOLD = 3;
-const LEAF_CLEARS = 18;
+const LEAF_CLEARS = 10;
 const SHADOW = "70, 48, 20";
 
 const CLAMP = {
@@ -50,6 +59,19 @@ const CLAMP = {
 type Camera = { x: number; y: number; across: number };
 
 const tall = (across: number) => (across * HEIGHT) / WIDTH;
+
+// The rose: how much of the sheet the frame holds across at the start and at
+// the end of the shot, and the point of the sheet at the middle of the frame.
+const ROSE = {
+  from: 4300,
+  to: 2900,
+  start: [4460, 1500],
+  end: [4407, 1310],
+};
+// The star of the rose turns at the pace of the zodiac at the end of the
+// film, in degrees a frame, and stands as it was drawn at the middle of the
+// shot.
+const STAR_TURNS = 0.11;
 
 // Every camera moves at a steady pace or changes its pace slowly, and none
 // stops inside its shot. `frame` counts from the start of the shot.
@@ -68,22 +90,26 @@ const CAMERAS: Record<ShotName, (frame: number, length: number) => Camera> = {
     const way = frame / length;
     return {
       x: 330,
-      y: 150 + 805 * (way + 0.15 * way * (1 - way)),
+      y: 193 + 762 * (way + 0.15 * way * (1 - way)),
       across: 1900,
     };
   },
-  // Travels along the pool, from the woman in the fish to the beasts.
-  animals: (frame, length) => ({
-    x: interpolate(frame, [0, length], [700, 1020]),
-    y: 3576 - tall(1640),
-    across: 1640,
-  }),
-  // Travels back along the row, right to left.
-  row: (frame, length) => ({
-    x: interpolate(frame, [0, length], [620, 350]),
-    y: 1050,
+  // Travels along the pool of the crowned women, left to right.
+  crowns: (frame, length) => ({
+    x: interpolate(frame, [0, length], [110, 450]),
+    y: 2578,
     across: 1700,
   }),
+  // Closes on the star of the rose at a steady rate.
+  rose: (frame, length) => {
+    const across = ROSE.from * (ROSE.to / ROSE.from) ** (frame / length);
+    const way = (ROSE.from - across) / (ROSE.from - ROSE.to);
+    return {
+      x: ROSE.start[0] + (ROSE.end[0] - ROSE.start[0]) * way - across / 2,
+      y: ROSE.start[1] + (ROSE.end[1] - ROSE.start[1]) * way - tall(across) / 2,
+      across,
+    };
+  },
   // Travels along the arcade and begins to rise, toward the sky.
   arcade: (frame, length) => ({
     x: interpolate(frame, [0, length], [230, 560]),
@@ -100,8 +126,8 @@ const CAMERAS: Record<ShotName, (frame: number, length: number) => Camera> = {
 const APART: Record<ShotName, number> = {
   pool: 1.9,
   slide: 1.3,
-  animals: 1.9,
-  row: 0.6,
+  crowns: 1.7,
+  rose: 0,
   arcade: 1.1,
 };
 
@@ -134,7 +160,7 @@ const Shot: React.FC<{ name: ShotName; frame: number; length: number }> = ({
   frame,
   length,
 }) => {
-  const { water, figures, box } = baths[name];
+  const { water, figures, turning, box } = LAYERS[name];
   const pose = Math.floor(frame / HOLD) % water.length;
   const camera = CAMERAS[name](frame, length);
   const perPixel = WIDTH / camera.across;
@@ -192,17 +218,33 @@ const Shot: React.FC<{ name: ShotName; frame: number; length: number }> = ({
             );
           })}
         </div>
+        {turning.map((piece) => (
+          <Img
+            key={piece.file}
+            src={staticFile(piece.file)}
+            style={{
+              position: "absolute",
+              left: piece.box[0] - box[0],
+              top: piece.box[1] - box[1],
+              maxWidth: "none",
+              transformOrigin: `${piece.pivot[0] - piece.box[0]}px ${piece.pivot[1] - piece.box[1]}px`,
+              transform: `rotate(${STAR_TURNS * (frame - length / 2)}deg)`,
+              filter: `drop-shadow(4px 6px 6px rgba(${SHADOW}, 0.5))`,
+            }}
+          />
+        ))}
       </div>
     </AbsoluteFill>
   );
 };
 
 // The camera went into the great leaf at the end of the garden. It keeps
-// going at the same pace, the green thins, and the pool is on the far side.
+// going at the same pace and the green thins at once, from the first frame:
+// the pool is on the far side.
 const ThroughTheLeaf: React.FC<{ frame: number }> = ({ frame }) => {
-  const clears = interpolate(frame, [0, LEAF_CLEARS], [0, 1], {
+  const clears = interpolate(frame, [-1, LEAF_CLEARS], [0, 1], {
     ...CLAMP,
-    easing: Easing.inOut(Easing.quad),
+    easing: Easing.inOut(Easing.sin),
   });
   return (
     <AbsoluteFill

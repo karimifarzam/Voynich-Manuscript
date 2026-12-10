@@ -1,16 +1,15 @@
 // The cut, in frames at 30 fps. One place to change the length of a scene.
-// The scenes change on notes of the music: chimes ring at 6.85 and 19.13
-// seconds into the track, which are frames 205 and 574. The shots of the
-// baths change on chimes too, and the face is laid on the sky on one
-// (Baths.tsx, Sky.tsx).
+// The scenes change on notes of the music: chimes ring at 9.19 and 22.32
+// seconds into the track, which are frames 276 and 670. The shots of the
+// baths change on chimes too (Baths.tsx).
 export const FPS = 30;
 export const WIDTH = 1920;
 export const HEIGHT = 1080;
 
 export const SCENES = [
-  { id: "garden", title: "The garden", from: 0, to: 205 },
-  { id: "baths", title: "The baths", from: 205, to: 574 },
-  { id: "sky", title: "The sky", from: 574, to: 800 },
+  { id: "garden", title: "The garden", from: 0, to: 276 },
+  { id: "baths", title: "The baths", from: 276, to: 670 },
+  { id: "sky", title: "The sky", from: 670, to: 800 },
   {
     id: "title",
     title: "Shekhinah: The Divine Feminine",

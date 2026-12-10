@@ -10,15 +10,20 @@ page_f9v.jpg is the view that opens the film: a stretch of f9v with its
 writing left as it is and the plant taken out, so the plant's cut-out can lift
 off it. The gap is filled with the same tone and grain.
 
+ground.jpg is the ground the garden stands in: the green wash of the great
+leaf of f2v, thinned with the colour of the page and re-made as a seamless
+texture that never repeats a brush stroke. It is saved again at a half, a
+quarter and so on, for the stretches of ground that lie far from the camera.
+
 Usage:
-    python3 scripts/fetch_sources.py f9v
+    python3 scripts/fetch_sources.py f9v f2v
     python3 scripts/cut_garden.py f9v        # the plant's outline is read from its layer
     python3 scripts/make_plate.py
 
-Writes both plates to public/layers/plate/ (git-ignored), 2304x1296: a fifth
-larger than the frame, so the camera can push in without showing an edge.
-Writes src/plate.manifest.json, which tells the film where each plate sits on
-the scan.
+Writes the plates to public/layers/plate/ (git-ignored). The two pages are
+2304x1296: a fifth larger than the frame, so the camera can push in without
+showing an edge. Writes src/plate.manifest.json, which tells the film where
+each plate sits on the scan.
 Images: Beinecke Rare Book and Manuscript Library, Yale University.
 """
 from __future__ import annotations
@@ -32,6 +37,7 @@ import numpy as np
 
 PROJECT = Path(__file__).resolve().parent.parent
 SCAN = PROJECT / "assets" / "source" / "f9v_1006093.png"
+LEAF = PROJECT / "assets" / "source" / "f2v_1006079.png"
 PLANT = PROJECT / "public" / "layers" / "garden" / "f9v.png"
 GARDEN = PROJECT / "src" / "garden.manifest.json"
 OUT = PROJECT / "public" / "layers" / "plate"
@@ -40,6 +46,10 @@ SIZE = (2304, 1296)
 PAGE = (330, 1100, 2630, 2394)     # a 16:9 stretch of the page: left, top, right, bottom
 OPENING = (320, 420, 2720, 1770)   # the 16:9 stretch the film opens on
 GRAIN = (360, 2700, 1060, 3400)    # a patch with nothing drawn on it
+GREEN = (1340, 1170, 2044, 1874)   # a stretch of the great leaf of f2v with nothing on it but its paint
+GROUND = 2048                      # the ground's texture is a square this wide
+GROUND_COPIES = (2, 4, 8, 16)      # and is saved again this many times smaller
+WASH = 0.72                        # how much of the ground is the leaf's green; the rest is the page's colour
 RANDOM = np.random.default_rng(408)
 
 
@@ -79,6 +89,27 @@ def grain_of(scan: np.ndarray) -> np.ndarray:
     return np.tile(tile, (SIZE[1] // 512 + 1, SIZE[0] // 512 + 1))[: SIZE[1], : SIZE[0], None]
 
 
+def ground_of(leaf: np.ndarray, page: np.ndarray) -> np.ndarray:
+    """The leaf's paint as a square of ground that joins itself at every edge.
+
+    The patch keeps how strong each of its ripples is, in each colour, and
+    loses where they fall: the same scrambling as the grain, done to all three
+    colours together so that they stay in step.
+    """
+    left, top, right, bottom = GREEN
+    patch = leaf[top:bottom, left:right].astype(np.float32)
+    mean = patch.reshape(-1, 3).mean(axis=0)
+    side = patch.shape[0]
+    fade = np.hanning(side)[:, None] * np.hanning(side)[None, :]
+    spot = np.zeros((GROUND, GROUND, 3), np.float32)
+    spot[:side, :side] = (patch - mean) * fade[..., None]
+    turn = np.exp(1j * np.angle(np.fft.fft2(RANDOM.standard_normal((GROUND, GROUND)))))
+    ripples = np.dstack([np.real(np.fft.ifft2(np.fft.fft2(spot[..., c]) * turn)) for c in range(3)])
+    ripples *= (patch - mean).std() / ripples.std()
+    green = mean + ripples
+    return WASH * green + (1 - WASH) * np.median(page.reshape(-1, 3), axis=0)
+
+
 def stretch(scan: np.ndarray, box: tuple[int, int, int, int]) -> np.ndarray:
     left, top, right, bottom = box
     return cv2.resize(scan[top:bottom, left:right], SIZE, interpolation=cv2.INTER_AREA)
@@ -92,10 +123,21 @@ def main() -> int:
     if plant is None or not GARDEN.exists():
         sys.exit(f"missing {PLANT}; run scripts/cut_garden.py f9v first")
     OUT.mkdir(parents=True, exist_ok=True)
+    leaf = cv2.imread(str(LEAF))
+    if leaf is None:
+        sys.exit(f"missing {LEAF}; run scripts/fetch_sources.py first")
     grain = grain_of(scan)
 
     bare = tone_of(stretch(scan, PAGE), (60,)) + grain
     cv2.imwrite(str(OUT / "vellum.jpg"), np.clip(bare, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 93])
+
+    ground = np.clip(ground_of(leaf, bare), 0, 255).astype(np.uint8)
+    cv2.imwrite(str(OUT / "ground.jpg"), ground, [cv2.IMWRITE_JPEG_QUALITY, 93])
+    copies = []
+    for share in GROUND_COPIES:
+        copy = cv2.resize(ground, (GROUND // share, GROUND // share), interpolation=cv2.INTER_AREA)
+        cv2.imwrite(str(OUT / f"ground_{share}.jpg"), copy, [cv2.IMWRITE_JPEG_QUALITY, 93])
+        copies.append(f"layers/plate/ground_{share}.jpg")
 
     # The opening page: where the plant is, show bare vellum instead.
     page = stretch(scan, OPENING).astype(np.float32)
@@ -113,12 +155,13 @@ def main() -> int:
             {
                 "vellum": {"file": "layers/plate/vellum.jpg", "box": list(PAGE)},
                 "page_f9v": {"file": "layers/plate/page_f9v.jpg", "box": list(OPENING)},
+                "ground": {"file": "layers/plate/ground.jpg", "smaller": copies, "side": GROUND, "box": list(GREEN)},
             },
             indent=2,
         )
         + "\n"
     )
-    print(f"wrote {OUT / 'vellum.jpg'}, {OUT / 'page_f9v.jpg'} and {MANIFEST}")
+    print(f"wrote {OUT / 'vellum.jpg'}, {OUT / 'page_f9v.jpg'}, {OUT / 'ground.jpg'} and {MANIFEST}")
     return 0
 
 

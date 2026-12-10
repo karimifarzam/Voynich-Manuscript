@@ -6,17 +6,22 @@ come along. The writing round it is dropped: writing runs in long thin rows of
 small marks that touch no paint, and that is how it is told apart from the
 loose outline strokes of an unpainted flower.
 
+In the film the plants stand in a field, so each is cut off where it would
+meet the ground: its roots stay on the page. The cut is soft, a short fade,
+so that a stem goes into the ground and does not end on a line.
+
 Usage:
     python3 scripts/fetch_sources.py --all
     python3 scripts/cut_garden.py            # every plant
     python3 scripts/cut_garden.py f9v f2v    # only these
 
-Writes public/layers/garden/<folio>.png (git-ignored), a contact sheet in
-out/garden/, and src/garden.manifest.json, which the film reads. The manifest
-gives each layer's size, where its foot is, and the box it came from in the
-scan. Two extra layers are saved: the great round leaf of f2v on its own, for
-the wipe that ends the garden, and the top of f9v at nearly full size, for the
-close view that opens the film.
+Writes public/layers/garden/<plant>.png (git-ignored) with smaller copies of
+it for when the plant stands far off, a contact sheet in out/garden/, and
+src/garden.manifest.json, which the film reads. The manifest gives each
+layer's size, where its foot is and how far down the layer the ground lies,
+and the box it came from in the scan. Two extra layers are saved: the great
+round leaf of f2v on its own, for the wipe that ends the garden, and the top
+of f9v at nearly full size, for the close view that opens the film.
 All coordinates are pixels in the full-size Yale scans.
 Images: Beinecke Rare Book and Manuscript Library, Yale University.
 """
@@ -35,31 +40,75 @@ LAYERS = PROJECT / "public" / "layers" / "garden"
 SHEET = PROJECT / "out" / "garden"
 MANIFEST = PROJECT / "src" / "garden.manifest.json"
 MAX_HEIGHT = 1600  # layers are saved no taller than this; the frame is 1080 high
+SMALLER = (2, 4, 8, 16, 32)  # each layer is also saved at a half, a quarter, and so on
+SINK = 36            # how far below the ground line a plant fades out, in scan pixels
 
 # Plant: scan file, then the box that holds it (left, top, right, bottom).
 PLANTS = {
     "f2v": ("f2v_1006079.png", (813, 108, 2494, 3484)),
     "f9v": ("f9v_1006093.png", (1298, 574, 2698, 3618)),
-    "f16v": ("f16v_1006105.png", (1029, 217, 2653, 3641)),
+    "f16v": ("f16v_1006105.png", (1029, 217, 2705, 3641)),
     "f25v": ("f25v_1006123.png", (889, 781, 2747, 3623)),
     "f56r": ("f56r_1006184.png", (688, 688, 2436, 3561)),
     "f3r": ("f3r_1006080.png", (1239, 189, 2640, 3623)),
-    "f11v": ("f11v_1006097.png", (1132, 108, 2642, 3585)),
+    "f11v": ("f11v_1006097.png", (1132, 108, 2690, 3585)),
     "f33v": ("f33v_1006139.png", (377, 54, 2747, 3622)),
     "f35v": ("f35v_1006143.png", (592, 160, 2745, 3620)),
     "f93r": ("f93r_1006238.png", (1045, 402, 2468, 3609)),
     "f34v": ("f34v_1006141.png", (541, 1244, 2746, 3638)),
     "f46v": ("f46v_1006165.png", (377, 807, 2314, 3619)),
     "f6v": ("f6v_1006087.png", (1150, 620, 2600, 3620)),
-    "f17r": ("f17r_1006106.png", (880, 690, 2420, 3560)),
-    "f33r": ("f33r_1006138.png", (240, 880, 2450, 3590)),
+    "f17r": ("f17r_1006106.png", (780, 690, 2420, 3560)),
+    "f33r": ("f33r_1006138.png", (240, 752, 2450, 3590)),
     "f40v": ("f40v_1006153.png", (1215, 225, 2640, 3640)),
-    "f40v_b": ("f40v_1006153.png", (300, 2230, 1215, 3640)),
+    "f40v_b": ("f40v_1006153.png", (300, 2150, 1310, 3640)),
+    "f39r": ("f39r_1006150.png", (140, 940, 2425, 2960)),
+    "f31v": ("f31v_1006135.png", (1700, 1540, 2768, 2730)),
+    "f14v": ("f14v_1006101.png", (1000, 1085, 2725, 3200)),
+    "f13r": ("f13r_1006098.png", (410, 1440, 2300, 2905)),
+    "f38v": ("f38v_1006149.png", (1400, 176, 2735, 3260)),
+    "f47v": ("f47v_1006167.png", (1180, 984, 2960, 3080)),
+    "f55v": ("f55v_1006183.png", (1230, 230, 2620, 3040)),
+    "f56v": ("f56v_1006185.png", (1250, 684, 2960, 3330)),
+    "f87v": ("f87v_1043429.png", (1330, 1120, 2794, 2700)),
+    "f96r": ("f96r_1006244.png", (240, 1345, 2420, 2960)),
+}
+
+# Where each plant meets the ground: the height in its scan at which the stem
+# ends and the root begins. What lies below stays out of the film.
+GROUND = {
+    "f2v": 3240,
+    "f9v": 3125,
+    "f16v": 2955,
+    "f25v": 2930,
+    "f56r": 2745,
+    "f3r": 2955,
+    "f11v": 1850,
+    "f33v": 3035,
+    "f35v": 3175,
+    "f93r": 3015,
+    "f34v": 2990,
+    "f46v": 2545,
+    "f6v": 3150,
+    "f17r": 2745,
+    "f33r": 3035,
+    "f40v": 2955,
+    "f40v_b": 2795,
+    "f39r": 2895,
+    "f31v": 2700,
+    "f14v": 3080,
+    "f13r": 2850,
+    "f38v": 3205,
+    "f47v": 2680,
+    "f55v": 2950,
+    "f56v": 3010,
+    "f87v": 2505,
+    "f96r": 2880,
 }
 
 # Plants painted in pale washes close to the vellum's own colour need a lower
 # bar for what counts as paint (the default is 15).
-PAINT_BAR = {"f93r": 8, "f35v": 10, "f9v": 9, "f33r": 9}
+PAINT_BAR = {"f93r": 8, "f35v": 10, "f9v": 9, "f33r": 9, "f14v": 10, "f38v": 8, "f13r": 10}
 
 # Patches to blank before cutting, for writing that touches a plant:
 # plant -> list of (left, top, right, bottom).
@@ -71,6 +120,24 @@ ERASE: dict[str, list[tuple[int, int, int, int]]] = {
         (1298, 3470, 1765, 3618),
     ],
     "f17r": [(2050, 3100, 2420, 3560)],
+    "f33r": [(240, 752, 1690, 866)],
+    "f40v_b": [(470, 2080, 690, 2215)],
+    "f40v": [(1200, 2250, 1310, 2800)],  # the tips of the plant beside it
+    "f47v": [(1100, 850, 1372, 1016), (1700, 850, 2000, 992), (2000, 850, 2400, 1030)],
+    "f93r": [(1045, 402, 1092, 3609), (1045, 2620, 1135, 3480)],
+    "f39r": [(140, 940, 2012, 1322), (2012, 1150, 2062, 1260), (140, 1322, 1870, 1500)],
+    "f14v": [(900, 1085, 1270, 1235), (1330, 1085, 1872, 1232), (2075, 1085, 2800, 1200)],
+    "f38v": [(350, 2380, 1965, 3050), (2105, 2380, 2770, 2960)],
+    "f55v": [
+        (850, 380, 1672, 900), (2240, 380, 2700, 860), (2150, 560, 2240, 860),
+        (2160, 2530, 2700, 2700), (2125, 2700, 2700, 2990),
+    ],
+    "f56v": [
+        (1250, 2090, 1840, 2330), (1250, 2330, 1885, 2420), (1250, 2420, 1925, 2520),
+        (1250, 2520, 1975, 2620), (1250, 2620, 2025, 2900),
+        (1250, 650, 1788, 728), (1250, 728, 1690, 830), (1250, 830, 1552, 900),
+    ],
+    "f87v": [(1250, 2265, 2045, 2760), (1250, 1950, 1440, 2265), (2300, 2330, 2960, 2760)],
 }
 
 def oval(x: int, y: int, across: int, down: int) -> list[tuple[int, int]]:
@@ -101,6 +168,33 @@ KEEP: dict[str, list[list[tuple[int, int]]]] = {
         [(1790, 2320), (1840, 2300), (1950, 2460), (1950, 2760), (1770, 2600), (1760, 2480)],  # leaf stalks, left
         [(2000, 2460), (2110, 2300), (2140, 2330), (2120, 2500), (2200, 2620), (2000, 2760)],  # leaf stalks, right
     ],
+    "f3r": [
+        [  # the stem where it passes the writing
+            (1915, 2300), (1850, 2400), (1790, 2450), (1725, 2500), (1650, 2550), (1602, 2600), (1590, 2700),
+            (1690, 2700), (1702, 2600), (1790, 2550), (1852, 2500), (1900, 2450), (1937, 2400), (1987, 2300),
+        ],
+    ],
+    "f14v": [oval(1970, 1200, 95, 105), oval(1770, 1335, 95, 70), oval(2090, 1360, 95, 65)],  # the curled flower heads
+    "f38v": [[(1985, 2300), (2085, 2300), (2085, 3215), (1985, 3215)]],  # the trunk, two red lines
+    "f16v": [  # the stems, drawn in pale pen with hardly any wash
+        [
+            (1962, 1250), (1958, 1800), (1950, 2200), (1938, 2600), (1925, 2960),
+            (1995, 2960), (2002, 2600), (2012, 2200), (2022, 1800), (2038, 1250),
+        ],
+        [
+            (2015, 1990), (2040, 1830), (2085, 1710), (2180, 1630), (2280, 1575),
+            (2290, 1610), (2200, 1665), (2120, 1740), (2075, 1850), (2050, 1990),
+        ],
+        [(1790, 1940), (1880, 2010), (1950, 2110), (1970, 2200), (1940, 2210), (1915, 2130), (1850, 2050), (1775, 1975)],
+        [
+            (1730, 2520), (1800, 2570), (1855, 2650), (1885, 2800), (1895, 2960),
+            (1855, 2960), (1848, 2800), (1822, 2680), (1770, 2605), (1715, 2555),
+        ],
+        [
+            (2365, 2540), (2395, 2545), (2385, 2660), (2310, 2720), (2170, 2770), (2075, 2870), (2040, 2960),
+            (2005, 2960), (2045, 2850), (2150, 2740), (2295, 2690), (2355, 2640),
+        ],
+    ],
 }
 
 # A single leaf saved as its own layer: plant -> the box that holds the leaf.
@@ -110,6 +204,7 @@ LEAVES = {"f2v": (813, 108, 2494, 2300)}
 # scale to save it at. It must reach past the opening view in make_plate.py.
 CLOSE = {"f9v": (574, 2200)}
 CLOSE_SCALE = 0.9
+PER_ROW = 8  # plants in a row of the contact sheet
 
 
 def ellipse(size: int) -> np.ndarray:
@@ -143,8 +238,10 @@ def cut(
     ink = ((cv2.medianBlur(gray, 75).astype(np.int32) - gray) > 24).astype(np.uint8)
     ink = cv2.morphologyEx(ink, cv2.MORPH_OPEN, np.ones((2, 2), np.uint8))
     for x0, y0, x1, y1 in erase:
-        ink[y0 - top : y1 - top, x0 - left : x1 - left] = 0
-        paint[y0 - top : y1 - top, x0 - left : x1 - left] = 0
+        rows = slice(max(y0 - top, 0), max(y1 - top, 0))
+        columns = slice(max(x0 - left, 0), max(x1 - left, 0))
+        ink[rows, columns] = 0
+        paint[rows, columns] = 0
 
     # Writing: small marks with no paint beside them, lying in long thin rows.
     beside_paint = cv2.dilate(paint, ellipse(17))
@@ -196,29 +293,57 @@ def cut(
     return layer, bounds
 
 
-def save(name: str, layer: np.ndarray, bounds: tuple[int, int, int, int], scale: float | None = None) -> dict:
+def rooted(layer: np.ndarray, bounds: tuple[int, int, int, int], ground: int) -> tuple[np.ndarray, tuple[int, int, int, int]]:
+    """Cut a plant off where it meets the ground, with a short fade below the line."""
+    left, top, right, bottom = bounds
+    end = min(bottom, ground + SINK)
+    layer = layer[: end - top].copy()
+    below = np.arange(top, end, dtype=np.float32) - ground
+    layer[..., 3] = (layer[..., 3] * np.clip(1 - below / SINK, 0, 1)[:, None]).astype(np.uint8)
+    return layer, (left, top, right, end)
+
+
+def foot(layer: np.ndarray, ground: float) -> float:
+    """Where the plant stands: the middle of what it shows just above the ground, 0 to 1."""
+    alpha = layer[..., 3]
+    line = int(alpha.shape[0] * ground)
+    base = alpha[max(line - max(alpha.shape[0] // 40, 4), 0) : max(line, 1)]
+    columns = base.sum(axis=0).astype(np.float64)
+    if columns.sum() == 0:
+        columns = alpha.sum(axis=0).astype(np.float64)
+    return float((columns * np.arange(columns.size)).sum() / max(columns.sum(), 1) / columns.size)
+
+
+def save(
+    name: str,
+    layer: np.ndarray,
+    bounds: tuple[int, int, int, int],
+    scale: float | None = None,
+    ground: int | None = None,
+    smaller: bool = False,
+) -> dict:
     """Write a layer, shrunk to fit, and return its entry for the manifest."""
+    line = 1.0 if ground is None else min(1.0, (ground - bounds[1]) / (bounds[3] - bounds[1]))
     if scale is None:
         scale = min(1.0, MAX_HEIGHT / layer.shape[0])
     if scale < 1:
         layer = cv2.resize(layer, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
     cv2.imwrite(str(LAYERS / f"{name}.png"), layer)
+    copies = []
+    for share in SMALLER if smaller else ():
+        copy = cv2.resize(layer, None, fx=1 / share, fy=1 / share, interpolation=cv2.INTER_AREA)
+        cv2.imwrite(str(LAYERS / f"{name}_{share}.png"), copy)
+        copies.append(f"layers/garden/{name}_{share}.png")
     print(f"cut {name}: {layer.shape[1]}x{layer.shape[0]}")
     return {
         "file": f"layers/garden/{name}.png",
+        "smaller": copies,
         "width": layer.shape[1],
         "height": layer.shape[0],
-        "foot": round(foot(layer), 3),
+        "foot": round(foot(layer, line), 3),
+        "ground": round(line, 3),
         "box": list(bounds),
     }
-
-
-def foot(layer: np.ndarray) -> float:
-    """Where the plant stands: the horizontal centre of its lowest tenth, 0 to 1."""
-    alpha = layer[..., 3]
-    base = alpha[int(alpha.shape[0] * 0.9) :]
-    columns = base.sum(axis=0).astype(np.float64)
-    return float((columns * np.arange(columns.size)).sum() / max(columns.sum(), 1) / columns.size)
 
 
 def on_colour(layer: np.ndarray, height: int) -> np.ndarray:
@@ -240,24 +365,31 @@ def main(args: list[str]) -> int:
         if scan is None:
             sys.exit(f"missing {SOURCE / file}; run scripts/fetch_sources.py first")
         layer, bounds = cut(scan, box, ERASE.get(name, []), PAINT_BAR.get(name, 15), KEEP.get(name))
-        manifest[name] = save(name, layer, bounds)
         if name in CLOSE:
             top, bottom = CLOSE[name]
             rows = layer[max(top - bounds[1], 0) : bottom - bounds[1]]
             stretch = (bounds[0], max(top, bounds[1]), bounds[2], min(bottom, bounds[3]))
             manifest[f"{name}_close"] = save(f"{name}_close", rows, stretch, CLOSE_SCALE)
+        ground = GROUND.get(name)
+        if ground is not None:
+            layer, bounds = rooted(layer, bounds, ground)
+        manifest[name] = save(name, layer, bounds, ground=ground, smaller=True)
         if name in LEAVES:
             leaf, bounds = cut(scan, LEAVES[name], [], PAINT_BAR.get(name, 15), largest_only=True)
             manifest[f"{name}_leaf"] = save(f"{name}_leaf", leaf, bounds)
     MANIFEST.write_text(json.dumps(dict(sorted(manifest.items())), indent=2) + "\n")
 
     plants = sorted(name for name in manifest if name in PLANTS)
-    tiles = [on_colour(cv2.imread(str(LAYERS / f"{name}.png"), cv2.IMREAD_UNCHANGED), 900) for name in plants]
+    tiles = [on_colour(cv2.imread(str(LAYERS / f"{name}.png"), cv2.IMREAD_UNCHANGED), 700) for name in plants]
     for tile, name in zip(tiles, plants):
         cv2.putText(tile, name, (8, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.9, (255, 255, 255), 2, cv2.LINE_AA)
-    gap = np.full((900, 10, 3), 40, np.uint8)
-    row = np.hstack([part for tile in tiles for part in (tile, gap)][:-1])
-    cv2.imwrite(str(SHEET / "cutouts.jpg"), row, [cv2.IMWRITE_JPEG_QUALITY, 88])
+    rows = []
+    for start in range(0, len(tiles), PER_ROW):
+        row = np.hstack([part for tile in tiles[start : start + PER_ROW] for part in (tile, np.full((700, 10, 3), 40, np.uint8))])
+        rows.append(row)
+    across = max(row.shape[1] for row in rows)
+    rows = [cv2.copyMakeBorder(row, 0, 10, 0, across - row.shape[1], cv2.BORDER_CONSTANT, value=(40, 40, 40)) for row in rows]
+    cv2.imwrite(str(SHEET / "cutouts.jpg"), np.vstack(rows), [cv2.IMWRITE_JPEG_QUALITY, 88])
     print(f"wrote {SHEET / 'cutouts.jpg'}")
     return 0
 

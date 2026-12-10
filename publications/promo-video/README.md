@@ -1,10 +1,11 @@
 # Shekhinah promo video
 
 A 30-second animated promo (1920×1080, 30 fps) built from the pages of
-Beinecke MS 408: a garden of the manuscript's plants, the bathing pool, and a
-sky of its zodiac figures, ending on the title "Shekhinah: The Divine
-Feminine". The pictures are the manuscript's own, cut into layers and moved
-like paper cut-outs with [Remotion](https://www.remotion.dev/).
+Beinecke MS 408: a field of the manuscript's plants, its bathing pools, the
+rose of the Rosettes foldout, and a sky of its zodiac figures, ending on the
+title "Shekhinah: The Divine Feminine". The pictures are the manuscript's
+own, cut into layers and moved like paper cut-outs with
+[Remotion](https://www.remotion.dev/).
 
 The research behind the approach is in
 `reports/Voynich animated promo video toolkit.md` at the top of this
@@ -62,9 +63,9 @@ python3 scripts/mix_film.py --laughter
 
 The film is made in two versions. The first command writes
 `out/film/shekhinah-promo.mp4`, with music only. The second writes
-`out/film/shekhinah-promo-laughter.mp4`, with four short bursts of laughter
-laid quietly over the bath shots as well. They sit 12 LU under the music;
-`--under 9` brings them up and `--under 15` takes them down. Which takes are
+`out/film/shekhinah-promo-laughter.mp4`, with four short giggles laid
+faintly over the bath shots as well. They sit 18 LU under the music;
+`--under 14` brings them up and `--under 22` takes them down. Which takes are
 used, and where, is listed at the top of `scripts/mix_film.py`.
 
 ## What is where
@@ -74,15 +75,15 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 | `storyboard.md` | The shots, their timings and source pages |
 | `src/timing.ts` | Frame size, frame rate and scene boundaries |
 | `src/Composition.tsx` | The film: the scenes in order |
-| `src/Garden.tsx` | The garden scene |
+| `src/Garden.tsx` | The opening page and the field of plants |
 | `src/Baths.tsx` | The five bath shots |
 | `src/Sky.tsx` | The rise from the pipes page into the sky, the sky and the title |
 | `src/Shutter.tsx` | The slight smear a travelling camera leaves on the picture |
 | `src/*.manifest.json` | Size and place of each layer, written by the scripts |
 | `scripts/fetch_sources.py` | Downloads the full-size scans from Yale into `assets/source/` |
 | `scripts/cut_garden.py` | Cuts the garden's plants out of their pages into `public/layers/garden/` |
-| `scripts/make_plate.py` | Makes the bare vellum and the opening page into `public/layers/plate/` |
-| `scripts/build_baths.py` | Retouches the bath pages, cuts out each bather and animal and makes the rippling water of each shot into `public/layers/baths/` |
+| `scripts/make_plate.py` | Makes the bare vellum, the opening page and the green wash of the garden's ground into `public/layers/plate/` |
+| `scripts/build_baths.py` | Retouches the bath pages, cuts out each bather and the star of the rose, and makes the rippling water of each shot into `public/layers/baths/` |
 | `scripts/build_sky.py` | Makes the star chart with the vellum below it, the ink of the pipes page and the round pieces into `public/layers/sky/` |
 | `scripts/mix_film.py` | Puts the music, and the laughter if asked, on the rendered picture and writes the film |
 | `scripts/bath_look_test.py` | Test frames of the pool with the figures made modest |
@@ -101,29 +102,45 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 ## Changes made to the pictures
 
 The bathing figures are adapted: the small ink marks on their chests are
-painted out with the tone and grain of the vellum next to them. Nothing is
-added to them. (An earlier test laid leaves over their hips; the owner chose
-to go without.)
+painted out with the tone and grain of the vellum next to them. Three of the
+women of f82r are drawn whole, and the marks at their groins are painted out
+in the same way. Nothing is added to the figures. (An earlier test laid
+leaves over their hips; the owner chose to go without.)
 
 The bathers are cut out along their own outlines, each as one flat piece,
 and laid back on their pages, where they drift a few pixels and turn by less
-than a degree. Two who overlap in the arcade are cut as one piece. The fish
-and the four animals of f79v are cut the same way, along outlines traced
-from the page. The place each figure leaves is filled from the water or the
-vellum next to it. The pages themselves stay still, except that the painted
-water ripples slightly.
+than a degree. Two who overlap in the arcade are cut as one piece. The place
+each figure leaves is filled from the water or the vellum next to it. The
+pages themselves stay still, except that the painted water ripples slightly.
+
+The fourth bath shot has no bathers. It is the roundel of the Rosettes
+foldout with thirteen blue rays. Its painted star is cut out and laid back as
+a paper piece that turns slowly, and the place it leaves is filled from what
+lies round it. Nothing else on the sheet moves.
 
 The plants are cut out along their own outlines and the writing round them is
 left behind. Where a petal or stem is drawn in pen with little or no paint,
-the vellum inside its outline is kept with it. On the page that opens the
-film, the place the plant lifts from is filled with bare vellum made from the
-same page's colour and grain. The backdrop of the garden is made the same way.
+the vellum inside its outline is kept with it. Each plant is cut off softly
+where it would meet the ground, so its roots stay on the page. The field is
+made of twenty-six plants, each standing in it many times over, at different
+sizes and sometimes mirrored: about six hundred in all. The plant with the
+great round leaf stands in it once. The far plants are paler, toward the
+colour of the page, and the ones nearest the camera are soft.
+
+The ground of the field is a wash of green made from the paint of the great
+leaf of f2v. A bare stretch of the leaf is thinned with the colour of the
+page and re-made as a texture that joins at its edges: it keeps how strong
+the paint's ripples are and loses where they fall. Each plant has a soft
+shade on that ground at its foot. The bare vellum behind the field is made
+from the colour and grain of f9v. On that page, which opens the film, the
+place the plant lifts from is filled with bare vellum made the same way.
 
 The sky is the star chart of f68r. Its sun and moon are lifted out and the
 places they leave are filled with bare vellum, so that they can be laid back
 on as paper pieces beside the face from the star wheel of the same foldout.
-The twelve zodiac medallions are cut out as discs. Under the title, the stars
-in the middle of the chart are faded to bare vellum.
+The twelve zodiac medallions are cut out as discs and laid in a ring round
+them, which turns. Under the title, the stars in the middle of the chart are
+faded to bare vellum.
 
 The camera reaches the chart by rising from the top of the pipes page
 (f78r), and for that the two are put on one sheet. The vellum of the chart's

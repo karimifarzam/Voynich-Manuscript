@@ -16,5 +16,21 @@
       2720,
       1770
     ]
+  },
+  "ground": {
+    "file": "layers/plate/ground.jpg",
+    "smaller": [
+      "layers/plate/ground_2.jpg",
+      "layers/plate/ground_4.jpg",
+      "layers/plate/ground_8.jpg",
+      "layers/plate/ground_16.jpg"
+    ],
+    "side": 2048,
+    "box": [
+      1340,
+      1170,
+      2044,
+      1874
+    ]
   }
 }

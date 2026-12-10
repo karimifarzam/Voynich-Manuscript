@@ -50,22 +50,27 @@ sound effects in stereo, speech in mono).
 
 ## Used in the film
 
-The version of the film with laughter uses four pieces of these takes, laid
-over the bath shots (0:06.8 to 0:19.1) by `scripts/mix_film.py`. The last
-piece dies away over the first moments of the rise to the sky:
+The version of the film with laughter uses four short pieces, all from set 2,
+laid over the bath shots (0:09.2 to 0:22.3) by `scripts/mix_film.py`. The
+rose, from 0:17.9 to 0:20.0, has none:
 
-| Take | From | Length | At, in the film |
-|---|---|---|---|
-| `sfx-group-splash-1` | 0.2 s | 2.6 s | 0:08.7 |
-| `sfx-dry-giggle-3` | 0.1 s | 1.5 s | 0:12.6 |
-| `sfx-group-splash-2` | 0.7 s | 2.8 s | 0:15.2 |
-| `sfx-dry-giggle-1` | 0.4 s | 1.2 s | 0:18.4 |
+| Take | From | Length | At, in the film | Sits |
+|---|---|---|---|---|
+| `sfx-dry-giggle-3` | 0.1 s | 1.5 s | 0:09.9 | a little to the left |
+| `sfx-dry-giggle-1` | 1.9 s | 1.5 s | 0:13.2 | a little to the right |
+| `sfx-dry-giggle-2` | 1.6 s | 1.1 s | 0:15.5 | a little to the left |
+| `sfx-dry-giggle-4` | 3.25 s | 1.4 s | 0:20.4 | a little to the right |
 
 Each piece fades in over a quarter of a second and out over 0.6 seconds, is
-brought to 12 LU under the music, and rings on for a second and a half in a
-room made from decaying noise, 7 LU under the piece itself. The pieces were
-chosen from the takes' loudness over time (where the laughing is, and how
-long each burst lasts), not by ear.
+brought to 18 LU under the music, and rings on for a second and a half in a
+room made from decaying noise, 4 LU under the piece itself. The laughter
+keeps nothing below 250 Hz or above 6 kHz, which sets it further off. The
+pieces were chosen from the takes' loudness over time (where the giggling
+is, and how long each burst lasts), not by ear.
+
+The second and third cuts of the film used longer pieces, two of them from
+set 1, at 12 LU under the music. The owner asked for the laughter to be
+"quieter and more like faint giggles in the background".
 
 ## Notes
 

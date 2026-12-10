@@ -5,7 +5,6 @@ import {
   AbsoluteFill,
   continueRender,
   delayRender,
-  Easing,
   Img,
   interpolate,
   staticFile,
@@ -21,13 +20,14 @@ import { HEIGHT, WIDTH } from "./timing";
 //            (f78r) into the star chart (f68r). The two lie on one sheet of
 //            vellum, the chart above the page, so nothing moves but the
 //            camera. It travels at one pace for two seconds, then slows and
-//            comes to rest on the chart.
-//  95 - 215  The sky: as the camera comes to rest the face is laid on the
-//            chart, the sun and the moon come out from behind it, and the
-//            twelve medallions are laid one by one in a ring that turns.
-// 226 - 326  The title: the middle clears and the title is written on. It
-//            is written by frame 284 and holds to the end.
-// `titleFrom` is the frame the title part starts on (226 in the cut above).
+//            comes to rest on the chart. The sky is already there: the
+//            face, the sun and the moon lie on the chart, and round them
+//            the twelve medallions are turning in their ring. They come
+//            down into the frame with the chart.
+// 130 - 230  The title: the middle clears and the title is written on. It
+//            is written by frame 188 and holds to the end, the ring still
+//            turning round it.
+// `titleFrom` is the frame the title part starts on (130 in the cut above).
 const FONT = "IM Fell English";
 const INK = "rgb(58, 40, 24)";
 const SHADOW = "70, 48, 20";
@@ -74,13 +74,11 @@ const below = (frame: number) => {
 };
 
 const Sheet: React.FC<{
-  frame: number;
   top: number;
   nearer: number;
   clear: number;
-}> = ({ frame, top, nearer, clear }) => {
-  // What the camera passes over is smeared along the way it travels.
-  const smear = SHUTTER * (below(frame - 0.5) - below(frame + 0.5));
+  smear: number;
+}> = ({ top, nearer, clear, smear }) => {
   const smeared = smear > 0.2;
   const middle =
     "radial-gradient(ellipse 760px 330px at 50% 50%, black 50%, transparent 100%)";
@@ -140,21 +138,17 @@ const Sheet: React.FC<{
 // The round pieces
 // ---------------------------------------------------------------------------
 
-// A paper disc laid on the page: `down` runs from 0 (held above the page) to
-// 1 (lying on it). `gone` lifts it off again.
+// A paper disc lying on the page. `gone` lifts it off: 0 is lying, 1 is gone.
 const Piece: React.FC<{
   file: string;
   x: number;
   y: number;
   across: number;
-  down: number;
   gone?: number;
-}> = ({ file, x, y, across, down, gone = 0 }) => {
-  if (down <= 0 || gone >= 1) {
+}> = ({ file, x, y, across, gone = 0 }) => {
+  if (gone >= 1) {
     return null;
   }
-  const settle = Easing.out(Easing.back(1.5))(down);
-  const height = 1 - settle + gone; // how far above the page it is held
   return (
     <Img
       src={staticFile(file)}
@@ -164,87 +158,62 @@ const Piece: React.FC<{
         top: y - across / 2,
         width: across,
         height: across,
-        opacity: Math.min(1, down * 3) * (1 - gone),
-        transform: `scale(${1 + 0.55 * height}) rotate(${-16 * (1 - settle)}deg)`,
-        filter: `drop-shadow(${7 + 26 * height}px ${9 + 34 * height}px ${9 + 20 * height}px rgba(${SHADOW}, ${0.42 - 0.12 * Math.min(1, height)}))`,
+        opacity: 1 - gone,
+        transform: `scale(${1 + 0.55 * gone})`,
+        filter: `drop-shadow(${7 + 26 * gone}px ${9 + 34 * gone}px ${9 + 20 * gone}px rgba(${SHADOW}, ${0.42 - 0.12 * gone}))`,
       }}
     />
   );
 };
 
-// The face is laid on a note of the music, as the camera comes to rest.
-const LAID_FROM = 95;
-const RING = { across: 735, down: 418, disc: 196 };
-const FIRST_MEDALLION = LAID_FROM + 18;
-const BETWEEN_MEDALLIONS = 8;
+// The twelve medallions lie in a ring that turns from the first frame, by
+// this many degrees a frame.
+const RING = { across: 735, down: 418, disc: 196, turns: 0.11 };
 
-const Ring: React.FC<{ frame: number }> = ({ frame }) => {
-  const turn = 0.11 * Math.max(0, frame - LAID_FROM);
-  return (
-    <>
-      {sky.zodiac.map((file, place) => {
-        const angle = ((-90 + 30 * place + turn) * Math.PI) / 180;
-        const start = FIRST_MEDALLION + BETWEEN_MEDALLIONS * place;
-        return (
-          <Piece
-            key={file}
-            file={file}
-            x={WIDTH / 2 + RING.across * Math.cos(angle)}
-            y={HEIGHT / 2 + RING.down * Math.sin(angle)}
-            across={RING.disc}
-            down={interpolate(frame, [start, start + 14], [0, 1], CLAMP)}
-          />
-        );
-      })}
-    </>
-  );
-};
+const Ring: React.FC<{ frame: number }> = ({ frame }) => (
+  <>
+    {sky.zodiac.map((file, place) => {
+      const angle = ((-90 + 30 * place + RING.turns * frame) * Math.PI) / 180;
+      return (
+        <Piece
+          key={file}
+          file={file}
+          x={WIDTH / 2 + RING.across * Math.cos(angle)}
+          y={HEIGHT / 2 + RING.down * Math.sin(angle)}
+          across={RING.disc}
+        />
+      );
+    })}
+  </>
+);
 
-const Centre: React.FC<{ frame: number; titleFrom: number }> = ({
-  frame,
-  titleFrom,
-}) => {
-  const gone = interpolate(frame, [titleFrom, titleFrom + 18], [0, 1], CLAMP);
-  // The sun and the moon come out from behind the face.
-  const out = interpolate(frame, [LAID_FROM + 18, LAID_FROM + 40], [0, 1], {
-    ...CLAMP,
-    easing: Easing.out(Easing.back(1.3)),
-  });
-  const beside = interpolate(
-    frame,
-    [LAID_FROM + 18, LAID_FROM + 24],
-    [0, 1],
-    CLAMP,
-  );
-  return (
-    <>
-      <Piece
-        file={sky.sun}
-        x={WIDTH / 2 - 385 * out}
-        y={HEIGHT / 2}
-        across={200}
-        down={beside}
-        gone={gone}
-      />
-      <Piece
-        file={sky.moon}
-        x={WIDTH / 2 + 385 * out}
-        y={HEIGHT / 2}
-        across={200}
-        down={beside}
-        gone={gone}
-      />
-      <Piece
-        file={sky.face}
-        x={WIDTH / 2}
-        y={HEIGHT / 2}
-        across={310}
-        down={interpolate(frame, [LAID_FROM, LAID_FROM + 16], [0, 1], CLAMP)}
-        gone={gone}
-      />
-    </>
-  );
-};
+// The face with the sun and the moon on either side of it. They are lifted
+// off when the title comes.
+const Centre: React.FC<{ gone: number }> = ({ gone }) => (
+  <>
+    <Piece
+      file={sky.sun}
+      x={WIDTH / 2 - 385}
+      y={HEIGHT / 2}
+      across={200}
+      gone={gone}
+    />
+    <Piece
+      file={sky.moon}
+      x={WIDTH / 2 + 385}
+      y={HEIGHT / 2}
+      across={200}
+      gone={gone}
+    />
+    <Piece
+      file={sky.face}
+      x={WIDTH / 2}
+      y={HEIGHT / 2}
+      across={310}
+      gone={gone}
+    />
+  </>
+);
 
 // ---------------------------------------------------------------------------
 // The title
@@ -315,6 +284,9 @@ export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
   const frame = useCurrentFrame();
   const top = below(frame);
   const nearer = 1 + NEARER * frame;
+  // What the camera passes over is smeared along the way it travels.
+  const smear = SHUTTER * (below(frame - 0.5) - below(frame + 0.5));
+  const gone = interpolate(frame, [titleFrom, titleFrom + 18], [0, 1], CLAMP);
   const clear = interpolate(
     frame,
     [titleFrom + 4, titleFrom + 24],
@@ -323,11 +295,16 @@ export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
   );
   return (
     <AbsoluteFill>
-      <Sheet frame={frame} top={top} nearer={nearer} clear={clear} />
+      <Sheet top={top} nearer={nearer} clear={clear} smear={smear} />
       {/* The pieces lie on the chart, so until the camera has come to rest
-          they travel down the frame with it. */}
-      <AbsoluteFill style={{ transform: `translateY(${-nearer * top}px)` }}>
-        <Centre frame={frame} titleFrom={titleFrom} />
+          they travel down the frame with it, smeared as it is. */}
+      <AbsoluteFill
+        style={{
+          transform: `translateY(${-nearer * top}px)`,
+          filter: smear > 0.2 ? "url(#shutter)" : undefined,
+        }}
+      >
+        <Centre gone={gone} />
         <Ring frame={frame} />
       </AbsoluteFill>
       {frame >= titleFrom ? <Title frame={frame - titleFrom} /> : null}

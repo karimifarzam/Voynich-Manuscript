@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Build the five bath shots: the figures as cut-outs, and the water they sit in.
 
-Each shot is one stretch of a bath page. Three things are done to it:
+Each shot is one stretch of a page. Three things are done to it:
 
-1. The small ink marks on the chests are painted out with the surrounding
-   vellum. Nothing is added.
+1. The small ink marks on the chests and at the groin are painted out with
+   the surrounding vellum. Nothing is added.
 2. Each figure is cut out along its own outline, so that the film can let it
    drift a little, like a paper figure laid on the page. The place it leaves
    is filled from the water or the vellum next to it.
@@ -14,13 +14,18 @@ Each shot is one stretch of a bath page. Three things are done to it:
 A bather's outline is found from the page itself: the pen lines and the paint
 divide the vellum into closed cells, and the cells along the line from her
 head to her body, with the small cells that touch them (arms, hair), are her.
-Where the pen is too faint to close the outline, it is traced by hand, and so
-are the animals of the fourth shot.
+Where the pen is too faint to close the outline, it is traced by hand. Where
+she stands on bare vellum, as the crowned women of f82r do, a loose outline
+is drawn round her and the cut follows her own pen lines inside it.
+
+The fourth shot has no bathers. It is the roundel of the Rosettes foldout
+with thirteen blue rays, and its painted star is cut out so that the film
+can turn it.
 
 Usage:
-    python3 scripts/fetch_sources.py f78r f75r f79v f75v f84r
+    python3 scripts/fetch_sources.py f78r f75r f82r f84r 1006231
     python3 scripts/build_baths.py              # all five shots
-    python3 scripts/build_baths.py animals row  # only these
+    python3 scripts/build_baths.py crowns rose  # only these
     python3 scripts/build_baths.py --check      # also write check sheets to out/baths/
 
 Writes the cut-outs and the water poses to public/layers/baths/<shot>/
@@ -138,84 +143,42 @@ def paint_out(scan: np.ndarray, boxes: list[Box]) -> np.ndarray:
     return result
 
 
-# The pool at the foot of f79v. A woman stands in the mouth of a great fish;
-# four beasts are in the water and beside it. All five outlines are traced.
-NYMPH_IN_THE_FISH: tuple[Point, ...] = (
-    # her hair and head
-    (908, 2888), (918, 2876), (934, 2870), (952, 2871), (968, 2877), (981, 2893), (990, 2912), (993, 2932),
-    (991, 2952), (984, 2968), (982, 2986), (994, 2999), (1003, 3024), (1010, 3042),
-    # down her far arm to the hand, and up its inner side
-    (1006, 3060), (1003, 3084), (1003, 3104), (1002, 3128), (998, 3142), (984, 3146), (966, 3146), (950, 3143),
-    (943, 3130), (945, 3114), (958, 3108), (966, 3104), (971, 3084), (974, 3060), (971, 3038), (962, 3029),
-    (953, 3024), (944, 3027),
-    # down her side into the fish's mouth
-    (942, 3048), (938, 3072), (938, 3100), (934, 3122), (930, 3137), (930, 3150), (929, 3166), (925, 3178),
-    # along the fish's back to its tail
-    (920, 3191), (909, 3208), (914, 3222), (919, 3240), (911, 3254), (909, 3268), (919, 3273), (932, 3280),
-    (942, 3284), (965, 3282), (988, 3278), (1010, 3261), (1034, 3245), (1055, 3237), (1070, 3239), (1110, 3241),
-    (1134, 3245), (1180, 3249), (1205, 3245), (1219, 3234), (1231, 3222), (1246, 3203), (1262, 3184),
-    # round the tail fin
-    (1280, 3167), (1300, 3156), (1318, 3151), (1334, 3150), (1346, 3158), (1357, 3181), (1367, 3204), (1371, 3226),
-    (1366, 3236), (1380, 3250), (1378, 3262), (1368, 3272), (1344, 3280), (1318, 3284), (1280, 3281), (1257, 3284),
-    (1227, 3288), (1205, 3293), (1199, 3300), (1199, 3320), (1196, 3330),
-    # back along the belly to the head
-    (1174, 3338), (1142, 3341), (1112, 3340), (1092, 3344), (1058, 3349), (1034, 3351), (1008, 3357), (982, 3364),
-    (957, 3364), (918, 3360), (878, 3356), (875, 3318), (872, 3296), (846, 3298), (831, 3295), (820, 3292),
-    (808, 3272), (804, 3245), (794, 3244), (782, 3240), (776, 3230), (777, 3218), (787, 3214), (782, 3190),
-    (784, 3155), (797, 3116), (804, 3097), (812, 3093),
-    # up her near side, and out along the arm that reaches for the pipe
-    (826, 3090), (831, 3081), (836, 3071), (848, 3052), (851, 3038), (856, 3020), (862, 3008), (872, 2996),
-    (877, 2990), (863, 2979), (845, 2969), (822, 2966), (812, 2968), (812, 2940), (822, 2937), (842, 2942),
-    (859, 2950), (880, 2962), (885, 2958), (887, 2940), (889, 2915), (899, 2900),
-)
-FOUR_FOOTED: tuple[Point, ...] = (
-    (1198, 3378), (1212, 3384), (1210, 3400), (1200, 3425), (1182, 3448), (1176, 3470), (1186, 3490), (1202, 3500),
-    (1204, 3514), (1192, 3528), (1178, 3524), (1166, 3500), (1152, 3486), (1146, 3500), (1148, 3530), (1142, 3550),
-    (1118, 3552), (1112, 3536), (1122, 3520), (1118, 3496), (1100, 3492), (1060, 3486), (1034, 3482), (1034, 3500),
-    (1024, 3516), (1030, 3526), (1046, 3530), (1046, 3546), (1026, 3552), (1006, 3546), (1004, 3560), (988, 3562),
-    (980, 3550), (984, 3530), (988, 3506), (978, 3490), (966, 3486), (964, 3520), (958, 3536), (948, 3552),
-    (958, 3566), (944, 3572), (930, 3560), (922, 3556), (906, 3558), (896, 3548), (902, 3528), (916, 3516),
-    (932, 3506), (938, 3484), (946, 3466), (968, 3456), (990, 3452), (1010, 3440), (1040, 3431), (1080, 3428),
-    (1120, 3432), (1140, 3424), (1156, 3400), (1180, 3388),
-)
-# The pink beast is left bare in the green of the pool: its outline only has
-# to keep clear of everything else, and the water inside it is left out.
-PINK_BEAST: tuple[Point, ...] = (
-    (2208, 3108), (2262, 3092), (2300, 3078), (2328, 3066), (2362, 3066), (2400, 3084), (2424, 3110), (2430, 3160),
-    (2426, 3190), (2416, 3230), (2392, 3244), (2340, 3244), (2310, 3220), (2270, 3212), (2240, 3200), (2214, 3200),
-    (2206, 3160),
-)
-WHITE_BEAST: tuple[Point, ...] = (
-    (1975, 3387), (1989, 3394), (1993, 3418), (1998, 3421), (2005, 3419), (2010, 3411), (2017, 3407), (2016, 3399),
-    (2013, 3396), (2016, 3391), (2014, 3382), (2024, 3377), (2026, 3372), (2048, 3376), (2061, 3374), (2072, 3377),
-    (2089, 3387), (2096, 3385), (2097, 3397), (2102, 3400), (2111, 3394), (2126, 3402), (2127, 3407), (2134, 3411),
-    (2140, 3408), (2149, 3408), (2154, 3405), (2154, 3397), (2148, 3387), (2148, 3378), (2155, 3369), (2157, 3359),
-    (2165, 3355), (2164, 3350), (2171, 3346), (2179, 3353), (2190, 3348), (2192, 3342), (2210, 3327), (2213, 3311),
-    (2208, 3308), (2202, 3311), (2196, 3308), (2191, 3309), (2179, 3302), (2173, 3308), (2163, 3311), (2159, 3319),
-    (2156, 3318), (2135, 3332), (2123, 3331), (2118, 3328), (2099, 3332), (2084, 3325), (2079, 3325), (2076, 3320),
-    (2068, 3315), (2033, 3306), (2017, 3309), (2004, 3305), (1985, 3307), (1975, 3302), (1965, 3308), (1967, 3314),
-    (1981, 3320), (1976, 3324), (1976, 3328), (1985, 3334), (1975, 3357), (1990, 3362), (1990, 3367), (1981, 3374),
-    (1975, 3383),
-)
-LONG_NECKED: tuple[Point, ...] = (
-    # head, neck and back
-    (2338, 3260), (2360, 3267), (2382, 3272), (2395, 3281), (2402, 3293), (2407, 3308), (2406, 3318), (2411, 3325),
-    (2418, 3335), (2428, 3342), (2441, 3349), (2454, 3354), (2470, 3357), (2487, 3354), (2502, 3356), (2517, 3364),
-    (2529, 3376), (2538, 3388), (2544, 3401), (2546, 3413), (2544, 3425), (2540, 3436), (2538, 3446),
-    # the tail
-    (2546, 3452), (2554, 3447), (2558, 3438), (2560, 3427), (2568, 3417), (2582, 3409), (2599, 3400), (2609, 3395),
-    (2613, 3388), (2615, 3368), (2622, 3366), (2631, 3378), (2632, 3397), (2627, 3410), (2617, 3420), (2606, 3423),
-    (2591, 3424), (2579, 3430), (2573, 3437), (2571, 3448), (2565, 3460), (2552, 3470), (2537, 3474), (2522, 3470),
-    (2513, 3468),
-    # hind leg, and the two forelegs
-    (2504, 3477), (2492, 3484), (2481, 3491), (2474, 3497), (2470, 3505), (2468, 3518), (2452, 3521), (2436, 3520),
-    (2424, 3516), (2420, 3502), (2426, 3496), (2436, 3495), (2450, 3488), (2460, 3482), (2469, 3475), (2473, 3466),
-    (2471, 3459), (2454, 3463), (2440, 3468), (2434, 3475), (2424, 3472), (2412, 3468), (2402, 3462), (2399, 3450),
-    (2405, 3440), (2424, 3440), (2440, 3432), (2424, 3428), (2398, 3421), (2382, 3412), (2376, 3406), (2370, 3404),
-    (2354, 3411), (2343, 3418), (2340, 3430), (2322, 3434), (2306, 3432), (2300, 3422), (2302, 3414), (2317, 3404),
-    (2318, 3397), (2336, 3389), (2322, 3384), (2298, 3384), (2293, 3378), (2294, 3360),
-    # up the snout
-    (2298, 3350), (2299, 3338), (2302, 3322), (2308, 3300), (2316, 3280), (2326, 3266),
+# The pool at the foot of f82r: eleven women, most of them crowned, in and
+# round the green water. They stand on bare vellum, so each is given a loose
+# outline that keeps her apart from her neighbours and from the labels.
+CROWNED: tuple[tuple[Point, ...], ...] = (
+    # 1: crowned, standing in a tub, one arm pointing at her label
+    ((236, 2622), (352, 2622), (354, 2700), (338, 2734), (398, 2740), (436, 2704), (464, 2706), (464, 2746),
+     (420, 2766), (342, 2792), (338, 2860), (324, 2900), (332, 2950), (334, 3004), (246, 3004), (238, 2962),
+     (200, 2992), (126, 3000), (128, 2940), (174, 2860), (204, 2770), (226, 2700)),
+    # 2: both arms raised, behind the reed
+    ((862, 2706), (862, 2656), (900, 2638), (934, 2640), (954, 2608), (992, 2602), (1046, 2616), (1098, 2616), (1102, 2670), (1090, 2716),
+     (1080, 2768), (1014, 2794), (1006, 2850), (1034, 2930), (1036, 2984), (944, 2990), (930, 2960), (926, 2856),
+     (900, 2840), (896, 2760)),
+    # 3: the tall one standing in the pool
+    ((1278, 2716), (1300, 2696), (1380, 2696), (1408, 2720), (1412, 2790), (1440, 2812), (1476, 2850), (1476, 3040),
+     (1420, 3066), (1300, 3066), (1264, 3044), (1274, 2990), (1278, 2800)),
+    # 4: crowned, seated on the blue tub
+    ((1800, 2728), (1905, 2728), (1940, 2770), (1946, 2836), (1990, 2840), (2020, 2862), (2032, 2896), (2032, 2976),
+     (1978, 2976), (1984, 2930), (1990, 2906), (1976, 2898), (1950, 2896), (1950, 2960), (1975, 3020), (1980, 3075), (1900, 3085), (1895, 3145), (1830, 3145),
+     (1825, 3085), (1800, 3070), (1795, 3012), (1726, 3012), (1728, 2970), (1750, 2910), (1778, 2850), (1788, 2840),
+     (1790, 2760)),
+    # 5: the small one who reaches for the sixth
+    ((288, 3232), (352, 3228), (372, 3262), (372, 3306), (446, 3304), (452, 3342), (374, 3352), (372, 3384),
+     (350, 3396), (348, 3466), (262, 3466), (262, 3360), (290, 3320)),
+    # 6: under the tall crown, one hand raised
+    ((362, 3130), (412, 3128), (430, 3082), (446, 3024), (540, 3024), (566, 3078), (590, 3120), (598, 3200), (650, 3290), (668, 3352),
+     (640, 3372), (640, 3440), (600, 3452), (430, 3458), (404, 3400), (414, 3352), (452, 3346), (452, 3300),
+     (420, 3296), (404, 3290), (398, 3240), (364, 3200)),
+    # 7: the small head by the reed
+    ((778, 3236), (846, 3232), (852, 3300), (836, 3318), (800, 3330), (776, 3322)),
+    # 8: crowned and veiled in blue, holding up a ring
+    ((852, 3140), (906, 3140), (912, 3090), (926, 3050), (972, 3050), (990, 3120), (1050, 3140), (1080, 3200), (1088, 3300),
+     (1082, 3360), (1078, 3396), (920, 3396), (914, 3340), (900, 3262), (870, 3250), (852, 3200)),
+    # 9, 10, 11: the three heads at the pool's edge
+    ((1254, 3200), (1300, 3186), (1352, 3192), (1362, 3250), (1352, 3292), (1300, 3300), (1262, 3290)),
+    ((1432, 3190), (1470, 3176), (1530, 3180), (1556, 3230), (1552, 3290), (1505, 3306), (1462, 3300), (1440, 3262)),
+    ((1622, 3160), (1700, 3158), (1722, 3190), (1722, 3262), (1712, 3296), (1700, 3296), (1640, 3262), (1628, 3240)),
 )
 
 
@@ -226,10 +189,13 @@ class Figure:
     # Traced by hand where the pen is too faint to close the outline. It only
     # has to be right where the figure meets bare vellum: water is left out.
     outline: tuple[Point, ...] = ()
-    # An animal that carries paint of its own (the blue on the fish and the
-    # white beast, the green on the long-necked one) is cut exactly as traced:
-    # its paint is not water.
+    # A figure that carries paint of its own (a blue veil) keeps it: blue
+    # inside her outline is not water.
     painted: bool = False
+    # Drawn loosely round a figure that stands on bare vellum, only to keep
+    # her apart from the writing and the drawings next to her. The cut then
+    # follows her own pen lines inside it.
+    loose: bool = False
 
 
 @dataclass(frozen=True)
@@ -240,6 +206,7 @@ class Shot:
     figures: list[Figure]
     leave: tuple[Box, ...] = ()                  # stretches of the page that belong to no figure
     together: tuple[tuple[int, int], ...] = ()   # (a, b): figure b is cut as part of figure a
+    star: Point | None = None                    # the hub of a painted star that is cut out to turn
 
 
 def upright(heads: list[Point], drop: float, outlines: dict[int, tuple[Point, ...]] | None = None) -> list[Figure]:
@@ -299,45 +266,45 @@ SHOTS: dict[str, Shot] = {
             Figure((1665, 1860), (1670, 1960)),   # in the basin below
         ],
     ),
-    "animals": Shot(
-        scan="f79v_1006217.png",
-        view=(660, 2640, 2680, 3590),
-        marks=[(880, 3004, 910, 3056)],
+    "crowns": Shot(
+        scan="f82r_1006222.png",
+        view=(90, 2500, 2240, 3570),
+        marks=[
+            (291, 2780, 311, 2820),    # 1, chest
+            (279, 2899, 292, 2931),    # 1, groin
+            (918, 2784, 946, 2832),    # 2
+            (1312, 2844, 1350, 2896),  # 3, chest
+            (1303, 2948, 1332, 3034),  # 3, groin
+            (1832, 2889, 1866, 2937),  # 4
+            (338, 3346, 356, 3373),    # 5
+            (482, 3246, 510, 3288),    # 6
+            (520, 3250, 550, 3270),
+            (970, 3264, 1000, 3308),   # 8, chest
+            (966, 3350, 996, 3413),    # 8, groin
+            (1481, 3274, 1503, 3301),  # 10
+        ],
         figures=[
-            Figure((935, 2925), (980, 3200), NYMPH_IN_THE_FISH, painted=True),
-            Figure((1195, 3395), (1060, 3470), FOUR_FOOTED),
-            Figure((2235, 3150), (2330, 3140), PINK_BEAST),
-            Figure((2195, 3325), (2080, 3350), WHITE_BEAST, painted=True),
-            Figure((2340, 3300), (2460, 3400), LONG_NECKED, painted=True),
+            Figure((300, 2715), (285, 2900), CROWNED[0], loose=True),
+            Figure((935, 2715), (950, 2900), CROWNED[1], loose=True),
+            Figure((1350, 2760), (1330, 2950), CROWNED[2], loose=True),
+            Figure((1850, 2800), (1890, 2980), CROWNED[3], loose=True),
+            Figure((345, 3285), (330, 3400), CROWNED[4], loose=True),
+            Figure((470, 3190), (490, 3330), CROWNED[5], loose=True),
+            Figure((815, 3275), (815, 3300), CROWNED[6], loose=True),
+            Figure((975, 3200), (985, 3320), CROWNED[7], loose=True, painted=True),
+            Figure((1310, 3245), (1312, 3270), CROWNED[8], loose=True),
+            Figure((1480, 3230), (1490, 3270), CROWNED[9], loose=True),
+            Figure((1660, 3200), (1672, 3262), CROWNED[10], loose=True),
         ],
     ),
-    "row": Shot(
-        scan="f75v_1006209.png",
-        view=(330, 1030, 2340, 2020),
-        marks=[
-            (522, 1668, 552, 1718),
-            (569, 1675, 578, 1684),
-            (743, 1670, 766, 1712),
-            (787, 1660, 802, 1692),
-            (944, 1674, 968, 1717),
-            (985, 1691, 995, 1701),
-            (1122, 1720, 1151, 1753),
-            (1170, 1719, 1178, 1727),
-            (1306, 1729, 1327, 1761),
-            (1457, 1748, 1479, 1779),
-            (1580, 1767, 1605, 1803),
-            (1760, 1787, 1783, 1812),
-            (1737, 1793, 1746, 1802),
-            (1930, 1804, 1958, 1850),
-            (1911, 1830, 1921, 1840),
-            (2113, 1842, 2136, 1864),
-            (2096, 1839, 2106, 1850),
-        ],
-        figures=upright(
-            [(545, 1560), (765, 1570), (945, 1585), (1145, 1610), (1335, 1650),
-             (1470, 1665), (1600, 1695), (1765, 1705), (1910, 1725), (2120, 1750)],
-            drop=150.0,
-        ),
+    # The Rosettes foldout, upper middle: the roundel with thirteen blue rays.
+    # No bathers; its star is cut out so that it can turn.
+    "rose": Shot(
+        scan="img_1006231.png",
+        view=(2280, 260, 6640, 2740),
+        marks=[],
+        figures=[],
+        star=(4407, 1275),
     ),
     "arcade": Shot(
         scan="f84r_1006226.png",
@@ -391,6 +358,8 @@ BODY_MAX = 45000   # a closed cell larger than this is not a body: the outline h
 SMALL_MAX = 7000   # arms, hair and the like: cells this small join the body they touch
 REACH = 105        # ... if they lie within this distance of the line from head to body
 HAT = 62           # hair and head-dress are looked for this far round the head
+SEAL = 7           # half the widest gap in a pen line that still holds the vellum out
+SPECK = 30         # ink smaller than this is the skin's own grain, not a pen line
 
 
 def round_brush(size: int) -> np.ndarray:
@@ -416,11 +385,46 @@ def away_from(across: np.ndarray, down: np.ndarray, figure: Figure) -> np.ndarra
     return np.hypot(across - figure.head[0] - share * along_x, down - figure.head[1] - share * along_y)
 
 
+def green_of(view: np.ndarray) -> np.ndarray:
+    """Where the page carries the green of a pool."""
+    lab = cv2.cvtColor(view, cv2.COLOR_BGR2LAB).astype(np.float32)
+    bare = lab[..., 0] > np.percentile(lab[..., 0], 60)
+    return (lab[..., 1] - np.median(lab[..., 1][bare]) < -5).astype(np.uint8)
+
+
+def within(loose: np.ndarray, pen: np.ndarray, water: np.ndarray, figure: Figure, origin: tuple[int, int]) -> np.ndarray:
+    """The figure drawn inside a loose outline. The bare vellum that can be
+    reached from the outline without crossing a pen line or water is not
+    hers; the rest is, out to the far side of her lines. A gap in a line
+    narrower than twice SEAL does not let the vellum in. Where the outline
+    itself cuts across her (at the water she stands in), she ends there."""
+    left, top = origin
+    count, parts, stats, _ = cv2.connectedComponentsWithStats(pen & loose, connectivity=8)
+    strokes = np.isin(parts, 1 + np.flatnonzero(stats[1:, cv2.CC_STAT_AREA] >= SPECK)).astype(np.uint8)
+    walls = cv2.dilate(strokes | (water & loose), round_brush(2 * SEAL + 1))
+    free = (loose & (1 - walls)).astype(np.uint8)
+    count, parts = cv2.connectedComponents(free, connectivity=4)
+    # The vellum along the line from her head to her body is her own skin.
+    skin = set()
+    for share in np.linspace(0, 1, 25):
+        x = int(round(figure.head[0] + share * (figure.body[0] - figure.head[0]) - left))
+        y = int(round(figure.head[1] + share * (figure.body[1] - figure.head[1]) - top))
+        skin.add(int(parts[y, x]))
+    edge = loose & (1 - cv2.erode(loose, round_brush(7)))
+    reached = set(np.unique(parts[(edge > 0) & (parts > 0)]).tolist()) - skin
+    hers = (loose & ~np.isin(parts, sorted(reached))).astype(np.uint8)
+    # Back from the widened lines to the far side of the lines themselves.
+    inside = cv2.erode(cv2.copyMakeBorder(hers, 20, 20, 20, 20, cv2.BORDER_CONSTANT, value=0), round_brush(2 * (SEAL - 3) + 1))[20:-20, 20:-20]
+    return np.where(edge > 0, hers, inside).astype(np.uint8) & loose
+
+
 def cut_out(view: np.ndarray, origin: tuple[int, int], shot: Shot) -> list[np.ndarray]:
     """One mask for each figure: 1 where the page belongs to her. A figure
     that is cut together with another has an empty mask of her own."""
     left, top = origin
     figures = shot.figures
+    if not figures:
+        return []
     height, width = view.shape[:2]
     water, pen = read_page(view)
     open_water = cv2.morphologyEx(water, cv2.MORPH_OPEN, round_brush(9))
@@ -484,14 +488,16 @@ def cut_out(view: np.ndarray, origin: tuple[int, int], shot: Shot) -> list[np.nd
     taken = np.zeros((height, width), np.uint8)
     for mask in masks:
         taken |= mask
+    green = cv2.morphologyEx(green_of(view), cv2.MORPH_OPEN, round_brush(9))
     for number, figure in enumerate(figures):
         if not traced[number]:
             continue
         points = np.array([[x - left, y - top] for x, y in figure.outline], np.int32)
         whole = np.zeros((height, width), np.uint8)
         cv2.fillPoly(whole, [points], 1)
-        if not figure.painted:
-            whole[open_water > 0] = 0
+        if figure.loose:
+            whole = within(whole, pen, open_water, figure, origin)
+        whole[(green if figure.painted else open_water) > 0] = 0
         whole[taken > 0] = 0
         whole = cv2.morphologyEx(whole, cv2.MORPH_OPEN, round_brush(5))
         masks[number] = whole
@@ -508,6 +514,32 @@ def cut_out(view: np.ndarray, origin: tuple[int, int], shot: Shot) -> list[np.nd
         if count > 2:
             mask[parts != 1 + stats[1:, cv2.CC_STAT_AREA].argmax()] = 0
     return masks
+
+
+STAR_REACH = 545   # the star's points end within this distance of its hub
+
+
+def star_of(view: np.ndarray, origin: tuple[int, int], hub: Point) -> np.ndarray:
+    """The painted star round a hub: its blue rays and the gold between
+    them, out to the far side of the line drawn round it."""
+    lab = cv2.cvtColor(view, cv2.COLOR_BGR2LAB).astype(np.float32)
+    bare = lab[..., 0] > np.percentile(lab[..., 0], 60)
+    yellow = lab[..., 2] - np.median(lab[..., 2][bare])
+    blue = yellow < -9
+    gold = (yellow > 6) & (lab[..., 0] < np.median(lab[..., 0][bare]) - 4)
+    paint = cv2.morphologyEx((blue | gold).astype(np.uint8), cv2.MORPH_OPEN, round_brush(7))
+    down, across = np.mgrid[0 : view.shape[0], 0 : view.shape[1]]
+    away = np.hypot(across + origin[0] - hub[0], down + origin[1] - hub[1])
+    paint[away > STAR_REACH + 40] = 0
+    count, parts, stats, _ = cv2.connectedComponentsWithStats(paint, connectivity=8)
+    farthest = np.zeros(count)
+    np.maximum.at(farthest, parts.ravel(), away.ravel())
+    rays = [part for part in range(1, count) if farthest[part] < STAR_REACH and stats[part, cv2.CC_STAT_AREA] > 400]
+    star = cv2.morphologyEx(np.isin(parts, rays).astype(np.uint8), cv2.MORPH_CLOSE, round_brush(25))
+    outlines, _ = cv2.findContours(star, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    whole = np.zeros_like(star)
+    cv2.drawContours(whole, [max(outlines, key=cv2.contourArea)], -1, 1, -1)
+    return cv2.dilate(whole, round_brush(9))
 
 
 def without(view: np.ndarray, masks: list[np.ndarray]) -> np.ndarray:
@@ -619,7 +651,8 @@ def build(name: str, shot: Shot, check: bool) -> dict:
     before = scan[top:bottom, left:right]
     after = paint_out(scan, shot.marks)[top:bottom, left:right]
     masks = cut_out(after, (left, top), shot)
-    plate = without(after, masks)
+    star = star_of(after, (left, top), shot.star) if shot.star else None
+    plate = without(after, masks + ([star] if star is not None else []))
 
     folder = LAYERS / name
     folder.mkdir(parents=True, exist_ok=True)
@@ -642,18 +675,32 @@ def build(name: str, shot: Shot, check: bool) -> dict:
             "pivot": [round(figure.body[0]), round(figure.body[1])],
         })
 
+    turning = []
+    if star is not None:
+        cut, (x0, y0, x1, y1) = piece(after, star)
+        file = folder / "star.png"
+        cv2.imwrite(str(file), cut)
+        turning.append({
+            "file": f"layers/baths/{name}/{file.name}",
+            "box": [left + x0, top + y0, left + x1, top + y1],
+            "pivot": [round(shot.star[0]), round(shot.star[1])],
+        })
+
+    # A page with bathers is written as a run of poses in which its water
+    # ripples. The page of the star has no water: it is written once.
     paint = painted(plate)
     random = np.random.default_rng(408)
     water = []
-    for index in range(POSES):
+    for index in range(POSES if shot.figures else 1):
         file = folder / f"water_{index:02d}.jpg"
-        cv2.imwrite(str(file), ripple(plate, paint, random), [cv2.IMWRITE_JPEG_QUALITY, 90])
+        pose = ripple(plate, paint, random) if shot.figures else plate
+        cv2.imwrite(str(file), pose, [cv2.IMWRITE_JPEG_QUALITY, 90])
         water.append(f"layers/baths/{name}/{file.name}")
 
     if check:
         check_sheets(name, shot, before, after, masks, plate)
-    print(f"{name}: {len(figures)} figures, {POSES} water poses, {right - left}x{bottom - top}")
-    return {"box": [left, top, right, bottom], "water": water, "figures": figures}
+    print(f"{name}: {len(figures)} figures, {len(water)} water poses, {right - left}x{bottom - top}")
+    return {"box": [left, top, right, bottom], "water": water, "figures": figures, "turning": turning}
 
 
 def main() -> int:

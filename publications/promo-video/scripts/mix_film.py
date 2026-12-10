@@ -3,16 +3,16 @@
 
 The picture is the silent render of the film. The music is the owner's own
 track: its first thirty seconds, faded out under the title. With --laughter,
-a few short pieces of the laughter takes are laid over the bath shots as
-well: quiet, a little way off in a ringing room, with gaps between them. The
-mix is brought to about -14 LUFS with one gain for the whole film, and a
-limiter catches the few peaks that would go over.
+a few short giggles from the laughter takes are laid over the bath shots as
+well: faint, some way off in a ringing room, with gaps between them. The mix
+is brought to about -14 LUFS with one gain for the whole film, and a limiter
+catches the few peaks that would go over.
 
 Usage:
     npx remotion render Promo out/film/picture.mp4 --image-format=png --color-space=bt709
     python3 scripts/mix_film.py              # music only
     python3 scripts/mix_film.py --laughter   # music and laughter
-    python3 scripts/mix_film.py --laughter --under 9   # the laughter louder
+    python3 scripts/mix_film.py --laughter --under 14  # the laughter louder
 
 Writes out/film/shekhinah-promo.mp4, or shekhinah-promo-laughter.mp4: the
 picture as rendered (H.264), with AAC stereo sound at 48 kHz. Neither the
@@ -39,19 +39,22 @@ LOUDNESS = -14.0        # LUFS, for the whole mix
 CEILING = -2.0          # dBFS; the limiter holds peaks under this
 STEREO = "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo"
 
-# The laughter. The bath shots run from 0:06.8 to 0:19.1, and the last piece
-# dies away over the first moments of the rise to the sky. Each piece: the take,
-# where the piece starts in the take, how long it is, and where it falls in
-# the film, all in seconds. The takes are described in scripts/audio-prompts.md.
+# The laughter. The bath shots run from 0:09.2 to 0:22.3. The rose, from
+# 0:17.9 to 0:20.0, has no bathers in it and no laughter. Each piece: the
+# take, where the piece starts in the take, how long it is and where it falls
+# in the film, all in seconds, and how far to one side it sits, from -1 (left)
+# to 1 (right). The takes are described in scripts/audio-prompts.md.
 LAUGHTER = [
-    ("sfx-group-splash-1.mp3", 0.2, 2.6, 8.7),
-    ("sfx-dry-giggle-3.mp3", 0.1, 1.5, 12.6),
-    ("sfx-group-splash-2.mp3", 0.7, 2.8, 15.2),
-    ("sfx-dry-giggle-1.mp3", 0.4, 1.2, 18.4),
+    ("sfx-dry-giggle-3.mp3", 0.1, 1.5, 9.9, -0.3),
+    ("sfx-dry-giggle-1.mp3", 1.9, 1.5, 13.2, 0.35),
+    ("sfx-dry-giggle-2.mp3", 1.6, 1.1, 15.5, -0.2),
+    ("sfx-dry-giggle-4.mp3", 3.25, 1.4, 20.4, 0.3),
 ]
-UNDER = 12.0            # how far under the music each piece sits, in LU
+UNDER = 18.0            # how far under the music each piece sits, in LU
 ROOM = 1.5              # seconds the room rings on after a laugh
-ROOM_UNDER = 7.0        # how far under the laughter itself the ringing sits, in LU
+ROOM_UNDER = 4.0        # how far under the laughter itself the ringing sits, in LU
+THIN = 250              # Hz; the laughter keeps nothing below this
+DULL = 6000             # Hz; nor above this: it is some way off
 
 
 def ffmpeg(*arguments: str) -> str:
@@ -76,8 +79,10 @@ def laughter(inputs: list[str], first: int, level: float) -> str:
     """The filter chain for the laughter, with every piece at `level` LUFS.
     The takes are inputs `first`, `first + 1` and so on."""
     pieces = []
-    for number, (_, start, length, at) in enumerate(LAUGHTER):
+    for number, (_, start, length, at, side) in enumerate(LAUGHTER):
+        left, right = min(1.0, 1.0 - side), min(1.0, 1.0 + side)
         piece = (f"[{first + number}:a]atrim={start}:{start + length},asetpts=PTS-STARTPTS,{STEREO},"
+                 f"pan=stereo|c0={left:.2f}*c0|c1={right:.2f}*c1,"
                  f"afade=t=in:d=0.25,afade=t=out:st={length - 0.6:.2f}:d=0.6")
         lift = level - measure(inputs, piece)[0]
         pieces.append(f"{piece},volume={lift:.2f}dB,adelay={round(at * 1000)}:all=1[laugh{number}]")
@@ -95,7 +100,8 @@ def laughter(inputs: list[str], first: int, level: float) -> str:
     far = f"{near}[near];{room};[near][room]afir=gtype=none"
     turned_down = measure(inputs, near)[0] - ROOM_UNDER - measure(inputs, far)[0]
     return (f"{near},asplit[near][send];{room};[send][room]afir=gtype=none,"
-            f"volume={turned_down:.2f}dB[far];[near][far]amix=inputs=2:normalize=0,lowpass=f=9000")
+            f"volume={turned_down:.2f}dB[far];[near][far]amix=inputs=2:normalize=0,"
+            f"highpass=f={THIN},lowpass=f={DULL}")
 
 
 def main() -> int:

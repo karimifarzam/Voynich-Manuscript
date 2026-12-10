@@ -1,69 +1,151 @@
 {
   "f11v": {
     "file": "layers/garden/f11v.png",
-    "width": 1331,
+    "smaller": [
+      "layers/garden/f11v_2.png",
+      "layers/garden/f11v_4.png",
+      "layers/garden/f11v_8.png",
+      "layers/garden/f11v_16.png",
+      "layers/garden/f11v_32.png"
+    ],
+    "width": 1407,
     "height": 1600,
-    "foot": 0.46,
+    "foot": 0.413,
+    "ground": 0.979,
     "box": [
       1180,
       188,
-      2642,
-      1945
+      2673,
+      1886
+    ]
+  },
+  "f13r": {
+    "file": "layers/garden/f13r.png",
+    "smaller": [
+      "layers/garden/f13r_2.png",
+      "layers/garden/f13r_4.png",
+      "layers/garden/f13r_8.png",
+      "layers/garden/f13r_16.png",
+      "layers/garden/f13r_32.png"
+    ],
+    "width": 1784,
+    "height": 1446,
+    "foot": 0.535,
+    "ground": 0.975,
+    "box": [
+      436,
+      1440,
+      2220,
+      2886
+    ]
+  },
+  "f14v": {
+    "file": "layers/garden/f14v.png",
+    "smaller": [
+      "layers/garden/f14v_2.png",
+      "layers/garden/f14v_4.png",
+      "layers/garden/f14v_8.png",
+      "layers/garden/f14v_16.png",
+      "layers/garden/f14v_32.png"
+    ],
+    "width": 1341,
+    "height": 1600,
+    "foot": 0.49,
+    "ground": 0.982,
+    "box": [
+      1015,
+      1085,
+      2717,
+      3116
     ]
   },
   "f16v": {
     "file": "layers/garden/f16v.png",
-    "width": 760,
+    "smaller": [
+      "layers/garden/f16v_2.png",
+      "layers/garden/f16v_4.png",
+      "layers/garden/f16v_8.png",
+      "layers/garden/f16v_16.png",
+      "layers/garden/f16v_32.png"
+    ],
+    "width": 961,
     "height": 1600,
-    "foot": 0.48,
+    "foot": 0.542,
+    "ground": 0.987,
     "box": [
       1071,
       270,
-      2653,
-      3602
+      2705,
+      2991
     ]
   },
   "f17r": {
     "file": "layers/garden/f17r.png",
-    "width": 1001,
+    "smaller": [
+      "layers/garden/f17r_2.png",
+      "layers/garden/f17r_4.png",
+      "layers/garden/f17r_8.png",
+      "layers/garden/f17r_16.png",
+      "layers/garden/f17r_32.png"
+    ],
+    "width": 1269,
     "height": 1600,
-    "foot": 0.525,
+    "foot": 0.536,
+    "ground": 0.983,
     "box": [
-      880,
+      780,
       714,
       2420,
-      3175
+      2781
     ]
   },
   "f25v": {
     "file": "layers/garden/f25v.png",
-    "width": 1060,
+    "smaller": [
+      "layers/garden/f25v_2.png",
+      "layers/garden/f25v_4.png",
+      "layers/garden/f25v_8.png",
+      "layers/garden/f25v_16.png",
+      "layers/garden/f25v_32.png"
+    ],
+    "width": 1225,
     "height": 1600,
-    "foot": 0.472,
+    "foot": 0.544,
+    "ground": 0.984,
     "box": [
       1074,
       781,
       2747,
-      3306
+      2966
     ]
   },
   "f2v": {
     "file": "layers/garden/f2v.png",
-    "width": 873,
+    "smaller": [
+      "layers/garden/f2v_2.png",
+      "layers/garden/f2v_4.png",
+      "layers/garden/f2v_8.png",
+      "layers/garden/f2v_16.png",
+      "layers/garden/f2v_32.png"
+    ],
+    "width": 875,
     "height": 1600,
     "foot": 0.623,
+    "ground": 0.986,
     "box": [
       980,
       725,
       2375,
-      3282
+      3276
     ]
   },
   "f2v_leaf": {
     "file": "layers/garden/f2v_leaf.png",
+    "smaller": [],
     "width": 1395,
     "height": 1247,
-    "foot": 0.45,
+    "foot": 0.365,
+    "ground": 1.0,
     "box": [
       980,
       1053,
@@ -71,155 +153,413 @@
       2300
     ]
   },
+  "f31v": {
+    "file": "layers/garden/f31v.png",
+    "smaller": [
+      "layers/garden/f31v_2.png",
+      "layers/garden/f31v_4.png",
+      "layers/garden/f31v_8.png",
+      "layers/garden/f31v_16.png",
+      "layers/garden/f31v_32.png"
+    ],
+    "width": 1027,
+    "height": 1114,
+    "foot": 0.268,
+    "ground": 1.0,
+    "box": [
+      1741,
+      1540,
+      2768,
+      2654
+    ]
+  },
   "f33r": {
     "file": "layers/garden/f33r.png",
-    "width": 1297,
+    "smaller": [
+      "layers/garden/f33r_2.png",
+      "layers/garden/f33r_4.png",
+      "layers/garden/f33r_8.png",
+      "layers/garden/f33r_16.png",
+      "layers/garden/f33r_32.png"
+    ],
+    "width": 1516,
     "height": 1600,
-    "foot": 0.555,
+    "foot": 0.548,
+    "ground": 0.984,
     "box": [
       253,
-      880,
+      752,
       2450,
-      3590
+      3071
     ]
   },
   "f33v": {
     "file": "layers/garden/f33v.png",
-    "width": 1090,
+    "smaller": [
+      "layers/garden/f33v_2.png",
+      "layers/garden/f33v_4.png",
+      "layers/garden/f33v_8.png",
+      "layers/garden/f33v_16.png",
+      "layers/garden/f33v_32.png"
+    ],
+    "width": 1295,
     "height": 1600,
-    "foot": 0.519,
+    "foot": 0.619,
+    "ground": 0.988,
     "box": [
       379,
       146,
       2747,
-      3622
+      3071
     ]
   },
   "f34v": {
     "file": "layers/garden/f34v.png",
-    "width": 1665,
-    "height": 1600,
-    "foot": 0.597,
+    "smaller": [
+      "layers/garden/f34v_2.png",
+      "layers/garden/f34v_4.png",
+      "layers/garden/f34v_8.png",
+      "layers/garden/f34v_16.png",
+      "layers/garden/f34v_32.png"
+    ],
+    "width": 2205,
+    "height": 1507,
+    "foot": 0.622,
+    "ground": 0.976,
     "box": [
       541,
       1519,
       2746,
-      3638
+      3026
     ]
   },
   "f35v": {
     "file": "layers/garden/f35v.png",
-    "width": 1001,
+    "smaller": [
+      "layers/garden/f35v_2.png",
+      "layers/garden/f35v_4.png",
+      "layers/garden/f35v_8.png",
+      "layers/garden/f35v_16.png",
+      "layers/garden/f35v_32.png"
+    ],
+    "width": 1135,
     "height": 1600,
-    "foot": 0.539,
+    "foot": 0.75,
+    "ground": 0.988,
     "box": [
       592,
       177,
       2745,
-      3620
+      3211
+    ]
+  },
+  "f38v": {
+    "file": "layers/garden/f38v.png",
+    "smaller": [
+      "layers/garden/f38v_2.png",
+      "layers/garden/f38v_4.png",
+      "layers/garden/f38v_8.png",
+      "layers/garden/f38v_16.png",
+      "layers/garden/f38v_32.png"
+    ],
+    "width": 683,
+    "height": 1600,
+    "foot": 0.479,
+    "ground": 0.988,
+    "box": [
+      1400,
+      176,
+      2709,
+      3241
+    ]
+  },
+  "f39r": {
+    "file": "layers/garden/f39r.png",
+    "smaller": [
+      "layers/garden/f39r_2.png",
+      "layers/garden/f39r_4.png",
+      "layers/garden/f39r_8.png",
+      "layers/garden/f39r_16.png",
+      "layers/garden/f39r_32.png"
+    ],
+    "width": 1692,
+    "height": 1600,
+    "foot": 0.48,
+    "ground": 0.982,
+    "box": [
+      196,
+      940,
+      2302,
+      2931
     ]
   },
   "f3r": {
     "file": "layers/garden/f3r.png",
-    "width": 596,
+    "smaller": [
+      "layers/garden/f3r_2.png",
+      "layers/garden/f3r_4.png",
+      "layers/garden/f3r_8.png",
+      "layers/garden/f3r_16.png",
+      "layers/garden/f3r_32.png"
+    ],
+    "width": 723,
     "height": 1600,
-    "foot": 0.293,
+    "foot": 0.313,
+    "ground": 0.987,
     "box": [
       1239,
       291,
       2459,
-      3566
+      2991
     ]
   },
   "f40v": {
     "file": "layers/garden/f40v.png",
-    "width": 647,
+    "smaller": [
+      "layers/garden/f40v_2.png",
+      "layers/garden/f40v_4.png",
+      "layers/garden/f40v_8.png",
+      "layers/garden/f40v_16.png",
+      "layers/garden/f40v_32.png"
+    ],
+    "width": 799,
     "height": 1600,
-    "foot": 0.666,
+    "foot": 0.57,
+    "ground": 0.987,
     "box": [
       1215,
       225,
       2597,
-      3640
+      2991
     ]
   },
   "f40v_b": {
     "file": "layers/garden/f40v_b.png",
-    "width": 851,
-    "height": 1399,
-    "foot": 0.297,
+    "smaller": [
+      "layers/garden/f40v_b_2.png",
+      "layers/garden/f40v_b_4.png",
+      "layers/garden/f40v_b_8.png",
+      "layers/garden/f40v_b_16.png",
+      "layers/garden/f40v_b_32.png"
+    ],
+    "width": 946,
+    "height": 652,
+    "foot": 0.33,
+    "ground": 0.945,
     "box": [
       364,
-      2230,
-      1215,
-      3629
+      2179,
+      1310,
+      2831
     ]
   },
   "f46v": {
     "file": "layers/garden/f46v.png",
-    "width": 1335,
+    "smaller": [
+      "layers/garden/f46v_2.png",
+      "layers/garden/f46v_4.png",
+      "layers/garden/f46v_8.png",
+      "layers/garden/f46v_16.png",
+      "layers/garden/f46v_32.png"
+    ],
+    "width": 1608,
     "height": 1600,
-    "foot": 0.385,
+    "foot": 0.378,
+    "ground": 0.979,
     "box": [
       524,
       880,
       2233,
-      2928
+      2581
+    ]
+  },
+  "f47v": {
+    "file": "layers/garden/f47v.png",
+    "smaller": [
+      "layers/garden/f47v_2.png",
+      "layers/garden/f47v_4.png",
+      "layers/garden/f47v_8.png",
+      "layers/garden/f47v_16.png",
+      "layers/garden/f47v_32.png"
+    ],
+    "width": 1476,
+    "height": 1600,
+    "foot": 0.395,
+    "ground": 0.979,
+    "box": [
+      1204,
+      984,
+      2802,
+      2716
+    ]
+  },
+  "f55v": {
+    "file": "layers/garden/f55v.png",
+    "smaller": [
+      "layers/garden/f55v_2.png",
+      "layers/garden/f55v_4.png",
+      "layers/garden/f55v_8.png",
+      "layers/garden/f55v_16.png",
+      "layers/garden/f55v_32.png"
+    ],
+    "width": 794,
+    "height": 1600,
+    "foot": 0.35,
+    "ground": 0.987,
+    "box": [
+      1246,
+      230,
+      2613,
+      2986
     ]
   },
   "f56r": {
     "file": "layers/garden/f56r.png",
-    "width": 1124,
+    "smaller": [
+      "layers/garden/f56r_2.png",
+      "layers/garden/f56r_4.png",
+      "layers/garden/f56r_8.png",
+      "layers/garden/f56r_16.png",
+      "layers/garden/f56r_32.png"
+    ],
+    "width": 1160,
     "height": 1600,
-    "foot": 0.574,
+    "foot": 0.508,
+    "ground": 0.982,
     "box": [
       975,
       765,
       2436,
-      2845
+      2781
+    ]
+  },
+  "f56v": {
+    "file": "layers/garden/f56v.png",
+    "smaller": [
+      "layers/garden/f56v_2.png",
+      "layers/garden/f56v_4.png",
+      "layers/garden/f56v_8.png",
+      "layers/garden/f56v_16.png",
+      "layers/garden/f56v_32.png"
+    ],
+    "width": 1049,
+    "height": 1600,
+    "foot": 0.493,
+    "ground": 0.985,
+    "box": [
+      1332,
+      684,
+      2881,
+      3046
     ]
   },
   "f6v": {
     "file": "layers/garden/f6v.png",
-    "width": 777,
+    "smaller": [
+      "layers/garden/f6v_2.png",
+      "layers/garden/f6v_4.png",
+      "layers/garden/f6v_8.png",
+      "layers/garden/f6v_16.png",
+      "layers/garden/f6v_32.png"
+    ],
+    "width": 909,
     "height": 1600,
-    "foot": 0.169,
+    "foot": 0.382,
+    "ground": 0.986,
     "box": [
       1150,
       634,
       2600,
-      3620
+      3186
+    ]
+  },
+  "f87v": {
+    "file": "layers/garden/f87v.png",
+    "smaller": [
+      "layers/garden/f87v_2.png",
+      "layers/garden/f87v_4.png",
+      "layers/garden/f87v_8.png",
+      "layers/garden/f87v_16.png",
+      "layers/garden/f87v_32.png"
+    ],
+    "width": 1464,
+    "height": 1421,
+    "foot": 0.558,
+    "ground": 0.975,
+    "box": [
+      1330,
+      1120,
+      2794,
+      2541
     ]
   },
   "f93r": {
     "file": "layers/garden/f93r.png",
-    "width": 716,
+    "smaller": [
+      "layers/garden/f93r_2.png",
+      "layers/garden/f93r_4.png",
+      "layers/garden/f93r_8.png",
+      "layers/garden/f93r_16.png",
+      "layers/garden/f93r_32.png"
+    ],
+    "width": 841,
     "height": 1600,
-    "foot": 0.487,
+    "foot": 0.493,
+    "ground": 0.986,
     "box": [
-      1045,
+      1090,
       429,
       2468,
-      3609
+      3051
+    ]
+  },
+  "f96r": {
+    "file": "layers/garden/f96r.png",
+    "smaller": [
+      "layers/garden/f96r_2.png",
+      "layers/garden/f96r_4.png",
+      "layers/garden/f96r_8.png",
+      "layers/garden/f96r_16.png",
+      "layers/garden/f96r_32.png"
+    ],
+    "width": 2126,
+    "height": 1571,
+    "foot": 0.685,
+    "ground": 0.977,
+    "box": [
+      256,
+      1345,
+      2382,
+      2916
     ]
   },
   "f9v": {
     "file": "layers/garden/f9v.png",
-    "width": 738,
+    "smaller": [
+      "layers/garden/f9v_2.png",
+      "layers/garden/f9v_4.png",
+      "layers/garden/f9v_8.png",
+      "layers/garden/f9v_16.png",
+      "layers/garden/f9v_32.png"
+    ],
+    "width": 868,
     "height": 1600,
-    "foot": 0.493,
+    "foot": 0.516,
+    "ground": 0.986,
     "box": [
       1298,
       581,
       2698,
-      3618
+      3161
     ]
   },
   "f9v_close": {
     "file": "layers/garden/f9v_close.png",
+    "smaller": [],
     "width": 1260,
     "height": 1457,
-    "foot": 0.642,
+    "foot": 0.484,
+    "ground": 1.0,
     "box": [
       1298,
       581,
