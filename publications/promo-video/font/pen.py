@@ -7,6 +7,7 @@ outline of the ink.
     hobby()     joins the points of a stroke with smooth curves
     Stroke      one pull of the pen, with how hard it is pressed at each point
     ink()       the shape a set of strokes leaves on the page
+    rough()     that shape with the uneven edge of ink on skin
     outline()   that shape as closed curves a font can hold
 """
 from __future__ import annotations
@@ -20,15 +21,21 @@ from shapely.geometry import MultiPoint, Polygon
 from shapely.geometry.polygon import orient
 from shapely.ops import unary_union
 
-# The nib is an ellipse: the manuscript's pen was blunt and its line changes
-# little in width. These are half its width and half its thickness, in font
-# units, and the angle it is held at.
-NIB = (42.0, 28.0)
-NIB_ANGLE = 24.0
+# The nib is a quill cut broad and held at a slant, as the manuscript's was:
+# its stems and the flat tops of its c are heavy, and the loops of its tall
+# letters and the tails of its 9 are hairlines. These are half the nib's
+# width and half its thickness, in font units, and the angle it is held at.
+NIB = (47.0, 12.0)
+NIB_ANGLE = 40.0
+# A quill spreads when it is pulled down the page and closes when it is
+# pushed up: this much of the pressure is gained or lost that way.
+FLEX = 0.12
 # The writing leans forward a little.
-SLANT = 3.0
+SLANT = 4.0
 # The pen's middle runs this far above the line the writing stands on.
-LIFT = 30.0
+LIFT = 34.0
+# How far the edge of the ink strays on the skin, in font units.
+ROUGH = 2.5
 
 
 # ---------------------------------------------------------------------------
@@ -178,6 +185,7 @@ class Hand:
     weight: float = 1.0        # the pen's width
     angle: float = 0.0         # added to the nib's angle
     lean: float = 0.0          # added to the slant
+    rise: float = 0.0          # how far above the line this writing sits
     rng: np.random.Generator = field(init=False)
 
     def __post_init__(self):
@@ -218,15 +226,58 @@ def ink(strokes: list[Stroke], hand: Hand | None = None):
     for stroke in strokes:
         curves, pressure = stroke.curves(hand if hand.size else None)
         points, press = _along(curves, pressure)
-        points = points + np.stack([points[:, 1] * lean, np.full(len(points), LIFT)], axis=1)
-        # The line is never quite even: the width wanders a little along it.
-        run = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(points, axis=0).T))])
+        points = points + np.stack([points[:, 1] * lean, np.full(len(points), LIFT + hand.rise)], axis=1)
+        steps = np.diff(points, axis=0)
+        lengths = np.hypot(*steps.T)
+        run = np.concatenate([[0], np.cumsum(lengths)])
+        # Heavier coming down, lighter going up.
+        climb = steps[:, 1] / np.where(lengths > 0, lengths, 1)
+        climb = np.concatenate([climb[:1], (climb[:-1] + climb[1:]) / 2, climb[-1:]])
+        climb = np.convolve(np.pad(climb, 4, mode="edge"), np.ones(9) / 9, mode="valid")
+        # The line is never quite even: the width wanders along it.
         a, b = hand.rng.uniform(0, 2 * math.pi, 2)
-        press = press * hand.weight * (1 + 0.035 * np.sin(run / 27 + a) + 0.02 * np.sin(run / 11 + b))
+        press = press * hand.weight * (1 - FLEX * climb) * (
+            1 + 0.045 * np.sin(run / 31 + a) + 0.025 * np.sin(run / 12 + b))
         dabs = [points[i] + press[i] * nib for i in range(len(points))]
         for i in range(len(points) - 1):
             pieces.append(MultiPoint(np.concatenate([dabs[i], dabs[i + 1]])).convex_hull)
     return unary_union(pieces)
+
+
+def _ragged(coords, rng, amount: float) -> np.ndarray:
+    """A closed run of points with its edge made a little uneven."""
+    points = np.asarray(coords[:-1], dtype=float)
+    step = np.hypot(*(np.roll(points, -1, axis=0) - points).T)
+    total = step.sum()
+    if total < 60:
+        return points
+    # Even steps along the edge, so that the unevenness does not follow the corners of the drawing.
+    run = np.concatenate([[0], np.cumsum(step)])
+    closed = np.concatenate([points, points[:1]])
+    at = np.linspace(0, total, max(12, int(total / 6)), endpoint=False)
+    even = np.stack([np.interp(at, run, closed[:, 0]), np.interp(at, run, closed[:, 1])], axis=1)
+    along = np.roll(even, -1, axis=0) - np.roll(even, 1, axis=0)
+    size = np.hypot(*along.T)
+    out = np.stack([along[:, 1], -along[:, 0]], axis=1) / np.where(size > 0, size, 1)[:, None]
+    stray = np.zeros(len(at))
+    for length, share in ((150.0, 0.5), (58.0, 0.34), (26.0, 0.16)):
+        waves = max(1, round(total / length))
+        stray += share * np.sin(2 * math.pi * waves * at / total + rng.uniform(0, 2 * math.pi))
+    return even + out * (amount * stray)[:, None]
+
+
+def rough(shape, hand: Hand | None = None, amount: float = ROUGH):
+    """The ink with the uneven edge a quill leaves on skin."""
+    rng = (hand or Hand()).rng
+    polygons = [shape] if isinstance(shape, Polygon) else list(getattr(shape, "geoms", []))
+    worn = []
+    for polygon in polygons:
+        if polygon.is_empty:
+            continue
+        shell = _ragged(list(polygon.exterior.coords), rng, amount)
+        holes = [_ragged(list(hole.coords), rng, amount) for hole in polygon.interiors]
+        worn.append(Polygon(shell, holes).buffer(0))
+    return unary_union(worn)
 
 
 # ---------------------------------------------------------------------------

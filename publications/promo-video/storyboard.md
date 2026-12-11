@@ -99,7 +99,10 @@ The owner settled these on 6 December 2026, after the look tests.
 4. **Title lettering.** IM Fell English, written on left to right. (On 11
    December 2026 the owner asked instead for an English font of the film's
    own, based on the manuscript's writing. It is Voynich English, in `font/`,
-   and the title is lettered in it on the branch that carries the font.)
+   and the title is lettered in it on the branch that carries the font. The
+   same day they asked for it to be a little less elongated, more handwritten
+   and fancier, with the thick and thin of the manuscript's own writing, and
+   it was redrawn with a quill.)
 5. **Music.** The first thirty seconds of the owner's track, faded out under
    the title.
 

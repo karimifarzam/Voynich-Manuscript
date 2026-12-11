@@ -15,7 +15,8 @@ Each letter is drawn four times, by a hand that strays a little each time,
 and the font takes them in turn along a word (the `calt` feature), so that
 two of the same letter near each other are not the same shape. T and h join
 into the manuscript's twin-stemmed gallows (`liga`). An h that ends a word
-runs on below the line (`calt`). With the first stylistic set (`ss01`) an n or
+runs on below the line and away under it, and the tongue of an e that ends a
+word runs out to the right (`calt`). With the first stylistic set (`ss01`) an n or
 m that ends a word throws its foot back over itself, as the manuscript's does.
 """
 from __future__ import annotations
@@ -39,7 +40,7 @@ from letters import LETTERS, X, C  # noqa: E402
 
 FAMILY = "Voynich English"
 FILE = "VoynichEnglish-Regular"
-VERSION = "1.000"
+VERSION = "2.000"
 DATED = "Fri Dec 11 12:00:00 2026"
 OTF = HERE / f"{FILE}.otf"
 WOFF2 = HERE.parent / "public" / "fonts" / f"{FILE}.woff2"
@@ -47,7 +48,7 @@ SHEET = HERE / "specimen.jpg"
 HAND = HERE / "manuscript-hand.jpg"   # two lines of f78r, for the specimen
 
 TURNS = 4    # how many times each letter is drawn
-ASCENT, DESCENT = 1060, -380
+ASCENT, DESCENT = 980, -380
 ALPHABET = [chr(c) for c in range(ord("a"), ord("z") + 1)] + [chr(c) for c in range(ord("A"), ord("Z") + 1)]
 
 
@@ -56,10 +57,11 @@ def hand_for(name: str, turn: int) -> pen.Hand:
     seed = zlib.crc32(f"{name}/{turn}".encode())
     if turn == 0:
         return pen.Hand(seed)
-    hand = pen.Hand(seed, size=4.0)
-    hand.weight = 1 + float(hand.rng.normal(0, 0.022))
-    hand.angle = float(hand.rng.normal(0, 2.0))
-    hand.lean = float(hand.rng.normal(0, 0.6))
+    hand = pen.Hand(seed, size=6.0)
+    hand.weight = 1 + float(hand.rng.normal(0, 0.04))
+    hand.angle = float(hand.rng.normal(0, 3.0))
+    hand.lean = float(hand.rng.normal(0, 1.1))
+    hand.rise = float(hand.rng.normal(0, 5.0))
     return hand
 
 
@@ -70,7 +72,8 @@ def glyph(name: str, turn: int = 0):
     drawing = T2CharStringPen(advance, None)
     left = 0
     if entry["strokes"]:
-        shape = affinity.translate(pen.ink(entry["strokes"], hand_for(name, turn)),
+        hand = hand_for(name, turn)
+        shape = affinity.translate(pen.rough(pen.ink(entry["strokes"], hand), hand),
                                    entry["before"] - entry["left"], 0)
         left = round(shape.bounds[0])
         for contour in pen.outline(shape):
@@ -91,7 +94,7 @@ def features() -> str:
     ]
     lines += [f"@alt{turn} = [{group}];" for turn, group in enumerate(turns, 1)]
     lines += [
-        f"@letter = [{base} h.fin n.fin m.fin T_h];",
+        f"@letter = [{base} h.fin e.fin n.fin m.fin T_h];",
         "feature liga {",
         "    sub T h by T_h;",
         "} liga;",
@@ -102,8 +105,9 @@ def features() -> str:
         "} ss01;",
         "feature calt {",
         "    lookup LAST {",
-        "        ignore sub h' @letter;",
+        "        ignore sub [h e]' @letter;",
         "        sub h' by h.fin;",
+        "        sub e' by e.fin;",
         "    } LAST;",
         "    lookup TURNS {",
         "        sub @base @base' by @alt1;",
@@ -117,8 +121,13 @@ def features() -> str:
         "    pos [T F] [a c e g m n o p q r s u v w x y z] -60;",
         "    pos [V W Y] [a c e g o q] -50;",
         "    pos [T_h h h.fin k l b] [T F] 40;",
-        # A capital that ends in a flick needs more room before another capital.
-        "    pos [A H K M R U X] [B D E F H I J K L M N P R T U] 36;",
+        # The tongue of a last e reaches out: a point after it stands off a little.
+        "    pos e.fin [period comma colon semicolon exclam question] 30;",
+        # A capital that ends in a flick needs more room before another capital,
+        # and so does any capital before one whose bar begins with a loop.
+        "    pos [A H K M R U X] [E H I J K L M N T U] 36;",
+        "    pos [A H K M R U X] [B D F P R] 100;",
+        "    pos [B C D E F G I J L N O P Q S T V W Y Z] [B D F P R] 64;",
         "} kern;",
     ]
     return "\n".join(lines) + "\n"
@@ -166,7 +175,7 @@ def build() -> None:
                        "for the title of the film Shekhinah: The Divine Feminine.",
     })
     font.setupOS2(sTypoAscender=ASCENT, sTypoDescender=DESCENT, sTypoLineGap=0, usWinAscent=ASCENT,
-                  usWinDescent=-DESCENT, sxHeight=X + 60, sCapHeight=C + 60, fsType=0, achVendID="VOYN")
+                  usWinDescent=-DESCENT, sxHeight=X + 67, sCapHeight=C + 67, fsType=0, achVendID="VOYN")
     font.setupPost(underlinePosition=-120, underlineThickness=60)
     addOpenTypeFeaturesFromString(font.font, features())
     # The same letters give the same file: the font is dated by its version, not by the clock.

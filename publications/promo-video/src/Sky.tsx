@@ -37,7 +37,7 @@ const FONT_FILE = "fonts/VoynichEnglish-Regular.woff2";
 // How far the font's line reaches above and below the line the letters
 // stand on, as a share of the font size. Its tall loops and its tails lie
 // inside that.
-const ABOVE = 1.06;
+const ABOVE = 0.98;
 const BELOW = 0.38;
 const INK = "rgb(58, 40, 24)";
 const SHADOW = "70, 48, 20";
@@ -293,14 +293,14 @@ const Title: React.FC<{ frame: number }> = ({ frame }) => (
   <>
     <Written
       written={interpolate(frame, [16, 44], [0, 1], CLAMP)}
-      foot={566}
+      foot={548}
       size={212}
     >
       Shekhinah
     </Written>
     <Written
       written={interpolate(frame, [38, 58], [0, 1], CLAMP)}
-      foot={716}
+      foot={722}
       size={92}
     >
       The Divine Feminine

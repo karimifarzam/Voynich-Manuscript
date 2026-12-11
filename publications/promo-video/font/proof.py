@@ -5,6 +5,8 @@
     python3 font/proof.py out.png --paths "Sh"      # also show the pen's path
 
 For looking at a letter while it is being drawn. Lines are set at one size.
+Along a word the letters are taken in their four writings in turn, as the font
+takes them. Joined and last forms are asked for by name: "{T_h}e", "{h.fin}".
 """
 from __future__ import annotations
 
@@ -18,6 +20,7 @@ import importlib
 
 import pen
 import letters as letters_module
+import build_font
 
 PAPER = (233, 220, 190)
 INK = (58, 40, 24)
@@ -46,7 +49,7 @@ def names(line: str) -> list[str]:
     return found
 
 
-def draw(lines: list[str], size: float = 0.36, paths: bool = False) -> Image.Image:
+def draw(lines: list[str], size: float = 0.36, paths: bool = False, varied: bool = True) -> Image.Image:
     importlib.reload(letters_module)
     table = letters_module.LETTERS
     scale = size * OVER
@@ -54,25 +57,28 @@ def draw(lines: list[str], size: float = 0.36, paths: bool = False) -> Image.Ima
     widest = 0
     placed = []
     for row, line in enumerate(lines):
-        x = 120.0
+        x = 420.0
+        turn = 0
         for name in names(line):
             if name not in table:
                 continue
             entry = table[name]
             origin = x + entry["before"] - entry["left"]
-            placed.append((row, origin, entry))
+            placed.append((row, origin, entry, name, turn))
+            turn = (turn + 1) % 4 if len(name) == 1 and name.isalpha() else 0
             x += entry["before"] + (entry["right"] - entry["left"]) + entry["after"]
         widest = max(widest, x)
-    image = Image.new("RGB", (int((widest + 300) * scale), line_height * len(lines) + int(100 * scale)), PAPER)
+    image = Image.new("RGB", (int((widest + 500) * scale), line_height * len(lines) + int(100 * scale)), PAPER)
     brush = ImageDraw.Draw(image)
 
     def at(px, py, row, origin):
         return ((origin + px) * scale, (row * 1500 + 1100 - py) * scale)
 
-    for row, origin, entry in placed:
+    for row, origin, entry, name, turn in placed:
         if not entry["strokes"]:
             continue
-        shape = pen.ink(entry["strokes"])
+        hand = build_font.hand_for(name, turn if varied else 0)
+        shape = pen.rough(pen.ink(entry["strokes"], hand), hand)
         polygons = [shape] if shape.geom_type == "Polygon" else list(shape.geoms)
         for polygon in polygons:
             brush.polygon([at(px, py, row, origin) for px, py in polygon.exterior.coords], fill=INK)
