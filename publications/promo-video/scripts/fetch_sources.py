@@ -31,7 +31,7 @@ SHORTLIST = [
     "f11v", "f56r", "f34v", "f35v", "f33r", "f17r", "f46v", "f13r", "f14v",
     "f31v", "f38v", "f39r", "f47v", "f55v", "f56v", "f87v", "f96r",
     # baths
-    "f78r", "f75r", "f82r", "f84r",
+    "f78r", "f75r", "f82r",
     # sky and title, and the Rosettes foldout, which is the last of them
     # (image numbers, because several panels share one scan)
     "1006200", "1006201", "1006202", "1006203", "1006204", "1006205",

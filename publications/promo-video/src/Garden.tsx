@@ -98,7 +98,9 @@ const Page: React.FC<{ frame: number }> = ({ frame }) => {
     ...CLAMP,
     easing: Easing.inOut(Easing.cubic),
   });
-  const sway = lift * 0.9 * Math.sin((frame / FPS) * Math.PI * 1.2 + 0.4);
+  // Half a degree either way, once over in rather more than three seconds:
+  // the whole cut-out leans as one sheet and comes slowly back.
+  const sway = lift * 0.5 * Math.sin((frame / FPS) * Math.PI * 0.6 + 0.4);
 
   return (
     <AbsoluteFill

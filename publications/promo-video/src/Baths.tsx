@@ -13,15 +13,16 @@ import { Garden, GARDEN_ENDS, LEAF_PACE, Vignette } from "./Garden";
 import { Shutter, SHUTTER } from "./Shutter";
 import { FPS, HEIGHT, WIDTH } from "./timing";
 
-// The baths: five shots, cut one after another on notes of the music. Frames
+// The baths: four shots, cut one after another on notes of the music. Frames
 // count from the start of the scene.
 //   0 -  84  The pool (f78r): the camera comes in through the leaf and settles.
 //  84 - 172  The slide (f75r): the camera follows the chute down to the pool.
 // 172 - 260  The crowns (f82r): along the green pool and the crowned women
 //            in it and round it.
-// 260 - 324  The rose (Rosettes foldout): the camera closes on the roundel
-//            with thirteen blue rays, whose star turns slowly.
-// 324 - 394  The arcade (f84r)
+// 260 - 394  The rose (Rosettes foldout): the camera closes on the roundel
+//            with thirteen blue rays, whose star turns slowly. No cut ends
+//            it: over its last frames the sky comes up through it
+//            (Composition.tsx), and the camera and the star keep going.
 //
 // scripts/build_baths.py cuts each figure out of its page. Here it lies on
 // the page again as a paper figure and drifts a very little. The page under
@@ -41,8 +42,7 @@ const SHOTS: { name: ShotName; length: number }[] = [
   { name: "pool", length: 84 },
   { name: "slide", length: 88 },
   { name: "crowns", length: 88 },
-  { name: "rose", length: 64 },
-  { name: "arcade", length: 70 },
+  { name: "rose", length: 134 },
 ];
 
 const HOLD = 3;
@@ -110,15 +110,6 @@ const CAMERAS: Record<ShotName, (frame: number, length: number) => Camera> = {
       across,
     };
   },
-  // Travels along the arcade and begins to rise, toward the sky.
-  arcade: (frame, length) => ({
-    x: interpolate(frame, [0, length], [230, 560]),
-    y: interpolate(frame, [length - 40, length], [172, 140], {
-      ...CLAMP,
-      easing: Easing.in(Easing.quad),
-    }),
-    across: 1800,
-  }),
 };
 
 // How far apart in time neighbours drift. Where the bathers hold hands they
@@ -128,7 +119,6 @@ const APART: Record<ShotName, number> = {
   slide: 1.3,
   crowns: 1.7,
   rose: 0,
-  arcade: 1.1,
 };
 
 // A figure's drift: a few pixels each way and a slight turn, slowly. `reach`
@@ -169,7 +159,9 @@ const Shot: React.FC<{ name: ShotName; frame: number; length: number }> = ({
   // Everything inside is laid out in scan pixels, from the corner of `box`.
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
-      {smeared ? <Shutter across={smear.x} down={smear.y} /> : null}
+      {smeared ? (
+        <Shutter name="shutter-baths" across={smear.x} down={smear.y} />
+      ) : null}
       <div
         style={{
           position: "absolute",
@@ -179,7 +171,7 @@ const Shot: React.FC<{ name: ShotName; frame: number; length: number }> = ({
           height: box[3] - box[1],
           transformOrigin: "0 0",
           transform: `scale(${perPixel})`,
-          filter: smeared ? "url(#shutter)" : undefined,
+          filter: smeared ? "url(#shutter-baths)" : undefined,
         }}
       >
         <Img

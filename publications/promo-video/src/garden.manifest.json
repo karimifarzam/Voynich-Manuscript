@@ -542,13 +542,13 @@
       "layers/garden/f9v_16.png",
       "layers/garden/f9v_32.png"
     ],
-    "width": 868,
+    "width": 866,
     "height": 1600,
     "foot": 0.516,
     "ground": 0.986,
     "box": [
       1298,
-      581,
+      574,
       2698,
       3161
     ]
@@ -557,12 +557,12 @@
     "file": "layers/garden/f9v_close.png",
     "smaller": [],
     "width": 1260,
-    "height": 1457,
-    "foot": 0.484,
+    "height": 1463,
+    "foot": 0.485,
     "ground": 1.0,
     "box": [
       1298,
-      581,
+      574,
       2698,
       2200
     ]

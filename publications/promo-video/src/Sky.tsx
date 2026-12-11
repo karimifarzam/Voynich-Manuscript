@@ -16,18 +16,21 @@ import sky from "./sky.manifest.json";
 import { HEIGHT, WIDTH } from "./timing";
 
 // The sky and the title, as one run. Frames count from the start of the sky.
-//   0 - 130  The rise: the camera travels up from the top of the pipes page
+//   0 - 240  The rise: the camera travels up from the top of the pipes page
 //            (f78r) into the star chart (f68r). The two lie on one sheet of
 //            vellum, the chart above the page, so nothing moves but the
-//            camera. It travels at one pace for two seconds, then slows and
-//            comes to rest on the chart. The sky is already there: the
-//            face, the sun and the moon lie on the chart, and round them
-//            the twelve medallions are turning in their ring. They come
-//            down into the frame with the chart.
-// 130 - 230  The title: the middle clears and the title is written on. It
-//            is written by frame 188 and holds to the end, the ring still
+//            camera. It sets out slowly, while the page is still coming up
+//            through the rose (Composition.tsx), gathers pace, travels at
+//            one pace for two seconds, and then takes nearly four to come
+//            to rest on the chart. The sky is already there: the face, the
+//            sun and the moon lie on the chart, and round them the twelve
+//            medallions are turning in their ring. They come down into the
+//            frame with the chart.
+// 240 - 364  The title: the middle clears and the title is written on. It
+//            is written by frame 298 and holds to the end, the ring still
 //            turning round it.
-// `titleFrom` is the frame the title part starts on (130 in the cut above).
+// `titleFrom` is the frame the title part starts on (240 in the cut above);
+// the camera comes to rest on that frame.
 const FONT = "IM Fell English";
 const INK = "rgb(58, 40, 24)";
 const SHADOW = "70, 48, 20";
@@ -58,20 +61,39 @@ const useLettering = () => {
 const PAGE_TOP = 1150;
 const TRAVEL = PAGE_TOP - 20; // the camera starts just above the page
 const CRUISE = 60; // frames at one pace
-const SLOWS = 70; // frames in which it then comes to rest
+// The rise fills the frames before the title. What is left of them round the
+// frames at one pace is shared out: seven parts in which the camera gathers
+// pace to eleven in which it comes to rest.
+const GATHERS = 7 / 18;
+// Its pace on the first frame, as a share of its full pace.
+const SETS_OUT = 0.12;
 // From the first frame to the last the camera also comes a very little nearer.
-const NEARER = 0.00015;
+const NEARER = 0.0001;
 
-// How far below the top of the sheet the top of the frame is. The camera's
-// pace falls away along half a cosine, so there is no jolt where it begins
+// How far the camera has come by a frame of a rise of `length` frames,
+// counted in frames at full pace. Its pace changes along half a cosine each
+// time, so there is no jolt where it begins to gather pace, where it begins
 // to slow or where it stops.
-const below = (frame: number) => {
-  const slowed = Math.min(1, Math.max(0, (frame - CRUISE) / SLOWS));
-  const covered =
-    Math.min(frame, CRUISE) +
-    SLOWS * (slowed / 2 + Math.sin(Math.PI * slowed) / (2 * Math.PI));
-  return Math.max(0, TRAVEL * (1 - covered / (CRUISE + SLOWS / 2)));
+const covered = (frame: number, length: number) => {
+  const gathers = (length - CRUISE) * GATHERS;
+  const slows = length - CRUISE - gathers;
+  const gathering = Math.min(frame, gathers);
+  const cruising = Math.min(Math.max(frame - gathers, 0), CRUISE);
+  const slowing = Math.min(Math.max(frame - gathers - CRUISE, 0), slows);
+  return (
+    SETS_OUT * gathering +
+    (1 - SETS_OUT) *
+      (gathering / 2 -
+        (gathers / (2 * Math.PI)) * Math.sin((Math.PI * gathering) / gathers)) +
+    cruising +
+    slowing / 2 +
+    (slows / (2 * Math.PI)) * Math.sin((Math.PI * slowing) / slows)
+  );
 };
+
+// How far below the top of the sheet the top of the frame is.
+const below = (frame: number, length: number) =>
+  Math.max(0, TRAVEL * (1 - covered(frame, length) / covered(length, length)));
 
 const Sheet: React.FC<{
   top: number;
@@ -84,7 +106,7 @@ const Sheet: React.FC<{
     "radial-gradient(ellipse 760px 330px at 50% 50%, black 50%, transparent 100%)";
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
-      {smeared ? <Shutter across={0} down={smear} /> : null}
+      {smeared ? <Shutter name="shutter-sky" across={0} down={smear} /> : null}
       {/* The camera sees the sheet from `top` down, and comes nearer about
           the middle of what it sees. */}
       <div
@@ -95,7 +117,7 @@ const Sheet: React.FC<{
           width: WIDTH,
           transformOrigin: `${WIDTH / 2}px ${top + HEIGHT / 2}px`,
           transform: `translateY(${-top}px) scale(${nearer})`,
-          filter: smeared ? "url(#shutter)" : undefined,
+          filter: smeared ? "url(#shutter-sky)" : undefined,
         }}
       >
         <Img
@@ -282,10 +304,12 @@ const Title: React.FC<{ frame: number }> = ({ frame }) => (
 export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
   useLettering();
   const frame = useCurrentFrame();
-  const top = below(frame);
+  // The camera comes to rest as the title begins.
+  const top = below(frame, titleFrom);
   const nearer = 1 + NEARER * frame;
   // What the camera passes over is smeared along the way it travels.
-  const smear = SHUTTER * (below(frame - 0.5) - below(frame + 0.5));
+  const smear =
+    SHUTTER * (below(frame - 0.5, titleFrom) - below(frame + 0.5, titleFrom));
   const gone = interpolate(frame, [titleFrom, titleFrom + 18], [0, 1], CLAMP);
   const clear = interpolate(
     frame,
@@ -301,7 +325,7 @@ export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
       <AbsoluteFill
         style={{
           transform: `translateY(${-nearer * top}px)`,
-          filter: smear > 0.2 ? "url(#shutter)" : undefined,
+          filter: smear > 0.2 ? "url(#shutter-sky)" : undefined,
         }}
       >
         <Centre gone={gone} />
