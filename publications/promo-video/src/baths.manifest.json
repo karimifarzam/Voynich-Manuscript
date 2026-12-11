@@ -128,10 +128,10 @@
   },
   "slide": {
     "box": [
-      330,
+      180,
       140,
-      2230,
-      2030
+      2580,
+      2130
     ],
     "water": [
       "layers/baths/slide/water_00.jpg",
@@ -253,10 +253,10 @@
       {
         "file": "layers/baths/slide/figure_08.png",
         "box": [
-          1618,
+          1576,
           1778,
           1746,
-          2030
+          2062
         ],
         "pivot": [
           1670,

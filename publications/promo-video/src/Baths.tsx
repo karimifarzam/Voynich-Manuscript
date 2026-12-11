@@ -13,15 +13,17 @@ import { Garden, GARDEN_ENDS, LEAF_PACE, Vignette } from "./Garden";
 import { Shutter, SHUTTER } from "./Shutter";
 import { FPS, HEIGHT, WIDTH } from "./timing";
 
-// The baths: four shots, cut one after another on notes of the music. Frames
-// count from the start of the scene.
-//   0 -  84  The pool (f78r): the camera comes in through the leaf and settles.
-//  84 - 172  The slide (f75r): the camera follows the chute down to the pool.
-// 172 - 260  The crowns (f82r): along the green pool and the crowned women
+// The baths: four shots. There is no cut between them: each comes up through
+// the one before it, and is half way up on a note of the music. Frames count
+// from the start of the scene.
+//   0 -  96  The pool (f78r): the camera comes in through the leaf and settles.
+//  72 - 184  The slide (f75r): the camera stands well back from the page
+//            and follows the chute slowly down to the pool.
+// 160 - 272  The crowns (f82r): along the green pool and the crowned women
 //            in it and round it.
-// 260 - 394  The rose (Rosettes foldout): the camera closes on the roundel
-//            with thirteen blue rays, whose star turns slowly. No cut ends
-//            it: over its last frames the sky comes up through it
+// 248 - 394  The rose (Rosettes foldout): the camera closes on the roundel
+//            with thirteen blue rays, whose star turns slowly. Over its
+//            last frames the sky comes up through it in the same way
 //            (Composition.tsx), and the camera and the star keep going.
 //
 // scripts/build_baths.py cuts each figure out of its page. Here it lies on
@@ -38,11 +40,16 @@ type Layers = {
 type ShotName = keyof typeof baths;
 const LAYERS: Record<ShotName, Layers> = baths;
 
-const SHOTS: { name: ShotName; length: number }[] = [
-  { name: "pool", length: 84 },
-  { name: "slide", length: 88 },
-  { name: "crowns", length: 88 },
-  { name: "rose", length: 134 },
+// A shot takes this many frames to come up through the one before it.
+const FADE = 24;
+// The notes fall on frames 84, 172 and 260 of the scene: 12.00, 14.93 and
+// 17.87 seconds into the film. Each shot but the first begins half a fade
+// before its note, and each but the last ends half a fade after the next.
+const SHOTS: { name: ShotName; from: number; to: number }[] = [
+  { name: "pool", from: 0, to: 84 + FADE / 2 },
+  { name: "slide", from: 84 - FADE / 2, to: 172 + FADE / 2 },
+  { name: "crowns", from: 172 - FADE / 2, to: 260 + FADE / 2 },
+  { name: "rose", from: 260 - FADE / 2, to: 394 },
 ];
 
 const HOLD = 3;
@@ -74,24 +81,27 @@ const ROSE = {
 const STAR_TURNS = 0.11;
 
 // Every camera moves at a steady pace or changes its pace slowly, and none
-// stops inside its shot. `frame` counts from the start of the shot.
+// stops inside its shot. `frame` counts from the start of the shot, and
+// `length` is the whole of it, with the frames it shares with its neighbours.
 const CAMERAS: Record<ShotName, (frame: number, length: number) => Camera> = {
   // Comes in through the leaf, carried on by the garden's last move, and
   // settles into a slow push toward the bathers.
   pool: (frame, length) => {
-    const settled = 0.0009 * (length - frame);
+    const settled = 0.0009 * (length - FADE / 2 - frame);
     const carried = 0.067 * Math.exp(-frame / 10);
     const across = 1440 * Math.exp(settled + carried);
     return { x: 1735 - across / 2, y: 1628 - tall(across) / 2, across };
   },
-  // Follows the chute from its head down to the pool at its foot, a little
-  // slower as it comes to the pool.
+  // Stands back far enough to hold the page from margin to margin, and
+  // follows the chute from its head down to the basin at its foot, a little
+  // slower as it comes there. Standing back, it has less far to travel: it
+  // crosses under half the frame's height in the whole shot.
   slide: (frame, length) => {
     const way = frame / length;
     return {
-      x: 330,
-      y: 193 + 762 * (way + 0.15 * way * (1 - way)),
-      across: 1900,
+      x: 188,
+      y: 193 + 586 * (way + 0.15 * way * (1 - way)),
+      across: 2370,
     };
   },
   // Travels along the pool of the crowned women, left to right.
@@ -156,22 +166,27 @@ const Shot: React.FC<{ name: ShotName; frame: number; length: number }> = ({
   const perPixel = WIDTH / camera.across;
   const smear = smearOf(name, frame, length);
   const smeared = smear.x + smear.y > 0.2;
+  // Two shots are on screen while one comes up through the other, so each
+  // names its own smear.
+  const shutter = `shutter-${name}`;
   // Everything inside is laid out in scan pixels, from the corner of `box`.
+  // The page is put in its place by the transform, not by `left` and `top`:
+  // those are rounded to whole pixels, and a slow pan then moves in steps.
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
       {smeared ? (
-        <Shutter name="shutter-baths" across={smear.x} down={smear.y} />
+        <Shutter name={shutter} across={smear.x} down={smear.y} />
       ) : null}
       <div
         style={{
           position: "absolute",
-          left: (box[0] - camera.x) * perPixel,
-          top: (box[1] - camera.y) * perPixel,
+          left: 0,
+          top: 0,
           width: box[2] - box[0],
           height: box[3] - box[1],
           transformOrigin: "0 0",
-          transform: `scale(${perPixel})`,
-          filter: smeared ? "url(#shutter-baths)" : undefined,
+          transform: `translate(${(box[0] - camera.x) * perPixel}px, ${(box[1] - camera.y) * perPixel}px) scale(${perPixel})`,
+          filter: smeared ? `url(#${shutter})` : undefined,
         }}
       >
         <Img
@@ -252,25 +267,28 @@ const ThroughTheLeaf: React.FC<{ frame: number }> = ({ frame }) => {
   );
 };
 
-// The shot on screen at a frame of the scene, and the frame it began on.
-const shotAt = (frame: number) => {
-  let from = 0;
-  for (const shot of SHOTS) {
-    if (frame < from + shot.length) {
-      return { ...shot, from };
-    }
-    from += shot.length;
-  }
-  const last = SHOTS[SHOTS.length - 1];
-  return { ...last, from: from - last.length };
-};
-
 export const Baths: React.FC = () => {
   const frame = useCurrentFrame();
-  const { name, length, from } = shotAt(frame);
   return (
     <AbsoluteFill>
-      <Shot name={name} frame={frame - from} length={length} />
+      {/* A later shot lies over an earlier one and comes up through it. */}
+      {SHOTS.map(({ name, from, to }, place) => {
+        if (frame < from || frame >= to) {
+          return null;
+        }
+        const shows =
+          place === 0
+            ? 1
+            : interpolate(frame, [from, from + FADE], [0, 1], {
+                ...CLAMP,
+                easing: Easing.inOut(Easing.sin),
+              });
+        return (
+          <AbsoluteFill key={name} style={{ opacity: shows }}>
+            <Shot name={name} frame={frame - from} length={to - from} />
+          </AbsoluteFill>
+        );
+      })}
       <Vignette />
       {frame < LEAF_CLEARS ? <ThroughTheLeaf frame={frame} /> : null}
     </AbsoluteFill>

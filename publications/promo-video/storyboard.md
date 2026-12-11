@@ -7,7 +7,7 @@ second, for X.
 
 The panels are rough placements made from small copies of the scans. They
 are an early sketch, not finished frames. The film has since been built and
-recut four times, and the table below describes it as it now stands. Where
+recut five times, and the table below describes it as it now stands. Where
 the sheet differs from it is listed at the foot of this page.
 
 ## Shots
@@ -18,11 +18,15 @@ the sheet differs from it is listed at the foot of this page.
 | 2 | 0:02.5 – 0:05.0 | 76 – 150 | Into the field | The page dissolves slowly into a wide field of plants, seen from above and far back. The field is already there, every plant standing in the ground, and the camera is already on its way in. | f9v, and the pages of the field | |
 | 3 | 0:05.0 – 0:09.2 | 150 – 276 | The field | The camera comes down into the field at a walking pace, among the plants, toward the one with the great round leaf, and into the leaf. Only the last five frames hold nothing but its green. | f2v and twenty-five more (listed below) | |
 | 4 | 0:09.2 – 0:12.0 | 276 – 360 | Bath 1: the pool | The camera goes on through the green at the same pace. The green clears in a third of a second, the pool is on the far side, and the camera settles into a slow push toward it. Seven bathers drift in the water. | f78r | Giggle, 0:09.9 to 0:11.4 |
-| 5 | 0:12.0 – 0:14.9 | 360 – 448 | Bath 2: the slide | The camera follows the green chute down the page to the pool at its foot, a little slower as it arrives. | f75r | Giggle, 0:13.2 to 0:14.7 |
-| 6 | 0:14.9 – 0:17.9 | 448 – 536 | Bath 3: the crowned women | The green pool at the foot of the page, with eleven women in it and round it, most of them crowned. The camera travels along them. | f82r | Giggle, 0:15.5 to 0:16.6 |
-| 7 | 0:17.9 – 0:22.3 | 536 – 670 | The rose | The Rosettes foldout. The camera closes slowly on the roundel with thirteen blue rays, and its star turns. It is alone for three seconds. Then, from 0:20.9, the pipes page comes up through it: a dissolve of a second and a half, done on the chime at 0:22.3. The camera and the star keep going under it. | Rosettes foldout | |
+| 5 | 0:12.0 – 0:14.9 | 360 – 448 | Bath 2: the slide | The page comes up through the pool. The camera stands far enough back to hold it from margin to margin, and follows the green chute slowly down to the pool at its foot, a little slower as it arrives. | f75r | Giggle, 0:13.2 to 0:14.7 |
+| 6 | 0:14.9 – 0:17.9 | 448 – 536 | Bath 3: the crowned women | It comes up through the slide. The green pool at the foot of the page, with eleven women in it and round it, most of them crowned. The camera travels along them. | f82r | Giggle, 0:15.5 to 0:16.6 |
+| 7 | 0:17.9 – 0:22.3 | 536 – 670 | The rose | The Rosettes foldout, which comes up through the crowned women. The camera closes slowly on the roundel with thirteen blue rays, and its star turns. It is alone for three seconds. Then, from 0:20.9, the pipes page comes up through it: a dissolve of a second and a half, done on the chime at 0:22.3. The camera and the star keep going under it. | Rosettes foldout | |
 | 8 | 0:20.9 – 0:28.9 | 626 – 866 | The rise | The camera rises from the top of the pipes page into the star chart. The page and the chart lie on one sheet of vellum, so nothing moves but the camera. It sets out slowly, while the page is still coming up through the rose, gathers pace, travels at one pace for two seconds, and takes nearly four to come to rest on the chart. The sky is already there. The face from the star wheel, the sun and the moon lie on the chart, and twelve zodiac medallions are turning in a ring round them. They come down into the frame with the chart. | f78r, f68r, f70v to f73v | |
 | 9 | 0:28.9 – 0:33 | 866 – 990 | Title | The ring keeps turning. The face, the sun and the moon lift away, the stars in the middle fade, and the title writes on. It is written by 0:30.8 and holds to the end. | Lettering in Voynich English, the film's own font | The music dies away from 0:30 |
+
+Shots 4 to 7 fade into one another. Each of the last three comes up through
+the one before it over 0.8 seconds (24 frames). The time it is given in the
+table is the middle of that fade, which falls on a note of the music.
 
 The giggles are only in the second version of the film (see "Sound" below).
 
@@ -35,14 +39,17 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
 - Everything moves on every frame, except the painted water, which changes
   every third frame.
 - No camera starts or stops with a jolt. Each one travels at a steady pace or
-  changes its pace slowly, and the camera is still moving at every cut.
-- One change is not a cut: the rose dissolves into the pipes page, and both
-  cameras are moving while it does.
+  changes its pace slowly.
+- The film has no cut in it. The opening page dissolves into the field, the
+  green of the leaf clears to the pool, each bath shot comes up through the
+  one before it, and the rose dissolves into the pipes page. Both cameras
+  are moving through every one of these.
 - Where the camera travels across a page, the picture is smeared a little
   along the way it travels, as the open shutter of a film camera would smear
   it. This keeps a pan from flickering.
 - The shots change on notes of the music: the chimes at 9.19, 12.00, 14.93
-  and 17.88 seconds. The rose has given way to the pipes page by the chime
+  and 17.88 seconds. A fade between two bath shots is half done on its
+  chime. The rose has given way to the pipes page by the chime
   at 22.30, and the title begins to be written on a note at 29.50.
 - The field does not grow. It is whole from the first frame it is seen in:
   about six hundred plants on a ground of green wash, as far as a pale
@@ -56,8 +63,8 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
   of less than a degree, slowly. Bathers who hold hands keep close together;
   in the pools each goes its own way. The page under them is still, and the
   painted water ripples slightly.
-- The three shots of bathers are 2.8 or 2.9 seconds long. The rose is 4.5,
-  with its dissolve, and the rise is 8.
+- From note to note, the three shots of bathers are 2.8 or 2.9 seconds
+  long. The rose is 4.5, with its dissolve, and the rise is 8.
 
 ## Notes on the pictures
 
@@ -74,8 +81,12 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
   f2v. The README says how.
 - **The bathers.** In the three shots that have bathers, the small ink marks
   on the chests are painted out with the surrounding vellum. Three of the
-  women of f82r are drawn whole, and the marks at their groins are painted
-  out as well. Nothing is added to the figures.
+  women of f82r, and the one in the basin at the foot of f75r, are drawn far
+  enough down to have marks at their groins, and those are painted out as
+  well. Nothing is added to the figures.
+- **The slide page.** The film holds f75r from margin to margin. The folio
+  number in its corner, which is in a later hand, is painted out with the
+  surrounding vellum.
 - **The crowned women.** The pool at the foot of f82r is the picture that
   opens the owner's essay (`research/hypothesis/essay.md`).
 - **The rose.** The upper middle roundel of the Rosettes foldout has thirteen
@@ -207,6 +218,29 @@ And these on 11 December 2026, after seeing the fourth cut:
     where it held 1.4. The music is the first thirty-three seconds of the
     track, which replaces 5. The track falls quiet of itself after 0:30,
     and the fade follows it down.
+
+And these on the same day, after seeing the fifth cut:
+
+27. **The slide.** "Make the pan down around 12 seconds slower and smoother,
+    zoom out if you have to." This was read as the slide of f75r, which
+    begins at 0:12.0. The camera stands a quarter further back and holds the
+    page from margin to margin, so it has less far to go: it travels about
+    four pixels a frame, where it travelled nearly nine. The pan had also
+    been moving in steps of a whole pixel, eight in one frame and nine in
+    the next. Every bath page is now placed to a fraction of a pixel, and
+    the slide keeps within a tenth of a pixel of the path its camera is
+    given.
+    Standing back brings two things into the frame: the folio number, which
+    is painted out, and the whole of the woman in the basin at the foot of
+    the page. Her chest mark had been missed in the earlier cuts, where she
+    showed only at the foot of the last frames of the shot. It is painted
+    out now, with the mark at her groin.
+28. **Fades.** "add a fade between the scenes". The film cut three times:
+    from the pool to the slide, from the slide to the crowned women, and
+    from them to the rose. Each of those shots now comes up through the one
+    before it over 0.8 seconds, half done on the note the cut was on, and
+    both cameras keep moving. The other changes of scene were fades already.
+    The length, the music and the giggles are as they were.
 
 ## Sound
 
