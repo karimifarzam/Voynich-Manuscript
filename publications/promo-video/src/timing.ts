@@ -5,8 +5,9 @@
 //
 // The sky begins before the baths end. Over the frames the two share, the
 // last bath shot, the rose, dissolves into the sky, and the sky is whole on
-// the second chime. A note at 29.50 seconds, frame 885, comes as the title
-// begins to be written.
+// the second chime. The title's scene begins on the frame the camera comes
+// to rest. Sky.tsx begins to clear the middle of the chart for the title a
+// little before that.
 export const FPS = 30;
 export const WIDTH = 1920;
 export const HEIGHT = 1080;

@@ -42,10 +42,10 @@ narrower letters. It was redrawn as above on 11 December 2026.
 | File | What it is |
 |---|---|
 | `VoynichEnglish-Regular.otf` | The font |
-| `../public/fonts/VoynichEnglish-Regular.woff2` | The same font, as the film loads it |
+| `../public/fonts/VoynichEnglish-Regular.woff2` | The same font, as a web font |
 | `specimen.jpg` | The sheet above |
 | `letters.py` | Every letter as the path the middle of the pen follows, stroke by stroke |
-| `pen.py` | The pen: it joins the points of a stroke with smooth curves, sweeps the nib along them, roughens the edge and returns the outline of the ink. The nib's width, thickness and angle are set at its top |
+| `pen.py` | The pen: it joins the points of a stroke with smooth curves, sweeps the nib along them, roughens the edge and returns the outline of the ink. The nib's width, thickness and angle are set at its top. `travel()` gives the way the pen goes |
 | `build_font.py` | Builds the font and the specimen from the two files above |
 | `proof.py` | Draws words straight from the pen paths, for looking at a letter while changing it |
 | `manuscript-hand.jpg` | Two lines of f78r, shown on the specimen |
@@ -74,6 +74,20 @@ Two numbers at the top of `letters.py` set the proportions. Every letter is
 set `WIDE` times as wide as it is drawn, and capitals and figures are drawn
 780 high and brought down to `C`. The marked points in a proof are where the
 pen goes after both.
+
+## In the film
+
+The film does not set its title as type. It writes it by hand, along the same
+pen paths the font is built from. `../scripts/build_title.py` sets the two
+lines with the font and writes out, for each letter, its outline and the way
+the pen went through it. `../src/Handwriting.tsx` lays the ink down along
+that way. After rebuilding the font, run it again:
+
+```bash
+python3 scripts/build_title.py
+```
+
+It needs `uharfbuzz` as well as the tools above.
 
 ## What the font does on its own
 

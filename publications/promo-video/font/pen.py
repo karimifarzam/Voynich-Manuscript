@@ -6,6 +6,7 @@ outline of the ink.
 
     hobby()     joins the points of a stroke with smooth curves
     Stroke      one pull of the pen, with how hard it is pressed at each point
+    travel()    where the pen's middle goes along each stroke
     ink()       the shape a set of strokes leaves on the page
     rough()     that shape with the uneven edge of ink on skin
     outline()   that shape as closed curves a font can hold
@@ -217,12 +218,15 @@ def _along(curves, pressure, step: float = 5.0):
     return np.array([(p.real, p.imag) for p in points]), np.array(press)
 
 
-def ink(strokes: list[Stroke], hand: Hand | None = None):
-    """The shape the strokes leave on the page (a shapely geometry)."""
+def travel(strokes: list[Stroke], hand: Hand | None = None):
+    """Where the pen goes: for each stroke in turn, the points its middle passes
+    through, a few units apart, and how hard it is pressed at each.
+
+    ink() sweeps the nib along these. The film's title is written along them
+    too (scripts/build_title.py), so that the ink appears where the pen is.
+    """
     hand = hand or Hand()
-    nib = _nib(NIB_ANGLE + hand.angle)
     lean = math.tan(math.radians(SLANT + hand.lean))
-    pieces = []
     for stroke in strokes:
         curves, pressure = stroke.curves(hand if hand.size else None)
         points, press = _along(curves, pressure)
@@ -238,6 +242,15 @@ def ink(strokes: list[Stroke], hand: Hand | None = None):
         a, b = hand.rng.uniform(0, 2 * math.pi, 2)
         press = press * hand.weight * (1 - FLEX * climb) * (
             1 + 0.045 * np.sin(run / 31 + a) + 0.025 * np.sin(run / 12 + b))
+        yield points, press
+
+
+def ink(strokes: list[Stroke], hand: Hand | None = None):
+    """The shape the strokes leave on the page (a shapely geometry)."""
+    hand = hand or Hand()
+    nib = _nib(NIB_ANGLE + hand.angle)
+    pieces = []
+    for points, press in travel(strokes, hand):
         dabs = [points[i] + press[i] * nib for i in range(len(points))]
         for i in range(len(points) - 1):
             pieces.append(MultiPoint(np.concatenate([dabs[i], dabs[i + 1]])).convex_hull)

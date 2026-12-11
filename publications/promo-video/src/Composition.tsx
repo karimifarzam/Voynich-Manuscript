@@ -58,7 +58,7 @@ const Promo: React.FC = () => {
         name={`${sky.title} and the title`}
       >
         <AbsoluteFill style={{ opacity: skyShows }}>
-          <Sky titleFrom={title.from - sky.from} />
+          <Sky titleFrom={title.from - sky.from} length={title.to - sky.from} />
         </AbsoluteFill>
       </Sequence>
     </AbsoluteFill>

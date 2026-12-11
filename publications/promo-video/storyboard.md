@@ -7,7 +7,7 @@ second, for X.
 
 The panels are rough placements made from small copies of the scans. They
 are an early sketch, not finished frames. The film has since been built and
-recut five times, and the table below describes it as it now stands. Where
+recut six times, and the table below describes it as it now stands. Where
 the sheet differs from it is listed at the foot of this page.
 
 ## Shots
@@ -22,7 +22,7 @@ the sheet differs from it is listed at the foot of this page.
 | 6 | 0:14.9 – 0:17.9 | 448 – 536 | Bath 3: the crowned women | It comes up through the slide. The green pool at the foot of the page, with eleven women in it and round it, most of them crowned. The camera travels along them. | f82r | Giggle, 0:15.5 to 0:16.6 |
 | 7 | 0:17.9 – 0:22.3 | 536 – 670 | The rose | The Rosettes foldout, which comes up through the crowned women. The camera closes slowly on the roundel with thirteen blue rays, and its star turns. It is alone for three seconds. Then, from 0:20.9, the pipes page comes up through it: a dissolve of a second and a half, done on the chime at 0:22.3. The camera and the star keep going under it. | Rosettes foldout | |
 | 8 | 0:20.9 – 0:28.9 | 626 – 866 | The rise | The camera rises from the top of the pipes page into the star chart. The page and the chart lie on one sheet of vellum, so nothing moves but the camera. It sets out slowly, while the page is still coming up through the rose, gathers pace, travels at one pace for two seconds, and takes nearly four to come to rest on the chart. The sky is already there. The face from the star wheel, the sun and the moon lie on the chart, and twelve zodiac medallions are turning in a ring round them. They come down into the frame with the chart. | f78r, f68r, f70v to f73v | |
-| 9 | 0:28.9 – 0:33 | 866 – 990 | Title | The ring keeps turning. The face, the sun and the moon lift away, the stars in the middle fade, and the title writes on. It is written by 0:30.8 and holds to the end. | Lettering in Voynich English, the film's own font | The music dies away from 0:30 |
+| 9 | 0:28.2 – 0:33 | 846 – 990 | Title | As the camera comes to rest, the face, the sun and the moon lift away and the stars in the middle fade. The ring keeps turning. The title is then written on the page by hand, stroke by stroke: "Shekhinah" from 0:28.7 to 0:30.5, then "The Divine Feminine" under it, in a smaller and quicker hand, from 0:30.6 to 0:32.1. The ink is darker while it is wet. The title holds to the end. | Lettering in Voynich English, the film's own font | The music dies away from 0:30 |
 
 Shots 4 to 7 fade into one another. Each of the last three comes up through
 the one before it over 0.8 seconds (24 frames). The time it is given in the
@@ -50,7 +50,11 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
 - The shots change on notes of the music: the chimes at 9.19, 12.00, 14.93
   and 17.88 seconds. A fade between two bath shots is half done on its
   chime. The rose has given way to the pipes page by the chime
-  at 22.30, and the title begins to be written on a note at 29.50.
+  at 22.30.
+- The title is written, not set. Each letter appears along the way the pen
+  goes through it, in the order of its strokes, and the pen is carried
+  through the air from one stroke to the next. The writing lies on the page
+  and stays where it is put.
 - The field does not grow. It is whole from the first frame it is seen in:
   about six hundred plants on a ground of green wash, as far as a pale
   horizon. The camera sets out above it and far back, and comes down among
@@ -110,7 +114,7 @@ The owner settled these on 6 December 2026, after the look tests.
 4. **Title lettering.** IM Fell English, written on left to right. (On 11
    December 2026 the owner asked instead for an English font of the film's
    own, based on the manuscript's writing. It is Voynich English, in `font/`,
-   and the title is lettered in it on the branch that carries the font. The
+   and the film's title has been lettered in it since the seventh cut. The
    same day they asked for it to be a little less elongated, more handwritten
    and fancier, with the thick and thin of the manuscript's own writing, and
    it was redrawn with a quill.)
@@ -241,6 +245,23 @@ And these on the same day, after seeing the fifth cut:
     before it over 0.8 seconds, half done on the note the cut was on, and
     both cameras keep moving. The other changes of scene were fades already.
     The length, the music and the giggles are as they were.
+
+And this on the same day, after seeing the sixth cut:
+
+29. **The title.** "go find the latest branch with the new font and replace
+    the title at the end with that, however, this time instead of it being
+    typed, make it appear as if it is being handwritten on the page." The
+    font is Voynich English, redrawn with a quill, from the branch that
+    carried it. The title no longer wipes on from left to right. It is
+    written along the pen paths the font is built from: fifty-eight strokes,
+    each in its turn and its direction, the ink appearing under the nib and
+    darker while it is wet. Writing takes longer than wiping: the name takes
+    a second and three quarters and the line under it a second and a half,
+    where the two took 1.4 seconds together. To make room, the middle of
+    the chart begins to clear two thirds of a second sooner, as the camera
+    is coming to rest and has four pixels left to go, and the finished
+    title holds for 0.9 seconds, where it held 2.2. This replaces 4. The
+    rise, the length and the sound are as they were.
 
 ## Sound
 

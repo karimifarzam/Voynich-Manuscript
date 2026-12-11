@@ -1,14 +1,13 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
 import {
   AbsoluteFill,
-  continueRender,
-  delayRender,
   Img,
   interpolate,
   staticFile,
   useCurrentFrame,
 } from "remotion";
 import { Vignette } from "./Garden";
+import { Handwritten } from "./Handwriting";
 import { Shutter, SHUTTER } from "./Shutter";
 import sky from "./sky.manifest.json";
 import { HEIGHT, WIDTH } from "./timing";
@@ -24,40 +23,27 @@ import { HEIGHT, WIDTH } from "./timing";
 //            sun and the moon lie on the chart, and round them the twelve
 //            medallions are turning in their ring. They come down into the
 //            frame with the chart.
-// 240 - 364  The title: the middle clears and the title is written on. It
-//            is written by frame 298 and holds to the end, the ring still
-//            turning round it.
-// `titleFrom` is the frame the title part starts on (240 in the cut above);
-// the camera comes to rest on that frame.
+// 220 - 364  The title. As the camera comes to rest, the face, the sun and
+//            the moon lift away and the stars in the middle fade. The title
+//            is then written on the page by hand, stroke by stroke: the
+//            name from frame 236, the line under it from 292. It is whole
+//            by frame 338 and holds to the end, the ring still turning
+//            round it.
+// `titleFrom` is the frame the camera comes to rest on (240 in the cut
+// above), and `length` the whole run.
 //
 // The title is lettered in Voynich English, the film's own font: English
-// letters drawn in the manuscript's hand (font/README.md).
-const FONT = "Voynich English";
-const FONT_FILE = "fonts/VoynichEnglish-Regular.woff2";
-// How far the font's line reaches above and below the line the letters
-// stand on, as a share of the font size. Its tall loops and its tails lie
-// inside that.
-const ABOVE = 0.98;
-const BELOW = 0.38;
+// letters drawn in the manuscript's hand (font/README.md). Handwriting.tsx
+// writes it along the way the font's pen went.
 const INK = "rgb(58, 40, 24)";
+// The same ink while it is wet.
+const WET_INK = "rgb(22, 13, 6)";
 const SHADOW = "70, 48, 20";
 
 const CLAMP = {
   extrapolateLeft: "clamp",
   extrapolateRight: "clamp",
 } as const;
-
-// The film waits for the lettering to load before any frame is drawn.
-const useLettering = () => {
-  const [handle] = useState(() => delayRender(`Loading ${FONT}`));
-  useEffect(() => {
-    const face = new FontFace(FONT, `url("${staticFile(FONT_FILE)}")`);
-    face.load().then((loaded) => {
-      document.fonts.add(loaded);
-      continueRender(handle);
-    });
-  }, [handle]);
-};
 
 // ---------------------------------------------------------------------------
 // The rise
@@ -249,69 +235,62 @@ const Centre: React.FC<{ gone: number }> = ({ gone }) => (
 // The title
 // ---------------------------------------------------------------------------
 
-// A line of lettering written on from left to right; `written` runs 0 to 1.
-// `foot` is how far down the frame the line the letters stand on lies.
-const Written: React.FC<{
-  written: number;
-  foot: number;
-  size: number;
-  children: string;
-}> = ({ written, foot, size, children }) => {
-  const pen = interpolate(written, [0, 1], [-2, 112]);
-  const mask = `linear-gradient(to right, black ${pen - 10}%, transparent ${pen}%)`;
+// The middle begins to clear this many frames before the camera comes to
+// rest. By then the camera has four pixels left to go.
+const EARLY = 20;
+// When each line is written, in frames from there. The name takes a second
+// and three quarters. The pen is then carried down to the line under it,
+// which is written in a smaller, quicker hand and is whole 0.87 seconds
+// before the film ends.
+const WRITES = { name: [16, 68], under: [72, 118] };
+// A stroke is wet for this many frames after the pen leaves it.
+const DRIES = 10;
+
+// The title lies on the page. `place` is how the page is seen on this frame
+// against how it is seen on the last: the camera is still coming a very
+// little nearer, and the writing stays where it was put.
+const Title: React.FC<{ frame: number; place: string }> = ({
+  frame,
+  place,
+}) => {
+  const line = (from: number, to: number) => ({
+    written: interpolate(frame, [from, to], [0, 1], {
+      extrapolateLeft: "clamp",
+    }),
+    dries: DRIES / (to - from),
+    ink: INK,
+    wet: WET_INK,
+  });
   return (
-    <div
+    <AbsoluteFill
       style={{
-        position: "absolute",
-        top: foot - ABOVE * size,
-        left: 0,
-        width: "100%",
-        display: "flex",
-        justifyContent: "center",
+        transform: place,
+        // The vellum is a little paler close round the ink.
+        filter: "drop-shadow(0 0 9px rgba(250, 240, 215, 0.9))",
       }}
     >
-      <span
-        style={{
-          fontFamily: `"${FONT}", serif`,
-          fontSize: size,
-          color: INK,
-          whiteSpace: "nowrap",
-          lineHeight: ABOVE + BELOW,
-          padding: "0 0.2em",
-          textShadow: "0 0 18px rgba(250, 240, 215, 0.9)",
-          maskImage: mask,
-          WebkitMaskImage: mask,
-        }}
-      >
-        {children}
-      </span>
-    </div>
+      <Handwritten
+        line={0}
+        foot={548}
+        size={212}
+        {...line(WRITES.name[0], WRITES.name[1])}
+      />
+      <Handwritten
+        line={1}
+        foot={722}
+        size={92}
+        {...line(WRITES.under[0], WRITES.under[1])}
+      />
+    </AbsoluteFill>
   );
 };
 
-const Title: React.FC<{ frame: number }> = ({ frame }) => (
-  <>
-    <Written
-      written={interpolate(frame, [16, 44], [0, 1], CLAMP)}
-      foot={548}
-      size={212}
-    >
-      Shekhinah
-    </Written>
-    <Written
-      written={interpolate(frame, [38, 58], [0, 1], CLAMP)}
-      foot={722}
-      size={92}
-    >
-      The Divine Feminine
-    </Written>
-  </>
-);
-
 // ---------------------------------------------------------------------------
 
-export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
-  useLettering();
+export const Sky: React.FC<{ titleFrom: number; length: number }> = ({
+  titleFrom,
+  length,
+}) => {
   const frame = useCurrentFrame();
   // The camera comes to rest as the title begins.
   const top = below(frame, titleFrom);
@@ -319,13 +298,9 @@ export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
   // What the camera passes over is smeared along the way it travels.
   const smear =
     SHUTTER * (below(frame - 0.5, titleFrom) - below(frame + 0.5, titleFrom));
-  const gone = interpolate(frame, [titleFrom, titleFrom + 18], [0, 1], CLAMP);
-  const clear = interpolate(
-    frame,
-    [titleFrom + 4, titleFrom + 24],
-    [0, 1],
-    CLAMP,
-  );
+  const clears = titleFrom - EARLY;
+  const gone = interpolate(frame, [clears, clears + 18], [0, 1], CLAMP);
+  const clear = interpolate(frame, [clears + 4, clears + 24], [0, 1], CLAMP);
   return (
     <AbsoluteFill>
       <Sheet top={top} nearer={nearer} clear={clear} smear={smear} />
@@ -340,7 +315,12 @@ export const Sky: React.FC<{ titleFrom: number }> = ({ titleFrom }) => {
         <Centre gone={gone} />
         <Ring frame={frame} />
       </AbsoluteFill>
-      {frame >= titleFrom ? <Title frame={frame - titleFrom} /> : null}
+      {frame >= clears ? (
+        <Title
+          frame={frame - clears}
+          place={`translateY(${-nearer * top}px) scale(${nearer / (1 + NEARER * (length - 1))})`}
+        />
+      ) : null}
       <Vignette />
     </AbsoluteFill>
   );

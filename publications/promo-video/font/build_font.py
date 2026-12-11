@@ -5,7 +5,9 @@
     python3 font/build_font.py --no-sheet   # the font only
 
 Writes font/VoynichEnglish-Regular.otf, the same font as
-public/fonts/VoynichEnglish-Regular.woff2 for the film, and font/specimen.jpg.
+public/fonts/VoynichEnglish-Regular.woff2 for the web, and font/specimen.jpg.
+The film writes its title along the same pen paths: run
+scripts/build_title.py after this.
 
 Needs fontTools (with brotli, for the .woff2), shapely, numpy and Pillow:
 

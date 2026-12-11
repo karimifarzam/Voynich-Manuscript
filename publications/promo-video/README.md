@@ -40,6 +40,16 @@ changes. `build_baths.py --check` also writes sheets to `out/baths/` that show
 which piece each figure is cut as, the page with the figures taken away, and
 each retouch before and after.
 
+The title needs no scans. `scripts/build_title.py` writes out its letters and
+the way the pen goes through each, into `src/title.manifest.json`, which is in
+the repository. Run it again only when the font or the words of the title
+change. It needs the font's own tools ([font/README.md](font/README.md)) and
+`uharfbuzz`.
+
+```bash
+python3 scripts/build_title.py
+```
+
 ```bash
 npm run dev
 ```
@@ -78,6 +88,7 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 | `src/Garden.tsx` | The opening page and the field of plants |
 | `src/Baths.tsx` | The four bath shots, and the fades between them |
 | `src/Sky.tsx` | The rise from the pipes page into the sky, the sky and the title |
+| `src/Handwriting.tsx` | The title's lettering, written on the page stroke by stroke |
 | `src/Shutter.tsx` | The slight smear a travelling camera leaves on the picture |
 | `src/*.manifest.json` | Size and place of each layer, written by the scripts |
 | `scripts/fetch_sources.py` | Downloads the full-size scans from Yale into `assets/source/` |
@@ -85,12 +96,13 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 | `scripts/make_plate.py` | Makes the bare vellum, the opening page and the green wash of the garden's ground into `public/layers/plate/` |
 | `scripts/build_baths.py` | Retouches the bath pages, cuts out each bather and the star of the rose, and makes the rippling water of each shot into `public/layers/baths/` |
 | `scripts/build_sky.py` | Makes the star chart with the vellum below it, the ink of the pipes page and the round pieces into `public/layers/sky/` |
+| `scripts/build_title.py` | Sets the title in the font and writes out each letter's outline and the way the pen went through it |
 | `scripts/mix_film.py` | Puts the music, and the laughter if asked, on the rendered picture and writes the film |
 | `scripts/bath_look_test.py` | Test frames of the pool with the figures made modest |
 | `scripts/sky_look_test.py` | Test frames of the sky in night blue and on bare vellum, and of the title in candidate fonts |
 | `scripts/audio-prompts.md` | The prompts used for generated sound, and which takes the film uses |
 | `font/` | Voynich English, the font the title is lettered in: its pen paths, the script that builds it and a specimen ([about the font](font/README.md)) |
-| `public/fonts/` | The same font as the film loads it |
+| `public/fonts/` | The same font as a web font. The film does not load it: it writes the title from the font's outlines and pen paths |
 
 ## What is not in the repository
 
@@ -150,6 +162,12 @@ on as paper pieces beside the face from the star wheel of the same foldout.
 The twelve zodiac medallions are cut out as discs and laid in a ring round
 them, which turns. Under the title, the stars in the middle of the chart are
 faded to bare vellum.
+
+The title is not set as type. It is written on the page in the film's own
+font: each letter appears along the way the font's pen went through it, stroke
+by stroke, and the end of a stroke has the shape of the nib. The ink is darker
+for a third of a second, while it is wet. When the title is whole, it is the
+font's lettering exactly.
 
 The camera reaches the chart by rising from the top of the pipes page
 (f78r), and for that the two are put on one sheet. The vellum of the chart's
