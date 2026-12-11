@@ -4,7 +4,8 @@
 Each shot is one stretch of a page. Three things are done to it:
 
 1. The small ink marks on the chests and at the groin are painted out with
-   the surrounding vellum. Nothing is added.
+   the surrounding vellum, and so is the folio number of f75r, which is in a
+   later hand. Nothing is added.
 2. Each figure is cut out along its own outline, so that the film can let it
    drift a little, like a paper figure laid on the page. The place it leaves
    is filled from the water or the vellum next to it.
@@ -202,7 +203,7 @@ class Figure:
 class Shot:
     scan: str
     view: Box                # the stretch of the page the shot covers
-    marks: list[Box]         # chest marks to paint out
+    marks: list[Box]         # marks to paint out
     figures: list[Figure]
     leave: tuple[Box, ...] = ()                  # stretches of the page that belong to no figure
     together: tuple[tuple[int, int], ...] = ()   # (a, b): figure b is cut as part of figure a
@@ -227,8 +228,9 @@ SHOTS: dict[str, Shot] = {
     ),
     "slide": Shot(
         scan="f75r_1006208.png",
-        view=(330, 140, 2230, 2030),
+        view=(180, 140, 2580, 2130),   # the page from margin to margin: the camera stands well back
         marks=[
+            (2278, 255, 2468, 355),    # the folio number, which is in a later hand
             (1299, 506, 1330, 537),
             (1275, 721, 1300, 751),
             (1275, 947, 1308, 970),
@@ -237,6 +239,8 @@ SHOTS: dict[str, Shot] = {
             (1361, 1487, 1369, 1495),
             (1765, 1324, 1785, 1353),
             (1747, 1333, 1757, 1343),
+            (1626, 1949, 1639, 1963),  # the one in the basin below, chest
+            (1641, 2014, 1656, 2036),  # and groin
         ],
         figures=[
             Figure((1285, 440), (1305, 545)),

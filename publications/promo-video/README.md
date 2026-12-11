@@ -76,7 +76,7 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 | `src/timing.ts` | Frame size, frame rate and scene boundaries |
 | `src/Composition.tsx` | The film: the scenes in order, and the dissolve from the rose into the sky |
 | `src/Garden.tsx` | The opening page and the field of plants |
-| `src/Baths.tsx` | The four bath shots |
+| `src/Baths.tsx` | The four bath shots, and the fades between them |
 | `src/Sky.tsx` | The rise from the pipes page into the sky, the sky and the title |
 | `src/Shutter.tsx` | The slight smear a travelling camera leaves on the picture |
 | `src/*.manifest.json` | Size and place of each layer, written by the scripts |
@@ -103,9 +103,14 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 
 The bathing figures are adapted: the small ink marks on their chests are
 painted out with the tone and grain of the vellum next to them. Three of the
-women of f82r are drawn whole, and the marks at their groins are painted out
-in the same way. Nothing is added to the figures. (An earlier test laid
-leaves over their hips; the owner chose to go without.)
+women of f82r, and the one in the basin at the foot of f75r, are drawn far
+enough down to have marks at their groins, and those are painted out in the
+same way. Nothing is added to the figures. (An earlier test laid leaves over
+their hips; the owner chose to go without.)
+
+The second bath shot holds f75r from margin to margin, and so takes in the
+corner where the folio number is written, in a later hand. The number is
+painted out with the vellum next to it.
 
 The bathers are cut out along their own outlines, each as one flat piece,
 and laid back on their pages, where they drift a few pixels and turn by less
@@ -155,7 +160,8 @@ in the manuscript.
 Where the camera travels across a page, the picture is smeared a little
 along the way it travels, as the open shutter of a film camera would smear
 it. For a second and a half the rose and the pipes page are seen one through
-the other, while the first dissolves into the second.
+the other, while the first dissolves into the second. Each bath shot comes up
+through the one before it in the same way, over four fifths of a second.
 
 Nothing is redrawn, and no picture is made by an AI model.
 
