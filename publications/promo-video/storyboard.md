@@ -180,8 +180,10 @@ And these on 11 December 2026, after seeing the fourth cut:
     plant had gaps. The pale blue wash of the top flower and the thin stems
     and sepals of the flowers on either side had stayed on the page while
     the rest lifted and swayed over them. The plant is now traced whole and
-    lifts in one piece. It sways half a degree either way, once in rather
-    more than three seconds: about half as far as before, and half as fast.
+    lifts in one piece. It lifts where it lies: before, it also slid some
+    seventy pixels up the page at its top. It sways half a degree either
+    way, once in rather more than three seconds: about half as far as
+    before, and half as fast.
 23. **The arcade.** "Get rid of the last bathing scene from 20seconds". This
     was read as the arcade of f84r, which ran from 0:20.0 to 0:22.3. It is
     out of the film, and its giggle with it.

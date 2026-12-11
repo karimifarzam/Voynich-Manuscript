@@ -92,6 +92,14 @@ const Page: React.FC<{ frame: number }> = ({ frame }) => {
     (close.box[2] - close.box[0]);
   const footDown =
     (whole.box[3] - close.box[1]) / (close.box[3] - close.box[1]);
+  // It lifts toward the camera about the middle of what the frame shows of
+  // it, so that it rises where it lies and does not slide up the page.
+  const middleDown =
+    ((Math.max(close.box[1], plate.box[1]) +
+      Math.min(close.box[3], plate.box[3])) /
+      2 -
+      close.box[1]) /
+    (close.box[3] - close.box[1]);
 
   const push = interpolate(frame, [0, PAGE_ENDS], [1, 1.1]);
   const lift = interpolate(frame, [20, 84], [0, 1], {
@@ -110,19 +118,28 @@ const Page: React.FC<{ frame: number }> = ({ frame }) => {
         src={staticFile(plate.file)}
         style={{ width: "100%", height: "100%", objectFit: "cover" }}
       />
-      <Img
-        src={staticFile(close.file)}
+      <div
         style={{
           position: "absolute",
           left,
           top,
           width,
           height,
-          transformOrigin: `${footAcross * 100}% ${footDown * 100}%`,
-          transform: `translate(${-5 * lift}px, ${-9 * lift}px) scale(${1 + 0.03 * lift}) rotate(${sway}deg)`,
-          filter: `drop-shadow(${12 * lift}px ${16 * lift}px ${1 + 9 * lift}px rgba(${SHADOW}, ${0.42 * lift}))`,
+          transformOrigin: `50% ${middleDown * 100}%`,
+          transform: `translate(${-5 * lift}px, ${-9 * lift}px) scale(${1 + 0.03 * lift})`,
         }}
-      />
+      >
+        <Img
+          src={staticFile(close.file)}
+          style={{
+            width: "100%",
+            height: "100%",
+            transformOrigin: `${footAcross * 100}% ${footDown * 100}%`,
+            transform: `rotate(${sway}deg)`,
+            filter: `drop-shadow(${12 * lift}px ${16 * lift}px ${1 + 9 * lift}px rgba(${SHADOW}, ${0.42 * lift}))`,
+          }}
+        />
+      </div>
     </AbsoluteFill>
   );
 };
