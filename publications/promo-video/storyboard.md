@@ -1,29 +1,28 @@
 # Storyboard
 
-"Shekhinah: The Divine Feminine". 30 seconds, 1920×1080 (16:9), 30 frames a
+"Shekhinah: The Divine Feminine". 33 seconds, 1920×1080 (16:9), 30 frames a
 second, for X.
 
 ![Twelve storyboard panels](storyboard.jpg)
 
 The panels are rough placements made from small copies of the scans. They
 are an early sketch, not finished frames. The film has since been built and
-recut three times, and the table below describes it as it now stands. Where
+recut four times, and the table below describes it as it now stands. Where
 the sheet differs from it is listed at the foot of this page.
 
 ## Shots
 
 | # | Time | Frames | Shot | What moves | Pages | Sound |
 |---|---|---|---|---|---|---|
-| 1 | 0:00 – 0:02.5 | 0 – 76 | The page | The film opens already pushing toward a plant page, writing and all, and stays on it. The plant lifts off the vellum and starts to sway. | f9v | Music from the first frame |
+| 1 | 0:00 – 0:02.5 | 0 – 76 | The page | The film opens already pushing toward a plant page, writing and all, and stays on it. The plant lifts off the vellum in one piece and leans slowly to one side and back. | f9v | Music from the first frame |
 | 2 | 0:02.5 – 0:05.0 | 76 – 150 | Into the field | The page dissolves slowly into a wide field of plants, seen from above and far back. The field is already there, every plant standing in the ground, and the camera is already on its way in. | f9v, and the pages of the field | |
 | 3 | 0:05.0 – 0:09.2 | 150 – 276 | The field | The camera comes down into the field at a walking pace, among the plants, toward the one with the great round leaf, and into the leaf. Only the last five frames hold nothing but its green. | f2v and twenty-five more (listed below) | |
 | 4 | 0:09.2 – 0:12.0 | 276 – 360 | Bath 1: the pool | The camera goes on through the green at the same pace. The green clears in a third of a second, the pool is on the far side, and the camera settles into a slow push toward it. Seven bathers drift in the water. | f78r | Giggle, 0:09.9 to 0:11.4 |
 | 5 | 0:12.0 – 0:14.9 | 360 – 448 | Bath 2: the slide | The camera follows the green chute down the page to the pool at its foot, a little slower as it arrives. | f75r | Giggle, 0:13.2 to 0:14.7 |
 | 6 | 0:14.9 – 0:17.9 | 448 – 536 | Bath 3: the crowned women | The green pool at the foot of the page, with eleven women in it and round it, most of them crowned. The camera travels along them. | f82r | Giggle, 0:15.5 to 0:16.6 |
-| 7 | 0:17.9 – 0:20.0 | 536 – 600 | The rose | The Rosettes foldout. The camera closes on the roundel with thirteen blue rays, and its star turns slowly. | Rosettes foldout | |
-| 8 | 0:20.0 – 0:22.3 | 600 – 670 | Bath 4: the arcade | Twelve bathers under the arcade. The camera travels along them and begins to rise. | f84r | Giggle, 0:20.4 to 0:21.8 |
-| 9 | 0:22.3 – 0:26.7 | 670 – 800 | The rise | The camera rises from the top of the pipes page into the star chart. The page and the chart lie on one sheet of vellum, so nothing moves but the camera: at one pace for two seconds, then slowing until it rests on the chart. The sky is already there. The face from the star wheel, the sun and the moon lie on the chart, and twelve zodiac medallions are turning in a ring round them. They come down into the frame with the chart. | f78r, f68r, f70v to f73v | |
-| 10 | 0:26.7 – 0:30 | 800 – 900 | Title | The ring keeps turning. The face, the sun and the moon lift away, the stars in the middle fade, and the title writes on. It is written by 0:28.6 and holds to the end. | Lettering in Voynich English, the film's own font | Music fades from 0:27.5 |
+| 7 | 0:17.9 – 0:22.3 | 536 – 670 | The rose | The Rosettes foldout. The camera closes slowly on the roundel with thirteen blue rays, and its star turns. It is alone for three seconds. Then, from 0:20.9, the pipes page comes up through it: a dissolve of a second and a half, done on the chime at 0:22.3. The camera and the star keep going under it. | Rosettes foldout | |
+| 8 | 0:20.9 – 0:28.9 | 626 – 866 | The rise | The camera rises from the top of the pipes page into the star chart. The page and the chart lie on one sheet of vellum, so nothing moves but the camera. It sets out slowly, while the page is still coming up through the rose, gathers pace, travels at one pace for two seconds, and takes nearly four to come to rest on the chart. The sky is already there. The face from the star wheel, the sun and the moon lie on the chart, and twelve zodiac medallions are turning in a ring round them. They come down into the frame with the chart. | f78r, f68r, f70v to f73v | |
+| 9 | 0:28.9 – 0:33 | 866 – 990 | Title | The ring keeps turning. The face, the sun and the moon lift away, the stars in the middle fade, and the title writes on. It is written by 0:30.8 and holds to the end. | Lettering in Voynich English, the film's own font | The music dies away from 0:30 |
 
 The giggles are only in the second version of the film (see "Sound" below).
 
@@ -37,11 +36,14 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
   every third frame.
 - No camera starts or stops with a jolt. Each one travels at a steady pace or
   changes its pace slowly, and the camera is still moving at every cut.
+- One change is not a cut: the rose dissolves into the pipes page, and both
+  cameras are moving while it does.
 - Where the camera travels across a page, the picture is smeared a little
   along the way it travels, as the open shutter of a film camera would smear
   it. This keeps a pan from flickering.
-- The shots change on notes of the music: the chimes at 9.19, 12.00, 14.93,
-  17.88, 19.99 and 22.32 seconds.
+- The shots change on notes of the music: the chimes at 9.19, 12.00, 14.93
+  and 17.88 seconds. The rose has given way to the pipes page by the chime
+  at 22.30, and the title begins to be written on a note at 29.50.
 - The field does not grow. It is whole from the first frame it is seen in:
   about six hundred plants on a ground of green wash, as far as a pale
   horizon. The camera sets out above it and far back, and comes down among
@@ -54,10 +56,15 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
   of less than a degree, slowly. Bathers who hold hands keep close together;
   in the pools each goes its own way. The page under them is still, and the
   painted water ripples slightly.
-- The bath shots are between 2.1 and 2.9 seconds long.
+- The three shots of bathers are 2.8 or 2.9 seconds long. The rose is 4.5,
+  with its dissolve, and the rise is 8.
 
 ## Notes on the pictures
 
+- **The opening plant.** Where the pen lines of the plant of f9v are too
+  faint, or its wash too pale, for the cut to find by itself, it is traced by
+  hand: the top flower, the stems and the sepals of the flowers on either
+  side, and the main stem. It lifts off the page whole.
 - **The plants.** Each is cut off softly at the line where it would meet the
   ground, so its roots stay on the page, and it stands in the wash with its
   own shade at its foot. The same plant stands in the field many times over,
@@ -65,7 +72,7 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
   colour of the page.
 - **The ground.** A wash of green made from the paint of the great leaf of
   f2v. The README says how.
-- **The bathers.** In the four shots that have bathers, the small ink marks
+- **The bathers.** In the three shots that have bathers, the small ink marks
   on the chests are painted out with the surrounding vellum. Three of the
   women of f82r are drawn whole, and the marks at their groins are painted
   out as well. Nothing is added to the figures.
@@ -168,14 +175,45 @@ And these on 10 December 2026, after seeing the third cut:
     under the music, where the laughter sat 12, and further off: more of the
     room, and nothing below 250 Hz or above 6 kHz.
 
+And these on 11 December 2026, after seeing the fourth cut:
+
+22. **The opening plant.** "The flower moving at the start has the blue part
+    of the top leaf and part of the stem of the right leaf are moving around,
+    it should look more like one piece gently swaying." The cut-out of the
+    plant had gaps. The pale blue wash of the top flower and the thin stems
+    and sepals of the flowers on either side had stayed on the page while
+    the rest lifted and swayed over them. The plant is now traced whole and
+    lifts in one piece. It lifts where it lies: before, it also slid some
+    seventy pixels up the page at its top. It sways half a degree either
+    way, once in rather more than three seconds: about half as far as
+    before, and half as fast.
+23. **The arcade.** "Get rid of the last bathing scene from 20seconds". This
+    was read as the arcade of f84r, which ran from 0:20.0 to 0:22.3. It is
+    out of the film, and its giggle with it.
+24. **The rose.** "extend the rose scene slightly to make u for it, make it
+    be a smooth fade to the last page". The rose is alone for three seconds,
+    where it had 2.1. "The last page" was read as the pipes page, which the
+    last scene rises from: the rose dissolves into it over a further second
+    and a half. No cut is left between the baths and the sky.
+25. **The rise.** "make the rise of the last page slower and last longer."
+    It lasts eight seconds, where it lasted 4.3, and the camera's top pace
+    is three fifths of what it was. It sets out slowly under the dissolve
+    and takes nearly four seconds to come to rest.
+26. **Length.** "Fix the pacing basically and make it 33 seconds long". The
+    film is 33 seconds. The title holds for 2.2 seconds once it is written,
+    where it held 1.4. The music is the first thirty-three seconds of the
+    track, which replaces 5. The track falls quiet of itself after 0:30,
+    and the fade follows it down.
+
 ## Sound
 
 The film is made in two versions, with the same picture:
 
 - `shekhinah-promo.mp4`: music only.
-- `shekhinah-promo-laughter.mp4`: music, and four short giggles over the
-  bath shots, at the times in the table. Each sits 18 LU under the music and
-  some way off, in a room that rings on after it. The rose has none.
+- `shekhinah-promo-laughter.mp4`: music, and three short giggles, one in
+  each shot of bathers, at the times in the table. Each sits 18 LU under the
+  music and some way off, in a room that rings on after it. The rose has
+  none.
 
 `scripts/mix_film.py` makes both, and `scripts/audio-prompts.md` lists the
 takes.
@@ -185,9 +223,10 @@ an earlier sketch of the garden, with the plants on bare vellum, and panel 4
 shows the leaf swinging across the frame, where the camera now travels into
 it. Panel 5 shows leaves on the bathers. Panel 7 shows the chain of bathers
 and panel 8 the row under the canopy; the crowned women of f82r and the rose
-have taken their places. Panel 10 shows the pipes page darkening, where the
-camera now rises from it into the chart, and panels 10 to 12 show a
-night-blue sky.
+have taken their places. Panel 9 shows the arcade, which is no longer in the
+film. Panel 10 shows the pipes page darkening, where the camera now rises
+from it into the chart, and panels 10 to 12 show a night-blue sky. The sheet
+is headed 30 seconds, and its times are those of the first plan.
 
 Images: Beinecke Rare Book and Manuscript Library, Yale University
 (Beinecke MS 408).

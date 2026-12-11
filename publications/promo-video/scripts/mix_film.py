@@ -2,9 +2,10 @@
 """Put the sound on the film and write the file for X.
 
 The picture is the silent render of the film. The music is the owner's own
-track: its first thirty seconds, faded out under the title. With --laughter,
-a few short giggles from the laughter takes are laid over the bath shots as
-well: faint, some way off in a ringing room, with gaps between them. The mix
+track: its first thirty-three seconds, faded out under the title. With
+--laughter, a few short giggles from the laughter takes are laid over the
+bath shots as well: faint, some way off in a ringing room, with gaps between
+them. The mix
 is brought to about -14 LUFS with one gain for the whole film, and a limiter
 catches the few peaks that would go over.
 
@@ -33,22 +34,26 @@ TAKES = PROJECT / "assets" / "audio" / "auditions"
 FILM = PROJECT / "out" / "film" / "shekhinah-promo.mp4"
 FILM_WITH_LAUGHTER = PROJECT / "out" / "film" / "shekhinah-promo-laughter.mp4"
 
-LENGTH = 30.0           # seconds
-MUSIC_FADES_FROM = 27.5
+LENGTH = 33.0           # seconds
+# The track itself falls quiet after 0:30 and swells again from 0:32. The fade
+# starts in that quiet and drops faster than a straight one: the film ends on
+# the track's own dying note, and the swell never comes up.
+MUSIC_FADES_FROM = 30.8
+MUSIC_FADE = "qua"      # ffmpeg's name for the curve: the square of what is left
 LOUDNESS = -14.0        # LUFS, for the whole mix
 CEILING = -2.0          # dBFS; the limiter holds peaks under this
 STEREO = "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo"
 
-# The laughter. The bath shots run from 0:09.2 to 0:22.3. The rose, from
-# 0:17.9 to 0:20.0, has no bathers in it and no laughter. Each piece: the
-# take, where the piece starts in the take, how long it is and where it falls
-# in the film, all in seconds, and how far to one side it sits, from -1 (left)
-# to 1 (right). The takes are described in scripts/audio-prompts.md.
+# The laughter. The three bath shots with bathers in them run from 0:09.2 to
+# 0:17.9, and each has one giggle. The rose, which follows them, has no
+# bathers in it and no laughter. Each piece: the take, where the piece starts
+# in the take, how long it is and where it falls in the film, all in seconds,
+# and how far to one side it sits, from -1 (left) to 1 (right). The takes are
+# described in scripts/audio-prompts.md.
 LAUGHTER = [
     ("sfx-dry-giggle-3.mp3", 0.1, 1.5, 9.9, -0.3),
     ("sfx-dry-giggle-1.mp3", 1.9, 1.5, 13.2, 0.35),
     ("sfx-dry-giggle-2.mp3", 1.6, 1.1, 15.5, -0.2),
-    ("sfx-dry-giggle-4.mp3", 3.25, 1.4, 20.4, 0.3),
 ]
 UNDER = 18.0            # how far under the music each piece sits, in LU
 ROOM = 1.5              # seconds the room rings on after a laugh
@@ -119,7 +124,8 @@ def main() -> int:
     for take in takes:
         inputs += ["-i", str(take)]
     fade = LENGTH - MUSIC_FADES_FROM
-    music = f"[1:a]atrim=0:{LENGTH},asetpts=PTS-STARTPTS,{STEREO},afade=t=out:st={MUSIC_FADES_FROM}:d={fade}"
+    music = (f"[1:a]atrim=0:{LENGTH},asetpts=PTS-STARTPTS,{STEREO},"
+             f"afade=t=out:st={MUSIC_FADES_FROM}:d={fade}:curve={MUSIC_FADE}")
     sound = music
     if asked.laughter:
         bed = laughter(inputs, 2, measure(inputs, music)[0] - asked.under)

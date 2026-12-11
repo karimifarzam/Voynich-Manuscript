@@ -1,6 +1,6 @@
 # Shekhinah promo video
 
-A 30-second animated promo (1920×1080, 30 fps) built from the pages of
+A 33-second animated promo (1920×1080, 30 fps) built from the pages of
 Beinecke MS 408: a field of the manuscript's plants, its bathing pools, the
 rose of the Rosettes foldout, and a sky of its zodiac figures, ending on the
 title "Shekhinah: The Divine Feminine". The pictures are the manuscript's
@@ -63,7 +63,7 @@ python3 scripts/mix_film.py --laughter
 
 The film is made in two versions. The first command writes
 `out/film/shekhinah-promo.mp4`, with music only. The second writes
-`out/film/shekhinah-promo-laughter.mp4`, with four short giggles laid
+`out/film/shekhinah-promo-laughter.mp4`, with three short giggles laid
 faintly over the bath shots as well. They sit 18 LU under the music;
 `--under 14` brings them up and `--under 22` takes them down. Which takes are
 used, and where, is listed at the top of `scripts/mix_film.py`.
@@ -74,9 +74,9 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 |---|---|
 | `storyboard.md` | The shots, their timings and source pages |
 | `src/timing.ts` | Frame size, frame rate and scene boundaries |
-| `src/Composition.tsx` | The film: the scenes in order |
+| `src/Composition.tsx` | The film: the scenes in order, and the dissolve from the rose into the sky |
 | `src/Garden.tsx` | The opening page and the field of plants |
-| `src/Baths.tsx` | The five bath shots |
+| `src/Baths.tsx` | The four bath shots |
 | `src/Sky.tsx` | The rise from the pipes page into the sky, the sky and the title |
 | `src/Shutter.tsx` | The slight smear a travelling camera leaves on the picture |
 | `src/*.manifest.json` | Size and place of each layer, written by the scripts |
@@ -111,9 +111,9 @@ leaves over their hips; the owner chose to go without.)
 
 The bathers are cut out along their own outlines, each as one flat piece,
 and laid back on their pages, where they drift a few pixels and turn by less
-than a degree. Two who overlap in the arcade are cut as one piece. The place
-each figure leaves is filled from the water or the vellum next to it. The
-pages themselves stay still, except that the painted water ripples slightly.
+than a degree. The place each figure leaves is filled from the water or the
+vellum next to it. The pages themselves stay still, except that the painted
+water ripples slightly.
 
 The fourth bath shot has no bathers. It is the roundel of the Rosettes
 foldout with thirteen blue rays. Its painted star is cut out and laid back as
@@ -122,7 +122,9 @@ lies round it. Nothing else on the sheet moves.
 
 The plants are cut out along their own outlines and the writing round them is
 left behind. Where a petal or stem is drawn in pen with little or no paint,
-the vellum inside its outline is kept with it. Each plant is cut off softly
+the vellum inside its outline is kept with it. On the plant of f9v, which
+opens the film, the palest flower, the stems and the sepals are traced by
+hand for this, so that the plant lifts off its page in one piece. Each plant is cut off softly
 where it would meet the ground, so its roots stay on the page. The field is
 made of twenty-six plants, each standing in it many times over, at different
 sizes and sometimes mirrored: about six hundred in all. The plant with the
@@ -154,7 +156,8 @@ in the manuscript.
 
 Where the camera travels across a page, the picture is smeared a little
 along the way it travels, as the open shutter of a film camera would smear
-it.
+it. For a second and a half the rose and the pipes page are seen one through
+the other, while the first dissolves into the second.
 
 Nothing is redrawn, and no picture is made by an AI model.
 

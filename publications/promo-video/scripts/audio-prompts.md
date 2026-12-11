@@ -50,16 +50,15 @@ sound effects in stereo, speech in mono).
 
 ## Used in the film
 
-The version of the film with laughter uses four short pieces, all from set 2,
-laid over the bath shots (0:09.2 to 0:22.3) by `scripts/mix_film.py`. The
-rose, from 0:17.9 to 0:20.0, has none:
+The version of the film with laughter uses three short pieces, all from set
+2, laid by `scripts/mix_film.py` over the three shots that have bathers in
+them (0:09.2 to 0:17.9), one in each. The rose, which follows them, has none:
 
 | Take | From | Length | At, in the film | Sits |
 |---|---|---|---|---|
 | `sfx-dry-giggle-3` | 0.1 s | 1.5 s | 0:09.9 | a little to the left |
 | `sfx-dry-giggle-1` | 1.9 s | 1.5 s | 0:13.2 | a little to the right |
 | `sfx-dry-giggle-2` | 1.6 s | 1.1 s | 0:15.5 | a little to the left |
-| `sfx-dry-giggle-4` | 3.25 s | 1.4 s | 0:20.4 | a little to the right |
 
 Each piece fades in over a quarter of a second and out over 0.6 seconds, is
 brought to 18 LU under the music, and rings on for a second and a half in a
@@ -70,7 +69,9 @@ is, and how long each burst lasts), not by ear.
 
 The second and third cuts of the film used longer pieces, two of them from
 set 1, at 12 LU under the music. The owner asked for the laughter to be
-"quieter and more like faint giggles in the background".
+"quieter and more like faint giggles in the background". The fourth cut had
+a fourth giggle, from `sfx-dry-giggle-4`, in a shot under an arcade that the
+owner then took out of the film.
 
 ## Notes
 

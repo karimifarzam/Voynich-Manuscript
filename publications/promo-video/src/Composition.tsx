@@ -1,4 +1,11 @@
-import { AbsoluteFill, Composition, Sequence } from "remotion";
+import {
+  AbsoluteFill,
+  Composition,
+  Easing,
+  interpolate,
+  Sequence,
+  useCurrentFrame,
+} from "remotion";
 import { Baths } from "./Baths";
 import { Garden } from "./Garden";
 import { Sky } from "./Sky";
@@ -19,7 +26,15 @@ export const MyComposition = () => {
 };
 
 const Promo: React.FC = () => {
+  const frame = useCurrentFrame();
   const [garden, baths, sky, title] = SCENES;
+  // The sky comes up through the last of the baths: a slow dissolve, over
+  // the frames the two scenes share.
+  const skyShows = interpolate(frame, [sky.from, baths.to], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.inOut(Easing.sin),
+  });
   return (
     <AbsoluteFill style={{ backgroundColor: "#d9c9a3" }}>
       <Sequence
@@ -42,7 +57,9 @@ const Promo: React.FC = () => {
         durationInFrames={title.to - sky.from}
         name={`${sky.title} and the title`}
       >
-        <Sky titleFrom={title.from - sky.from} />
+        <AbsoluteFill style={{ opacity: skyShows }}>
+          <Sky titleFrom={title.from - sky.from} />
+        </AbsoluteFill>
       </Sequence>
     </AbsoluteFill>
   );

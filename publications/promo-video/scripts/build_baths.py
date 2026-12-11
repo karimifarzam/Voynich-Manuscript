@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the five bath shots: the figures as cut-outs, and the water they sit in.
+"""Build the four bath shots: the figures as cut-outs, and the water they sit in.
 
 Each shot is one stretch of a page. Three things are done to it:
 
@@ -23,8 +23,8 @@ with thirteen blue rays, and its painted star is cut out so that the film
 can turn it.
 
 Usage:
-    python3 scripts/fetch_sources.py f78r f75r f82r f84r 1006231
-    python3 scripts/build_baths.py              # all five shots
+    python3 scripts/fetch_sources.py f78r f75r f82r 1006231
+    python3 scripts/build_baths.py              # all four shots
     python3 scripts/build_baths.py crowns rose  # only these
     python3 scripts/build_baths.py --check      # also write check sheets to out/baths/
 
@@ -209,16 +209,6 @@ class Shot:
     star: Point | None = None                    # the hub of a painted star that is cut out to turn
 
 
-def upright(heads: list[Point], drop: float, outlines: dict[int, tuple[Point, ...]] | None = None) -> list[Figure]:
-    """Figures standing in the water: the body is straight below the head.
-    `outlines` gives a hand-traced outline for some of them, by number from 1."""
-    outlines = outlines or {}
-    return [
-        Figure(head, (head[0] + 8, head[1] + drop), outlines.get(number, ()))
-        for number, head in enumerate(heads, start=1)
-    ]
-
-
 SHOTS: dict[str, Shot] = {
     "pool": Shot(
         scan="f78r_1006214.png",
@@ -305,47 +295,6 @@ SHOTS: dict[str, Shot] = {
         marks=[],
         figures=[],
         star=(4407, 1275),
-    ),
-    "arcade": Shot(
-        scan="f84r_1006226.png",
-        view=(130, 130, 2400, 1190),
-        marks=[
-            (297, 638, 319, 669),
-            (329, 645, 339, 655),
-            (473, 585, 499, 615),
-            (558, 580, 577, 606),
-            (1005, 632, 1031, 660),
-            (1371, 643, 1392, 671),
-            (1343, 650, 1353, 660),
-            (1711, 621, 1733, 648),
-            (1691, 637, 1701, 647),
-            (2007, 620, 2027, 647),
-            (1993, 633, 2003, 643),
-            (2268, 600, 2292, 630),
-            (2248, 610, 2258, 620),
-        ],
-        figures=upright(
-            [(327, 548), (466, 513), (583, 507), (751, 519), (868, 536), (1036, 548),
-             (1147, 560), (1385, 554), (1507, 548), (1711, 548), (2001, 542), (2275, 530)],
-            drop=125.0,
-            outlines={
-                5: ((800, 602), (804, 572), (820, 536), (848, 506), (884, 489), (904, 500), (903, 530), (899, 560),
-                    (893, 586), (906, 596), (940, 592), (974, 593), (986, 606), (976, 620), (940, 620), (906, 624),
-                    (886, 634), (872, 662), (870, 700), (852, 738), (834, 732), (844, 690), (850, 650), (846, 616),
-                    (832, 602)),
-                10: ((1670, 510), (1698, 493), (1744, 497), (1776, 524), (1784, 564), (1772, 596), (1800, 594),
-                     (1802, 624), (1778, 640), (1792, 690), (1786, 732), (1760, 754), (1700, 762), (1654, 750),
-                     (1652, 700), (1684, 642), (1690, 606), (1680, 586), (1668, 552)),
-                11: ((1966, 502), (1998, 484), (2060, 490), (2092, 528), (2092, 584), (2108, 600), (2112, 640),
-                     (2106, 700), (2116, 746), (2060, 772), (2010, 752), (1992, 700), (1988, 640), (1976, 602),
-                     (1964, 560)),
-                12: ((2242, 494), (2288, 482), (2328, 506), (2346, 548), (2340, 578), (2330, 590), (2352, 612),
-                     (2362, 660), (2360, 716), (2340, 752), (2300, 762), (2262, 756), (2236, 744), (2228, 700),
-                     (2238, 650), (2232, 612), (2246, 588), (2238, 552), (2240, 512)),
-            },
-        ),
-        leave=((1568, 470, 1640, 665),),   # the post beside the ninth figure
-        together=((4, 5),),                # the fifth leans on the fourth; no line parts them
     ),
 }
 
