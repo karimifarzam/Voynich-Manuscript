@@ -1,0 +1,92 @@
+# Voynich English
+
+A font of English letters drawn in the hand of the Voynich manuscript
+(Beinecke MS 408), made for the title of the promo film. It is meant to be
+read at once as English and to look as if the manuscript's scribe had written
+it.
+
+![The title, two lines of the manuscript, the alphabet and a few lines of text](specimen.jpg)
+
+## What it takes from the manuscript
+
+The letters were drawn after close-ups of the writing on folios 1r, 78r and
+103r of Yale's scans. The font copies no letter of the manuscript outright,
+except the three that are already figures. It borrows the pen and the habits
+of the hand:
+
+| In the font | From the manuscript |
+|---|---|
+| The line itself: blunt, nearly even in width, about a fifth of the height of a small letter, begun with a dab and ended with a thin flick | The scribe's pen throughout |
+| The loop at the head of **h**, **k**, **l**, **b** and **f** | The loop at the head of the tall "gallows" letters |
+| **T** and **F**: a bar with a small loop hanging from its left end and a large one rising from its right | The single-stemmed gallows with a bar, as at the start of a paragraph on f103r |
+| **Th** joined into one shape, and **H**: two stems, a bar, and the loop on the second stem | The twin-stemmed gallows |
+| **d** | The manuscript's 8, left open at the top so that it reads as a d |
+| **g**, **y**, **j** and the **h** that ends a word: a tail that thins as it sweeps away under the line | The tail of the manuscript's 9 |
+| **c**, **e**, **t**, **C** and **E**: a c with a flat top | The manuscript's commonest letter |
+| **a** and **o** | Written as the scribe writes them |
+| The figures **4**, **8** and **9** | The manuscript's own letters of those shapes |
+| The mark over **i** and **j** | The small plume the scribe sets over a letter |
+| An **n** or **m** at the end of a word throwing its foot up and back over itself (optional) | The last stroke of words such as the one transcribed "daiin" |
+
+Where the manuscript's habit would have cost legibility, legibility won. The
+small n and m keep their arches, though the manuscript's short strokes join
+at the foot. The capitals are plain Roman shapes written with the same pen.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `VoynichEnglish-Regular.otf` | The font |
+| `../public/fonts/VoynichEnglish-Regular.woff2` | The same font, as the film loads it |
+| `specimen.jpg` | The sheet above |
+| `letters.py` | Every letter as the path the middle of the pen follows, stroke by stroke |
+| `pen.py` | The pen: it joins the points of a stroke with smooth curves, sweeps the nib along them and returns the outline of the ink |
+| `build_font.py` | Builds the font and the specimen from the two files above |
+| `proof.py` | Draws words straight from the pen paths, for looking at a letter while changing it |
+| `manuscript-hand.jpg` | Two lines of f78r, shown on the specimen |
+
+## Changing a letter
+
+```bash
+pip install "fonttools[woff]" shapely numpy Pillow
+```
+
+```bash
+python3 font/proof.py out/proof.png --paths "Shekhinah" "The Divine Feminine"
+```
+
+```bash
+python3 font/build_font.py
+```
+
+Run these from `publications/promo-video/`. A letter in `letters.py` is a
+list of strokes. A stroke is a list of points with, where wanted, how hard
+the pen is pressed there. The first command draws the words given to it with
+the points marked. The second rebuilds the font, the film's copy and the
+specimen. The name of the font is set at the top of `build_font.py`.
+
+## What the font does on its own
+
+- **Four writings of each letter.** Every letter of the alphabet is drawn
+  four times by a hand that strays a little, and the font takes them in turn
+  along a word, so two of the same letter near each other differ slightly.
+- **Th.** T followed by h becomes the joined shape.
+- **Last h.** An h that ends a word runs on below the line.
+- **Thrown endings.** Off unless asked for: with the first stylistic set
+  (`font-feature-settings: "ss01"`) an n or m that ends a word throws its
+  foot back over itself.
+
+The first three can be turned off with `font-variant-ligatures: none`.
+
+## What it has
+
+The capital and small letters A to Z, the figures, and the common points:
+full stop, comma, colon, semicolon, question and exclamation marks, quotation
+marks, brackets, hyphen and dashes, slash and an ampersand. It has no
+accented letters.
+
+## Credit
+
+The font was drawn for this repository. No separate licence has been set for
+it. The lines of writing on the specimen are from Beinecke MS 408, f78r:
+Beinecke Rare Book and Manuscript Library, Yale University.

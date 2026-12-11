@@ -1,5 +1,3 @@
-import "@fontsource/im-fell-english/400.css";
-import "@fontsource/im-fell-english/400-italic.css";
 import React, { useEffect, useState } from "react";
 import {
   AbsoluteFill,
@@ -28,7 +26,16 @@ import { HEIGHT, WIDTH } from "./timing";
 //            is written by frame 188 and holds to the end, the ring still
 //            turning round it.
 // `titleFrom` is the frame the title part starts on (130 in the cut above).
-const FONT = "IM Fell English";
+//
+// The title is lettered in Voynich English, the film's own font: English
+// letters drawn in the manuscript's hand (font/README.md).
+const FONT = "Voynich English";
+const FONT_FILE = "fonts/VoynichEnglish-Regular.woff2";
+// How far the font's line reaches above and below the line the letters
+// stand on, as a share of the font size. Its tall loops and its tails lie
+// inside that.
+const ABOVE = 1.06;
+const BELOW = 0.38;
 const INK = "rgb(58, 40, 24)";
 const SHADOW = "70, 48, 20";
 
@@ -41,10 +48,11 @@ const CLAMP = {
 const useLettering = () => {
   const [handle] = useState(() => delayRender(`Loading ${FONT}`));
   useEffect(() => {
-    Promise.all([
-      document.fonts.load(`400 180px "${FONT}"`),
-      document.fonts.load(`italic 400 78px "${FONT}"`),
-    ]).then(() => continueRender(handle));
+    const face = new FontFace(FONT, `url("${staticFile(FONT_FILE)}")`);
+    face.load().then((loaded) => {
+      document.fonts.add(loaded);
+      continueRender(handle);
+    });
   }, [handle]);
 };
 
@@ -220,19 +228,20 @@ const Centre: React.FC<{ gone: number }> = ({ gone }) => (
 // ---------------------------------------------------------------------------
 
 // A line of lettering written on from left to right; `written` runs 0 to 1.
+// `foot` is how far down the frame the line the letters stand on lies.
 const Written: React.FC<{
   written: number;
-  top: number;
-  style: React.CSSProperties;
+  foot: number;
+  size: number;
   children: string;
-}> = ({ written, top, style, children }) => {
+}> = ({ written, foot, size, children }) => {
   const pen = interpolate(written, [0, 1], [-2, 112]);
   const mask = `linear-gradient(to right, black ${pen - 10}%, transparent ${pen}%)`;
   return (
     <div
       style={{
         position: "absolute",
-        top,
+        top: foot - ABOVE * size,
         left: 0,
         width: "100%",
         display: "flex",
@@ -242,14 +251,14 @@ const Written: React.FC<{
       <span
         style={{
           fontFamily: `"${FONT}", serif`,
+          fontSize: size,
           color: INK,
           whiteSpace: "nowrap",
-          lineHeight: 1,
-          padding: "0.12em 0.2em",
+          lineHeight: ABOVE + BELOW,
+          padding: "0 0.2em",
           textShadow: "0 0 18px rgba(250, 240, 215, 0.9)",
           maskImage: mask,
           WebkitMaskImage: mask,
-          ...style,
         }}
       >
         {children}
@@ -262,15 +271,15 @@ const Title: React.FC<{ frame: number }> = ({ frame }) => (
   <>
     <Written
       written={interpolate(frame, [16, 44], [0, 1], CLAMP)}
-      top={366}
-      style={{ fontSize: 180 }}
+      foot={566}
+      size={212}
     >
       Shekhinah
     </Written>
     <Written
       written={interpolate(frame, [38, 58], [0, 1], CLAMP)}
-      top={592}
-      style={{ fontSize: 78, fontStyle: "italic" }}
+      foot={716}
+      size={92}
     >
       The Divine Feminine
     </Written>

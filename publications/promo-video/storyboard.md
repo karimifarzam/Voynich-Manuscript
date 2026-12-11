@@ -23,7 +23,7 @@ the sheet differs from it is listed at the foot of this page.
 | 7 | 0:17.9 – 0:20.0 | 536 – 600 | The rose | The Rosettes foldout. The camera closes on the roundel with thirteen blue rays, and its star turns slowly. | Rosettes foldout | |
 | 8 | 0:20.0 – 0:22.3 | 600 – 670 | Bath 4: the arcade | Twelve bathers under the arcade. The camera travels along them and begins to rise. | f84r | Giggle, 0:20.4 to 0:21.8 |
 | 9 | 0:22.3 – 0:26.7 | 670 – 800 | The rise | The camera rises from the top of the pipes page into the star chart. The page and the chart lie on one sheet of vellum, so nothing moves but the camera: at one pace for two seconds, then slowing until it rests on the chart. The sky is already there. The face from the star wheel, the sun and the moon lie on the chart, and twelve zodiac medallions are turning in a ring round them. They come down into the frame with the chart. | f78r, f68r, f70v to f73v | |
-| 10 | 0:26.7 – 0:30 | 800 – 900 | Title | The ring keeps turning. The face, the sun and the moon lift away, the stars in the middle fade, and the title writes on. It is written by 0:28.6 and holds to the end. | Lettering in IM Fell English | Music fades from 0:27.5 |
+| 10 | 0:26.7 – 0:30 | 800 – 900 | Title | The ring keeps turning. The face, the sun and the moon lift away, the stars in the middle fade, and the title writes on. It is written by 0:28.6 and holds to the end. | Lettering in Voynich English, the film's own font | Music fades from 0:27.5 |
 
 The giggles are only in the second version of the film (see "Sound" below).
 
@@ -89,7 +89,10 @@ The owner settled these on 6 December 2026, after the look tests.
 1. **Shots.** The order of the shots stands.
 2. **Bathers.** No leaves. Chest marks painted out only.
 3. **Sky.** Bare vellum, not night blue.
-4. **Title lettering.** IM Fell English, written on left to right.
+4. **Title lettering.** IM Fell English, written on left to right. (On 11
+   December 2026 the owner asked instead for an English font of the film's
+   own, based on the manuscript's writing. It is Voynich English, in `font/`,
+   and the title is lettered in it on the branch that carries the font.)
 5. **Music.** The first thirty seconds of the owner's track, faded out under
    the title.
 

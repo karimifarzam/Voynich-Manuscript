@@ -89,6 +89,8 @@ used, and where, is listed at the top of `scripts/mix_film.py`.
 | `scripts/bath_look_test.py` | Test frames of the pool with the figures made modest |
 | `scripts/sky_look_test.py` | Test frames of the sky in night blue and on bare vellum, and of the title in candidate fonts |
 | `scripts/audio-prompts.md` | The prompts used for generated sound, and which takes the film uses |
+| `font/` | Voynich English, the font the title is lettered in: its pen paths, the script that builds it and a specimen ([about the font](font/README.md)) |
+| `public/fonts/` | The same font as the film loads it |
 
 ## What is not in the repository
 
@@ -161,5 +163,5 @@ Nothing is redrawn, and no picture is made by an AI model.
 Images: Beinecke Rare Book and Manuscript Library, Yale University
 (Beinecke MS 408).
 
-Title lettering: IM Fell English, by Igino Marini, under the SIL Open Font
-License.
+Title lettering: Voynich English, a font of English letters drawn for this
+film in the manuscript's hand. [How it was drawn](font/README.md).
