@@ -13,7 +13,7 @@ Seven folders hold everything. Each opens on its own index page.
 | [`interpretation/`](interpretation/README.md) | Tests of particular proposals about what the book says or what it was for. |
 | [`text-analysis/`](text-analysis/README.md) | Counts and experiments on the writing: the word index, internal patterns, decipherment attempts and word boundaries. |
 | [`research/`](research/README.md) | The hypothesis and its evidence reviews, the reports and notes behind them, protocols and picture credits. |
-| [`publications/`](publications/README.md) | Finished PDFs, the web guide, the three imagined readings and the files that build them. |
+| [`publications/`](publications/README.md) | Finished PDFs, the web guide, the three imagined readings and the files that build them, and the essay-writing app. |
 | [`scripts/`](scripts/README.md) | The command that replays the numerical studies, with its lists of inputs and expected tables. |
 
 ## Inputs: the manuscript and comparison data
@@ -85,6 +85,7 @@ Each folder states a proposal, the sources behind it and a test against the manu
 | [Reports](publications/pdf/) and [their sources](publications/source/) | Download a finished report or find the script that typesets it. [Catalogue of every PDF](publications/README.md) · [Report artwork](publications/source/art/) |
 | [Imagined mystical editions](publications/mystical-reading/) | Three side-by-side PDFs with indexes and editable passages. Choose the [first edition](publications/mystical-reading/README.md), [Astra’s illustrated notebook](publications/mystical-reading/astra/README.md) or [*The Six Gates*](publications/mystical-reading/six-gates/), which was written independently. |
 | [Web guide](publications/web-guide/) | Illustrated web introduction, with [photographs used in the guide](publications/web-guide/img/). |
+| [Scriptorium](publications/scriptorium/README.md) | A writing app: a block editor with [the essay](research/hypothesis/essay.md) beside the page as a reference and Claude on hand. Source and build instructions. |
 
 ## Scripts: replay and checks
 

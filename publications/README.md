@@ -8,6 +8,7 @@ Begin with the [six claims under investigation](../README.md). The reports below
 | [web-guide](web-guide/README.md) | The scrolling web guide to the six claims. |
 | [mystical-reading](mystical-reading/README.md) | Three imagined readings set beside the manuscript images. They are conjecture, not translation. |
 | [source](source/) | The scripts, artwork and typefaces that build the reports, the web guide and the essay page. |
+| [scriptorium](scriptorium/README.md) | A writing app for drafting an essay by hand with the hypothesis essay open beside the page and Claude available for questions. |
 
 ## Find the right image or report
 
