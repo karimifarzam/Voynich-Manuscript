@@ -13,23 +13,23 @@ import sky from "./sky.manifest.json";
 import { HEIGHT, WIDTH } from "./timing";
 
 // The sky and the title, as one run. Frames count from the start of the sky.
-//   0 - 240  The rise: the camera travels up from the top of the pipes page
+//   0 - 118  The rise: the camera travels up from the top of the pipes page
 //            (f78r) into the star chart (f68r). The two lie on one sheet of
 //            vellum, the chart above the page, so nothing moves but the
 //            camera. It sets out slowly, while the page is still coming up
-//            through the rose (Composition.tsx), gathers pace, travels at
-//            one pace for two seconds, and then takes nearly four to come
-//            to rest on the chart. The sky is already there: the face, the
-//            sun and the moon lie on the chart, and round them the twelve
-//            medallions are turning in their ring. They come down into the
-//            frame with the chart.
-// 220 - 364  The title. As the camera comes to rest, the face, the sun and
+//            through the rose (Composition.tsx), gathers pace for a second
+//            and a half, travels at one pace for half a second, and takes
+//            nearly two to come to rest on the chart. The sky is already
+//            there: the face, the sun and the moon lie on the chart, and
+//            round them the twelve medallions are turning in their ring.
+//            They come down into the frame with the chart.
+// 106 - 364  The title. As the camera comes to rest, the face, the sun and
 //            the moon lift away and the stars in the middle fade. The title
-//            is then written on the page by hand, stroke by stroke: the
-//            name from frame 236, the line under it from 292. It is whole
-//            by frame 338 and holds to the end, the ring still turning
-//            round it.
-// `titleFrom` is the frame the camera comes to rest on (240 in the cut
+//            is then written on the page by hand, stroke by stroke, both
+//            lines at once, from frame 122. It is whole by frame 174 and
+//            holds for more than six seconds, to the end, the ring still
+//            turning round it.
+// `titleFrom` is the frame the camera comes to rest on (118 in the cut
 // above), and `length` the whole run.
 //
 // The title is lettered in Voynich English, the film's own font: English
@@ -54,13 +54,13 @@ const CLAMP = {
 // pipes page is laid on, with the top of that page at PAGE_TOP.
 const PAGE_TOP = 1150;
 const TRAVEL = PAGE_TOP - 20; // the camera starts just above the page
-const CRUISE = 60; // frames at one pace
+const CRUISE = 16; // frames at one pace
 // The rise fills the frames before the title. What is left of them round the
-// frames at one pace is shared out: seven parts in which the camera gathers
+// frames at one pace is shared out: nine parts in which the camera gathers
 // pace to eleven in which it comes to rest.
-const GATHERS = 7 / 18;
+const GATHERS = 9 / 20;
 // Its pace on the first frame, as a share of its full pace.
-const SETS_OUT = 0.12;
+const SETS_OUT = 0.08;
 // From the first frame to the last the camera also comes a very little nearer.
 const NEARER = 0.0001;
 
@@ -236,13 +236,13 @@ const Centre: React.FC<{ gone: number }> = ({ gone }) => (
 // ---------------------------------------------------------------------------
 
 // The middle begins to clear this many frames before the camera comes to
-// rest. By then the camera has four pixels left to go.
-const EARLY = 20;
-// When each line is written, in frames from there. The name takes a second
-// and three quarters. The pen is then carried down to the line under it,
-// which is written in a smaller, quicker hand and is whole 0.87 seconds
-// before the film ends.
-const WRITES = { name: [16, 68], under: [72, 118] };
+// rest. By then the camera has seven pixels left to go.
+const EARLY = 12;
+// When the title is written, in frames from there. The two lines are written
+// at once, as if by two pens: the name and, in a smaller, quicker hand, the
+// line under it. They begin together and end together, a second and three
+// quarters later.
+const WRITES = [16, 68];
 // A stroke is wet for this many frames after the pen leaves it.
 const DRIES = 10;
 
@@ -253,14 +253,15 @@ const Title: React.FC<{ frame: number; place: string }> = ({
   frame,
   place,
 }) => {
-  const line = (from: number, to: number) => ({
+  const [from, to] = WRITES;
+  const pen = {
     written: interpolate(frame, [from, to], [0, 1], {
       extrapolateLeft: "clamp",
     }),
     dries: DRIES / (to - from),
     ink: INK,
     wet: WET_INK,
-  });
+  };
   return (
     <AbsoluteFill
       style={{
@@ -269,18 +270,8 @@ const Title: React.FC<{ frame: number; place: string }> = ({
         filter: "drop-shadow(0 0 9px rgba(250, 240, 215, 0.9))",
       }}
     >
-      <Handwritten
-        line={0}
-        foot={548}
-        size={212}
-        {...line(WRITES.name[0], WRITES.name[1])}
-      />
-      <Handwritten
-        line={1}
-        foot={722}
-        size={92}
-        {...line(WRITES.under[0], WRITES.under[1])}
-      />
+      <Handwritten line={0} foot={548} size={212} {...pen} />
+      <Handwritten line={1} foot={722} size={92} {...pen} />
     </AbsoluteFill>
   );
 };

@@ -7,7 +7,7 @@ second, for X.
 
 The panels are rough placements made from small copies of the scans. They
 are an early sketch, not finished frames. The film has since been built and
-recut six times, and the table below describes it as it now stands. Where
+recut seven times, and the table below describes it as it now stands. Where
 the sheet differs from it is listed at the foot of this page.
 
 ## Shots
@@ -21,8 +21,8 @@ the sheet differs from it is listed at the foot of this page.
 | 5 | 0:12.0 – 0:14.9 | 360 – 448 | Bath 2: the slide | The page comes up through the pool. The camera stands far enough back to hold it from margin to margin, and follows the green chute slowly down to the pool at its foot, a little slower as it arrives. | f75r | Giggle, 0:13.2 to 0:14.7 |
 | 6 | 0:14.9 – 0:17.9 | 448 – 536 | Bath 3: the crowned women | It comes up through the slide. The green pool at the foot of the page, with eleven women in it and round it, most of them crowned. The camera travels along them. | f82r | Giggle, 0:15.5 to 0:16.6 |
 | 7 | 0:17.9 – 0:22.3 | 536 – 670 | The rose | The Rosettes foldout, which comes up through the crowned women. The camera closes slowly on the roundel with thirteen blue rays, and its star turns. It is alone for three seconds. Then, from 0:20.9, the pipes page comes up through it: a dissolve of a second and a half, done on the chime at 0:22.3. The camera and the star keep going under it. | Rosettes foldout | |
-| 8 | 0:20.9 – 0:28.9 | 626 – 866 | The rise | The camera rises from the top of the pipes page into the star chart. The page and the chart lie on one sheet of vellum, so nothing moves but the camera. It sets out slowly, while the page is still coming up through the rose, gathers pace, travels at one pace for two seconds, and takes nearly four to come to rest on the chart. The sky is already there. The face from the star wheel, the sun and the moon lie on the chart, and twelve zodiac medallions are turning in a ring round them. They come down into the frame with the chart. | f78r, f68r, f70v to f73v | |
-| 9 | 0:28.2 – 0:33 | 846 – 990 | Title | As the camera comes to rest, the face, the sun and the moon lift away and the stars in the middle fade. The ring keeps turning. The title is then written on the page by hand, stroke by stroke: "Shekhinah" from 0:28.7 to 0:30.5, then "The Divine Feminine" under it, in a smaller and quicker hand, from 0:30.6 to 0:32.1. The ink is darker while it is wet. The title holds to the end. | Lettering in Voynich English, the film's own font | The music dies away from 0:30 |
+| 8 | 0:20.9 – 0:24.8 | 626 – 744 | The rise | The camera rises from the top of the pipes page into the star chart. The page and the chart lie on one sheet of vellum, so nothing moves but the camera. It sets out slowly, while the page is still coming up through the rose, gathers pace for a second and a half, and takes nearly two seconds to come to rest on the chart, on a note of the music. The sky is already there. The face from the star wheel, the sun and the moon lie on the chart, and twelve zodiac medallions are turning in a ring round them. They come down into the frame with the chart. | f78r, f68r, f70v to f73v | |
+| 9 | 0:24.4 – 0:33 | 732 – 990 | Title | As the camera comes to rest, the face, the sun and the moon lift away and the stars in the middle fade. The ring keeps turning. The title is then written on the page by hand, stroke by stroke, both lines at once: "Shekhinah" and, under it in a smaller and quicker hand, "The Divine Feminine", from 0:24.9 to 0:26.7. The ink is darker while it is wet. The finished title holds for 6.3 seconds, to the end. | Lettering in Voynich English, the film's own font | The music dies away from 0:30 |
 
 Shots 4 to 7 fade into one another. Each of the last three comes up through
 the one before it over 0.8 seconds (24 frames). The time it is given in the
@@ -50,11 +50,13 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
 - The shots change on notes of the music: the chimes at 9.19, 12.00, 14.93
   and 17.88 seconds. A fade between two bath shots is half done on its
   chime. The rose has given way to the pipes page by the chime
-  at 22.30.
+  at 22.30. The camera comes to rest on the chart on a note at 24.80, and
+  the title is whole on a note at 26.68, where the music swells.
 - The title is written, not set. Each letter appears along the way the pen
   goes through it, in the order of its strokes, and the pen is carried
-  through the air from one stroke to the next. The writing lies on the page
-  and stays where it is put.
+  through the air from one stroke to the next. Its two lines are written at
+  the same time, as if by two pens. The writing lies on the page and stays
+  where it is put.
 - The field does not grow. It is whole from the first frame it is seen in:
   about six hundred plants on a ground of green wash, as far as a pale
   horizon. The camera sets out above it and far back, and comes down among
@@ -68,7 +70,7 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
   in the pools each goes its own way. The page under them is still, and the
   painted water ripples slightly.
 - From note to note, the three shots of bathers are 2.8 or 2.9 seconds
-  long. The rose is 4.5, with its dissolve, and the rise is 8.
+  long. The rose is 4.5, with its dissolve, and the rise is 3.9.
 
 ## Notes on the pictures
 
@@ -262,6 +264,27 @@ And this on the same day, after seeing the sixth cut:
     is coming to rest and has four pixels left to go, and the finished
     title holds for 0.9 seconds, where it held 2.2. This replaces 4. The
     rise, the length and the sound are as they were.
+
+And these on 13 December 2026, after seeing the seventh cut:
+
+30. **The rise.** "Make the pan up from 21 seconds shorter, to take only 3-4
+    seconds". The rise takes 3.9 seconds, where it took eight: from the
+    first frame the pipes page shows in, at 0:20.9, to the frame the camera
+    comes to rest on the chart, at 0:24.8, which is a note of the music. It
+    still sets out slowly under the dissolve, and its top pace is 16 pixels
+    a frame, where it was 7. This replaces 25.
+31. **The title.** "then make the writing handwriting part write the
+    Shekhinah part and the divine feminine part at the same time and then
+    use that time to linger on the ending title screen for a few seconds."
+    The two lines are written together. They begin on the same frame and
+    end on the same frame, a second and three quarters later, at 0:26.7.
+    The finished title then holds for 6.3 seconds, where it held 0.9. All
+    the time saved went to that hold: the film is 33 seconds, as it was.
+32. **Sound.** "You can edit the copy with the music and giggles". This was
+    read as: the version with the giggles is the one to change and to send.
+    The picture was rendered again from the pages, not cut out of the
+    earlier file, and `scripts/mix_film.py` still makes both versions. The
+    music and the giggles are as they were.
 
 ## Sound
 

@@ -165,7 +165,8 @@ faded to bare vellum.
 
 The title is not set as type. It is written on the page in the film's own
 font: each letter appears along the way the font's pen went through it, stroke
-by stroke, and the end of a stroke has the shape of the nib. The ink is darker
+by stroke, and the end of a stroke has the shape of the nib. Its two lines are
+written at the same time. The ink is darker
 for a third of a second, while it is wet. When the title is whole, it is the
 font's lettering exactly.
 
