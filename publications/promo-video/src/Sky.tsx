@@ -13,23 +13,23 @@ import sky from "./sky.manifest.json";
 import { HEIGHT, WIDTH } from "./timing";
 
 // The sky and the title, as one run. Frames count from the start of the sky.
-//   0 - 145  The rise: the camera travels up from the top of the pipes page
+//   0 - 174  The rise: the camera travels up from the top of the pipes page
 //            (f78r) into the star chart (f68r). The two lie on one sheet of
 //            vellum, the chart above the page, so nothing moves but the
 //            camera. It sets out slowly, while the page is still coming up
-//            through the rose (Composition.tsx), gathers pace for two
-//            seconds, travels at one pace for half a second, and takes
-//            more than two to come to rest on the chart. The sky is already
-//            there: the face, the sun and the moon lie on the chart, and
-//            round them the twelve medallions are turning in their ring.
-//            They come down into the frame with the chart.
-// 133 - 364  The title. As the camera comes to rest, the face, the sun and
+//            through the rose (Composition.tsx), gathers pace for nearly
+//            two and a half seconds, travels at one pace for half a second,
+//            and takes nearly three to come to rest on the chart. The sky
+//            is already there: the face, the sun and the moon lie on the
+//            chart, and round them the twelve medallions are turning in
+//            their ring. They come down into the frame with the chart.
+// 162 - 364  The title. As the camera comes to rest, the face, the sun and
 //            the moon lift away and the stars in the middle fade. The title
 //            is then written on the page by hand, stroke by stroke, both
-//            lines at once, from frame 149. It is whole by frame 274 and
-//            holds for three seconds, to the end, the ring still turning
+//            lines at once, from frame 178. It is whole by frame 286 and
+//            holds for 2.6 seconds, to the end, the ring still turning
 //            round it.
-// `titleFrom` is the frame the camera comes to rest on (145 in the cut
+// `titleFrom` is the frame the camera comes to rest on (174 in the cut
 // above), and `length` the whole run.
 //
 // The title is lettered in Voynich English, the film's own font: English
@@ -236,13 +236,13 @@ const Centre: React.FC<{ gone: number }> = ({ gone }) => (
 // ---------------------------------------------------------------------------
 
 // The middle begins to clear this many frames before the camera comes to
-// rest. By then the camera has four pixels left to go.
+// rest. By then the camera has two pixels left to go.
 const EARLY = 12;
 // When the title is written, in frames from there. The two lines are written
 // at once, as if by two pens: the name and, in a smaller, quicker hand, the
-// line under it. They begin together and end together, rather more than
-// four seconds later, which is three seconds before the film ends.
-const WRITES = [16, 141];
+// line under it. They begin together and end together, 3.6 seconds later,
+// which is 2.6 seconds before the film ends.
+const WRITES = [16, 124];
 // A stroke is wet for this many frames after the pen leaves it.
 const DRIES = 10;
 
