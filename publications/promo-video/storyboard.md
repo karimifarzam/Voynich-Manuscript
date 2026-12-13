@@ -312,6 +312,9 @@ And this on the same day, after seeing the ninth cut:
     the other two in proportion: the title is written in 3.6 seconds,
     where it took 4.2, from 0:26.8 to 0:30.4, and holds for 2.6 seconds,
     where it held three. This replaces the times in 33, 34 and 35.
+37. **The second line.** "Move the "the Devine feminine" text up a bit, it
+    seems a bit too low". The line stands 26 pixels higher, a little under
+    the tail of the last letter of the name. The name is where it was.
 
 ## Sound
 

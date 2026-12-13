@@ -271,7 +271,7 @@ const Title: React.FC<{ frame: number; place: string }> = ({
       }}
     >
       <Handwritten line={0} foot={548} size={212} {...pen} />
-      <Handwritten line={1} foot={722} size={92} {...pen} />
+      <Handwritten line={1} foot={696} size={92} {...pen} />
     </AbsoluteFill>
   );
 };
