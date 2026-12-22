@@ -1,0 +1,149 @@
+/*
+ * Colour, type and depth for the whole app. Every colour is given once as a
+ * light and a dark value; which one applies follows `color-scheme`, so the three
+ * ways a theme can be chosen (the system, the host page, the app's own setting)
+ * only ever change that one property.
+ */
+:root {
+  color-scheme: light dark;
+
+  --font-ui: 'Instrument Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Newsreader Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Surfaces, from the frame around the page inwards. */
+  --bg: light-dark(#f2f4f2, #121617);
+  --surface: light-dark(#ffffff, #181d1e);
+  --surface-2: light-dark(#eceeeb, #222a2c);
+  --sheet: light-dark(#ecefeb, #141a1b);
+  --raised: light-dark(#ffffff, #232b2d);
+
+  --line: light-dark(#dfe3df, #2b3436);
+  --line-strong: light-dark(#c6cdc8, #3c484a);
+  --hover: light-dark(rgba(27, 45, 38, 0.06), rgba(214, 235, 226, 0.07));
+  --active: light-dark(rgba(27, 45, 38, 0.1), rgba(214, 235, 226, 0.12));
+
+  --ink: light-dark(#1a201e, #e7ece9);
+  --ink-2: light-dark(#4b5551, #b3bdb8);
+  --ink-3: light-dark(#75807b, #818d88);
+  --ink-4: light-dark(#a9b2ad, #56615d);
+
+  /* Verdigris: the writer's own actions. */
+  --accent: light-dark(#1d6b58, #62c4a8);
+  --accent-ink: light-dark(#ffffff, #0d1a16);
+  --accent-soft: light-dark(#e0eee8, #1d3630);
+
+  /* Clay: anything that is Claude's. */
+  --clay: light-dark(#b4532d, #e28d66);
+  --clay-soft: light-dark(#f8eae2, #3a2a22);
+
+  --danger: light-dark(#b5372f, #f0877e);
+  --danger-soft: light-dark(#fbeae8, #3b2321);
+  --warn: light-dark(#86600f, #e0b95f);
+
+  --shadow-1: 0 1px 2px light-dark(rgba(20, 32, 28, 0.1), rgba(0, 0, 0, 0.4));
+  --shadow-2: 0 4px 18px light-dark(rgba(20, 32, 28, 0.12), rgba(0, 0, 0, 0.5)), 0 1px 3px light-dark(rgba(20, 32, 28, 0.08), rgba(0, 0, 0, 0.4));
+  --shadow-3: 0 18px 50px light-dark(rgba(20, 32, 28, 0.2), rgba(0, 0, 0, 0.6)), 0 2px 6px light-dark(rgba(20, 32, 28, 0.1), rgba(0, 0, 0, 0.4));
+}
+
+/* The host page's theme, then the writer's own choice, which wins. */
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+:root[data-app-theme='light'] { color-scheme: light; }
+:root[data-app-theme='dark'] { color-scheme: dark; }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 13.5px/1.45 var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+a {
+  color: var(--accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+::placeholder {
+  color: var(--ink-4);
+  opacity: 1;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.35; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(4px); }
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
