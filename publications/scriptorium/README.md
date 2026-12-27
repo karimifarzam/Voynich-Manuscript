@@ -1,6 +1,6 @@
 # Scriptorium: a writing desk for the essay
 
-Scriptorium is a web app for writing an essay by hand while [the hypothesis essay](../../research/hypothesis/essay.md) stays open beside the page as a reference. The page is a block editor in the manner of Notion, with the formatting tools of a word processor. Any passage, in the draft or in the reference, can be selected and put to Claude as a question.
+Scriptorium is a web app for writing an essay by hand while [the research report on the evidence](../../research/reports/jewish-mystical-handbook-evidence.md) stays open beside the page as a reference. The page is a block editor in the manner of Notion, with the formatting tools of a word processor. Any passage, in the draft or in the reference, can be selected and put to Claude as a question.
 
 It is built to run as a claude.ai artifact. There it uses the viewer's own Claude for questions, keeps pages in the viewer's account, and offers exports as downloads. Opened anywhere else it still works as an editor: pages are kept in the browser and the Claude pane says that Claude is not available.
 
@@ -9,7 +9,7 @@ It is built to run as a claude.ai artifact. There it uses the viewer's own Claud
 | Part | What is there |
 |---|---|
 | Page | Title, headings, lists, to-dos, quotes, tables, pictures, links, footnotes, dividers, text colour and highlight, alignment. Type `/` for the block menu, or use the toolbar, the menu on a selection, or Markdown shortcuts such as `## ` and `- `. Each block has a grip for moving it or turning it into another kind. |
-| Reference | The essay with its pictures and numbered sources, read-only. A menu jumps between its sections and a source number opens its note. Other texts can be added as references by pasting them or loading a `.md` or `.txt` file. |
+| Reference | The report, read-only. A menu jumps between its sections. Other texts can be added as references by pasting them or loading a `.md` or `.txt` file. |
 | Claude | A conversation beside the page. Claude is sent the draft, the open reference and any passage attached to the question. It answers, and may propose an edit, an addition or a comment. Each proposal is a card. The draft changes only when the writer applies one, and the change can be undone. |
 | Pages | Several pages, an outline of the open page, duplicate, trash and restore. |
 | Tools | Find and replace, word count with an optional goal, undo and redo, named versions that can be previewed and restored, focus mode, light and dark themes, three page fonts. |
@@ -33,7 +33,7 @@ npm install
 npm run dev
 ```
 
-`npm run dev` and `npm run build` first run [the reference builder](scripts/build-reference.mjs). It reads the essay's Markdown, which stays the only source of the text, and writes the reference data to `src/generated/` and its pictures to `public/reference/`. Both are rebuilt each time and are not committed.
+`npm run dev` and `npm run build` first run [the reference builder](scripts/build-reference.mjs). It reads the report's Markdown, which stays the only source of the text, and writes the reference data to `src/generated/`, with any pictures in `public/reference/`. Both are rebuilt each time and are not committed.
 
 | Command | What it does |
 |---|---|

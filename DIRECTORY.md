@@ -86,7 +86,7 @@ Each folder states a proposal, the sources behind it and a test against the manu
 | [Reports](publications/pdf/) and [their sources](publications/source/) | Download a finished report or find the script that typesets it. [Catalogue of every PDF](publications/README.md) · [Report artwork](publications/source/art/) |
 | [Imagined mystical editions](publications/mystical-reading/) | Three side-by-side PDFs with indexes and editable passages. Choose the [first edition](publications/mystical-reading/README.md), [Astra’s illustrated notebook](publications/mystical-reading/astra/README.md) or [*The Six Gates*](publications/mystical-reading/six-gates/), which was written independently. |
 | [Web guide](publications/web-guide/) | Illustrated web introduction, with [photographs used in the guide](publications/web-guide/img/). |
-| [Scriptorium](publications/scriptorium/README.md) | A writing app: a block editor with [the essay](research/hypothesis/essay.md) beside the page as a reference and Claude on hand. Source and build instructions. |
+| [Scriptorium](publications/scriptorium/README.md) | A writing app: a block editor with [the research report on the evidence](research/reports/jewish-mystical-handbook-evidence.md) beside the page as a reference and Claude on hand. Source and build instructions. |
 
 ## Scripts: replay and checks
 

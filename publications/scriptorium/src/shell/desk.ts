@@ -24,7 +24,7 @@ const BUILT_IN: Reference = {
   id: builtInReference.id,
   title: builtInReference.title,
   subtitle: builtInReference.subtitle,
-  origin: 'the AI-written essay in this repository',
+  origin: 'the AI-written research report in this repository',
   markdown: builtInReference.markdown,
   notes: builtInReference.notes,
   builtIn: true,

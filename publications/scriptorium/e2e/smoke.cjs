@@ -101,6 +101,7 @@ async function main() {
     check('the reference is open beside the page', (await page.locator('.reference-text h1').textContent()).includes('Voynich'));
     await page.evaluate(() => {
       const paragraph = document.querySelector('.reference-text p:nth-of-type(3)');
+      paragraph.scrollIntoView({ block: 'center', behavior: 'instant' });
       const range = document.createRange();
       range.selectNodeContents(paragraph);
       const selection = getSelection();

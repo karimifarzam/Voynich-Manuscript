@@ -1,5 +1,5 @@
-// Turns research/hypothesis/essay.md into the reference the writing desk shows beside
-// the draft: one JSON file with the essay's Markdown and numbered notes, and the
+// Turns the research report on the evidence for and against the hypothesis into the reference the writing desk shows beside
+// the draft: one JSON file with the report's Markdown and any numbered notes, and the
 // pictures it uses copied to public/reference/.
 //
 // The Markdown file stays the only source of the text. Run by `npm run reference`,
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../../..');
-const sourcePath = 'research/hypothesis/essay.md';
+const sourcePath = 'research/reports/jewish-mystical-handbook-evidence.md';
 const sourceDir = posix.dirname(sourcePath);
 const publicRepo = 'https://github.com/karimifarzam/Voynich-Manuscript/blob/main/';
 
@@ -46,7 +46,7 @@ for (const line of notesPart.split('\n')) {
   if (match) notes.push({ number: Number(match[1]), markdown: relink(match[2].trim()) });
 }
 
-const title = (body.match(/^# (.+)$/m) || [, 'Reference essay'])[1];
+const title = (body.match(/^# (.+)$/m) || [, 'Reference'])[1];
 const subtitle = (body.match(/^\*(.+)\*$/m) || [, ''])[1];
 const sections = [...body.matchAll(/^## (.+)$/gm)].map((m) => m[1]);
 const words = body.replace(/[#*>\[\]()!]/g, ' ').split(/\s+/).filter(Boolean).length;
@@ -55,6 +55,6 @@ const out = resolve(here, '../src/generated');
 mkdirSync(out, { recursive: true });
 writeFileSync(
   join(out, 'reference.json'),
-  JSON.stringify({ id: 'ai-essay', title, subtitle, sourcePath, sections, words, markdown: body, notes }, null, 1),
+  JSON.stringify({ id: 'evidence-report', title, subtitle, sourcePath, sections, words, markdown: body, notes }, null, 1),
 );
 console.log(`reference: “${title}”, ${words} words, ${sections.length} sections, ${notes.length} notes`);
