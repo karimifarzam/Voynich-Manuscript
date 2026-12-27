@@ -370,7 +370,7 @@ def hypothesis(g, pics, rows, counts_by):
         <div><h4>The means existed</h4><p>Jewish scribes used letter ciphers and “angelic” alphabets. An eleventh-century petition from Cairo is written in a private alphabet that has been deciphered.</p></div>
       </div>
       {stands('This is motive and means, not a link. The bans named the Talmud, blasphemy and sorcery, never Kabbalah. Known Jewish ciphers cover a name or a page, not a whole book. And nothing ties the manuscript to a Jewish maker: its documented history begins two centuries later, in Prague.')}
-      {links(('Dated records and cipher examples', REPO + 'research/hypothesis/concealment.md'), ('Research notes and sources', REPO + 'research/hypothesis/essay.md#sources'))}'''))
+      {links(('Dated records and cipher examples', REPO + 'research/hypothesis/concealment.md'), ('Research notes and sources', REPO + 'research/notes/jewish-mystical-handbook-evidence/concealment_and_persecution.md'))}'''))
 
     # 3 Labels --------------------------------------------------------------
     bars = [('Label spellings that never repeat as a label', once_lab, HY),
@@ -624,7 +624,7 @@ def hypothesis(g, pics, rows, counts_by):
         <div><h4 class="ch">Three tests</h4>{tests_html}
           <div class="rival"><b>The main rival</b><span>A practical handbook of plants, bathing and the stars explains the same pictures without a hidden language. A Jewish medical setting could be both at once.</span></div></div>
       </div>
-      {links(('What would change each judgment', REPO + 'research/HANDOFF.md'), ('Competing explanations, ranked', REPO + 'interpretation/ranking/README.md'), ('The essay', REPO + 'research/hypothesis/essay.md'))}'''))
+      {links(('What would change each judgment', REPO + 'research/HANDOFF.md'), ('Competing explanations, ranked', REPO + 'interpretation/ranking/README.md'), ('The essay', 'https://farzamkarimi.com/projects/voynich/#essay'))}'''))
     return out
 
 
@@ -1576,7 +1576,7 @@ def render(pages, guide):
             toc.append([2 if chapter else 1, title, i])
         pdf.set_toc(toc)
         pdf.save(BUILD / 'visual-guide.pdf', garbage=3, deflate=True)
-        # Diagram plates reused as figures in the essay: page key, file name, width in CSS pixels.
+        # Diagram plates also saved as pictures: page key, file name, width in CSS pixels.
         for key, name, width in (('ev-pools', 'two-pools', 606), ('garden', 'garden', 500)):
             plate = next(i for i, page in enumerate(guide.pages) if page[0] == key)
             clip = pymupdf.Rect(52 * .75, 50 * .75, (72 + width + 20) * .75, (64 + 520 + 16) * .75)

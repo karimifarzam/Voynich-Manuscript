@@ -100,7 +100,8 @@ plants), f46v, f47v, f55v, f56r, f56v, f87v, f93r and f96r.
   number in its corner, which is in a later hand, is painted out with the
   surrounding vellum.
 - **The crowned women.** The pool at the foot of f82r is the picture that
-  opens the owner's essay (`research/hypothesis/essay.md`).
+  opens the owner's essay
+  (<https://farzamkarimi.com/projects/voynich/#essay>).
 - **The rose.** The upper middle roundel of the Rosettes foldout has thirteen
   dark blue rays. The owner's research sets it beside the rose of thirteen
   petals that opens the Zohar (`interpretation/jewish-mysticism/rose/`). Its

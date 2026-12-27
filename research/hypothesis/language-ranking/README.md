@@ -2,7 +2,7 @@
 
 **My first hypothesis is a predominantly Jewish Aramaic text with Hebrew quotations and terminology. My confidence is low.** The strongest alternative from the history of European medicine and astronomy is Latin. The manuscript’s language remains unidentified.
 
-The [earlier essay](../essay.md) made the case for Hebrew. The later comparison gave Jewish Aramaic a separate place among the candidates. It came first on average in each of eight sections. That moved Aramaic up my list. The idea that the book uses **both** languages comes from a historical analogy. The model had no category for a mixture.
+[The essay](https://farzamkarimi.com/projects/voynich/#essay) began with the case for Hebrew. The later comparison gave Jewish Aramaic a separate place among the candidates. It came first on average in each of eight sections. That moved Aramaic up my list. The idea that the book uses **both** languages comes from a historical analogy. The model had no category for a mixture.
 
 ## How I rank the possibilities
 

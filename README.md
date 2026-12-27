@@ -4,7 +4,7 @@
 
 **The Voynich Manuscript, Yale’s Beinecke MS 408, is a 600-year-old illustrated book that nobody can read.** [The essay](https://farzamkarimi.com/projects/voynich/#essay) argues that it is an encrypted Kabbalistic text in Jewish Aramaic and Hebrew, written by Jewish authors in northern Italy in the early 1400s, when church authorities were confiscating Jewish books. It reads the pictures through the *Zohar*, above all the story of the Divine Bride, the Shekhinah, at a fragrant spring. This repository holds the research behind the essay, including the evidence against it.
 
-The argument is a hypothesis. We have yet to identify a continuous passage in either language, a uniquely Jewish ritual sequence, or a contemporary record explaining why the book was written this way. For the whole book, the project’s ranking of explanations still puts a practical handbook of plants, bodily care and celestial timing first. A Jewish medical setting could also fit that use. [Four evidence reviews](research/hypothesis/) · [Competing explanations](interpretation/ranking/README.md) · [Yale photographs](https://collections.library.yale.edu/catalog/2002046)
+The argument is a hypothesis. We have yet to identify a continuous passage in either language, a uniquely Jewish ritual sequence, or a contemporary record explaining why the book was written this way. [Four evidence reviews](research/hypothesis/) · [Competing explanations](interpretation/ranking/README.md) · [Yale photographs](https://collections.library.yale.edu/catalog/2002046)
 
 ## Start here
 
