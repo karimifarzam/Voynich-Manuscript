@@ -4,6 +4,8 @@
 
 The hypothesis attributes a language, an audience and a purpose to the book. Its makers are proposed to have written Hebrew for restricted readers and to have taught relationships among the heavens, plants and ritual purification. Evidence for any one part need not settle the others. The [six-claim summary](../../README.md#six-claims-and-what-supports-them) gives the current judgments.
 
+**[Language update and seven hypotheses](language-ranking/README.md)** compares the essay’s Hebrew proposal with an Aramaic text incorporating Hebrew quotations. The two reports and their tables show how the results change with the reference texts.
+
 | Evidence review | What to inspect first | What it tests |
 |---|---|---|
 | [Hebrew and rare labels](hebrew-and-labels.md) | Hauer and Kondrak’s 43-page sample; the census of words inside and outside labels in two complete transcriptions. | Whether Hebrew scores consistently across methods and whether one-off names can account for much of the text. |

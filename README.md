@@ -8,6 +8,8 @@ The strongest parallel is the *Zohar*’s account of a bride and her companions 
 
 **Start here.** [The essay, *The Voynich Manuscript*](research/hypothesis/essay.md) argues the case in plain language with its sources. [The visual guide](publications/pdf/visual-guide.pdf) introduces the manuscript in 21 pages and then sets out the hypothesis as slides from page 22. [Research report: evidence for and against](research/reports/jewish-mystical-handbook-evidence.md) · [Second report: what later research added](research/reports/jewish-handbook-new-evidence.md)
 
+**[Which language fits best?](research/hypothesis/language-ranking/README.md)** A later study put Jewish Aramaic first on average in all eight sections. It kept that lead even after most spellings were shuffled. The review explains why a mix of Aramaic and Hebrew remains a low-confidence hypothesis and ranks six alternatives.
+
 ## Six claims and what supports them
 
 | Claim | Evidence and present judgment |

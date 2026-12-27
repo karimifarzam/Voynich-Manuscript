@@ -1,0 +1,6 @@
+sample,url,edition,tokens,normalized_sha256
+Zohar | Introduction 1–14,"https://www.sefaria.org/api/texts/Zohar,_Introduction.1-14?context=0","Vocalized Zohar, Israel 2013",8276,8fc9d5ffb931b5117591336693d0e8d0634aecb7ebcb571e5d19901b85c5f451
+Zohar | Bereshit 1–20,"https://www.sefaria.org/api/texts/Zohar,_Bereshit.1-20?context=0","Vocalized Zohar, Israel 2013",10578,4de88b63f034ac9d907fc161b5ce78812f2342c68a92dfe608320a12e710c573
+Mishnah | Mikvaot 1–10,https://www.sefaria.org/api/texts/Mishnah_Mikvaot.1-10?context=0,"Kehati Mishna; Jerusalem, 2016",3141,08a6f8fd01842fd14d63b3ad69ea3ea1f22c56bf1a76e18975937320ec0a4201
+Mishnah | Niddah 1–10,https://www.sefaria.org/api/texts/Mishnah_Niddah.1-10?context=0,"Kehati Mishna; Jerusalem, 2016",3072,9c03ce85096bb9adec4c59ead481befffa3ec21a01c2203c7b576af083812e16
+Sefer Yetzirah | 1–6,https://www.sefaria.org/api/texts/Sefer_Yetzirah.1-6?context=0,"Sefer Yetzirah, Warsaw 1884",1649,26049e13aec483a03249150601ce4ea59812de83c50be5a1ec032841785d4a51

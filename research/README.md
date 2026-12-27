@@ -4,6 +4,7 @@ The [six-claim overview](../README.md) gives the case for a Jewish mystical read
 
 | Question | Where to look |
 |---|---|
+| Which language or combination best fits the writing? | [Seven possibilities, including Jewish Aramaic with Hebrew](hypothesis/language-ranking/README.md) · [Section study](hypothesis/language-ranking/Voynich-section-study.pdf) · [Results workbook](hypothesis/language-ranking/Voynich-section-tables.xlsx) |
 | What supports each part of the hypothesis? | [Hebrew and rare labels](hypothesis/hebrew-and-labels.md) · [Concealment and persecution](hypothesis/concealment.md) · [Zodiac and other celestial symbols](hypothesis/stars-and-symbols.md) · [Purification, the Shekhinah and the book’s purpose](hypothesis/ritual-and-purpose.md) |
 | What do outside sources say for and against each claim? | [First report](reports/jewish-mystical-handbook-evidence.md), with [five topic files](notes/jewish-mystical-handbook-evidence/) of quotations and links · [Second report on later evidence](reports/jewish-handbook-new-evidence.md), with [its notes](notes/jewish-handbook-new-evidence/) · [Plants, gardens and trees in Kabbalah](notes/plants-as-kabbalistic-garden/kabbalah_plants_and_sefirot.md) |
 | What is securely known about the object, its history and writing? | [Knowledge base](KNOWLEDGE-BASE.md). Its five chapters in [knowledge-base](knowledge-base/) cover parchment and hands, provenance, images, word statistics and writing models. [Corrections to the early survey](KNOWLEDGE-BASE.md#corrections-to-this-repositorys-earlier-survey) |
